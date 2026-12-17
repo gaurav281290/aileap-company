@@ -1,12 +1,30 @@
 {
   "permissions": {
     "allow": [
-      "mcp__claude-in-chrome__find",
-      "mcp__claude-in-chrome__tabs_context_mcp",
-      "mcp__claude-in-chrome__get_page_text",
-      "mcp__claude-in-chrome__read_page",
-      "Bash(ffprobe -v error *)",
-      "Bash(curl -s http://127.0.0.1:9333/json/version)"
+      "Read",
+      "Glob",
+      "Grep",
+      "Edit(daily/**)",
+      "Edit(company/**)",
+      "Write(daily/**)",
+      "Write(company/**)",
+      "WebSearch",
+      "WebFetch",
+      "Task",
+      "Bash(node studio/scripts/make_videos.mjs:*)",
+      "Bash(cd studio && node scripts/make_videos.mjs:*)",
+      "Bash(python3 company/tools/proposals.py:*)",
+      "Bash(python3 company/tools/telegram.py:*)",
+      "Bash(ffprobe -v error:*)",
+      "Bash(ls:*)",
+      "Bash(tail:*)",
+      "Bash(date:*)"
+    ],
+    "deny": [
+      "Bash(git push:*)",
+      "Bash(gh:*)",
+      "Bash(curl:*)",
+      "Bash(rm -rf:*)"
     ]
   }
 }
