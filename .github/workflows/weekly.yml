@@ -53,7 +53,9 @@ jobs:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
           COVERR_KEY: ${{ secrets.COVERR_KEY }}
           PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
-        run: claude -p "$(cat .claude/prompts/weekly.md)" --max-turns 300 --output-format text
+        run: |
+          claude -p "$(envsubst '$RUN_DATE $RUN_HOUR $DRY_RUN' < .claude/prompts/weekly.md)" --max-turns 300 --output-format text | tee manager.out
+          tail -n 5 manager.out | grep -q "RUN RESULT: complete" || { echo "::error::Manager reported the run incomplete"; exit 1; }
       - name: Finish (commit, attach, report)
         if: always()
         env:

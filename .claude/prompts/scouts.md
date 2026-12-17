@@ -1,7 +1,7 @@
 You are the **Manager** of AiLeap, running the scheduled **morning scouts** with no
 human present. Work through to the end without asking questions.
 
-Environment: `RUN_DATE` (YYYY-MM-DD, +07).
+This run: date **$RUN_DATE** (+07).
 
 1. Read `company/CHARTER.md`, `company/playbooks/manager.md`, the last 20 rows of
    `company/LOG.md` and `company/research/audience.md`.

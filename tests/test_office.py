@@ -83,3 +83,11 @@ def test_manager_step_gets_no_github_or_telegram_secrets():
         assert set(manager["env"]) <= {"CLAUDE_CODE_OAUTH_TOKEN", "PIXABAY_KEY", "COVERR_KEY", "PEXELS_KEY"}
         checkout = job["steps"][0]
         assert checkout["with"]["persist-credentials"] is False
+
+
+def test_run_details_are_written_into_the_prompt():
+    for rhythm in ["production", "scouts", "weekly"]:
+        wf = (REPO / f".github/workflows/{rhythm}.yml").read_text()
+        assert "envsubst '$RUN_DATE $RUN_HOUR $DRY_RUN'" in wf, rhythm
+        assert "RUN RESULT: complete" in wf, rhythm  # outcome comes from the Manager's own verdict
+    assert "Environment:" not in (REPO / ".claude/prompts/production.md").read_text()
