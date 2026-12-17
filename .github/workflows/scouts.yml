@@ -60,4 +60,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: bash scripts/ci_finish.sh scouts "${{ steps.manager.outcome || steps.render.outcome }}"
+        run: bash scripts/ci_finish.sh scouts "${{ steps.manager.outcome }}"
