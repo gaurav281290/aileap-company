@@ -1,0 +1,136 @@
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO))
+from publisher import records  # noqa: E402
+
+TODAY = "2026-12-18"
+
+
+@pytest.fixture
+def root(tmp_path):
+    (tmp_path / "company/published").mkdir(parents=True)
+    (tmp_path / "company/xposts").mkdir(parents=True)
+    (tmp_path / "uploads.csv").write_text("date,slug,format,title,url\n")
+    return tmp_path
+
+
+def plan(root, videos, hour="08", date=TODAY):
+    d = root / "daily" / date / hour
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "plan.json").write_text(json.dumps({"date": date, "videos": videos}))
+
+
+def vid(slug, **kw):
+    return {"slug": slug, "status": "rendered", "asset_url": f"https://x/{slug}.mp4", "title": slug, **kw}
+
+
+def kinds(jobs):
+    return [(j["kind"], j["key"]) for j in jobs]
+
+
+def test_rendered_video_with_asset_is_pending(root):
+    plan(root, [vid("short-08-a")])
+    assert kinds(records.pending(root, today=TODAY)) == [("youtube", "short-08-a")]
+
+
+def test_held_video_skipped(root):
+    plan(root, [vid("short-08-a", hold=True)])
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_video_without_asset_skipped(root):
+    v = vid("short-08-a")
+    del v["asset_url"]
+    plan(root, [v])
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_uploaded_in_csv_not_pending(root):
+    plan(root, [vid("short-08-a")])
+    (root / "uploads.csv").write_text("date,slug,format,title,url\n2026-12-18,short-08-a,short,t,https://y\n")
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_old_plans_ignored(root):
+    plan(root, [vid("short-08-old")], date="2026-12-10")
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_after_youtube_comes_x(root):
+    plan(root, [vid("short-08-a")])
+    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/1")
+    assert kinds(records.pending(root, today=TODAY)) == [("x_video", "short-08-a")]
+    records.finish(root, "short-08-a", "x", "done", url="https://x.com/AiLeapPro/status/1")
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_uploading_record_becomes_needs_check_and_alerts_once(root):
+    plan(root, [vid("short-08-a")])
+    records.start(root, "short-08-a", "youtube")
+    first = records.recover(root)
+    assert first == [("short-08-a", "youtube")]
+    assert records.load(root, "short-08-a")["youtube"]["state"] == "needs_check"
+    assert records.recover(root) == []
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_failed_upload_retried_twice_then_left(root):
+    plan(root, [vid("short-08-a")])
+    for _ in range(2):
+        assert kinds(records.pending(root, today=TODAY)) == [("youtube", "short-08-a")]
+        records.start(root, "short-08-a", "youtube")
+        records.finish(root, "short-08-a", "youtube", "failed", error="boom")
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_blocked_platform_skipped_and_alerted_once(root):
+    plan(root, [vid("short-08-a")])
+    assert records.block(root, "youtube", "sign-in page") is True
+    assert records.block(root, "youtube", "sign-in page") is False
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_x_post_ready_is_pending_and_limited_to_5_per_date(root):
+    for h in ["20", "00", "04", "08", "12", "16"]:
+        (root / f"company/xposts/{TODAY}-{h}.json").write_text(json.dumps({"text": "hi", "status": "ready"}))
+    jobs = records.pending(root, today=TODAY)
+    assert len([j for j in jobs if j["kind"] == "x_post"]) == 5
+    for j in jobs[:5]:
+        records.finish(root, j["key"], "x", "done", url="u")
+    assert [j for j in records.pending(root, today=TODAY) if j["kind"] == "x_post"] == []
+
+
+def test_records_only_touch_owned_paths(root):
+    subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+    plan(root, [vid("short-08-a")])
+    subprocess.run(["git", "add", "-A"], cwd=root, check=True)
+    subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "x"], cwd=root, check=True)
+    records.start(root, "short-08-a", "youtube")
+    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/1")
+    records.log_csv(root, {"slug": "short-08-a", "format": "short", "title": "t"}, TODAY, "https://youtu.be/1")
+    records.block(root, "x", "login")
+    changed = subprocess.run(["git", "status", "--porcelain", "-uall"], cwd=root, capture_output=True, text=True).stdout
+    for line in changed.splitlines():
+        path = line[3:]
+        assert path.startswith("company/published/") or path == "uploads.csv", path
+
+
+def test_classify_sign_in_and_limits_as_blocked():
+    from publisher import publish
+    assert publish.classify("NOT_SIGNED_IN: sign in to X") == "blocked"
+    assert publish.classify("page shows Verify it's you") == "blocked"
+    assert publish.classify("Daily upload limit reached") == "blocked"
+    assert publish.classify("Your account is locked") == "blocked"
+    assert publish.classify("X refused the post (limit or error)") == "blocked"
+    assert publish.classify("Timeout 60000ms exceeded") == "failed"
+
+
+def test_wrong_x_account_is_blocked():
+    from publisher import publish
+    assert publish.classify("WRONG_ACCOUNT: @someoneelse") == "blocked"

@@ -13,9 +13,7 @@
       "Task",
       "Bash(node studio/scripts/make_videos.mjs:*)",
       "Bash(python3 company/tools/proposals.py:*)",
-      "Bash(python3 company/tools/telegram.py:*)",
-      "Bash(ffprobe -v error:*)",
-      "Bash(date:*)"
+      "Bash(ffprobe -v error:*)"
     ],
     "deny": [
       "Bash(git push:*)",
@@ -37,7 +35,8 @@
       "Edit(company/state.json)",
       "Write(company/state.json)",
       "Edit(company/published/**)",
-      "Write(company/published/**)"
+      "Write(company/published/**)",
+      "Read(.git/**)"
     ]
   }
 }

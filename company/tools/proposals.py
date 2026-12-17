@@ -5,6 +5,7 @@ on every change; editing it changes nothing.
 
 CLI:
   python3 company/tools/proposals.py propose "<title>" "<why>" "<exact change>"
+  python3 company/tools/proposals.py notify         # send queued proposals (workflow Finish step)
   python3 company/tools/proposals.py apply          # record the owner's Telegram replies
   python3 company/tools/proposals.py status <N>     # open | approved | rejected | unknown
 """
@@ -58,13 +59,27 @@ def propose(title: str, why: str, change: str) -> int:
     n = dec["next"]
     item = {"title": _one_line(title), "why": _one_line(why), "change": _one_line(change),
             "status": "open", "raised": _today()}
+    item["notified"] = False
     dec["items"][str(n)] = item
     dec["next"] = n + 1
     _write("decisions.json", dec)
     _render(dec)
-    telegram.send(f"AiLeap proposal P{n}: {item['title']}\n\nWhy: {item['why']}\nChange: {item['change']}\n\n"
-                  f"Reply: approve {n} / reject {n}")
     return n
+
+
+def notify() -> list[int]:
+    """Send not-yet-sent proposals to the owner (run by the workflow's Finish step)."""
+    dec = _read("decisions.json")
+    sent = []
+    for n, it in sorted(dec["items"].items(), key=lambda kv: int(kv[0])):
+        if it.get("notified") is False:
+            telegram.send(f"AiLeap proposal P{n}: {it['title']}\n\nWhy: {it['why']}\nChange: {it['change']}\n\n"
+                          f"Reply: approve {n} / reject {n}")
+            it["notified"] = True
+            sent.append(int(n))
+    if sent:
+        _write("decisions.json", dec)
+    return sent
 
 
 def status(n: int) -> str:
@@ -105,6 +120,8 @@ if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "propose" and len(sys.argv) == 5:
         print(f"P{propose(*sys.argv[2:5])}")
+    elif cmd == "notify":
+        print("sent", notify())
     elif cmd == "apply":
         for n, what in apply_replies():
             print(f"P{n} {what}" if n else what)

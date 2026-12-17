@@ -8,6 +8,9 @@ if [ "$RHYTHM" = production ] && [ -f "$PLAN" ]; then
   HOLD=""; [ "${DRY_RUN:-true}" = true ] && HOLD="--hold"
   python3 scripts/attach_videos.py "$PLAN" "run-${RUN_DATE}-${RUN_HOUR}" $HOLD || OUTCOME="failure (attach)"
 fi
+# Checkout keeps no credentials (the Manager must not see them): authenticate pushes here only.
+git config --local http.https://github.com/.extraheader "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 | tr -d '\n')"
+python3 company/tools/proposals.py notify || true
 # Never commit the publisher's files from here (single writer per file).
 git add daily company ':!company/published' ':!uploads.csv' 2>/dev/null
 git commit -qm "${RHYTHM}: ${RUN_DATE} ${RUN_HOUR:-} (${OUTCOME})" || echo "nothing to commit"

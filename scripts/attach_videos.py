@@ -8,6 +8,8 @@ For each video with status "rendered" and no asset_url: upload the MP4, set
 "asset_url", make "file"/"sheet" repo-relative, and set "hold": true with --hold
 (dry runs: the publisher skips held videos).
 """
+from __future__ import annotations
+
 import json
 import os
 import subprocess
@@ -32,10 +34,25 @@ def _rel(path: str, root: Path) -> str:
         return path
 
 
+def _safe_video(path: str, root: Path, videos_dir: Path) -> Path | None:
+    """The MP4 only if it is a real file directly inside this run's videos folder."""
+    p = Path(path) if Path(path).is_absolute() else root / path
+    if p.is_symlink() or p.suffix != ".mp4" or not p.is_file():
+        return None
+    p = p.resolve()
+    return p if p.parent == videos_dir.resolve() else None
+
+
 def attach(plan_path: Path, root: Path, repo: str, tag: str, hold: bool, upload=gh_upload) -> list[str]:
     plan = json.loads(Path(plan_path).read_text())
-    todo = [v for v in plan["videos"] if v.get("status") == "rendered" and v.get("file") and not v.get("asset_url")]
-    files = [str((root / v["file"]) if not Path(v["file"]).is_absolute() else Path(v["file"])) for v in todo]
+    videos_dir = Path(plan_path).parent / "videos"
+    todo, files = [], []
+    for v in plan["videos"]:
+        if v.get("status") == "rendered" and v.get("file") and not v.get("asset_url"):
+            safe = _safe_video(v["file"], root, videos_dir)
+            if safe:
+                todo.append(v)
+                files.append(str(safe))
     upload(tag, files)
     for v, f in zip(todo, files):
         v["asset_url"] = f"https://github.com/{repo}/releases/download/{tag}/{Path(f).name}"

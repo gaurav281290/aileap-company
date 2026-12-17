@@ -54,7 +54,10 @@ def test_propose_then_approve(office, monkeypatch):
     n = proposals.propose("Add Threads", "More reach", "New platform")
     assert n == 1
     assert "## P1 — Add Threads (open)" in (root / "company/PROPOSALS.md").read_text()
+    assert sent == []  # the Manager step has no Telegram token; Finish sends it
+    assert proposals.notify() == [1]
     assert "approve 1" in sent[-1][1]["text"]
+    assert proposals.notify() == []
     monkeypatch.setattr(telegram, "_call", lambda m, p: {"ok": True, "result": updates((OWNER, "Approve 1"))})
     assert proposals.apply_replies() == [(1, "approved")]
     text = (root / "company/PROPOSALS.md").read_text()

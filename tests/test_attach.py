@@ -47,3 +47,19 @@ def test_already_attached_not_uploaded_again(tmp_path):
     calls = []
     attach_videos.attach(plan, root=tmp_path, repo="o/r", tag="t", hold=False, upload=lambda tag, files: calls.append(files))
     assert calls == [] or calls == [[]]
+
+
+def test_files_outside_the_runs_videos_folder_are_never_uploaded(tmp_path):
+    plan = make_plan(tmp_path, ["rendered", "rendered", "rendered"])
+    secret = tmp_path / "secret.mp4"
+    secret.write_bytes(b"x")
+    notmp4 = tmp_path / "daily/2026-12-18/08/videos/notes.txt"
+    notmp4.write_text("x")
+    d = json.loads(plan.read_text())
+    d["videos"][1]["file"] = str(secret)
+    d["videos"][2]["file"] = "daily/2026-12-18/08/videos/../../../../secret.mp4"
+    d["videos"].append({"slug": "t", "status": "rendered", "file": str(notmp4)})
+    plan.write_text(json.dumps(d))
+    uploaded = []
+    attach_videos.attach(plan, root=tmp_path, repo="o/r", tag="t", hold=False, upload=lambda tag, files: uploaded.extend(files))
+    assert [Path(f).name for f in uploaded] == ["v0.mp4"]

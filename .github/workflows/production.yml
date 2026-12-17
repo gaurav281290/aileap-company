@@ -25,14 +25,10 @@ jobs:
     env:
       AILEAP_ROOT: ${{ github.workspace }}
       DRY_RUN: ${{ github.event_name == 'schedule' && 'false' || inputs.dry_run }}
-      PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
-      COVERR_KEY: ${{ secrets.COVERR_KEY }}
-      PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
-      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -49,12 +45,18 @@ jobs:
           echo "RUN_DATE=$(TZ=Asia/Bangkok date +%F)" >> "$GITHUB_ENV"
           echo "RUN_HOUR=$(TZ=Asia/Bangkok date +%H)" >> "$GITHUB_ENV"
       - name: Owner replies from Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python3 company/tools/proposals.py apply || true
       - name: Render only (test mode, no Manager)
         id: render
         if: inputs.render_only_plan != ''
         env:
           SRC_PLAN: ${{ inputs.render_only_plan }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          COVERR_KEY: ${{ secrets.COVERR_KEY }}
+          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
         run: |
           python3 - "$SRC_PLAN" <<'PY'
           import json, sys, pathlib, os
@@ -72,7 +74,14 @@ jobs:
         if: inputs.render_only_plan == '' || github.event_name == 'schedule'
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          COVERR_KEY: ${{ secrets.COVERR_KEY }}
+          PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
         run: claude -p "$(cat .claude/prompts/production.md)" --max-turns 300 --output-format text
       - name: Finish (commit, attach, report)
         if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: bash scripts/ci_finish.sh production "${{ steps.manager.outcome || steps.render.outcome }}"

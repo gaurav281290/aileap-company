@@ -54,7 +54,7 @@ def test_permissions_are_narrow():
 def test_agents_cannot_edit_what_they_can_run():
     perms = json.loads((REPO / ".claude/settings.json").read_text())["permissions"]
     for rule in ["Edit(company/tools/**)", "Write(company/tools/**)", "Edit(studio/**)", "Write(studio/**)",
-                 "Edit(.claude/**)", "Write(.claude/**)", "Read(//proc/**)",
+                 "Edit(.claude/**)", "Write(.claude/**)", "Read(//proc/**)", "Read(.git/**)",
                  "Edit(company/decisions.json)", "Write(company/decisions.json)", "Edit(company/state.json)",
                  "Write(company/state.json)", "Edit(company/published/**)", "Write(company/published/**)"]:
         assert rule in perms["deny"], rule
@@ -64,3 +64,15 @@ def test_agents_cannot_edit_what_they_can_run():
 def test_state_file_starts_clean():
     assert json.loads((REPO / "company/state.json").read_text()) == {"telegram_offset": 0}
     assert json.loads((REPO / "company/decisions.json").read_text()) == {"next": 1, "items": {}}
+
+
+def test_manager_step_gets_no_github_or_telegram_secrets():
+    import yaml
+    for rhythm in ["production", "scouts", "weekly"]:
+        wf = yaml.safe_load((REPO / f".github/workflows/{rhythm}.yml").read_text())
+        job = wf["jobs"]["run"]
+        assert not any(k in str(job.get("env", {})) for k in ["TELEGRAM", "GH_TOKEN", "secrets."]), rhythm
+        manager = next(s for s in job["steps"] if s.get("id") == "manager")
+        assert set(manager["env"]) <= {"CLAUDE_CODE_OAUTH_TOKEN", "PIXABAY_KEY", "COVERR_KEY", "PEXELS_KEY"}
+        checkout = job["steps"][0]
+        assert checkout["with"]["persist-credentials"] is False
