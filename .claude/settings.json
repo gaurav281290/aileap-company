@@ -31,7 +31,13 @@
       "Edit(.github/**)",
       "Write(.github/**)",
       "Read(//proc/**)",
-      "Read(//etc/**)"
+      "Read(//etc/**)",
+      "Edit(company/decisions.json)",
+      "Write(company/decisions.json)",
+      "Edit(company/state.json)",
+      "Write(company/state.json)",
+      "Edit(company/published/**)",
+      "Write(company/published/**)"
     ]
   }
 }

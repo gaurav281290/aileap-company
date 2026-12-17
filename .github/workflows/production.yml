@@ -1,0 +1,78 @@
+name: production
+on:
+  # Schedules stay off until switch-over (plan Task 7).
+  # schedule:
+  #   - cron: "0 1,5,9,13,17,21 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Hold videos (publisher skips them)"
+        type: boolean
+        default: true
+      render_only_plan:
+        description: "Test: re-render this existing plan.json without the Manager"
+        type: string
+        default: ""
+concurrency:
+  group: aileap
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      AILEAP_ROOT: ${{ github.workspace }}
+      DRY_RUN: ${{ github.event_name == 'schedule' && 'false' || inputs.dry_run }}
+      PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+      COVERR_KEY: ${{ secrets.COVERR_KEY }}
+      PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/cache@v4
+        with:
+          path: |
+            studio/node_modules
+            studio/whisper.cpp
+          key: studio-${{ runner.os }}-${{ hashFiles('studio/package-lock.json', 'studio/scripts/setup-whisper.mjs') }}
+      - name: Setup
+        run: bash scripts/ci_setup.sh
+      - name: Run date and hour (+07)
+        run: |
+          echo "RUN_DATE=$(TZ=Asia/Bangkok date +%F)" >> "$GITHUB_ENV"
+          echo "RUN_HOUR=$(TZ=Asia/Bangkok date +%H)" >> "$GITHUB_ENV"
+      - name: Owner replies from Telegram
+        run: python3 company/tools/proposals.py apply || true
+      - name: Render only (test mode, no Manager)
+        id: render
+        if: inputs.render_only_plan != ''
+        env:
+          SRC_PLAN: ${{ inputs.render_only_plan }}
+        run: |
+          python3 - "$SRC_PLAN" <<'PY'
+          import json, sys, pathlib, os
+          src = pathlib.Path(sys.argv[1]); d = json.loads(src.read_text())
+          dest = pathlib.Path(f"daily/{os.environ['RUN_DATE']}/{os.environ['RUN_HOUR']}/plan.json")
+          dest.parent.mkdir(parents=True, exist_ok=True)
+          for v in d["videos"]:
+              for k in ["status", "url", "file", "sheet", "asset_url", "hold", "x_status", "x_url"]:
+                  v.pop(k, None)
+          d["date"] = os.environ["RUN_DATE"]; dest.write_text(json.dumps(d, indent=1))
+          PY
+          node studio/scripts/make_videos.mjs "daily/$RUN_DATE/$RUN_HOUR/plan.json"
+      - name: Manager
+        id: manager
+        if: inputs.render_only_plan == '' || github.event_name == 'schedule'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: claude -p "$(cat .claude/prompts/production.md)" --max-turns 300 --output-format text
+      - name: Finish (commit, attach, report)
+        if: always()
+        run: bash scripts/ci_finish.sh production "${{ steps.manager.outcome || steps.render.outcome }}"

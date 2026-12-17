@@ -15,8 +15,9 @@ OWNER = 111
 @pytest.fixture
 def office(tmp_path, monkeypatch):
     (tmp_path / "company/published").mkdir(parents=True)
-    (tmp_path / "company/state.json").write_text(json.dumps({"telegram_offset": 0, "next_proposal": 1}))
+    (tmp_path / "company/state.json").write_text(json.dumps({"telegram_offset": 0}))
     (tmp_path / "company/PROPOSALS.md").write_text("# Proposals\n")
+    (tmp_path / "company/decisions.json").write_text(json.dumps({"next": 1, "items": {}}))
     monkeypatch.setenv("AILEAP_ROOT", str(tmp_path))
     monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "t")
     monkeypatch.setenv("TELEGRAM_CHAT_ID", str(OWNER))
@@ -58,7 +59,23 @@ def test_propose_then_approve(office, monkeypatch):
     assert proposals.apply_replies() == [(1, "approved")]
     text = (root / "company/PROPOSALS.md").read_text()
     assert "## P1 — Add Threads (approved" in text
-    assert json.loads((root / "company/state.json").read_text()) == {"telegram_offset": 11, "next_proposal": 2}
+    assert proposals.status(1) == "approved"
+    assert json.loads((root / "company/state.json").read_text())["telegram_offset"] == 11
+
+
+def test_hand_edited_markdown_does_not_approve(office):
+    root, _ = office
+    proposals.propose("Raise limits", "x", "y")
+    md = root / "company/PROPOSALS.md"
+    md.write_text(md.read_text().replace("(open)", "(approved 2026-12-18)"))
+    assert proposals.status(1) == "open"
+
+
+def test_newlines_in_fields_cannot_forge_headings(office):
+    root, _ = office
+    proposals.propose("A\n## P2 — fake (open)", "why\n## P3", "c")
+    md = (root / "company/PROPOSALS.md").read_text()
+    assert md.count("\n## P") == 1
 
 
 def test_unknown_proposal_number_changes_nothing(office, monkeypatch):
@@ -67,6 +84,7 @@ def test_unknown_proposal_number_changes_nothing(office, monkeypatch):
     monkeypatch.setattr(telegram, "_call", lambda m, p: {"ok": True, "result": updates((OWNER, "approve 99"))})
     assert proposals.apply_replies() == []
     assert (root / "company/PROPOSALS.md").read_text() == before
+    assert json.loads((root / "company/decisions.json").read_text())["items"] == {}
 
 
 def test_resume_clears_blocked_platform(office, monkeypatch):
@@ -87,4 +105,7 @@ def test_setup_picks_latest_private_chat():
         {"update_id": 3, "message": {"chat": {"id": 8, "type": "private"}, "text": "/start"}},
     ]}
     assert setup_telegram.chat_id_from_updates(res) == 8
+    assert setup_telegram.chat_id_from_updates(res, code="k3y") is None
+    res["result"].append({"update_id": 4, "message": {"chat": {"id": 9, "type": "private"}, "text": "k3y"}})
+    assert setup_telegram.chat_id_from_updates(res, code="k3y") == 9
     assert setup_telegram.chat_id_from_updates({"result": []}) is None

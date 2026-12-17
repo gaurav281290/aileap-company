@@ -54,11 +54,13 @@ def test_permissions_are_narrow():
 def test_agents_cannot_edit_what_they_can_run():
     perms = json.loads((REPO / ".claude/settings.json").read_text())["permissions"]
     for rule in ["Edit(company/tools/**)", "Write(company/tools/**)", "Edit(studio/**)", "Write(studio/**)",
-                 "Edit(.claude/**)", "Write(.claude/**)", "Read(//proc/**)"]:
+                 "Edit(.claude/**)", "Write(.claude/**)", "Read(//proc/**)",
+                 "Edit(company/decisions.json)", "Write(company/decisions.json)", "Edit(company/state.json)",
+                 "Write(company/state.json)", "Edit(company/published/**)", "Write(company/published/**)"]:
         assert rule in perms["deny"], rule
     assert not any(r.startswith("Bash(cd ") or r.startswith("Bash(tail") for r in perms["allow"])
 
 
 def test_state_file_starts_clean():
-    state = json.loads((REPO / "company/state.json").read_text())
-    assert state == {"telegram_offset": 0, "next_proposal": 1}
+    assert json.loads((REPO / "company/state.json").read_text()) == {"telegram_offset": 0}
+    assert json.loads((REPO / "company/decisions.json").read_text()) == {"next": 1, "items": {}}

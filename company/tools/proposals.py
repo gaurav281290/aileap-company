@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Level 3 proposals: write them to company/PROPOSALS.md, ask the owner on Telegram,
-and record the owner's replies ("approve N", "reject N", "resume youtube|x").
+"""Level 3 proposals. The record is company/decisions.json, written only by this tool
+(agents are denied direct edits). company/PROPOSALS.md is a readable copy, regenerated
+on every change; editing it changes nothing.
 
 CLI:
   python3 company/tools/proposals.py propose "<title>" "<why>" "<exact change>"
-  python3 company/tools/proposals.py apply
+  python3 company/tools/proposals.py apply          # record the owner's Telegram replies
+  python3 company/tools/proposals.py status <N>     # open | approved | rejected | unknown
 """
 import datetime as dt
 import json
@@ -24,57 +26,78 @@ def _root() -> Path:
     return Path(os.environ.get("AILEAP_ROOT") or Path(__file__).resolve().parents[2])
 
 
-def _load_state() -> dict:
-    return json.loads((_root() / "company/state.json").read_text())
+def _read(name: str) -> dict:
+    return json.loads((_root() / "company" / name).read_text())
 
 
-def _save_state(state: dict) -> None:
-    (_root() / "company/state.json").write_text(json.dumps(state) + "\n")
+def _write(name: str, data: dict) -> None:
+    (_root() / "company" / name).write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n")
 
 
 def _today() -> str:
     return dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).strftime("%Y-%m-%d")
 
 
+def _one_line(s: str) -> str:
+    return " ".join(str(s).split()).lstrip("#").strip()
+
+
+def _render(dec: dict) -> None:
+    out = ["# Proposals for the owner", "",
+           "Readable copy of company/decisions.json (the record). Editing this file changes nothing.",
+           "The owner answers on Telegram: `approve N` / `reject N`."]
+    for n, it in sorted(dec["items"].items(), key=lambda kv: int(kv[0])):
+        state = it["status"] if it["status"] == "open" else f"{it['status']} {it.get('decided', '')}".strip()
+        out += ["", f"## P{n} — {it['title']} ({state})", "",
+                f"- Raised: {it['raised']}", f"- Why: {it['why']}", f"- Change: {it['change']}"]
+    (_root() / "company/PROPOSALS.md").write_text("\n".join(out) + "\n")
+
+
 def propose(title: str, why: str, change: str) -> int:
-    state = _load_state()
-    n = state["next_proposal"]
-    path = _root() / "company/PROPOSALS.md"
-    with path.open("a") as f:
-        f.write(f"\n## P{n} — {title} (open)\n\n- Raised: {_today()}\n- Why: {why}\n- Change: {change}\n")
-    state["next_proposal"] = n + 1
-    _save_state(state)
-    telegram.send(f"AiLeap proposal P{n}: {title}\n\nWhy: {why}\nChange: {change}\n\nReply: approve {n} / reject {n}")
+    dec = _read("decisions.json")
+    n = dec["next"]
+    item = {"title": _one_line(title), "why": _one_line(why), "change": _one_line(change),
+            "status": "open", "raised": _today()}
+    dec["items"][str(n)] = item
+    dec["next"] = n + 1
+    _write("decisions.json", dec)
+    _render(dec)
+    telegram.send(f"AiLeap proposal P{n}: {item['title']}\n\nWhy: {item['why']}\nChange: {item['change']}\n\n"
+                  f"Reply: approve {n} / reject {n}")
     return n
 
 
+def status(n: int) -> str:
+    return _read("decisions.json")["items"].get(str(n), {}).get("status", "unknown")
+
+
 def apply_replies() -> list[tuple[int, str]]:
-    state = _load_state()
+    state = _read("state.json")
     texts, state["telegram_offset"] = telegram.read_replies(state["telegram_offset"])
-    path = _root() / "company/PROPOSALS.md"
-    doc = path.read_text()
+    dec = _read("decisions.json")
     done = []
     for text in texts:
         m = DECISION.match(text)
         if m:
-            word, n = m.group(1).lower(), int(m.group(2))
-            head = re.compile(rf"^(## P{n} — .*) \(open\)$", re.M)
-            if head.search(doc):
-                verdict = "approved" if word == "approve" else "rejected"
-                doc = head.sub(rf"\1 ({verdict} {_today()})", doc, count=1)
-                done.append((n, verdict))
+            it = dec["items"].get(m.group(2))
+            if it and it["status"] == "open":
+                it["status"] = "approved" if m.group(1).lower() == "approve" else "rejected"
+                it["decided"] = _today()
+                done.append((int(m.group(2)), it["status"]))
             continue
         m = RESUME.match(text)
         if m:
             platform = m.group(1).lower()
-            status_path = _root() / "company/published/_status.json"
-            status = json.loads(status_path.read_text()) if status_path.exists() else {}
-            if platform in status.get("blocked", {}):
-                del status["blocked"][platform]
-                status_path.write_text(json.dumps(status) + "\n")
+            path = _root() / "company/published/_status.json"
+            st = json.loads(path.read_text()) if path.exists() else {}
+            if platform in st.get("blocked", {}):
+                del st["blocked"][platform]
+                path.write_text(json.dumps(st) + "\n")
             done.append((0, f"resume {platform}"))
-    path.write_text(doc)
-    _save_state(state)
+    _write("state.json", state)
+    if any(n for n, _ in done):
+        _write("decisions.json", dec)
+        _render(dec)
     return done
 
 
@@ -85,5 +108,7 @@ if __name__ == "__main__":
     elif cmd == "apply":
         for n, what in apply_replies():
             print(f"P{n} {what}" if n else what)
+    elif cmd == "status" and len(sys.argv) == 3:
+        print(status(int(sys.argv[2].lstrip("Pp"))))
     else:
         sys.exit(__doc__)

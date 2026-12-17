@@ -7,7 +7,7 @@ Run folder: `daily/$RUN_DATE/$RUN_HOUR/`.
 
 ## 0. Read the office
 Read `company/CHARTER.md`, `company/playbooks/manager.md`, the last 40 rows of
-`company/LOG.md`, `company/PROPOSALS.md` (note anything newly approved), and the latest
+`company/LOG.md`, `company/PROPOSALS.md` (confirm any approval with `python3 company/tools/proposals.py status N` before acting on it), and the latest
 `company/scouts/*.md`. If the run folder's `plan.json` already has both videos
 `rendered`, skip to step 5. If it is partly done, resume from where it stopped.
 

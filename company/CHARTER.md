@@ -48,7 +48,9 @@ format that keeps failing.
 
 **Level 3 — the owner decides.** The Manager writes a proposal
 (`python3 company/tools/proposals.py propose ...`), keeps working on everything else,
-and never applies it before it is marked approved. Level 3 covers:
+and never applies it before `python3 company/tools/proposals.py status N` prints
+`approved`. Only the owner's Telegram reply can approve; `company/PROPOSALS.md` is just
+a readable copy. Level 3 covers:
 - adding or removing a platform, account, employee, or run schedule;
 - raising posting limits;
 - spending money or signing up for anything (tools, subscriptions, stores, newsletters);

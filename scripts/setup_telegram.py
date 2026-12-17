@@ -4,15 +4,19 @@
     python3 scripts/setup_telegram.py
 
 1. Create a bot with @BotFather in Telegram and copy its token.
-2. Open your new bot in Telegram and send it /start.
-3. Run this script and paste the token when asked (it is not shown on screen).
+2. Run this script and paste the token when asked (it is not shown on screen).
+3. When it shows a one-time code, send that code to your bot in Telegram, then press Enter.
+   Only the chat that sends the code is bound, so nobody else can take the bot over.
 
 It finds your chat id, saves TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID as GitHub
 secrets of the repo (with the gh CLI you are already signed in to), and sends a test
 message. The token is never printed or written to disk.
 """
+from __future__ import annotations
+
 import getpass
 import json
+import secrets
 import subprocess
 import sys
 import urllib.request
@@ -20,9 +24,11 @@ import urllib.request
 REPO = "gaurav281290/aileap-company"
 
 
-def chat_id_from_updates(res: dict):
+def chat_id_from_updates(res: dict, code: str | None = None):
+    """Latest private chat; with `code`, only a chat that sent exactly that code."""
     chats = [u["message"]["chat"]["id"] for u in res.get("result", [])
-             if u.get("message", {}).get("chat", {}).get("type") == "private"]
+             if u.get("message", {}).get("chat", {}).get("type") == "private"
+             and (code is None or u["message"].get("text", "").strip() == code)]
     return chats[-1] if chats else None
 
 
@@ -41,9 +47,11 @@ def main() -> None:
     token = getpass.getpass("Paste the bot token from @BotFather (hidden): ").strip()
     me = call(token, "getMe", {})
     print(f"Bot: @{me['result']['username']}")
-    chat = chat_id_from_updates(call(token, "getUpdates", {}))
+    code = "aileap-" + secrets.token_hex(3)
+    input(f"In Telegram, open @{me['result']['username']} and send exactly: {code}\nThen press Enter here... ")
+    chat = chat_id_from_updates(call(token, "getUpdates", {}), code=code)
     if chat is None:
-        sys.exit("No /start message found. Open your bot in Telegram, send /start, then run this again.")
+        sys.exit("Code not found. Send the code to your bot, then run this again.")
     set_secret("TELEGRAM_BOT_TOKEN", token)
     set_secret("TELEGRAM_CHAT_ID", str(chat))
     call(token, "sendMessage", {"chat_id": chat, "text": "AiLeap office online. Reports, alerts and proposals will arrive here."})
