@@ -12,19 +12,26 @@
       "WebFetch",
       "Task",
       "Bash(node studio/scripts/make_videos.mjs:*)",
-      "Bash(cd studio && node scripts/make_videos.mjs:*)",
       "Bash(python3 company/tools/proposals.py:*)",
       "Bash(python3 company/tools/telegram.py:*)",
       "Bash(ffprobe -v error:*)",
-      "Bash(ls:*)",
-      "Bash(tail:*)",
       "Bash(date:*)"
     ],
     "deny": [
       "Bash(git push:*)",
       "Bash(gh:*)",
       "Bash(curl:*)",
-      "Bash(rm -rf:*)"
+      "Bash(rm -rf:*)",
+      "Edit(company/tools/**)",
+      "Write(company/tools/**)",
+      "Edit(studio/**)",
+      "Write(studio/**)",
+      "Edit(.claude/**)",
+      "Write(.claude/**)",
+      "Edit(.github/**)",
+      "Write(.github/**)",
+      "Read(//proc/**)",
+      "Read(//etc/**)"
     ]
   }
 }

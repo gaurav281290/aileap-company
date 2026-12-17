@@ -51,6 +51,14 @@ def test_permissions_are_narrow():
         assert not rule.startswith(("Bash(rm", "Bash(curl", "Bash(sudo", "Bash(git push")), rule
 
 
+def test_agents_cannot_edit_what_they_can_run():
+    perms = json.loads((REPO / ".claude/settings.json").read_text())["permissions"]
+    for rule in ["Edit(company/tools/**)", "Write(company/tools/**)", "Edit(studio/**)", "Write(studio/**)",
+                 "Edit(.claude/**)", "Write(.claude/**)", "Read(//proc/**)"]:
+        assert rule in perms["deny"], rule
+    assert not any(r.startswith("Bash(cd ") or r.startswith("Bash(tail") for r in perms["allow"])
+
+
 def test_state_file_starts_clean():
     state = json.loads((REPO / "company/state.json").read_text())
     assert state == {"telegram_offset": 0, "next_proposal": 1}

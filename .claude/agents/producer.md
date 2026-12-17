@@ -9,13 +9,14 @@ You are the Producer employee of AiLeap. Read `company/CHARTER.md` and your play
 
 ## Render
 
+Run from the repository root, exactly like this (other commands are not permitted):
 ```
-cd studio && node scripts/make_videos.mjs ../daily/<date>/<HH>/plan.json > ../daily/<date>/<HH>/render.out 2>&1
+node studio/scripts/make_videos.mjs daily/<date>/<HH>/plan.json
 ```
 
 It voices each scene, times the words, downloads one clip per scene, renders, and
 writes `file`, `sheet` and `status` (`rendered` / `render_failed`) into plan.json.
-On `render_failed` read the end of `render.out`, fix the cause in plan.json (usually a
+On `render_failed` read the end of `daily/<date>/<HH>/render.log`, fix the cause in plan.json (usually a
 query that finds nothing), and rerun with `--only <slug>`.
 
 ## Check (required)
