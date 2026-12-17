@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-18",
+  "videos": [
+    {
+      "slug": "short-04-duplex",
+      "format": "short",
+      "title": "Google's new voice AI can interrupt you mid-sentence",
+      "hook": "This AI can interrupt you",
+      "scenes": [
+        {
+          "text": "Google just built a voice AI that can interrupt you mid-sentence.",
+          "queries": [
+            "person talking to smartphone",
+            "man speaking to phone assistant",
+            "technology close up"
+          ],
+          "clip": "coverr-r7pUIG9cYJ"
+        },
+        {
+          "text": "It is called Gemini Live Duplex One, announced on December sixteenth.",
+          "queries": [
+            "smartphone with search app",
+            "person using voice assistant phone",
+            "city night"
+          ],
+          "keyword": "DUPLEX ONE",
+          "avoid": [
+            "pixabay-79581"
+          ],
+          "clip": "pixabay-168485"
+        },
+        {
+          "text": "Google calls it its first full-duplex model, meaning it listens and talks together.",
+          "queries": [
+            "two friends talking at table",
+            "couple talking face to face",
+            "city night"
+          ],
+          "keyword": "FULL DUPLEX",
+          "avoid": [
+            "coverr-mzweapTQWy"
+          ],
+          "clip": "coverr-hpYj9cKLZA"
+        },
+        {
+          "text": "It can see your camera or screen while it speaks.",
+          "queries": [
+            "smartphone camera filming desk",
+            "person pointing phone camera",
+            "city night"
+          ],
+          "keyword": "SEES AND SPEAKS",
+          "clip": "pixabay-109"
+        },
+        {
+          "text": "It can also follow along with short listening cues as you talk.",
+          "queries": [
+            "person nodding while listening",
+            "woman talking on video call",
+            "city night"
+          ],
+          "keyword": "LISTENING CUES",
+          "clip": "coverr-atpr1q5uVN"
+        },
+        {
+          "text": "Google says it tops a full-duplex benchmark with eighty-eight point four percent average.",
+          "queries": [
+            "data chart on screen",
+            "benchmark graph analytics",
+            "city night"
+          ],
+          "keyword": "88.4 PERCENT",
+          "clip": "coverr-9Fto6DPno2"
+        },
+        {
+          "text": "It also ranks first on the Artificial Analysis speech-to-speech index, per Google.",
+          "queries": [
+            "podium winner trophy",
+            "first place medal",
+            "city night"
+          ],
+          "keyword": "RANKED FIRST",
+          "avoid": [
+            "coverr-fwwKKUlRGF"
+          ],
+          "clip": "coverr-hi5d328a8z"
+        },
+        {
+          "text": "For now it is only for developers, not the Gemini app.",
+          "queries": [
+            "programmer coding laptop",
+            "developer typing code dark room",
+            "city night"
+          ],
+          "keyword": "DEVELOPERS ONLY",
+          "clip": "coverr-dPO1fJS8i5"
+        },
+        {
+          "text": "Voice AI is moving from walkie-talkie turns to real conversation.",
+          "queries": [
+            "friends chatting cafe",
+            "two people laughing conversation",
+            "city night"
+          ],
+          "keyword": "REAL CONVERSATION",
+          "avoid": [
+            "pixabay-125310"
+          ],
+          "clip": "coverr-HmGS6pHYvl"
+        },
+        {
+          "text": "Would you want an assistant that can interrupt you? Tell me below.",
+          "queries": [
+            "person thinking looking at phone",
+            "woman surprised looking at smartphone",
+            "city night"
+          ],
+          "clip": "pixabay-35590"
+        }
+      ],
+      "description": "Google says Gemini Live Duplex 1 is its first full-duplex voice model: it can listen, watch your camera or screen and talk at the same time. It is developer-only for now, and the benchmark numbers are Google's own claims. Would you want an AI that interrupts you? #Shorts #AI #Gemini #Google",
+      "tags": [
+        "Gemini",
+        "Google",
+        "voice AI",
+        "Gemini Live",
+        "AI news",
+        "full duplex",
+        "artificial intelligence",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-18/04/videos/short-04-duplex-sheet.jpg",
+      "file": "daily/2026-12-18/04/videos/short-04-duplex.mp4",
+      "status": "rendered",
+      "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-04/short-04-duplex.mp4",
+      "hold": true
+    },
+    {
+      "slug": "long-04-openai",
+      "format": "long",
+      "title": "OpenAI's reported funding stall: what Fortune says changed",
+      "hook": "OpenAI's funding round is reportedly stalling",
+      "scenes": [
+        {
+          "text": "OpenAI is reportedly struggling to close its latest funding round.",
+          "queries": [
+            "office skyscraper business district",
+            "stock market trading screen",
+            "city night"
+          ],
+          "clip": "pixabay-42489"
+        },
+        {
+          "text": "Fortune reports eleven billion dollars has closed of a target up to twenty billion.",
+          "queries": [
+            "stack of money cash",
+            "investors meeting boardroom",
+            "city night"
+          ],
+          "keyword": "11 OF 20 BILLION",
+          "clip": "coverr-nOUrj9NBYa"
+        },
+        {
+          "text": "The valuation target was reportedly cut to one point two five trillion dollars.",
+          "queries": [
+            "stock chart falling",
+            "financial graph decline screen",
+            "city night"
+          ],
+          "keyword": "1.25 TRILLION",
+          "clip": "pixabay-349089"
+        },
+        {
+          "text": "Earlier, the target was at least one point four trillion.",
+          "queries": [
+            "stock chart rising",
+            "financial numbers display",
+            "city night"
+          ],
+          "keyword": "1.4 TRILLION",
+          "clip": "pixabay-308077"
+        },
+        {
+          "text": "Fortune also reports revenue pacing about fifty billion dollars annualized by late November.",
+          "queries": [
+            "revenue chart business growth",
+            "analyst reviewing financial report",
+            "city night"
+          ],
+          "keyword": "50 BILLION",
+          "clip": "pixabay-148596"
+        },
+        {
+          "text": "That is about twenty percent below forecasts, and OpenAI has not confirmed.",
+          "queries": [
+            "business meeting numbers presentation",
+            "chart below target",
+            "city night"
+          ],
+          "keyword": "NOT CONFIRMED",
+          "clip": "pixabay-273922"
+        },
+        {
+          "text": "Enterprise revenue was reportedly forty-two percent below its quarterly goal.",
+          "queries": [
+            "office employees working laptops",
+            "business team meeting office",
+            "city night"
+          ],
+          "avoid": [
+            "pixabay-7269"
+          ],
+          "keyword": "ENTERPRISE MISS",
+          "clip": "coverr-97bw8CWsWK"
+        },
+        {
+          "text": "OpenAI has one point two billion weekly users, but only about ten percent pay.",
+          "queries": [
+            "people using smartphones crowd",
+            "chatbot on phone screen",
+            "city night"
+          ],
+          "keyword": "10 PERCENT PAY",
+          "clip": "pixabay-170305"
+        },
+        {
+          "text": "Meanwhile, Anthropic stock is up almost forty percent since its IPO.",
+          "queries": [
+            "stock exchange trading floor",
+            "stock price rising green chart",
+            "city night"
+          ],
+          "keyword": "ANTHROPIC UP 40",
+          "clip": "pixabay-191304"
+        },
+        {
+          "text": "Anthropic revenue was thirty-three point two billion dollars in the first nine months.",
+          "queries": [
+            "bar chart growing business",
+            "growth chart revenue",
+            "city night"
+          ],
+          "avoid": [
+            "pixabay-377880"
+          ],
+          "keyword": "33.2 BILLION",
+          "clip": "coverr-fwwKKUlRGF"
+        },
+        {
+          "text": "Darian Shirazi of Gradient Ventures says enterprises appear to choose Anthropic for most workflows.",
+          "queries": [
+            "investor talking conference",
+            "business people handshake office",
+            "city night"
+          ],
+          "keyword": "ENTERPRISES CHOOSING",
+          "clip": "pixabay-211204"
+        },
+        {
+          "text": "Greg Brockman has suggested a twenty twenty-seven IPO is most likely.",
+          "queries": [
+            "stock exchange screens traders",
+            "calendar year 2027",
+            "city night"
+          ],
+          "avoid": [
+            "pixabay-141489"
+          ],
+          "keyword": "2027 IPO",
+          "clip": "coverr-5JGfqvdxkD"
+        },
+        {
+          "text": "Does this look like an AI bubble, or just a reshuffle? Comment below.",
+          "queries": [
+            "soap bubbles floating",
+            "person thinking city skyline",
+            "city night"
+          ],
+          "clip": "pixabay-161162"
+        }
+      ],
+      "description": "Fortune reports OpenAI has closed 11 billion dollars of a round targeting up to 20 billion, with the valuation target reportedly cut to 1.25 trillion dollars. OpenAI has not confirmed these numbers; Anthropic's stock, meanwhile, is up almost 40 percent since its IPO. Is it a bubble or a reshuffle? #AI #OpenAI #Anthropic #AINews",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "AI funding",
+        "AI bubble",
+        "Fortune",
+        "AI news",
+        "IPO",
+        "valuation"
+      ],
+      "sheet": "daily/2026-12-18/04/videos/long-04-openai-sheet.jpg",
+      "file": "daily/2026-12-18/04/videos/long-04-openai.mp4",
+      "status": "rendered",
+      "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-04/long-04-openai.mp4",
+      "hold": true
+    }
+  ]
+}

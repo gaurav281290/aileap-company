@@ -1,0 +1,54 @@
+[21:22:25] short-04-duplex: voice 52.0s, 10 scenes
+[21:22:37] short-04-duplex: scene 1: "person talking to smartphone" -> coverr-r7pUIG9cYJ
+[21:22:38] short-04-duplex: scene 2: "Google logo screen" -> pixabay-79581
+[21:22:39] short-04-duplex: scene 3: "two people talking conversation" -> coverr-mzweapTQWy
+[21:22:39] short-04-duplex: scene 4: "smartphone camera filming desk" -> pixabay-109
+[21:22:40] short-04-duplex: scene 5: "person nodding while listening" -> coverr-DTUBk1eqoM
+[21:22:41] short-04-duplex: scene 6: "data chart on screen" -> coverr-0ktmxLBzsG
+[21:22:42] short-04-duplex: scene 7: "leaderboard ranking screen" -> coverr-fwwKKUlRGF
+[21:22:43] short-04-duplex: scene 8: "programmer coding laptop" -> pixabay-215189
+[21:22:44] short-04-duplex: scene 9: "walkie talkie radio" -> pixabay-125310
+[21:22:44] short-04-duplex: scene 10: "person thinking looking at phone" -> pixabay-35590
+[21:27:31] short-04-duplex: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-18/04/videos/short-04-duplex.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-18/04/videos/short-04-duplex-sheet.jpg
+[21:28:27] long-04-openai: voice 80.8s, 13 scenes
+[21:28:46] long-04-openai: scene 1: "office skyscraper business district" -> pixabay-110924
+[21:28:46] long-04-openai: scene 2: "stack of money cash" -> coverr-x72d8Prmz2
+[21:28:47] long-04-openai: scene 3: "stock chart falling" -> pixabay-349089
+[21:28:47] long-04-openai: scene 4: "stock chart rising" -> pixabay-308077
+[21:28:48] long-04-openai: scene 5: "revenue chart business growth" -> pixabay-148596
+[21:28:48] long-04-openai: scene 6: "business meeting numbers presentation" -> pixabay-34685
+[21:28:49] long-04-openai: scene 7: "corporate office workers computers" -> pixabay-7269
+[21:28:50] long-04-openai: scene 8: "people using smartphones crowd" -> pixabay-170305
+[21:28:51] long-04-openai: scene 9: "stock exchange trading floor" -> pixabay-191304
+[21:28:52] long-04-openai: scene 10: "data center servers" -> pixabay-377880
+[21:28:53] long-04-openai: scene 11: "investor talking conference" -> pixabay-211204
+[21:28:55] long-04-openai: scene 12: "stock market bell ceremony" -> pixabay-141489
+[21:28:56] long-04-openai: scene 13: "soap bubbles floating" -> pixabay-85220
+[21:36:05] long-04-openai: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-18/04/videos/long-04-openai.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-18/04/videos/long-04-openai-sheet.jpg
+[21:38:33] short-04-duplex: voice 52.0s, 10 scenes
+[21:38:45] short-04-duplex: scene 1: "person talking to smartphone" -> coverr-r7pUIG9cYJ
+[21:38:45] short-04-duplex: scene 2: "smartphone with search app" -> pixabay-168485
+[21:38:46] short-04-duplex: scene 3: "two friends talking at table" -> coverr-hpYj9cKLZA
+[21:38:46] short-04-duplex: scene 4: "smartphone camera filming desk" -> pixabay-109
+[21:38:47] short-04-duplex: scene 5: "person nodding while listening" -> coverr-atpr1q5uVN
+[21:38:47] short-04-duplex: scene 6: "data chart on screen" -> coverr-9Fto6DPno2
+[21:38:48] short-04-duplex: scene 7: "podium winner trophy" -> coverr-hi5d328a8z
+[21:38:48] short-04-duplex: scene 8: "programmer coding laptop" -> coverr-dPO1fJS8i5
+[21:38:49] short-04-duplex: scene 9: "friends chatting cafe" -> coverr-HmGS6pHYvl
+[21:38:49] short-04-duplex: scene 10: "person thinking looking at phone" -> pixabay-35590
+[21:43:23] short-04-duplex: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-18/04/videos/short-04-duplex.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-18/04/videos/short-04-duplex-sheet.jpg
+[21:44:18] long-04-openai: voice 80.8s, 13 scenes
+[21:44:38] long-04-openai: scene 1: "office skyscraper business district" -> pixabay-42489
+[21:44:38] long-04-openai: scene 2: "stack of money cash" -> coverr-nOUrj9NBYa
+[21:44:38] long-04-openai: scene 3: "stock chart falling" -> pixabay-349089
+[21:44:38] long-04-openai: scene 4: "stock chart rising" -> pixabay-308077
+[21:44:38] long-04-openai: scene 5: "revenue chart business growth" -> pixabay-148596
+[21:44:39] long-04-openai: scene 6: "business meeting numbers presentation" -> pixabay-273922
+[21:44:39] long-04-openai: scene 7: "office employees working laptops" -> coverr-97bw8CWsWK
+[21:44:39] long-04-openai: scene 8: "people using smartphones crowd" -> pixabay-170305
+[21:44:40] long-04-openai: scene 9: "stock exchange trading floor" -> pixabay-191304
+[21:44:41] long-04-openai: scene 10: "bar chart growing business" -> coverr-fwwKKUlRGF
+[21:44:41] long-04-openai: scene 11: "investor talking conference" -> pixabay-211204
+[21:44:42] long-04-openai: scene 12: "stock exchange screens traders" -> coverr-5JGfqvdxkD
+[21:44:42] long-04-openai: scene 13: "soap bubbles floating" -> pixabay-161162
+[21:51:49] long-04-openai: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-18/04/videos/long-04-openai.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-18/04/videos/long-04-openai-sheet.jpg

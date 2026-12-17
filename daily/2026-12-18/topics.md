@@ -10,3 +10,13 @@
 Skipped: Epstein/House trends (politics), Avengers: Doomsday, Gemini Titanium/FTC/Adobe (covered last 3 days).
 Note: Google Trends page did not render via fetch; used trends24 + WebSearch.
 
+# Topics — 2026-12-18 04:10 (+07)
+
+1. Google Gemini Live Duplex 1, first full-duplex voice model (Google blog Dec 16; aiweekly Dec 17). Fit 5. → SHORT
+2. OpenAI round stalls at $11B of up to $20B, valuation target cut to $1.25T (Fortune Dec 16). Fit 5. → LONG
+3. Google: AI agents must use Workspace MCP from Feb 1, 2027 (TNW Nov 24) — older news. Fit 3.
+4. Samsung $133B Texas chips (aggregator only). Fit 3 — unverified.
+5. Four states sue AI developers; ex-staff sworn statements (TechCrunch via aiweekly, Dec 17). Fit 3 — legal.
+6. Anthropic internal agents 43,000 vs 5,300 staff (aggregator only). Fit 3 — unverified.
+Skipped: Anthropic ~$17B Nvidia loan — not confirmed; trends24 returned 403.
+

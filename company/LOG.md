@@ -4,3 +4,9 @@ Append-only. One row per job. Newest at the bottom.
 
 | time (+07) | run | job | employee | result | links |
 |---|---|---|---|---|---|
+| 04:56 | 2026-12-18 04 production | trend check | research | done: Gemini Live Duplex 1 (short), OpenAI funding stall (long) | daily/2026-12-18/04/research.md |
+| 04:56 | 2026-12-18 04 production | plan.json | writer | done: Manager gate checked (10/13 scenes, titles 52/59 chars, facts match research) | daily/2026-12-18/04/plan.json |
+| 04:56 | 2026-12-18 04 production | quote candidate | growth | done: none (no data, nothing fresh/safe) | - |
+| 04:56 | 2026-12-18 04 production | native X post | writer | done: educational post on Duplex 1 | company/xposts/2026-12-18-04.json |
+| 04:56 | 2026-12-18 04 production | render | producer | done: both rendered under 9.5 MB after 1 re-render; 4 weak frames remain | daily/2026-12-18/04/videos/ |
+| 04:56 | 2026-12-18 04 production | run check | growth | done: no metrics yet, no double-down | - |
