@@ -1,9 +1,10 @@
 [Unit]
-Description=VNC view of display :99, localhost only (owner sign-ins via SSH tunnel). Not enabled at boot.
+Description=VNC view of display :99 on a private unix socket (owner sign-ins via SSH tunnel as root). Not enabled at boot.
 Requires=aileap-xvfb.service
 After=aileap-xvfb.service
 
 [Service]
 User=aileap
-ExecStart=/usr/bin/x11vnc -display :99 -localhost -rfbport 5900 -forever -shared -nopw -quiet
+# No TCP port at all: only processes that can open /opt/aileap-publisher/vnc (mode 700) reach it.
+ExecStart=/usr/bin/x11vnc -display :99 -rfbport 0 -unixsock /opt/aileap-publisher/vnc/vnc.sock -nopw -once -quiet
 MemoryMax=150M

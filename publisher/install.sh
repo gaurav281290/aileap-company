@@ -14,18 +14,21 @@ if [ -z "$(swapon --show --noheadings)" ]; then
   grep -q '^/swapfile ' /etc/fstab || echo '/swapfile none swap sw 0 0' >> /etc/fstab
 fi
 
-install -d -o aileap -g aileap "$HOME_DIR"/{.ssh,profiles,work}
+chmod 700 "$HOME_DIR"
+install -d -m 700 -o aileap -g aileap "$HOME_DIR"/{.ssh,profiles,work,vnc}
 install -d -m 700 /etc/aileap
 [ -f /etc/aileap/aileap.env ] || install -m 600 /dev/null /etc/aileap/aileap.env
 
 sudo -u aileap bash -c "
   [ -f ~/.ssh/id_ed25519 ] || ssh-keygen -q -t ed25519 -N '' -C aileap-publisher -f ~/.ssh/id_ed25519
-  ssh-keyscan -q github.com >> ~/.ssh/known_hosts 2>/dev/null; sort -u -o ~/.ssh/known_hosts ~/.ssh/known_hosts
+  ssh-keyscan -t ed25519 github.com 2>/dev/null >> ~/.ssh/known_hosts
+  sort -u -o ~/.ssh/known_hosts ~/.ssh/known_hosts
+  grep -q github.com ~/.ssh/known_hosts || { echo 'could not record github.com host key'; exit 1; }
 "
 echo "DEPLOY_KEY: $(cat "$HOME_DIR/.ssh/id_ed25519.pub")"
 
 if [ "${1:-}" = "--with-repo" ]; then
-  sudo -u aileap bash -c "
+  sudo -u aileap bash -ec "
     cd $HOME_DIR
     [ -d repo/.git ] || git clone -q $REPO_SSH repo
     cd repo && git config user.name aileap-publisher && git config user.email aileap-publisher@users.noreply.github.com
