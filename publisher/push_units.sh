@@ -4,12 +4,18 @@
 set -euo pipefail
 HOST="${1:?usage: push_units.sh root@<host>}"
 cd "$(dirname "$0")"
-# Refuse unit files last changed by a bot (the publisher and CI can push to this repo).
-for f in aileap-publisher.service aileap-publisher.timer aileap-xvfb.service aileap-vnc.service; do
-  who="$(git log -1 --format=%an -- "$f")"
-  case "$who" in aileap-publisher|aileap-bot) echo "refusing: $f was last changed by $who — review it first"; exit 1 ;; esac
-  git diff --quiet HEAD -- "$f" || { echo "refusing: $f has uncommitted changes"; exit 1; }
-done
+# Unit files run as root, and bots can push to this repo, so only install files whose
+# fingerprints the owner approved. Pins live outside the repo, on the owner's machine.
+UNITS="aileap-publisher.service aileap-publisher.timer aileap-xvfb.service aileap-vnc.service"
+PINS="${HOME}/.config/aileap/units.sha256"
+mkdir -p "$(dirname "$PINS")"
+if ! shasum -a 256 -c "$PINS" --status 2>/dev/null; then
+  echo "These unit files differ from the last version you approved:"
+  for f in $UNITS; do echo "----- $f"; cat "$f"; done
+  read -r -p "Install exactly these files on $HOST as root? Type yes: " ok
+  [ "$ok" = yes ] || { echo "Nothing installed."; exit 1; }
+  shasum -a 256 $UNITS > "$PINS"
+fi
 scp -q aileap-publisher.service aileap-publisher.timer aileap-xvfb.service aileap-vnc.service "$HOST":/etc/systemd/system/
 ssh "$HOST" 'chown root:root /etc/systemd/system/aileap-*; chmod 644 /etc/systemd/system/aileap-*; systemctl daemon-reload'
 echo "units installed"
