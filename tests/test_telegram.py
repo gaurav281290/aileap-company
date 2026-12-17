@@ -112,3 +112,9 @@ def test_setup_picks_latest_private_chat():
     res["result"].append({"update_id": 4, "message": {"chat": {"id": 9, "type": "private"}, "text": "k3y"}})
     assert setup_telegram.chat_id_from_updates(res, code="k3y") == 9
     assert setup_telegram.chat_id_from_updates({"result": []}) is None
+
+
+def test_vps_env_file_text():
+    sys.path.insert(0, str(REPO / "scripts"))
+    import setup_telegram
+    assert setup_telegram.env_file_text("tok", 42) == "TELEGRAM_BOT_TOKEN=tok\nTELEGRAM_CHAT_ID=42\n"

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One-time owner setup for the AiLeap Telegram bot. Run it yourself on your Mac:
 
-    python3 scripts/setup_telegram.py
+    python3 scripts/setup_telegram.py [root@<publisher-host>]
 
 1. Create a bot with @BotFather in Telegram and copy its token.
 2. Run this script and paste the token when asked (it is not shown on screen).
@@ -39,6 +39,16 @@ def call(token: str, method: str, payload: dict) -> dict:
         return json.load(r)
 
 
+def env_file_text(token: str, chat) -> str:
+    return f"TELEGRAM_BOT_TOKEN={token}\nTELEGRAM_CHAT_ID={chat}\n"
+
+
+def write_vps_env(host: str, token: str, chat) -> None:
+    """Root-only env file the publisher service reads (sent over SSH stdin, never on argv)."""
+    subprocess.run(["ssh", host, "install -m 600 /dev/stdin /etc/aileap/aileap.env"],
+                   input=env_file_text(token, chat).encode(), check=True)
+
+
 def set_secret(name: str, value: str) -> None:
     subprocess.run(["gh", "secret", "set", name, "-R", REPO], input=value.encode(), check=True)
 
@@ -54,6 +64,9 @@ def main() -> None:
         sys.exit("Code not found. Send the code to your bot, then run this again.")
     set_secret("TELEGRAM_BOT_TOKEN", token)
     set_secret("TELEGRAM_CHAT_ID", str(chat))
+    if len(sys.argv) > 1:  # e.g. root@<publisher-host>
+        write_vps_env(sys.argv[1], token, chat)
+        print(f"Saved the publisher's alert settings on {sys.argv[1]}.")
     call(token, "sendMessage", {"chat_id": chat, "text": "AiLeap office online. Reports, alerts and proposals will arrive here."})
     print("Saved both GitHub secrets and sent a test message. Check Telegram.")
 
