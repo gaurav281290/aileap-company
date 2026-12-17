@@ -6,5 +6,5 @@ After=aileap-xvfb.service
 [Service]
 User=aileap
 # No TCP port at all: only processes that can open /opt/aileap-publisher/vnc (mode 700) reach it.
-ExecStart=/usr/bin/x11vnc -display :99 -rfbport 0 -unixsock /opt/aileap-publisher/vnc/vnc.sock -nopw -once -quiet
+ExecStart=/usr/bin/x11vnc -display :99 -rfbport 0 -unixsock /opt/aileap-publisher/vnc/vnc.sock -rfbauth /opt/aileap-publisher/vnc/passwd -once -quiet
 MemoryMax=150M
