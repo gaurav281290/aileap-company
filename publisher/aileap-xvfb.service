@@ -1,0 +1,11 @@
+[Unit]
+Description=Virtual display :99 for the AiLeap publisher's Chrome
+
+[Service]
+User=aileap
+ExecStart=/usr/bin/Xvfb :99 -screen 0 1400x900x24 -nolisten tcp
+MemoryMax=200M
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

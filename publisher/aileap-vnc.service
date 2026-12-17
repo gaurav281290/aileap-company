@@ -1,0 +1,9 @@
+[Unit]
+Description=VNC view of display :99, localhost only (owner sign-ins via SSH tunnel). Not enabled at boot.
+Requires=aileap-xvfb.service
+After=aileap-xvfb.service
+
+[Service]
+User=aileap
+ExecStart=/usr/bin/x11vnc -display :99 -localhost -rfbport 5900 -forever -shared -nopw -quiet
+MemoryMax=150M
