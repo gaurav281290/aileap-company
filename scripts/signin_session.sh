@@ -13,7 +13,6 @@ esac
 PASS=$(ssh "$HOST" "bash -s" <<REMOTE
 set -e
 D=/opt/aileap-publisher
-cp \$D/repo/publisher/aileap-vnc.service /etc/systemd/system/ && systemctl daemon-reload
 P=\$(head -c 9 /dev/urandom | base64 | tr -dc 'a-zA-Z0-9' | head -c 8)
 sudo -u aileap x11vnc -storepasswd "\$P" \$D/vnc/passwd >/dev/null 2>&1
 chmod 600 \$D/vnc/passwd

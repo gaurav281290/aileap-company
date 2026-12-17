@@ -36,7 +36,8 @@ if [ "${1:-}" = "--with-repo" ]; then
     [ -d ../venv ] || python3 -m venv ../venv
     ../venv/bin/pip install -q --upgrade pip playwright
   "
-  install -m 644 "$HOME_DIR/repo/publisher/"aileap-{publisher.service,publisher.timer,xvfb.service,vnc.service} /etc/systemd/system/
+  # Unit files are NOT taken from the checkout (the aileap user can write it); the owner's Mac
+  # copies them as root with publisher/push_units.sh.
   systemctl daemon-reload
   systemctl enable --now aileap-xvfb.service
   echo "installed; timer NOT enabled (enable at switch-over: systemctl enable --now aileap-publisher.timer)"
