@@ -190,6 +190,9 @@ async def tick(check_only: bool) -> None:
         alert(f"{key} on {platform} was interrupted mid-upload. Check the channel; it will not be retried.")
     jobs = records.pending(ROOT, today())
     print(f"{len(jobs)} pending: " + ", ".join(f"{j['kind']}:{j['key']}" for j in jobs))
+    if not jobs and not check_only:
+        commit_and_push()
+        return
     async with async_playwright() as p:
         if check_only:
             for platform, port in (("youtube", YT_PORT), ("x", X_PORT)):

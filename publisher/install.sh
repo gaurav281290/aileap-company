@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
 # Install the AiLeap publisher on the VPS. Run as root. Idempotent.
 # Touches only: user aileap, /opt/aileap-publisher, /etc/aileap, aileap-* systemd units,
-# apt packages xvfb x11vnc python3-venv, and a swap file if the machine has none.
+# apt packages xvfb x11vnc python3-venv libatomic1, and a swap file if the machine has none.
 set -euo pipefail
 REPO_SSH="git@github.com:gaurav281290/aileap-company.git"
 HOME_DIR=/opt/aileap-publisher
 
 id aileap >/dev/null 2>&1 || useradd --system --create-home --home-dir "$HOME_DIR" --shell /bin/bash aileap
-DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb x11vnc python3-venv >/dev/null
+DEBIAN_FRONTEND=noninteractive apt-get install -y -qq xvfb x11vnc python3-venv libatomic1 >/dev/null
 
 if [ -z "$(swapon --show --noheadings)" ]; then
   fallocate -l 2G /swapfile && chmod 600 /swapfile && mkswap -q /swapfile && swapon /swapfile

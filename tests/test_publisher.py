@@ -161,3 +161,13 @@ def test_bad_slugs_ignored_and_never_written(root, slug):
     assert records.pending(root, today=TODAY) == []
     with pytest.raises(ValueError):
         records.start(root, slug, "youtube")
+
+
+def test_tick_with_nothing_pending_never_starts_a_browser(root, monkeypatch):
+    import asyncio
+    import playwright.async_api
+    from publisher import publish
+    monkeypatch.setattr(publish, "ROOT", root)
+    monkeypatch.setattr(publish, "git", lambda *a: subprocess.CompletedProcess(a, 0, "", ""))
+    monkeypatch.setattr(playwright.async_api, "async_playwright", lambda: (_ for _ in ()).throw(AssertionError("browser started")))
+    asyncio.run(publish.tick(check_only=False))
