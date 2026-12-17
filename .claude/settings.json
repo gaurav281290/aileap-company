@@ -6,8 +6,6 @@
       "Grep",
       "Edit(daily/**)",
       "Edit(company/**)",
-      "Write(daily/**)",
-      "Write(company/**)",
       "WebSearch",
       "WebFetch",
       "Task",
@@ -21,22 +19,20 @@
       "Bash(curl:*)",
       "Bash(rm -rf:*)",
       "Edit(company/tools/**)",
-      "Write(company/tools/**)",
       "Edit(studio/**)",
-      "Write(studio/**)",
       "Edit(.claude/**)",
-      "Write(.claude/**)",
       "Edit(.github/**)",
-      "Write(.github/**)",
       "Read(//proc/**)",
       "Read(//etc/**)",
       "Edit(company/decisions.json)",
-      "Write(company/decisions.json)",
       "Edit(company/state.json)",
-      "Write(company/state.json)",
       "Edit(company/published/**)",
-      "Write(company/published/**)",
-      "Read(.git/**)"
+      "Read(.git/**)",
+      "Edit(publisher/**)",
+      "Edit(pipeline/**)",
+      "Edit(scripts/**)",
+      "Edit(tests/**)",
+      "Edit(uploads.csv)"
     ]
   }
 }

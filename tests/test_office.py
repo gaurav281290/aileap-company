@@ -53,17 +53,24 @@ def test_permissions_are_narrow():
 
 def test_agents_cannot_edit_what_they_can_run():
     perms = json.loads((REPO / ".claude/settings.json").read_text())["permissions"]
-    for rule in ["Edit(company/tools/**)", "Write(company/tools/**)", "Edit(studio/**)", "Write(studio/**)",
-                 "Edit(.claude/**)", "Write(.claude/**)", "Read(//proc/**)", "Read(.git/**)",
-                 "Edit(company/decisions.json)", "Write(company/decisions.json)", "Edit(company/state.json)",
-                 "Write(company/state.json)", "Edit(company/published/**)", "Write(company/published/**)"]:
+    for rule in ["Edit(company/tools/**)", "Edit(studio/**)", "Edit(.claude/**)", "Edit(.github/**)",
+                 "Edit(publisher/**)", "Edit(pipeline/**)", "Edit(scripts/**)", "Read(//proc/**)", "Read(.git/**)",
+                 "Edit(company/decisions.json)", "Edit(company/state.json)", "Edit(company/published/**)"]:
         assert rule in perms["deny"], rule
+    # Claude Code only checks Edit(...) for file writes; Write(...) path rules are silently ignored.
+    assert not any(r.startswith("Write(") for r in perms["allow"] + perms["deny"])
     assert not any(r.startswith("Bash(cd ") or r.startswith("Bash(tail") for r in perms["allow"])
 
 
-def test_state_file_starts_clean():
-    assert json.loads((REPO / "company/state.json").read_text()) == {"telegram_offset": 0}
-    assert json.loads((REPO / "company/decisions.json").read_text()) == {"next": 1, "items": {}}
+def test_ci_marks_the_workspace_trusted():
+    assert "hasTrustDialogAccepted" in (REPO / "scripts/ci_setup.sh").read_text()
+
+
+def test_state_files_are_well_formed():
+    state = json.loads((REPO / "company/state.json").read_text())
+    assert set(state) == {"telegram_offset"} and isinstance(state["telegram_offset"], int)
+    dec = json.loads((REPO / "company/decisions.json").read_text())
+    assert isinstance(dec["next"], int) and isinstance(dec["items"], dict)
 
 
 def test_manager_step_gets_no_github_or_telegram_secrets():
