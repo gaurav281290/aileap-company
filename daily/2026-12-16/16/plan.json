@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-16",
+  "videos": [
+    {
+      "slug": "short-16-lyria",
+      "format": "short",
+      "title": "Google's Lyria 4 Lets You Edit One Part of an AI Song",
+      "hook": "AI Music You Can Actually Edit",
+      "scenes": [
+        {
+          "text": "Google's new AI can rewrite one part of a song and leave the rest alone.",
+          "queries": [
+            "music producer at mixing desk",
+            "person making music on laptop",
+            "music studio"
+          ],
+          "clip": "pixabay-122748"
+        },
+        {
+          "text": "It is called Lyria four, and it launched on December fifteenth.",
+          "queries": [
+            "headphones on desk with laptop",
+            "audio waveform on computer screen",
+            "headphones"
+          ],
+          "keyword": "LYRIA 4",
+          "clip": "pixabay-107425"
+        },
+        {
+          "text": "Before making any sound, it writes a plan for the whole song.",
+          "queries": [
+            "person writing notes in notebook",
+            "writing on paper close up",
+            "notebook"
+          ],
+          "keyword": "SONG PLAN",
+          "clip": "pixabay-1112"
+        },
+        {
+          "text": "That plan maps out each section, the tempo, the instruments and the lyrics.",
+          "queries": [
+            "drummer playing drums close up",
+            "guitarist playing guitar",
+            "musical instruments"
+          ],
+          "keyword": "EVERY SECTION",
+          "clip": "pixabay-379064"
+        },
+        {
+          "text": "So you can change just the chorus, or swap a single instrument.",
+          "queries": [
+            "hands playing piano keys",
+            "synthesizer keys close up",
+            "piano"
+          ],
+          "keyword": "SWAP IT",
+          "clip": "pixabay-379069"
+        },
+        {
+          "text": "Tracks can now run from forty five seconds up to five minutes.",
+          "queries": [
+            "woman listening to music with headphones",
+            "person dancing with headphones",
+            "music"
+          ],
+          "keyword": "5 MINUTES",
+          "clip": "pixabay-257851"
+        },
+        {
+          "text": "It is in Google's Flow Music app, the Gemini API, and AI Studio.",
+          "queries": [
+            "developer typing code on laptop",
+            "person using laptop at desk",
+            "laptop"
+          ],
+          "keyword": "GEMINI API",
+          "clip": "coverr-QlL3TAZ5b8"
+        },
+        {
+          "text": "It is also coming to YouTube Shorts through the Dream Track feature.",
+          "queries": [
+            "person watching videos on smartphone",
+            "hand scrolling phone screen",
+            "smartphone"
+          ],
+          "keyword": "SHORTS",
+          "clip": "coverr-NdOJ9apEwf",
+          "avoid": [
+            "coverr-iTQgweUioQ"
+          ]
+        },
+        {
+          "text": "Every track carries a hidden SynthID watermark that marks it as AI made.",
+          "queries": [
+            "digital code on screen",
+            "data on computer screen close up",
+            "technology"
+          ],
+          "keyword": "SYNTHID",
+          "clip": "coverr-dPO1fJS8i5"
+        },
+        {
+          "text": "Would you let AI rewrite your favorite song? Tell me in the comments.",
+          "queries": [
+            "friends listening to music together",
+            "concert crowd lights",
+            "music"
+          ],
+          "clip": "pixabay-172681"
+        }
+      ],
+      "description": "Google launched Lyria 4 on December 15, an AI music model that writes a timestamped plan for each song before generating audio, so you can change one section or instrument without redoing the track. Songs run from 45 seconds to five minutes, and every track carries a SynthID watermark. It is in Flow Music, the Gemini API and AI Studio, and rolling out to YouTube Shorts Dream Track.\n\n#Google #AIMusic #Lyria4 #GenerativeAI #Shorts",
+      "tags": [
+        "Google",
+        "Lyria 4",
+        "AI music",
+        "Google DeepMind",
+        "Flow Music",
+        "Gemini API",
+        "SynthID",
+        "YouTube Shorts",
+        "AI news",
+        "generative AI"
+      ],
+      "sheet": "daily/2026-12-16/16/videos/short-16-lyria-sheet.jpg",
+      "file": "daily/2026-12-16/16/videos/short-16-lyria.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/xHiuQkS3iDM",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2133139240150257700"
+    },
+    {
+      "slug": "long-16-nvidia",
+      "format": "long",
+      "title": "Nvidia Halts China Shipments of AI Chips That Meet US Export Rules",
+      "hook": "Nvidia Just Froze China Chip Shipments",
+      "scenes": [
+        {
+          "text": "Nvidia has stopped shipping AI chips to China that are legal to sell there.",
+          "queries": [
+            "computer chip close up",
+            "circuit board macro",
+            "technology"
+          ],
+          "clip": "pixabay-37690"
+        },
+        {
+          "text": "Reuters reported the move on December fifteenth, citing two people familiar with it.",
+          "queries": [
+            "newspaper printing press",
+            "reading news on tablet",
+            "news"
+          ],
+          "keyword": "REUTERS",
+          "clip": "pixabay-390572"
+        },
+        {
+          "text": "Nvidia reportedly told Chinese customers it is pausing several chips.",
+          "queries": [
+            "business phone call in office",
+            "businessman on phone call",
+            "office"
+          ],
+          "keyword": "PAUSED",
+          "clip": "coverr-S3rXHOHnGX"
+        },
+        {
+          "text": "Reports name the L twenty, the RTX Pro five thousand, and the RTX Pro six thousand D.",
+          "queries": [
+            "graphics card close up",
+            "computer hardware components",
+            "computer"
+          ],
+          "keyword": "4 CHIPS",
+          "clip": "pixabay-15793"
+        },
+        {
+          "text": "A fourth chip was also included, but sources did not name it.",
+          "queries": [
+            "server rack in data center",
+            "data center corridor",
+            "servers"
+          ],
+          "clip": "pixabay-14907"
+        },
+        {
+          "text": "Small trial deliveries of another chip, the RTX Pro fifty five hundred, were also canceled.",
+          "queries": [
+            "cargo boxes in warehouse",
+            "warehouse shipping packages",
+            "warehouse"
+          ],
+          "keyword": "CANCELED",
+          "clip": "pixabay-8764"
+        },
+        {
+          "text": "These chips were designed to meet American export rules.",
+          "queries": [
+            "shipping containers at port",
+            "cargo ship at port",
+            "port"
+          ],
+          "keyword": "EXPORT RULES",
+          "clip": "pixabay-23544"
+        },
+        {
+          "text": "The sources did not say why the pause happened or how long it will last.",
+          "queries": [
+            "person thinking looking at screen",
+            "man looking at computer screen",
+            "office"
+          ],
+          "keyword": "NO REASON",
+          "clip": "pixabay-35590"
+        },
+        {
+          "text": "Coverage links it to growing scrutiny from lawmakers in Washington.",
+          "queries": [
+            "capitol building washington",
+            "government building columns",
+            "city"
+          ],
+          "keyword": "SCRUTINY",
+          "clip": "pixabay-239278"
+        },
+        {
+          "text": "In November, Nvidia had already said it stopped shipping licensed Hopper chips to China.",
+          "queries": [
+            "server racks data center",
+            "technician in data center",
+            "data center"
+          ],
+          "keyword": "HOPPER",
+          "clip": "pixabay-197208",
+          "avoid": [
+            "pixabay-206692"
+          ]
+        },
+        {
+          "text": "And China is a big market for the company.",
+          "queries": [
+            "shanghai skyline night",
+            "china city skyline",
+            "city night"
+          ],
+          "keyword": "BIG MARKET",
+          "clip": "pixabay-212404"
+        },
+        {
+          "text": "Revenue from customers based in China and Hong Kong hit eleven billion dollars last quarter.",
+          "queries": [
+            "stock market chart on screen",
+            "financial charts on monitor",
+            "stock market"
+          ],
+          "keyword": "$11 BILLION",
+          "clip": "coverr-8vDP7ncVQz"
+        },
+        {
+          "text": "A year earlier, that number was under three billion.",
+          "queries": [
+            "stock market chart on screen",
+            "financial data on monitor",
+            "stock market"
+          ],
+          "keyword": "UNDER $3B",
+          "clip": "coverr-5JGfqvdxkD",
+          "avoid": [
+            "pixabay-51840"
+          ]
+        },
+        {
+          "text": "Nvidia did not immediately comment on the report.",
+          "queries": [
+            "corporate office building exterior",
+            "glass office building",
+            "building"
+          ],
+          "clip": "pixabay-214695"
+        },
+        {
+          "text": "Do you think this pause will last? Follow for more AI chip news.",
+          "queries": [
+            "person using smartphone at night",
+            "city lights at night",
+            "city night"
+          ],
+          "clip": "coverr-qABaEuomBs"
+        }
+      ],
+      "description": "Reuters reported on December 15 that Nvidia told Chinese customers it is halting shipments of several AI chips that comply with US export rules, including the L20, RTX Pro 5000 and RTX Pro 6000D, and canceled small December deliveries of the RTX Pro 5500. Sources did not give a reason or a timeline. Revenue from China- and Hong Kong-based customers reached $11.05 billion in the quarter ended October 25, up from $2.97 billion a year earlier.\n\n#Nvidia #AIChips #China #Semiconductors",
+      "tags": [
+        "Nvidia",
+        "AI chips",
+        "China",
+        "export controls",
+        "RTX Pro 6000D",
+        "L20",
+        "semiconductors",
+        "Nvidia stock",
+        "tech news",
+        "AI news"
+      ],
+      "sheet": "daily/2026-12-16/16/videos/long-16-nvidia-sheet.jpg",
+      "file": "daily/2026-12-16/16/videos/long-16-nvidia.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/k7jNkDqQvNM",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2133139497709879798"
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-06",
+  "videos": [
+    {
+      "slug": "short-04-orbit",
+      "format": "short",
+      "title": "Nvidia and SpaceX Want an AI Supercomputer in Orbit",
+      "hook": "AI Supercomputers in Space",
+      "scenes": [
+        {
+          "text": "Nvidia wants to put an AI supercomputer in orbit.",
+          "queries": [
+            "satellite orbiting earth",
+            "earth from space",
+            "space"
+          ],
+          "clip": "pixabay-142363"
+        },
+        {
+          "text": "This week it unveiled a system called Kyber Galaxy, built with SpaceX.",
+          "queries": [
+            "rocket launch",
+            "rocket on launch pad",
+            "space rocket"
+          ],
+          "keyword": "KYBER GALAXY",
+          "clip": "coverr-tN7DBjiJ6U"
+        },
+        {
+          "text": "It packs seventy two Rubin graphics chips into one compact unit.",
+          "queries": [
+            "computer chip closeup",
+            "circuit board macro",
+            "microchip"
+          ],
+          "keyword": "72 GPUS",
+          "clip": "pixabay-60574"
+        },
+        {
+          "text": "Nvidia says it is about one third the size of the Earth version.",
+          "queries": [
+            "data center server racks",
+            "server room corridor",
+            "servers"
+          ],
+          "keyword": "ONE THIRD THE SIZE",
+          "clip": "pixabay-14900"
+        },
+        {
+          "text": "Space is harsh, so the hardware is built to tolerate radiation.",
+          "queries": [
+            "sun solar flare",
+            "sun surface space",
+            "sun"
+          ],
+          "keyword": "RADIATION",
+          "clip": "pixabay-3136"
+        },
+        {
+          "text": "Liquid cooling loops and fold out radiators dump the heat into space.",
+          "queries": [
+            "radiator heat",
+            "computer cooling fan spinning",
+            "computer hardware"
+          ],
+          "keyword": "COOLING",
+          "clip": "pixabay-42014",
+          "avoid": [
+            "pixabay-23841"
+          ]
+        },
+        {
+          "text": "Solar powered SpaceX satellites would carry it and supply the energy.",
+          "queries": [
+            "satellite solar panels space",
+            "solar panels sunlight",
+            "solar panels"
+          ],
+          "keyword": "SOLAR POWER",
+          "clip": "pixabay-238"
+        },
+        {
+          "text": "The job is running AI models, not training them.",
+          "queries": [
+            "artificial intelligence data screen",
+            "person using ai chatbot laptop",
+            "technology"
+          ],
+          "keyword": "INFERENCE",
+          "clip": "coverr-rxmQjevflH"
+        },
+        {
+          "text": "Reports point to a first launch in twenty twenty seven.",
+          "queries": [
+            "space shuttle launch",
+            "rocket launch",
+            "spacecraft"
+          ],
+          "keyword": "2027",
+          "clip": "pixabay-228",
+          "avoid": [
+            "pixabay-1346"
+          ]
+        },
+        {
+          "text": "Would you trust AI that runs above your head? Follow for more.",
+          "queries": [
+            "person looking up night sky stars",
+            "starry night sky timelapse",
+            "night sky"
+          ],
+          "keyword": "FOLLOW",
+          "clip": "coverr-QjW7fCpztu"
+        }
+      ],
+      "description": "Nvidia unveiled Kyber Galaxy, a radiation-tolerant AI computing system designed with SpaceX for solar-powered satellites. Here is what was announced and when reports say it could launch.\n\n#Shorts #Nvidia #SpaceX #AI #Tech",
+      "tags": [
+        "Nvidia",
+        "SpaceX",
+        "Kyber Galaxy",
+        "orbital data center",
+        "AI in space",
+        "AI news",
+        "tech news",
+        "space tech"
+      ],
+      "sheet": "daily/2026-12-06/04/videos/short-04-orbit-sheet.jpg",
+      "file": "daily/2026-12-06/04/videos/short-04-orbit.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/5yvhp4M1xrE",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131463653371375976"
+    },
+    {
+      "slug": "long-04-tidal",
+      "format": "long",
+      "title": "Tidal Is Removing Millions of AI Songs Starting December 9",
+      "hook": "A Music App Bans AI Songs",
+      "scenes": [
+        {
+          "text": "One music app is about to delete millions of AI songs.",
+          "queries": [
+            "person listening music headphones",
+            "headphones closeup",
+            "music"
+          ],
+          "clip": "pixabay-113843"
+        },
+        {
+          "text": "Tidal says it will ban fully AI generated music starting December ninth.",
+          "queries": [
+            "phone music app headphones",
+            "listening music smartphone earphones",
+            "headphones music"
+          ],
+          "keyword": "DECEMBER 9",
+          "clip": "pixabay-172681",
+          "avoid": [
+            "pixabay-1651"
+          ]
+        },
+        {
+          "text": "The streaming service announced the rule in late November.",
+          "queries": [
+            "calendar on desk",
+            "autumn city street",
+            "calendar"
+          ],
+          "keyword": "THE RULE",
+          "clip": "pixabay-62173"
+        },
+        {
+          "text": "Any track made entirely by AI will be rejected or removed.",
+          "queries": [
+            "deleting files computer screen",
+            "hand pressing delete key keyboard",
+            "keyboard typing"
+          ],
+          "keyword": "REMOVED",
+          "clip": "pixabay-1046"
+        },
+        {
+          "text": "Distributors will also be blocked from delivering those tracks.",
+          "queries": [
+            "music studio mixing console",
+            "audio mixer faders",
+            "recording studio"
+          ],
+          "keyword": "BLOCKED",
+          "clip": "pixabay-28525"
+        },
+        {
+          "text": "Songs that only use AI as a helping tool can stay.",
+          "queries": [
+            "musician producing music computer",
+            "guitarist recording studio",
+            "musician"
+          ],
+          "keyword": "AI ASSIST OK",
+          "clip": "pixabay-2661"
+        },
+        {
+          "text": "The scale of the problem is hard to ignore.",
+          "queries": [
+            "sound waves audio visualizer",
+            "equalizer bars",
+            "audio waveform"
+          ],
+          "keyword": "THE SCALE",
+          "clip": "pixabay-131058"
+        },
+        {
+          "text": "Tidal says forty three percent of new deliveries were flagged as AI made.",
+          "queries": [
+            "data analytics dashboard screen",
+            "charts on monitor",
+            "data screen"
+          ],
+          "keyword": "43%",
+          "clip": "pixabay-4941"
+        },
+        {
+          "text": "Reports put the cleanup at roughly twenty seven million tracks.",
+          "queries": [
+            "vinyl records store shelves",
+            "stack of vinyl records",
+            "vinyl record"
+          ],
+          "keyword": "27 MILLION",
+          "clip": "pixabay-140595"
+        },
+        {
+          "text": "Back in July, Tidal had already stopped paying royalties on fully AI songs.",
+          "queries": [
+            "counting money cash",
+            "coins falling",
+            "money"
+          ],
+          "keyword": "NO ROYALTIES",
+          "clip": "coverr-KqKHnqN9YY"
+        },
+        {
+          "text": "To find them, it uses detection technology from a company called Ircam Amplify.",
+          "queries": [
+            "audio engineer analyzing sound computer",
+            "sound spectrum analyzer",
+            "computer code screen"
+          ],
+          "keyword": "DETECTION",
+          "clip": "coverr-HrWOLrRiqp"
+        },
+        {
+          "text": "Critics warn that detectors can make mistakes and flag real artists.",
+          "queries": [
+            "singer recording microphone studio",
+            "band playing live stage",
+            "microphone"
+          ],
+          "keyword": "FALSE FLAGS",
+          "clip": "pixabay-122737"
+        },
+        {
+          "text": "Rival Deezer says it has detected over forty two million AI tracks.",
+          "queries": [
+            "data center servers",
+            "server rack",
+            "computer network cables"
+          ],
+          "keyword": "42 MILLION",
+          "clip": "pixabay-68978",
+          "avoid": [
+            "pixabay-4504"
+          ]
+        },
+        {
+          "text": "So the flood of machine made music is real, and platforms are choosing sides.",
+          "queries": [
+            "robot",
+            "artificial intelligence animation",
+            "digital technology abstract"
+          ],
+          "keyword": "CHOOSING SIDES",
+          "clip": "pixabay-23848",
+          "avoid": [
+            "pixabay-132047"
+          ]
+        },
+        {
+          "text": "Should every music app ban AI songs, or just label them? Comment below.",
+          "queries": [
+            "concert crowd hands up",
+            "people dancing festival",
+            "crowd"
+          ],
+          "keyword": "COMMENT",
+          "clip": "pixabay-45445"
+        }
+      ],
+      "description": "Tidal says it will reject and remove wholly AI-generated tracks starting December 9, 2026, while still allowing AI-assisted music. Here are the numbers Tidal and reports have shared, and what critics say about detection.\n\n#AI #Music #Tidal #AIMusic #TechNews",
+      "tags": [
+        "Tidal",
+        "AI music",
+        "AI generated music",
+        "music streaming",
+        "Deezer",
+        "AI news",
+        "tech news",
+        "music industry"
+      ],
+      "sheet": "daily/2026-12-06/04/videos/long-04-tidal-sheet.jpg",
+      "file": "daily/2026-12-06/04/videos/long-04-tidal.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/_saBD5JUgOI",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131463820942225614"
+    }
+  ]
+}

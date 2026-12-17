@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-18",
+  "videos": [
+    {
+      "slug": "short-00-duplex",
+      "format": "short",
+      "title": "Google's New Gemini AI Listens and Talks at the Same Time",
+      "hook": "This AI Talks While It Listens",
+      "scenes": [
+        {
+          "text": "Google just built an AI voice that can listen and talk at the same time.",
+          "queries": [
+            "woman talking to phone voice assistant",
+            "person speaking into smartphone",
+            "smartphone"
+          ],
+          "clip": "coverr-iTQgweUioQ"
+        },
+        {
+          "text": "It is called Gemini Live Duplex One, and it launched on December sixteenth.",
+          "queries": [
+            "smartphone screen glowing in hand",
+            "phone screen close up",
+            "technology"
+          ],
+          "keyword": "LIVE DUPLEX 1",
+          "clip": "pixabay-202987"
+        },
+        {
+          "text": "Most voice assistants wait until you stop speaking before they answer.",
+          "queries": [
+            "man waiting looking at phone",
+            "person holding phone waiting",
+            "phone"
+          ],
+          "keyword": "NO MORE WAITING",
+          "clip": "pixabay-83869"
+        },
+        {
+          "text": "This model keeps listening, and even watching video, while it speaks.",
+          "queries": [
+            "phone camera recording video",
+            "person filming with smartphone",
+            "camera"
+          ],
+          "keyword": "LISTEN AND WATCH",
+          "clip": "coverr-PSyplTFjJN"
+        },
+        {
+          "text": "Google calls it full duplex, which works more like a real phone call.",
+          "queries": [
+            "friends talking on phone call laughing",
+            "woman on phone call",
+            "conversation"
+          ],
+          "keyword": "FULL DUPLEX",
+          "clip": "coverr-NPyS1ADGOR"
+        },
+        {
+          "text": "Google says it ranks first on the Artificial Analysis speech to speech index.",
+          "queries": [
+            "sound wave on screen",
+            "audio waveform display",
+            "technology"
+          ],
+          "keyword": "RANKED FIRST",
+          "clip": "pixabay-30902"
+        },
+        {
+          "text": "For now, only developers can use it, through Google AI Studio.",
+          "queries": [
+            "programmer coding on laptop",
+            "developer typing code",
+            "laptop"
+          ],
+          "keyword": "DEVELOPERS ONLY",
+          "clip": "pixabay-215189"
+        },
+        {
+          "text": "A sister model, Gemini Live One, is rolling out in the Gemini app.",
+          "queries": [
+            "person using app on smartphone",
+            "hands scrolling phone",
+            "smartphone"
+          ],
+          "keyword": "GEMINI LIVE 1",
+          "clip": "coverr-3fJfi4ShuV"
+        },
+        {
+          "text": "It arrived just fourteen days after Google announced Gemini Four Live.",
+          "queries": [
+            "calendar pages flipping",
+            "calendar on desk",
+            "time"
+          ],
+          "keyword": "14 DAYS LATER",
+          "clip": "coverr-hQmn6DCN3p"
+        },
+        {
+          "text": "Would you talk to an AI that can interrupt you? Tell me below.",
+          "queries": [
+            "woman thinking looking at phone",
+            "person thinking",
+            "city night"
+          ],
+          "clip": "pixabay-154833"
+        }
+      ],
+      "description": "Google's Gemini Live Duplex 1 is a full-duplex model that keeps listening and watching video while it talks. It is available to developers in Google AI Studio for now, while Gemini Live 1 rolls out in the Gemini app. #Shorts #Gemini #GoogleAI #AI",
+      "tags": [
+        "Gemini Live Duplex 1",
+        "Gemini Live",
+        "Google AI",
+        "voice AI",
+        "Google AI Studio",
+        "AI news",
+        "full duplex",
+        "Gemini"
+      ],
+      "sheet": "daily/2026-12-18/00/videos/short-00-duplex-sheet.jpg",
+      "file": "daily/2026-12-18/00/videos/short-00-duplex.mp4",
+      "status": "rendered"
+    },
+    {
+      "slug": "long-00-anthropic",
+      "format": "long",
+      "title": "Anthropic Wants to Borrow $17 Billion to Buy Nvidia Chips",
+      "hook": "Anthropic's $17 Billion Chip Loan",
+      "scenes": [
+        {
+          "text": "Anthropic wants to borrow about seventeen billion dollars, just to buy Nvidia chips.",
+          "queries": [
+            "computer chip close up",
+            "server room data center",
+            "technology"
+          ],
+          "clip": "pixabay-140399"
+        },
+        {
+          "text": "Bloomberg reported the talks on December sixteenth, citing people familiar with them.",
+          "queries": [
+            "financial news on screen",
+            "reading news on tablet",
+            "news"
+          ],
+          "keyword": "BLOOMBERG",
+          "clip": "pixabay-231177"
+        },
+        {
+          "text": "Goldman Sachs, Apollo and Blackstone are discussing how to arrange the deal.",
+          "queries": [
+            "wall street new york buildings",
+            "bankers in meeting room",
+            "city skyline"
+          ],
+          "keyword": "WALL STREET",
+          "clip": "coverr-hV7wM61ukl"
+        },
+        {
+          "text": "The money would pay for Nvidia processors used to build and run AI models.",
+          "queries": [
+            "graphics card gpu close up",
+            "data center servers lights",
+            "server"
+          ],
+          "keyword": "NVIDIA CHIPS",
+          "clip": "pixabay-15793"
+        },
+        {
+          "text": "It would be the first deal from a chip financing program Nvidia set up this year.",
+          "queries": [
+            "business handshake office",
+            "signing contract",
+            "business"
+          ],
+          "keyword": "FIRST DEAL",
+          "clip": "pixabay-198888"
+        },
+        {
+          "text": "So why borrow, when Anthropic raised a record amount of money just weeks ago?",
+          "queries": [
+            "man thinking at desk",
+            "businessman looking at documents",
+            "office"
+          ],
+          "keyword": "WHY BORROW?",
+          "clip": "pixabay-215188"
+        },
+        {
+          "text": "Because frontier AI needs huge numbers of chips, and they cost a fortune up front.",
+          "queries": [
+            "rows of servers in data center",
+            "data center corridor",
+            "data center"
+          ],
+          "keyword": "HUGE COSTS",
+          "clip": "pixabay-14907"
+        },
+        {
+          "text": "A loan spreads that cost over years instead of paying everything at once.",
+          "queries": [
+            "calculator and money on desk",
+            "person calculating finances",
+            "money"
+          ],
+          "keyword": "SPREAD THE COST",
+          "clip": "coverr-d1TlvfGhEe"
+        },
+        {
+          "text": "Lenders are betting the chips keep enough value to help back the loan.",
+          "queries": [
+            "stock market chart on screen",
+            "financial graph monitor",
+            "finance"
+          ],
+          "keyword": "CHIPS AS COLLATERAL",
+          "clip": "coverr-8vDP7ncVQz"
+        },
+        {
+          "text": "Anthropic is also reported to have a separate chip financing deal with Broadcom.",
+          "queries": [
+            "circuit board close up",
+            "microchip manufacturing",
+            "electronics"
+          ],
+          "keyword": "BROADCOM TOO",
+          "clip": "pixabay-47216"
+        },
+        {
+          "text": "Critics call this circular financing, where chipmakers help fund their own customers.",
+          "queries": [
+            "money changing hands",
+            "cash dollar bills",
+            "money"
+          ],
+          "keyword": "CIRCULAR MONEY",
+          "clip": "coverr-o0V2lI1o0w"
+        },
+        {
+          "text": "The talks are still early, so the size and terms could change.",
+          "queries": [
+            "people discussing at conference table",
+            "business meeting",
+            "meeting"
+          ],
+          "keyword": "NOT FINAL",
+          "clip": "coverr-BfEYeIMiL1"
+        },
+        {
+          "text": "For Nvidia, a deal like this could lock in billions of dollars in chip sales.",
+          "queries": [
+            "trader watching stock screens",
+            "stock market screen green",
+            "stock market"
+          ],
+          "keyword": "BILLIONS IN SALES",
+          "clip": "coverr-yDu2bAdVxR"
+        },
+        {
+          "text": "Is borrowing billions for AI chips smart or risky? Tell me in the comments.",
+          "queries": [
+            "person thinking looking at laptop",
+            "man looking at screen thinking",
+            "city night"
+          ],
+          "clip": "pixabay-35590"
+        }
+      ],
+      "description": "Bloomberg reports that Anthropic is in early talks to borrow about $17 billion to buy Nvidia chips, with Goldman Sachs, Apollo and Blackstone discussing how to arrange it. Here is why an AI company would borrow for chips, what lenders are betting on, and why critics talk about circular financing. #Anthropic #Nvidia #AI #AIChips",
+      "tags": [
+        "Anthropic",
+        "Nvidia",
+        "AI chips",
+        "Goldman Sachs",
+        "Apollo",
+        "Blackstone",
+        "AI financing",
+        "AI news",
+        "Claude"
+      ],
+      "sheet": "daily/2026-12-18/00/videos/long-00-anthropic-sheet.jpg",
+      "file": "daily/2026-12-18/00/videos/long-00-anthropic.mp4",
+      "status": "rendered"
+    }
+  ]
+}

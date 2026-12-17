@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-11",
+  "videos": [
+    {
+      "slug": "short-23-glasses",
+      "format": "short",
+      "title": "Google's Gemini AI Glasses Are On Sale From $395",
+      "hook": "Google's AI Glasses Are Here",
+      "scenes": [
+        {
+          "text": "Google's Gemini smart glasses are finally on sale, starting under four hundred dollars.",
+          "queries": [
+            "woman putting on glasses",
+            "person wearing eyeglasses portrait",
+            "eyeglasses"
+          ],
+          "clip": "pixabay-34803",
+          "avoid": [
+            "pixabay-22704"
+          ]
+        },
+        {
+          "text": "They launched on December tenth with frames from Warby Parker and Gentle Monster.",
+          "queries": [
+            "eyeglasses display in optical store",
+            "glasses frames on shelf",
+            "eyewear shop"
+          ],
+          "keyword": "DECEMBER 10",
+          "clip": "pixabay-140595"
+        },
+        {
+          "text": "Warby Parker frames start at three hundred ninety five dollars.",
+          "queries": [
+            "eyeglasses on table close up",
+            "woman trying on glasses",
+            "glasses"
+          ],
+          "keyword": "FROM $395",
+          "clip": "pixabay-2340",
+          "avoid": [
+            "pixabay-83868"
+          ]
+        },
+        {
+          "text": "Gentle Monster models start at four hundred forty nine dollars.",
+          "queries": [
+            "fashion model wearing sunglasses city",
+            "stylish woman sunglasses",
+            "sunglasses"
+          ],
+          "keyword": "OR $449",
+          "clip": "coverr-dLsc2sspMx"
+        },
+        {
+          "text": "You talk to Gemini hands free, and it answers through audio.",
+          "queries": [
+            "person wearing glasses talking while walking street",
+            "man with glasses talking outdoors",
+            "walking city"
+          ],
+          "keyword": "HANDS FREE",
+          "clip": "pixabay-34411"
+        },
+        {
+          "text": "The glasses can give spoken directions and translate conversations live.",
+          "queries": [
+            "tourists asking for directions city street",
+            "travelers talking in foreign market",
+            "tourist city"
+          ],
+          "keyword": "LIVE TRANSLATION",
+          "clip": "coverr-PiBfpdhVOX"
+        },
+        {
+          "text": "There is a twelve megapixel camera built into the frame.",
+          "queries": [
+            "camera lens close up macro",
+            "eyeglasses close up on table",
+            "camera lens"
+          ],
+          "keyword": "12MP CAMERA",
+          "clip": "pixabay-21188"
+        },
+        {
+          "text": "Battery life is rated at up to nine hours, depending on use.",
+          "queries": [
+            "phone battery charging icon screen",
+            "charging cable plugged into device",
+            "battery charging"
+          ],
+          "keyword": "UP TO 9 HOURS",
+          "clip": "pixabay-44082"
+        },
+        {
+          "text": "They work with recent Pixel and Galaxy phones, and with newer iPhones.",
+          "queries": [
+            "hand holding smartphone close up",
+            "two smartphones on table",
+            "smartphone"
+          ],
+          "keyword": "ANDROID + IPHONE",
+          "clip": "coverr-QSQk84ZESV"
+        },
+        {
+          "text": "For now, they are sold only in the United States and South Korea.",
+          "queries": [
+            "seoul city skyline",
+            "new york city street people",
+            "city skyline"
+          ],
+          "keyword": "US + KOREA",
+          "clip": "pixabay-337459"
+        },
+        {
+          "text": "Would you wear AI glasses every day? Tell us below.",
+          "queries": [
+            "young woman with glasses smiling at camera",
+            "person adjusting glasses",
+            "glasses portrait"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-215188"
+        }
+      ],
+      "description": "Google's Gemini-powered Intelligent Eyewear went on sale on December 10, 2026. Warby Parker frames start at $395 and Gentle Monster models at $449, with hands-free Gemini, spoken directions, live translation and a 12MP camera. They are sold in the United States and South Korea.\n\n#Gemini #SmartGlasses #Google #AI #Shorts",
+      "tags": [
+        "google smart glasses",
+        "gemini glasses",
+        "intelligent eyewear",
+        "android xr",
+        "warby parker",
+        "gentle monster",
+        "ai glasses",
+        "google ai",
+        "ai news",
+        "wearable tech"
+      ],
+      "sheet": "daily/2026-12-11/23/videos/short-23-glasses-sheet.jpg",
+      "file": "daily/2026-12-11/23/videos/short-23-glasses.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/2eGKgX43-z0",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131441619543175506"
+    },
+    {
+      "slug": "long-23-duet",
+      "format": "long",
+      "title": "Claude Duet Is Out of Preview: The AI Agent That Acts First",
+      "hook": "This AI Agent Works Unasked",
+      "scenes": [
+        {
+          "text": "Anthropic just opened its proactive AI agent to more than one hundred fifty countries.",
+          "queries": [
+            "planet earth from space rotating",
+            "world map digital network",
+            "earth"
+          ],
+          "clip": "pixabay-732"
+        },
+        {
+          "text": "It is called Claude Duet, and it left research preview on December tenth.",
+          "queries": [
+            "person opening app on laptop at desk",
+            "woman using laptop home office",
+            "laptop"
+          ],
+          "keyword": "CLAUDE DUET",
+          "clip": "pixabay-107425"
+        },
+        {
+          "text": "The waitlist is gone for paid subscribers on Pro, Max, Ultra and Team plans.",
+          "queries": [
+            "business team working on laptops office",
+            "people using laptops coworking",
+            "office laptop"
+          ],
+          "keyword": "NO WAITLIST",
+          "clip": "pixabay-3132",
+          "avoid": [
+            "pixabay-161884"
+          ]
+        },
+        {
+          "text": "Duet is different from a normal chatbot that waits for your question.",
+          "queries": [
+            "person typing message on phone chat",
+            "typing on smartphone close up",
+            "smartphone"
+          ],
+          "keyword": "NOT A CHATBOT",
+          "clip": "pixabay-169446"
+        },
+        {
+          "text": "It watches connected tools, like your email and calendar.",
+          "queries": [
+            "email inbox on laptop screen",
+            "calendar planner on desk",
+            "office desk laptop"
+          ],
+          "keyword": "EMAIL + CALENDAR",
+          "clip": "pixabay-90"
+        },
+        {
+          "text": "Then it picks up tasks without being asked.",
+          "queries": [
+            "robot arm working automation",
+            "automated factory robot",
+            "robot"
+          ],
+          "keyword": "ACTS FIRST",
+          "clip": "pixabay-3372"
+        },
+        {
+          "text": "Anthropic says Duet can use more than fifteen thousand connectors and plugins.",
+          "queries": [
+            "network cables plugged into switch",
+            "fiber optic cables data",
+            "network"
+          ],
+          "keyword": "15,000+ CONNECTORS",
+          "clip": "coverr-zG5oPBH7bf"
+        },
+        {
+          "text": "For sites without a connector, it can use a remote browser.",
+          "queries": [
+            "scrolling website on computer monitor",
+            "web browser on laptop screen",
+            "computer screen"
+          ],
+          "keyword": "REMOTE BROWSER",
+          "clip": "coverr-s681esbdID"
+        },
+        {
+          "text": "It runs on iPhone, Android, Mac and the web.",
+          "queries": [
+            "laptop tablet and phone on desk",
+            "person using phone and laptop together",
+            "devices"
+          ],
+          "keyword": "EVERY DEVICE",
+          "clip": "pixabay-8396"
+        },
+        {
+          "text": "Reports say it now asks for approval about a third less often.",
+          "queries": [
+            "businessman nodding approving at desk",
+            "thumbs up office worker",
+            "business"
+          ],
+          "keyword": "FEWER PROMPTS",
+          "clip": "pixabay-6395"
+        },
+        {
+          "text": "There is a catch: it shares usage limits with Claude and Claude Code.",
+          "queries": [
+            "hourglass sand running close up",
+            "fuel gauge dashboard",
+            "clock"
+          ],
+          "keyword": "SHARED LIMITS",
+          "clip": "pixabay-26452"
+        },
+        {
+          "text": "So a complex assignment can use more than a normal chat.",
+          "queries": [
+            "stressed worker many papers desk",
+            "busy office worker multitasking",
+            "office work"
+          ],
+          "keyword": "HEAVY TASKS",
+          "clip": "pixabay-46283"
+        },
+        {
+          "text": "The European Economic Area, the United Kingdom and Switzerland are not covered yet.",
+          "queries": [
+            "london big ben aerial",
+            "european city aerial view",
+            "europe city"
+          ],
+          "keyword": "EUROPE WAITS",
+          "clip": "pixabay-18792"
+        },
+        {
+          "text": "Would you let an AI agent handle your inbox? Follow for more.",
+          "queries": [
+            "robot and human handshake",
+            "futuristic robot office",
+            "future technology"
+          ],
+          "keyword": "FOLLOW AILEAP",
+          "clip": "pixabay-92778"
+        }
+      ],
+      "description": "On December 10, 2026, Anthropic took Claude Duet out of research preview and removed the waitlist for Pro, Max, Ultra and Team subscribers in more than 150 countries. Duet is a proactive agent that watches connected tools like email and calendar and picks up tasks on its own. The EEA, UK and Switzerland are not covered yet.\n\n#Claude #Anthropic #AIagents #AI #Productivity",
+      "tags": [
+        "claude duet",
+        "anthropic",
+        "claude",
+        "ai agents",
+        "proactive ai agent",
+        "ai assistant",
+        "ai news",
+        "productivity",
+        "ai tools",
+        "future of work"
+      ],
+      "sheet": "daily/2026-12-11/23/videos/long-23-duet-sheet.jpg",
+      "file": "daily/2026-12-11/23/videos/long-23-duet.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/0IB0hJnVFfQ",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131441819619819863"
+    }
+  ]
+}

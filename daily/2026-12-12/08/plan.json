@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-12",
+  "videos": [
+    {
+      "slug": "short-08-astra",
+      "format": "short",
+      "title": "GPT-6.3 Astra: ChatGPT Can Now Watch Video and Hear Audio",
+      "hook": "ChatGPT Can Now Watch Video",
+      "scenes": [
+        {
+          "text": "OpenAI's newest model can watch your videos and listen to your audio.",
+          "queries": [
+            "person watching video on laptop",
+            "woman looking at laptop screen",
+            "laptop"
+          ],
+          "clip": "coverr-CYHC5y7drM"
+        },
+        {
+          "text": "It is called GPT six point three Astra, launched on December eleventh.",
+          "queries": [
+            "ai chatbot on phone screen",
+            "person using smartphone app",
+            "smartphone"
+          ],
+          "keyword": "GPT-6.3 ASTRA",
+          "clip": "pixabay-168485"
+        },
+        {
+          "text": "Older models leaned on transcripts and still frames to understand a clip.",
+          "queries": [
+            "film strip frames close up",
+            "video editing timeline screen",
+            "computer screen"
+          ],
+          "keyword": "STILL FRAMES",
+          "clip": "pixabay-9597"
+        },
+        {
+          "text": "Astra takes in the sound and the moving picture directly.",
+          "queries": [
+            "audio waveform on screen",
+            "sound wave animation",
+            "technology"
+          ],
+          "keyword": "SOUND AND VIDEO",
+          "clip": "pixabay-109143"
+        },
+        {
+          "text": "Audio and video uploads are rolling out in ChatGPT and Codex for paid plans.",
+          "queries": [
+            "person recording video with smartphone",
+            "filming with phone",
+            "phone camera"
+          ],
+          "keyword": "ROLLING OUT",
+          "clip": "coverr-Eddhi2XvfW"
+        },
+        {
+          "text": "A new persistent mode lets one request keep working for up to a day.",
+          "queries": [
+            "time lapse clock day to night",
+            "clock time lapse",
+            "city time lapse"
+          ],
+          "keyword": "24 HOURS",
+          "clip": "pixabay-202770"
+        },
+        {
+          "text": "That mode is still in beta, so expect rough edges.",
+          "queries": [
+            "programmer debugging code at night",
+            "developer typing code",
+            "code on screen"
+          ],
+          "keyword": "BETA",
+          "clip": "coverr-QlL3TAZ5b8"
+        },
+        {
+          "text": "Reports say paid plans also get three times more usage.",
+          "queries": [
+            "busy office people working on computers",
+            "team working on laptops",
+            "office"
+          ],
+          "keyword": "3X USAGE",
+          "clip": "coverr-ZqCnT7HXPc"
+        },
+        {
+          "text": "For developers, the price stays the same as the last version.",
+          "queries": [
+            "software developer two monitors",
+            "programmer at desk",
+            "coding"
+          ],
+          "keyword": "SAME PRICE",
+          "clip": "pixabay-215189"
+        },
+        {
+          "text": "Would you let an AI work on one task for twenty four hours?",
+          "queries": [
+            "server room data center lights",
+            "data center",
+            "city night"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "pixabay-14900"
+        }
+      ],
+      "description": "OpenAI launched GPT-6.3 Astra on December 11. It takes in audio and video directly, adds a beta persistent mode that can keep one request running for up to 24 hours, and keeps the same API price as the previous version. Here is what changed in under a minute.\n\n#OpenAI #ChatGPT #AInews #Shorts",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "ChatGPT",
+        "AI news",
+        "AI model",
+        "AI video",
+        "AI tools",
+        "Codex"
+      ],
+      "sheet": "daily/2026-12-12/08/videos/short-08-astra-sheet.jpg",
+      "file": "daily/2026-12-12/08/videos/short-08-astra.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/m-keZ4H7qM0",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132727712125264221"
+    },
+    {
+      "slug": "long-08-kinome",
+      "format": "long",
+      "title": "AlphaFold Kinome: DeepMind Maps the Switches Inside Your Cells",
+      "hook": "AI Maps Your Cell Switches",
+      "scenes": [
+        {
+          "text": "Google DeepMind just mapped the hidden switches inside your cells.",
+          "queries": [
+            "cells under microscope",
+            "microscope cells moving",
+            "biology"
+          ],
+          "clip": "pixabay-200424"
+        },
+        {
+          "text": "The new model is called AlphaFold Kinome, released on December tenth.",
+          "queries": [
+            "scientist looking at computer screen lab",
+            "researcher at computer",
+            "laboratory"
+          ],
+          "keyword": "ALPHAFOLD KINOME",
+          "clip": "pixabay-197489"
+        },
+        {
+          "text": "It is built on AlphaFold three, the famous protein structure system.",
+          "queries": [
+            "protein molecule 3d animation",
+            "molecule structure animation",
+            "molecule"
+          ],
+          "keyword": "ALPHAFOLD 3",
+          "clip": "pixabay-22831"
+        },
+        {
+          "text": "Inside every cell, enzymes called kinases switch other proteins on and off.",
+          "queries": [
+            "cell animation inside",
+            "microscopic cells animation",
+            "cells"
+          ],
+          "keyword": "KINASES",
+          "clip": "pixabay-21617"
+        },
+        {
+          "text": "They do it by attaching a tiny chemical tag to a precise spot.",
+          "queries": [
+            "molecules connecting animation",
+            "chemistry molecules animation",
+            "molecule"
+          ],
+          "keyword": "CHEMICAL TAG",
+          "clip": "pixabay-106698"
+        },
+        {
+          "text": "The hard question is which kinase flips which switch.",
+          "queries": [
+            "hand flipping light switch",
+            "row of switches control panel",
+            "control panel"
+          ],
+          "keyword": "WHICH SWITCH?",
+          "clip": "pixabay-26533"
+        },
+        {
+          "text": "Working that out in a lab is slow and expensive.",
+          "queries": [
+            "scientist pipette laboratory",
+            "lab researcher test tubes",
+            "laboratory"
+          ],
+          "keyword": "SLOW LAB WORK",
+          "clip": "pixabay-216230"
+        },
+        {
+          "text": "AlphaFold Kinome predicts the likely kinase for each site instead.",
+          "queries": [
+            "data analysis screen graphs",
+            "scientist analyzing data computer",
+            "data screen"
+          ],
+          "keyword": "AI PREDICTIONS",
+          "clip": "pixabay-191305"
+        },
+        {
+          "text": "DeepMind built it with the Francis Crick Institute in London.",
+          "queries": [
+            "london skyline aerial",
+            "london city",
+            "city aerial"
+          ],
+          "keyword": "LONDON",
+          "clip": "pixabay-287386"
+        },
+        {
+          "text": "Together with EMBL-EBI, they released over one hundred fifty million predictions.",
+          "queries": [
+            "server room data center",
+            "data center servers",
+            "technology"
+          ],
+          "keyword": "150 MILLION",
+          "clip": "pixabay-14900"
+        },
+        {
+          "text": "The data covers six species, including humans, mice, fruit flies and yeast.",
+          "queries": [
+            "laboratory mouse",
+            "petri dish laboratory",
+            "laboratory"
+          ],
+          "keyword": "SIX SPECIES",
+          "clip": "pixabay-197486"
+        },
+        {
+          "text": "It sits in the free AlphaFold database for non-commercial research.",
+          "queries": [
+            "student researcher laptop library",
+            "scientist using laptop",
+            "laptop"
+          ],
+          "keyword": "FREE DATABASE",
+          "clip": "pixabay-135507"
+        },
+        {
+          "text": "There are limits: it covers two common site types, and not tyrosine yet.",
+          "queries": [
+            "scientist writing notes lab",
+            "researcher taking notes",
+            "notebook writing"
+          ],
+          "keyword": "LIMITS",
+          "clip": "pixabay-197488"
+        },
+        {
+          "text": "The work is a preprint, so it has not been peer reviewed.",
+          "queries": [
+            "stack of scientific papers desk",
+            "person reading documents desk",
+            "documents"
+          ],
+          "keyword": "PREPRINT",
+          "clip": "pixabay-215188"
+        },
+        {
+          "text": "Should AI labs share more science data like this for free?",
+          "queries": [
+            "scientists team discussing lab",
+            "team meeting discussion",
+            "people talking"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-192281"
+        }
+      ],
+      "description": "Google DeepMind released AlphaFold Kinome on December 10. Built on AlphaFold 3 with the Francis Crick Institute, it predicts which kinase enzymes act on which protein sites, and more than 150 million predictions across six species are now in the free AlphaFold database for non-commercial research. The work is a preprint and has not been peer reviewed.\n\n#AlphaFold #DeepMind #AI #Science",
+      "tags": [
+        "AlphaFold",
+        "AlphaFold Kinome",
+        "Google DeepMind",
+        "AI science",
+        "proteins",
+        "kinases",
+        "AI news",
+        "biology",
+        "EMBL-EBI"
+      ],
+      "sheet": "daily/2026-12-12/08/videos/long-08-kinome-sheet.jpg",
+      "file": "daily/2026-12-12/08/videos/long-08-kinome.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/BLqdt3nTPcY",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132727888004976729"
+    }
+  ]
+}

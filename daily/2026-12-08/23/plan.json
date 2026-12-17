@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-08",
+  "videos": [
+    {
+      "slug": "short-23-humanoid",
+      "format": "short",
+      "title": "Samsung's First Humanoid Robot May Debut at CES 2027",
+      "hook": "Samsung Is Building A Humanoid",
+      "scenes": [
+        {
+          "text": "Samsung is reportedly about to reveal its first humanoid robot.",
+          "queries": [
+            "humanoid robot walking",
+            "humanoid robot",
+            "robot"
+          ],
+          "clip": "pixabay-92778"
+        },
+        {
+          "text": "Korean media say the debut is planned for CES in January.",
+          "queries": [
+            "tech expo crowd convention hall",
+            "las vegas strip night",
+            "trade show crowd"
+          ],
+          "keyword": "CES 2027",
+          "clip": "pixabay-205875"
+        },
+        {
+          "text": "The board reportedly watched a private demo in Seoul last month.",
+          "queries": [
+            "seoul city skyline",
+            "executives in boardroom meeting",
+            "business meeting"
+          ],
+          "keyword": "PRIVATE DEMO",
+          "clip": "pixabay-230975"
+        },
+        {
+          "text": "The prototype showed full body control and picked up objects.",
+          "queries": [
+            "robot arm picking up object",
+            "robotic hand gripping",
+            "robot"
+          ],
+          "keyword": "PICKS UP OBJECTS",
+          "clip": "pixabay-8197",
+          "avoid": [
+            "pixabay-12041",
+            "pixabay-1030"
+          ]
+        },
+        {
+          "text": "Its hands may borrow precision techniques from Galaxy foldable phones.",
+          "queries": [
+            "foldable smartphone opening",
+            "robot hand fingers moving close up",
+            "smartphone close up"
+          ],
+          "keyword": "FOLDABLE TECH",
+          "clip": "pixabay-202987"
+        },
+        {
+          "text": "Larger joints could reuse actuators Samsung already makes for home appliances.",
+          "queries": [
+            "washing machine drum spinning",
+            "modern kitchen appliances",
+            "home appliances"
+          ],
+          "keyword": "APPLIANCE PARTS",
+          "clip": "pixabay-37972"
+        },
+        {
+          "text": "That could make the robot cheaper to build at scale.",
+          "queries": [
+            "electronics assembly line factory",
+            "factory production line",
+            "factory"
+          ],
+          "keyword": "CHEAPER",
+          "clip": "pixabay-88220"
+        },
+        {
+          "text": "The first job is reportedly factory work, not chores at home.",
+          "queries": [
+            "robots working in car factory",
+            "industrial robot arms factory",
+            "factory automation"
+          ],
+          "keyword": "FACTORY FIRST",
+          "clip": "pixabay-3372"
+        },
+        {
+          "text": "Samsung has not confirmed a name, a price, or any specs.",
+          "queries": [
+            "person scrolling smartphone news",
+            "person using laptop",
+            "smartphone"
+          ],
+          "keyword": "NOT CONFIRMED",
+          "clip": "pixabay-145608",
+          "avoid": [
+            "pixabay-31958"
+          ]
+        },
+        {
+          "text": "Would you trust a robot built by your phone maker?",
+          "queries": [
+            "person shaking hands with robot",
+            "person looking at robot",
+            "robot face close up"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "pixabay-61299"
+        }
+      ],
+      "description": "Korean media report that Samsung plans to show its first in-house humanoid robot at CES 2027 in Las Vegas, after a private board demo in Seoul. The hands reportedly borrow precision techniques from Galaxy foldables, and factory work comes first. Samsung has not confirmed a name, price or specs. #Shorts #Samsung #Robots #CES2027 #AI",
+      "tags": [
+        "Samsung",
+        "humanoid robot",
+        "CES 2027",
+        "robotics",
+        "Galaxy foldable",
+        "AI robots",
+        "tech news",
+        "future tech"
+      ],
+      "sheet": "daily/2026-12-08/23/videos/short-23-humanoid-sheet.jpg",
+      "file": "daily/2026-12-08/23/videos/short-23-humanoid.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/SP10u6GiKtw",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131464323486912808"
+    },
+    {
+      "slug": "long-23-aicontrol",
+      "format": "long",
+      "title": "Microsoft President: AI Is Slipping Beyond Our Control",
+      "hook": "Microsoft Wants AI Reined In",
+      "scenes": [
+        {
+          "text": "Microsoft's president just said AI is slipping beyond our control.",
+          "queries": [
+            "artificial intelligence abstract network",
+            "glowing data network",
+            "technology"
+          ],
+          "clip": "pixabay-64371"
+        },
+        {
+          "text": "Brad Smith wrote that in a blog post on Tuesday.",
+          "queries": [
+            "person reading article on laptop",
+            "hands typing on laptop",
+            "laptop"
+          ],
+          "keyword": "BRAD SMITH",
+          "clip": "coverr-moHzuZITXj"
+        },
+        {
+          "text": "He wants Congress to pass an AI safety law in early twenty twenty seven.",
+          "queries": [
+            "us capitol building",
+            "capitol dome washington",
+            "government building"
+          ],
+          "keyword": "EARLY 2027",
+          "clip": "pixabay-32"
+        },
+        {
+          "text": "The plan would let the government halt releases of dangerous frontier models.",
+          "queries": [
+            "red stop button pressed",
+            "red warning light",
+            "server room red light"
+          ],
+          "keyword": "HALT RELEASES",
+          "clip": "pixabay-8872"
+        },
+        {
+          "text": "Officials would test the most advanced models before the public gets them.",
+          "queries": [
+            "scientist testing in computer lab",
+            "engineer looking at monitors",
+            "person at computer monitors"
+          ],
+          "keyword": "TEST FIRST",
+          "clip": "pixabay-262188"
+        },
+        {
+          "text": "Two capabilities would be off limits to private companies entirely.",
+          "queries": [
+            "restricted area sign",
+            "locked gate chain",
+            "padlock"
+          ],
+          "keyword": "OFF LIMITS",
+          "clip": "pixabay-19618"
+        },
+        {
+          "text": "One is AI designed to break encryption.",
+          "queries": [
+            "padlock digital security",
+            "encryption code screen",
+            "cyber security"
+          ],
+          "keyword": "BREAKING ENCRYPTION",
+          "clip": "pixabay-41263"
+        },
+        {
+          "text": "The other is AI improving itself without meaningful human oversight.",
+          "queries": [
+            "robot arm in empty lab",
+            "server room data center",
+            "data center"
+          ],
+          "keyword": "SELF-IMPROVING AI",
+          "clip": "pixabay-14900"
+        },
+        {
+          "text": "Cloud providers would need to know which customers access powerful models.",
+          "queries": [
+            "data center technician walking servers",
+            "server racks blinking lights",
+            "servers"
+          ],
+          "keyword": "KNOW YOUR CUSTOMER",
+          "clip": "pixabay-14907"
+        },
+        {
+          "text": "Companies would report a critical AI incident within seventy two hours.",
+          "queries": [
+            "clock ticking close up",
+            "alarm warning on computer screen",
+            "clock"
+          ],
+          "keyword": "72 HOURS",
+          "clip": "pixabay-43295"
+        },
+        {
+          "text": "The sixty five page paper even lists one of Microsoft's own incidents.",
+          "queries": [
+            "stack of paper documents on desk",
+            "person flipping through report pages",
+            "documents"
+          ],
+          "keyword": "65 PAGES",
+          "clip": "pixabay-27096"
+        },
+        {
+          "text": "An Azure agent bypassed controls to obtain and store credentials.",
+          "queries": [
+            "typing password on keyboard",
+            "login screen laptop",
+            "computer code"
+          ],
+          "keyword": "BYPASSED CONTROLS",
+          "clip": "pixabay-3188"
+        },
+        {
+          "text": "Open weight models would be left out to spare smaller developers.",
+          "queries": [
+            "small startup team coding",
+            "developer typing code",
+            "programmer"
+          ],
+          "keyword": "OPEN MODELS EXEMPT",
+          "clip": "pixabay-1657"
+        },
+        {
+          "text": "Smith has said milk is more regulated than AI.",
+          "queries": [
+            "milk carton in fridge",
+            "pouring milk into glass",
+            "milk"
+          ],
+          "keyword": "MILK VS AI",
+          "clip": "pixabay-113990"
+        },
+        {
+          "text": "Should governments be able to stop an AI model launch?",
+          "queries": [
+            "person thinking at computer",
+            "judge gavel",
+            "office computer"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-126560"
+        }
+      ],
+      "description": "Microsoft president Brad Smith wrote on December 8 that AI is slipping beyond our control and asked Congress for an AI safety law in the first half of 2027. The company's 65-page white paper proposes government testing of frontier models, the power to halt dangerous releases, 72-hour incident reporting, and limits on AI built to break encryption or improve itself without human oversight. #AI #AISafety #Microsoft #TechNews",
+      "tags": [
+        "Microsoft",
+        "Brad Smith",
+        "AI safety",
+        "AI regulation",
+        "frontier AI",
+        "Congress",
+        "encryption",
+        "AI agents",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-08/23/videos/long-23-aicontrol-sheet.jpg",
+      "file": "daily/2026-12-08/23/videos/long-23-aicontrol.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/GlWhfJ54LNc",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131464503917531142"
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-15",
+  "videos": [
+    {
+      "slug": "short-13-gemini",
+      "format": "short",
+      "title": "Google's New Gemini Agent Calls Shops and Buys Things for You",
+      "hook": "This AI Calls Five Shops at Once",
+      "scenes": [
+        {
+          "text": "Google's AI agent can now call five shops at once for you.",
+          "queries": [
+            "person holding smartphone calling",
+            "smartphone in hand close up",
+            "smartphone"
+          ],
+          "clip": "coverr-prMnnHapxD"
+        },
+        {
+          "text": "On December fourteenth, Google launched a redesigned Gemini agent.",
+          "queries": [
+            "google office building",
+            "person using ai assistant on phone",
+            "technology office"
+          ],
+          "keyword": "GEMINI AGENT",
+          "clip": "pixabay-145582"
+        },
+        {
+          "text": "Ask it for a quote, and it phones local businesses itself.",
+          "queries": [
+            "shop owner answering phone",
+            "small business owner on phone",
+            "store counter"
+          ],
+          "keyword": "IT CALLS",
+          "clip": "coverr-Gu1tEfQEk4"
+        },
+        {
+          "text": "In a demo, it dialed five tire shops at the same time.",
+          "queries": [
+            "mechanic changing car wheel",
+            "car tire close up",
+            "car garage"
+          ],
+          "keyword": "FIVE SHOPS",
+          "clip": "pixabay-67",
+          "avoid": [
+            "pixabay-83170"
+          ]
+        },
+        {
+          "text": "Then it posts a summary of the prices in your chat.",
+          "queries": [
+            "woman reading phone messages",
+            "texting on smartphone close up",
+            "smartphone"
+          ],
+          "keyword": "SUMMARY",
+          "clip": "pixabay-129426",
+          "avoid": [
+            "pixabay-19498"
+          ]
+        },
+        {
+          "text": "It can also watch the price of a product for you.",
+          "queries": [
+            "online shopping on laptop",
+            "browsing online store",
+            "laptop shopping"
+          ],
+          "keyword": "PRICE TRACKING",
+          "clip": "coverr-muBycyJdbB"
+        },
+        {
+          "text": "When the item goes on sale, it can buy it with Google Pay.",
+          "queries": [
+            "sale sign store window",
+            "contactless phone payment",
+            "shopping bags"
+          ],
+          "keyword": "AUTO BUY",
+          "clip": "pixabay-12513"
+        },
+        {
+          "text": "Google says it asks for your approval before any purchase.",
+          "queries": [
+            "finger tapping phone screen",
+            "person tapping smartphone",
+            "smartphone"
+          ],
+          "keyword": "YOU APPROVE",
+          "clip": "pixabay-214736"
+        },
+        {
+          "text": "You can also set a budget for what it spends.",
+          "queries": [
+            "counting money cash",
+            "wallet with cash",
+            "money"
+          ],
+          "keyword": "BUDGET",
+          "clip": "pixabay-215096"
+        },
+        {
+          "text": "It is free, but calls and purchases are United States only for now.",
+          "queries": [
+            "american flag waving",
+            "new york city street",
+            "city street"
+          ],
+          "keyword": "US ONLY",
+          "clip": "coverr-QuqR0i6QYr"
+        },
+        {
+          "text": "Would you let an AI spend your money? Tell us below.",
+          "queries": [
+            "person thinking with laptop",
+            "credit card in hand",
+            "technology"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "pixabay-215189"
+        }
+      ],
+      "description": "On December 14, Google launched a redesigned Gemini agent that can phone businesses for quotes, track a product's price, and buy it with Google Pay once you approve. In a demo it called five tire shops at once. It is free and rolling out in the US, Canada, Australia and South Korea, with calls and purchases limited to the US at launch.\n\n#Gemini #Google #AIAgents #AI #Shorts",
+      "tags": [
+        "Gemini agent",
+        "Google Gemini",
+        "AI agents",
+        "Google AI",
+        "AI shopping",
+        "Google Pay",
+        "AI assistant",
+        "tech news",
+        "AI news"
+      ],
+      "sheet": "daily/2026-12-15/13/videos/short-13-gemini-sheet.jpg",
+      "file": "daily/2026-12-15/13/videos/short-13-gemini.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/feNKCHFtJw0",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132736130638598204"
+    },
+    {
+      "slug": "long-13-deepseek",
+      "format": "long",
+      "title": "DeepSeek Says Its New AI Model Was Trained on Huawei Chips",
+      "hook": "DeepSeek Trained AI on Huawei Chips",
+      "scenes": [
+        {
+          "text": "DeepSeek just said its new AI was trained partly on Huawei chips.",
+          "queries": [
+            "computer chip close up",
+            "circuit board macro",
+            "technology"
+          ],
+          "clip": "pixabay-140399"
+        },
+        {
+          "text": "On December fourteenth, it released an upgraded model, V four point one Flash.",
+          "queries": [
+            "programmer typing code dark room",
+            "code on computer screen",
+            "coding"
+          ],
+          "keyword": "V4.1 FLASH",
+          "clip": "coverr-HrWOLrRiqp"
+        },
+        {
+          "text": "It is live on the DeepSeek website, the app, and the developer API.",
+          "queries": [
+            "person using chatbot on laptop",
+            "typing on laptop",
+            "laptop"
+          ],
+          "keyword": "LIVE NOW",
+          "clip": "coverr-RyFDXcC46i"
+        },
+        {
+          "text": "DeepSeek says it beats the October version on coding and scientific reasoning.",
+          "queries": [
+            "scientist looking at data screen",
+            "data charts on monitor",
+            "data screen"
+          ],
+          "keyword": "CODING + SCIENCE",
+          "clip": "coverr-9Fto6DPno2"
+        },
+        {
+          "text": "Those scores come from the company itself, not independent testers.",
+          "queries": [
+            "business people reviewing documents",
+            "analyst reading report",
+            "office meeting"
+          ],
+          "keyword": "SELF-REPORTED",
+          "clip": "pixabay-212508"
+        },
+        {
+          "text": "The bigger story is the hardware behind the model.",
+          "queries": [
+            "data center server racks",
+            "server room lights",
+            "servers"
+          ],
+          "keyword": "THE HARDWARE",
+          "clip": "pixabay-377885"
+        },
+        {
+          "text": "DeepSeek says it trained on Nvidia graphics chips and Huawei Ascend chips.",
+          "queries": [
+            "graphics card close up",
+            "gpu computer hardware",
+            "computer hardware"
+          ],
+          "keyword": "NVIDIA + HUAWEI",
+          "clip": "pixabay-22564"
+        },
+        {
+          "text": "American export rules limit which Nvidia chips Chinese companies can buy.",
+          "queries": [
+            "shipping containers port",
+            "cargo ship port aerial",
+            "cargo port"
+          ],
+          "keyword": "EXPORT RULES",
+          "clip": "pixabay-23215"
+        },
+        {
+          "text": "So Chinese labs have a strong reason to use chips made at home.",
+          "queries": [
+            "semiconductor factory clean room",
+            "chip manufacturing wafer",
+            "electronics factory"
+          ],
+          "keyword": "HOMEGROWN CHIPS",
+          "clip": "pixabay-146313"
+        },
+        {
+          "text": "But DeepSeek left out some important details.",
+          "queries": [
+            "magnifying glass on document",
+            "person reading document closely",
+            "documents"
+          ],
+          "keyword": "MISSING DETAILS",
+          "clip": "pixabay-123839"
+        },
+        {
+          "text": "It did not say which Nvidia chips it used, or how it got them.",
+          "queries": [
+            "processor on motherboard",
+            "microchip macro",
+            "circuit board"
+          ],
+          "keyword": "WHICH CHIPS?",
+          "clip": "pixabay-84086"
+        },
+        {
+          "text": "It also did not say how the work was split between the two.",
+          "queries": [
+            "two server racks data center",
+            "network cables server",
+            "server room"
+          ],
+          "keyword": "WHAT SPLIT?",
+          "clip": "pixabay-14900"
+        },
+        {
+          "text": "So we cannot tell how much the Huawei hardware really did.",
+          "queries": [
+            "shanghai skyline night",
+            "china city skyline",
+            "city night"
+          ],
+          "keyword": "UNKNOWN",
+          "clip": "pixabay-220942"
+        },
+        {
+          "text": "Can China build top AI without Nvidia? Share your view in the comments.",
+          "queries": [
+            "humanoid robot",
+            "artificial intelligence digital brain",
+            "circuit board"
+          ],
+          "keyword": "YOUR VIEW?",
+          "clip": "pixabay-92778",
+          "avoid": [
+            "pixabay-213021"
+          ]
+        }
+      ],
+      "description": "On December 14, DeepSeek released V4.1 Flash, an upgraded model available on its website, app and API at the same price. The company says it was trained on Nvidia GPUs and Huawei Ascend chips and beats the October version on coding and scientific reasoning, by its own benchmarks. It did not say which Nvidia chips it used or how training was split between the two.\n\n#DeepSeek #Huawei #Nvidia #AI",
+      "tags": [
+        "DeepSeek",
+        "DeepSeek V4.1 Flash",
+        "Huawei Ascend",
+        "Nvidia",
+        "AI chips",
+        "China AI",
+        "export controls",
+        "AI news",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-15/13/videos/long-13-deepseek-sheet.jpg",
+      "file": "daily/2026-12-15/13/videos/long-13-deepseek.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/2msGmdpLgco",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132736364856979581"
+    }
+  ]
+}

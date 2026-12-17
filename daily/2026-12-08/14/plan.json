@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-08",
+  "videos": [
+    {
+      "slug": "short-14-weather",
+      "format": "short",
+      "title": "This Open AI Model Forecasts Weather Down to Your Street",
+      "hook": "Weather For Your Exact Street",
+      "scenes": [
+        {
+          "text": "A new AI can sharpen the weather forecast down to your street.",
+          "queries": [
+            "storm clouds over neighborhood street",
+            "dark clouds over houses",
+            "storm clouds"
+          ],
+          "clip": "pixabay-12866"
+        },
+        {
+          "text": "The Allen Institute for AI just released a model called Vernier.",
+          "queries": [
+            "weather map on computer screen",
+            "scientist working at computer",
+            "data on screen"
+          ],
+          "keyword": "VERNIER",
+          "clip": "pixabay-10822"
+        },
+        {
+          "text": "Standard American forecasts see the world in three kilometer squares.",
+          "queries": [
+            "satellite view of earth clouds",
+            "aerial view of city grid",
+            "earth from space"
+          ],
+          "keyword": "3 KM GRID",
+          "clip": "pixabay-238"
+        },
+        {
+          "text": "Vernier sharpens that to one hundred meters, about a city block.",
+          "queries": [
+            "aerial view city block",
+            "drone shot over neighborhood",
+            "city aerial"
+          ],
+          "keyword": "100 METERS",
+          "clip": "coverr-2SXsaMcfLh"
+        },
+        {
+          "text": "It learns how hills, valleys and land cover shape local weather.",
+          "queries": [
+            "fog rolling over hills aerial",
+            "mountain valley clouds timelapse",
+            "mountains clouds"
+          ],
+          "keyword": "TERRAIN",
+          "clip": "pixabay-8661"
+        },
+        {
+          "text": "The lab reports fifty nine percent lower wind errors in its tests.",
+          "queries": [
+            "trees blowing in strong wind",
+            "wind turbines spinning",
+            "wind"
+          ],
+          "keyword": "59% LESS ERROR",
+          "clip": "pixabay-92768"
+        },
+        {
+          "text": "Temperature errors dropped by about a quarter as well.",
+          "queries": [
+            "thermometer in sun",
+            "hot sun over city",
+            "sun sky"
+          ],
+          "keyword": "TEMPERATURE",
+          "clip": "pixabay-117392"
+        },
+        {
+          "text": "Sharper local forecasts could help farmers, wind farms and wildfire crews.",
+          "queries": [
+            "farmer in field looking at sky",
+            "wind farm aerial",
+            "farm field"
+          ],
+          "keyword": "WHO BENEFITS",
+          "clip": "pixabay-37664"
+        },
+        {
+          "text": "The model is open, so anyone can download and test it.",
+          "queries": [
+            "programmer coding on laptop",
+            "code on screen",
+            "laptop typing"
+          ],
+          "keyword": "OPEN MODEL",
+          "clip": "coverr-dPO1fJS8i5"
+        },
+        {
+          "text": "It is still research, and does not replace official warnings.",
+          "queries": [
+            "lightning storm night",
+            "storm clouds timelapse",
+            "lightning"
+          ],
+          "keyword": "STILL RESEARCH",
+          "clip": "pixabay-229128",
+          "avoid": [
+            "pixabay-29483"
+          ]
+        },
+        {
+          "text": "Would you trust an AI forecast for your own backyard?",
+          "queries": [
+            "person looking at sky from backyard",
+            "person checking weather on phone",
+            "rain on window"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-217105"
+        }
+      ],
+      "description": "The Allen Institute for AI (Ai2) released Vernier, an open model that refines NOAA's 3 km HRRR forecasts into 100 meter maps of temperature, dew point and wind. Ai2 reports 59% lower wind error and 26% lower temperature error on stations not seen in training. It is a research model and does not replace official forecasts or warnings.\n\n#Shorts #AI #Weather #TechNews #AiLeap",
+      "tags": [
+        "ai weather",
+        "vernier",
+        "ai2",
+        "allen institute for ai",
+        "weather forecast",
+        "noaa",
+        "ai news",
+        "open source ai",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-08/14/videos/short-14-weather-sheet.jpg",
+      "file": "daily/2026-12-08/14/videos/short-14-weather.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/xSmmLXQX9SI",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131463992942137842"
+    },
+    {
+      "slug": "long-14-aimusic",
+      "format": "long",
+      "title": "YouTube Cuts Payouts for Fully AI Music, and Suno Agrees",
+      "hook": "YouTube Cuts AI Music Pay",
+      "scenes": [
+        {
+          "text": "YouTube just decided that fully AI-generated songs will stop earning subscription money.",
+          "queries": [
+            "woman wearing headphones listening music",
+            "headphones music",
+            "music studio"
+          ],
+          "clip": "pixabay-172681",
+          "avoid": [
+            "pixabay-84583"
+          ]
+        },
+        {
+          "text": "On December fourth, the platform said it is rolling out the change.",
+          "queries": [
+            "smartphone video app scrolling",
+            "person watching video on laptop",
+            "laptop screen"
+          ],
+          "keyword": "DECEMBER 4",
+          "clip": "pixabay-3172"
+        },
+        {
+          "text": "Tracks made entirely by AI will be excluded from subscription payouts.",
+          "queries": [
+            "counting money cash",
+            "coins falling",
+            "money"
+          ],
+          "keyword": "NO PAYOUTS",
+          "clip": "pixabay-50628"
+        },
+        {
+          "text": "YouTube also says it will prioritize human-made music in recommendations.",
+          "queries": [
+            "musician playing guitar in studio",
+            "band recording studio",
+            "guitar player"
+          ],
+          "keyword": "HUMANS FIRST",
+          "clip": "pixabay-2661"
+        },
+        {
+          "text": "And it is launching a tool that traces AI copies of singing voices.",
+          "queries": [
+            "singer recording vocals microphone studio",
+            "audio waveform screen",
+            "microphone studio"
+          ],
+          "keyword": "VOICE TRACING",
+          "clip": "pixabay-3322"
+        },
+        {
+          "text": "Here is the twist nobody expected.",
+          "queries": [
+            "surprised person looking at phone",
+            "person shocked at laptop",
+            "dramatic light"
+          ],
+          "keyword": "THE TWIST",
+          "clip": "pixabay-27092"
+        },
+        {
+          "text": "Suno, one of the biggest AI music generators, publicly agreed.",
+          "queries": [
+            "music production software screen",
+            "synthesizer keyboard closeup",
+            "music studio"
+          ],
+          "keyword": "SUNO AGREES",
+          "clip": "pixabay-378857"
+        },
+        {
+          "text": "Its chief executive wrote that monetization should reward human artistry and creativity.",
+          "queries": [
+            "songwriter writing lyrics notebook",
+            "pianist hands playing piano",
+            "piano"
+          ],
+          "keyword": "HUMAN ARTISTRY",
+          "clip": "pixabay-16575"
+        },
+        {
+          "text": "Suno plans liner notes showing how much human effort went into a song.",
+          "queries": [
+            "vinyl record sleeve hands",
+            "music producer mixing console",
+            "mixing console"
+          ],
+          "keyword": "LINER NOTES",
+          "clip": "pixabay-8453"
+        },
+        {
+          "text": "Other platforms are moving the same way.",
+          "queries": [
+            "people using smartphones city",
+            "phone apps screen closeup",
+            "smartphone"
+          ],
+          "keyword": "NOT JUST YOUTUBE",
+          "clip": "pixabay-19044"
+        },
+        {
+          "text": "Tidal says it will reject and remove wholly AI-generated tracks starting December ninth.",
+          "queries": [
+            "dj headphones mixing",
+            "headphones on desk",
+            "music equalizer"
+          ],
+          "keyword": "TIDAL",
+          "clip": "pixabay-8675"
+        },
+        {
+          "text": "Deezer already keeps fully AI tracks out of its recommendations and editorial playlists.",
+          "queries": [
+            "woman earbuds listening music phone",
+            "headphones closeup",
+            "music equalizer"
+          ],
+          "keyword": "DEEZER",
+          "clip": "pixabay-38005",
+          "avoid": [
+            "pixabay-685"
+          ]
+        },
+        {
+          "text": "But YouTube has not yet published how it decides what counts as fully AI.",
+          "queries": [
+            "person thinking at computer",
+            "question mark neon",
+            "office computer"
+          ],
+          "keyword": "WHAT COUNTS?",
+          "clip": "pixabay-126557"
+        },
+        {
+          "text": "Using AI as a tool does not automatically disqualify a song.",
+          "queries": [
+            "music producer laptop home studio",
+            "producer using computer keyboard midi",
+            "home studio"
+          ],
+          "keyword": "AI AS A TOOL",
+          "clip": "pixabay-380234"
+        },
+        {
+          "text": "Should AI-made music earn the same money as human music? Tell us below.",
+          "queries": [
+            "crowd at concert lights",
+            "concert audience hands",
+            "concert"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-1275"
+        }
+      ],
+      "description": "On December 4, YouTube said it is rolling out changes to exclude fully AI-generated tracks from subscription payouts, while prioritizing human-made music in recommendations. On December 7, AI music generator Suno said it agrees. Tidal and Deezer are taking similar steps. Here is what changed and what is still unclear.\n\n#AIMusic #YouTube #Suno #AI #AiLeap",
+      "tags": [
+        "ai music",
+        "youtube",
+        "suno",
+        "ai generated music",
+        "music royalties",
+        "tidal",
+        "deezer",
+        "creator economy",
+        "ai news",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-08/14/videos/long-14-aimusic-sheet.jpg",
+      "file": "daily/2026-12-08/14/videos/long-14-aimusic.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/SbS-kVMGBD0",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131464158793334790"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-16",
+  "videos": [
+    {
+      "slug": "short-20-whatsapp",
+      "format": "short",
+      "title": "UK Orders Meta to Keep Rival AI Agents Working on WhatsApp",
+      "hook": "Meta Can't Kick Rival AI Off WhatsApp",
+      "scenes": [
+        {
+          "text": "Britain just ordered Meta to keep rival AI assistants working inside WhatsApp.",
+          "queries": [
+            "person texting on smartphone close up",
+            "hands typing message on phone",
+            "smartphone"
+          ],
+          "clip": "coverr-EI6iyZdaSD"
+        },
+        {
+          "text": "The order comes from the UK's competition watchdog, the CMA.",
+          "queries": [
+            "big ben london",
+            "london street red bus",
+            "london"
+          ],
+          "keyword": "CMA",
+          "clip": "pixabay-291454",
+          "avoid": [
+            "pixabay-18792"
+          ]
+        },
+        {
+          "text": "On December ninth, it opened an investigation into Meta.",
+          "queries": [
+            "person reading documents at desk",
+            "business documents on table",
+            "office"
+          ],
+          "keyword": "INVESTIGATION",
+          "clip": "pixabay-215188"
+        },
+        {
+          "text": "It is checking whether Meta blocks rival AI agents while promoting its own.",
+          "queries": [
+            "man looking at phone screen",
+            "person scrolling smartphone at night",
+            "smartphone"
+          ],
+          "keyword": "RIVAL AGENTS",
+          "clip": "coverr-oRH66Z0Z1Y"
+        },
+        {
+          "text": "Meta's own assistant inside the app is called Muse.",
+          "queries": [
+            "woman chatting on phone smiling",
+            "person using phone app",
+            "phone"
+          ],
+          "keyword": "MUSE",
+          "clip": "coverr-QmWgeKFRJZ"
+        },
+        {
+          "text": "Reports say rival agents were set to be removed on December fourteenth.",
+          "queries": [
+            "calendar page close up",
+            "calendar on desk",
+            "calendar"
+          ],
+          "keyword": "DEC 14",
+          "clip": "pixabay-9085"
+        },
+        {
+          "text": "Now Meta must let them keep running on the same terms as before.",
+          "queries": [
+            "phone notifications messages screen",
+            "group chat on smartphone",
+            "smartphone"
+          ],
+          "keyword": "SAME TERMS",
+          "clip": "pixabay-131161"
+        },
+        {
+          "text": "This is a temporary order, and no breach of the law has been found.",
+          "queries": [
+            "courthouse columns exterior",
+            "law books on shelf",
+            "building"
+          ],
+          "keyword": "INTERIM",
+          "clip": "pixabay-141216"
+        },
+        {
+          "text": "Meta disputes that the regulator needed to step in.",
+          "queries": [
+            "business meeting serious discussion",
+            "people in conference room",
+            "office"
+          ],
+          "keyword": "DISPUTED",
+          "clip": "pixabay-3132"
+        },
+        {
+          "text": "Europe gave Meta a similar order back in June.",
+          "queries": [
+            "european union flag waving",
+            "flags waving in wind",
+            "flags"
+          ],
+          "keyword": "EU TOO",
+          "clip": "pixabay-21845",
+          "avoid": [
+            "pixabay-21846"
+          ]
+        },
+        {
+          "text": "Should you choose which AI lives in your chats? Tell me below.",
+          "queries": [
+            "friends looking at phones together",
+            "people using smartphones in cafe",
+            "smartphone"
+          ],
+          "clip": "pixabay-19706"
+        }
+      ],
+      "description": "The UK's Competition and Markets Authority has ordered Meta to let rival AI agents keep operating on WhatsApp on the same terms as before its investigation opened on December 9. The probe looks at whether Meta restricts rival agents while promoting its own assistant. The order is interim, no breach has been found, and Meta disputes the need for it.\n\n#WhatsApp #Meta #AIAgents #AINews #Shorts",
+      "tags": [
+        "WhatsApp",
+        "Meta",
+        "CMA",
+        "AI agents",
+        "competition law",
+        "Meta AI",
+        "UK regulator",
+        "AI news",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-16/20/videos/short-20-whatsapp-sheet.jpg",
+      "file": "daily/2026-12-16/20/videos/short-20-whatsapp.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/bOR5b6cG_vk",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2133203965194215711"
+    },
+    {
+      "slug": "long-20-oracle",
+      "format": "long",
+      "title": "Oracle's Cloud Revenue Jumped 80%. But Its Backlog Shrank",
+      "hook": "Oracle Beat Its Forecast by $1 Billion",
+      "scenes": [
+        {
+          "text": "Oracle just beat its own revenue forecast by nearly one billion dollars.",
+          "queries": [
+            "server room data center lights",
+            "data center corridor",
+            "technology"
+          ],
+          "clip": "pixabay-377883"
+        },
+        {
+          "text": "The company reported second quarter results on December fourteenth.",
+          "queries": [
+            "financial report on laptop screen",
+            "business report charts paper",
+            "office"
+          ],
+          "keyword": "Q2 RESULTS",
+          "clip": "pixabay-148596"
+        },
+        {
+          "text": "Total revenue rose thirty eight percent to twenty two point one billion dollars.",
+          "queries": [
+            "stock market chart rising on screen",
+            "financial charts monitor",
+            "stock market"
+          ],
+          "keyword": "$22.1B",
+          "clip": "pixabay-191304"
+        },
+        {
+          "text": "Cloud revenue grew even faster, up eighty percent.",
+          "queries": [
+            "clouds time lapse blue sky",
+            "cloud computing server",
+            "sky"
+          ],
+          "keyword": "CLOUD +80%",
+          "clip": "coverr-2v00OhJpqE"
+        },
+        {
+          "text": "Cloud infrastructure alone brought in about ten billion dollars.",
+          "queries": [
+            "server racks blinking lights",
+            "data center technician",
+            "servers"
+          ],
+          "keyword": "$10B",
+          "clip": "pixabay-377884"
+        },
+        {
+          "text": "Oracle says delivering data center capacity early, including in Abilene, Texas, helped.",
+          "queries": [
+            "construction site large building aerial",
+            "texas landscape aerial",
+            "construction"
+          ],
+          "keyword": "ABILENE",
+          "clip": "pixabay-3992"
+        },
+        {
+          "text": "It also signed forty two billion dollars in new cloud contracts.",
+          "queries": [
+            "business handshake office",
+            "signing contract pen",
+            "business"
+          ],
+          "keyword": "$42B DEALS",
+          "clip": "pixabay-46285"
+        },
+        {
+          "text": "Customers named include Google and Meta.",
+          "queries": [
+            "tech office people working laptops",
+            "modern office building glass",
+            "office"
+          ],
+          "keyword": "GOOGLE, META",
+          "clip": "coverr-b6vbd2nGmK"
+        },
+        {
+          "text": "Its backlog of future contracts, called RPO, stands at six hundred thirty eight billion dollars.",
+          "queries": [
+            "stack of documents files",
+            "warehouse shelves full",
+            "documents"
+          ],
+          "keyword": "$638B RPO",
+          "clip": "pixabay-371018"
+        },
+        {
+          "text": "That is up one hundred fifteen billion dollars from a year earlier.",
+          "queries": [
+            "green stock chart going up",
+            "financial data screen",
+            "stock market"
+          ],
+          "keyword": "+$115B",
+          "clip": "coverr-9Fto6DPno2"
+        },
+        {
+          "text": "But it is down about twenty six billion from last quarter's record.",
+          "queries": [
+            "red stock market screen falling",
+            "trader looking at screens",
+            "stock market"
+          ],
+          "keyword": "-$26B",
+          "clip": "pixabay-209854"
+        },
+        {
+          "text": "Investors are also watching how much Oracle spends on data centers and debt.",
+          "queries": [
+            "businessman analyzing charts worried",
+            "calculator and financial papers",
+            "finance"
+          ],
+          "keyword": "SPENDING",
+          "clip": "coverr-d1TlvfGhEe"
+        },
+        {
+          "text": "For next quarter, Oracle expects cloud growth of seventy five to eighty one percent.",
+          "queries": [
+            "city skyline sunrise",
+            "road ahead sunrise",
+            "city"
+          ],
+          "keyword": "75-81%",
+          "clip": "pixabay-2143"
+        },
+        {
+          "text": "Is Oracle's AI bet paying off, or is it too risky? Comment below.",
+          "queries": [
+            "person thinking at laptop night",
+            "city lights at night",
+            "city night"
+          ],
+          "clip": "coverr-DMCZqGG337"
+        }
+      ],
+      "description": "Oracle reported fiscal Q2 2027 results on December 14: revenue rose 38% to $22.1 billion and cloud revenue grew 80% to $14.3 billion, beating its revenue guidance by nearly $1 billion. It signed $42 billion in new cloud infrastructure contracts, including with Google and Meta, while remaining performance obligations (RPO) of $638 billion were up $115 billion year over year but down about $26 billion from the prior quarter.\n\n#Oracle #CloudComputing #AIStocks #Earnings",
+      "tags": [
+        "Oracle",
+        "Oracle earnings",
+        "ORCL",
+        "cloud computing",
+        "AI infrastructure",
+        "OCI",
+        "RPO",
+        "AI stocks",
+        "tech news",
+        "earnings"
+      ],
+      "sheet": "daily/2026-12-16/20/videos/long-20-oracle-sheet.jpg",
+      "file": "daily/2026-12-16/20/videos/long-20-oracle.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/oB1xh1S5VKg",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2133204206727418118"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-15",
+  "videos": [
+    {
+      "slug": "short-20-watch",
+      "format": "short",
+      "title": "Apple Delays the Apple Watch Features That Listen to Conversations",
+      "hook": "Apple Hits Pause on Listening AI",
+      "scenes": [
+        {
+          "text": "Apple just pulled two AI features that let your watch listen to conversations.",
+          "queries": [
+            "apple watch on wrist close up",
+            "smartwatch on wrist",
+            "wrist watch"
+          ],
+          "clip": "pixabay-43295"
+        },
+        {
+          "text": "They are called Siri Recap and Live Rewind.",
+          "queries": [
+            "smartwatch screen close up",
+            "person looking at smartwatch",
+            "smartwatch"
+          ],
+          "keyword": "SIRI RECAP",
+          "clip": "pixabay-86255"
+        },
+        {
+          "text": "Live Rewind writes out the last fifteen seconds of what was said around you.",
+          "queries": [
+            "people talking at cafe table",
+            "friends having conversation",
+            "conversation"
+          ],
+          "keyword": "LAST 15 SECONDS",
+          "clip": "coverr-BfEYeIMiL1",
+          "avoid": [
+            "coverr-0GSlN4eDyW"
+          ]
+        },
+        {
+          "text": "Siri Recap can listen through the day and give you AI summaries.",
+          "queries": [
+            "busy office meeting",
+            "people walking city street",
+            "city"
+          ],
+          "keyword": "DAILY SUMMARIES",
+          "clip": "pixabay-1035"
+        },
+        {
+          "text": "Apple says the audio stays on the device and is deleted after processing.",
+          "queries": [
+            "iphone and smartwatch on table",
+            "smartphone on desk",
+            "phone"
+          ],
+          "keyword": "ON DEVICE",
+          "clip": "pixabay-8396"
+        },
+        {
+          "text": "The features are also off by default, so wearers have to opt in.",
+          "queries": [
+            "finger tapping smartwatch",
+            "person touching phone screen",
+            "smartphone"
+          ],
+          "keyword": "OPT IN",
+          "clip": "pixabay-736"
+        },
+        {
+          "text": "Critics asked a different question: did the people nearby agree to it?",
+          "queries": [
+            "people talking outdoors",
+            "group of friends talking",
+            "people"
+          ],
+          "keyword": "CONSENT?",
+          "clip": "coverr-rC6nfdYJsf"
+        },
+        {
+          "text": "New Hampshire's privacy unit is reviewing them, and Illinois invited complaints.",
+          "queries": [
+            "government building exterior",
+            "state capitol building",
+            "building"
+          ],
+          "keyword": "STATES REVIEWING",
+          "clip": "pixabay-47176"
+        },
+        {
+          "text": "So Apple left them out of Monday's watch update, with no new date.",
+          "queries": [
+            "smartwatch notification close up",
+            "smartwatch screen",
+            "smartwatch"
+          ],
+          "keyword": "NO NEW DATE",
+          "clip": "pixabay-167294",
+          "avoid": [
+            "pixabay-41263"
+          ]
+        },
+        {
+          "text": "Would you wear a watch that listens? Tell me in the comments.",
+          "queries": [
+            "person thinking looking at watch",
+            "man checking smartwatch",
+            "watch"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "pixabay-35590"
+        }
+      ],
+      "description": "Apple has delayed the public release of Siri Recap and Live Rewind, two Apple Watch features that listen to nearby conversations and turn them into summaries or a transcript of the last 15 seconds. Apple says they are opt-in and processed on device, but privacy concerns grew and New Hampshire's privacy unit is reviewing them. The features stay in beta with no new date.\n\n#Apple #AppleWatch #AI #Privacy #Shorts",
+      "tags": [
+        "Apple",
+        "Apple Watch",
+        "Siri Recap",
+        "Live Rewind",
+        "watchOS",
+        "AI privacy",
+        "Apple Intelligence",
+        "wearables",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-15/20/videos/short-20-watch-sheet.jpg",
+      "file": "daily/2026-12-15/20/videos/short-20-watch.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/bUykUi5rDQg",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2133117726805905680"
+    },
+    {
+      "slug": "long-20-perplexity",
+      "format": "long",
+      "title": "Perplexity Hits a $35 Billion Valuation, Backed by Nvidia",
+      "hook": "Perplexity Is Now Worth $35 Billion",
+      "scenes": [
+        {
+          "text": "An AI search startup is now valued at thirty five billion dollars.",
+          "queries": [
+            "person searching on laptop",
+            "search bar on computer screen",
+            "laptop"
+          ],
+          "clip": "pixabay-202134"
+        },
+        {
+          "text": "Perplexity's chief executive shared the news in a year end post on December fourteenth.",
+          "queries": [
+            "man typing on smartphone",
+            "social media on phone screen",
+            "smartphone"
+          ],
+          "keyword": "$35 BILLION",
+          "clip": "coverr-yyvcSWZiYt"
+        },
+        {
+          "text": "He said the round has closed, with substantial backing from Nvidia.",
+          "queries": [
+            "graphics card close up",
+            "computer chip macro",
+            "technology"
+          ],
+          "keyword": "NVIDIA BACKING",
+          "clip": "pixabay-22564"
+        },
+        {
+          "text": "He also said revenue grew four and a half times compared to last year.",
+          "queries": [
+            "stock chart rising",
+            "business growth graph screen",
+            "finance"
+          ],
+          "keyword": "REVENUE 4.5X",
+          "clip": "pixabay-349089"
+        },
+        {
+          "text": "Burn, the money a startup spends beyond what it earns, fell forty seven percent.",
+          "queries": [
+            "calculator and money on desk",
+            "counting cash",
+            "money"
+          ],
+          "keyword": "BURN DOWN 47%",
+          "clip": "coverr-1XR9FPo67A"
+        },
+        {
+          "text": "Gross margins rose by nineteen percentage points.",
+          "queries": [
+            "analyst looking at charts",
+            "financial charts on monitor",
+            "data screen"
+          ],
+          "keyword": "+19 POINTS",
+          "clip": "pixabay-191303"
+        },
+        {
+          "text": "Businesses now bring in forty eight percent of revenue.",
+          "queries": [
+            "corporate office team meeting",
+            "business people in office",
+            "office"
+          ],
+          "keyword": "48% ENTERPRISE",
+          "clip": "pixabay-8252"
+        },
+        {
+          "text": "Fifty two of the Fortune one hundred companies are customers.",
+          "queries": [
+            "skyscrapers city aerial",
+            "corporate headquarters building",
+            "city skyline"
+          ],
+          "keyword": "52 OF FORTUNE 100",
+          "clip": "coverr-FJp0IfbjDM"
+        },
+        {
+          "text": "The bigger change is what Perplexity wants to be.",
+          "queries": [
+            "person looking out office window",
+            "thinking man at desk",
+            "office"
+          ],
+          "keyword": "THE PIVOT",
+          "clip": "pixabay-215189"
+        },
+        {
+          "text": "It says it has gone from an answer engine to a work agent.",
+          "queries": [
+            "robot hand typing keyboard",
+            "artificial intelligence abstract network",
+            "technology"
+          ],
+          "keyword": "WORK AGENT",
+          "clip": "pixabay-10822"
+        },
+        {
+          "text": "Its agent products, Computer and Teammates, do tasks instead of only answering questions.",
+          "queries": [
+            "person working on computer spreadsheet",
+            "programmer typing code",
+            "computer"
+          ],
+          "keyword": "COMPUTER + TEAMMATES",
+          "clip": "pixabay-215188"
+        },
+        {
+          "text": "One thing is missing: no dollar figures for revenue or the size of the raise.",
+          "queries": [
+            "empty spreadsheet on screen",
+            "question mark",
+            "office desk"
+          ],
+          "keyword": "NO DOLLAR FIGURES",
+          "clip": "pixabay-1191"
+        },
+        {
+          "text": "Perplexity is private, so these numbers come only from the company.",
+          "queries": [
+            "closed office door",
+            "modern office building glass",
+            "building"
+          ],
+          "keyword": "COMPANY NUMBERS",
+          "clip": "pixabay-95518"
+        },
+        {
+          "text": "Can an AI search startup really take on the giants? Tell me what you think.",
+          "queries": [
+            "person thinking at computer",
+            "city night skyline",
+            "city night"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-156"
+        }
+      ],
+      "description": "Perplexity CEO Aravind Srinivas said on December 14 that the company closed a round at a $35 billion valuation with substantial backing from Nvidia. He said revenue grew 4.5x year over year, burn fell 47%, enterprise is 48% of revenue, and 52 of the Fortune 100 are customers. These figures are company-stated; no dollar amounts were disclosed.\n\n#Perplexity #AI #Nvidia #AIAgents",
+      "tags": [
+        "Perplexity",
+        "Perplexity AI",
+        "Nvidia",
+        "AI startup",
+        "valuation",
+        "AI agents",
+        "AI search",
+        "Aravind Srinivas",
+        "AI news",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-15/20/videos/long-20-perplexity-sheet.jpg",
+      "file": "daily/2026-12-15/20/videos/long-20-perplexity.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/4oIUFflLl-I",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2133117905416155377"
+    }
+  ]
+}

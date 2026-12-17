@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-12",
+  "videos": [
+    {
+      "slug": "short-00-midjourney",
+      "format": "short",
+      "title": "Midjourney V9 Draws Your Image While You Are Still Typing",
+      "hook": "This AI Paints As You Type",
+      "scenes": [
+        {
+          "text": "Midjourney's new model draws your picture while you are still typing.",
+          "queries": [
+            "person typing on laptop keyboard close up",
+            "hands typing keyboard",
+            "laptop"
+          ],
+          "clip": "pixabay-92480"
+        },
+        {
+          "text": "Version nine launched on December ninth and is now the default.",
+          "queries": [
+            "digital artist working at computer screen",
+            "designer at desk monitor",
+            "computer screen"
+          ],
+          "keyword": "VERSION 9",
+          "clip": "pixabay-223892"
+        },
+        {
+          "text": "A live preview appears right inside the prompt bar on the website.",
+          "queries": [
+            "woman looking at computer monitor surprised",
+            "person browsing website on laptop",
+            "web browser"
+          ],
+          "keyword": "LIVE PREVIEW",
+          "clip": "pixabay-136256"
+        },
+        {
+          "text": "Change a word, and the image changes before you press enter.",
+          "queries": [
+            "finger pressing enter key keyboard",
+            "typing keyboard macro",
+            "keyboard"
+          ],
+          "keyword": "INSTANT",
+          "clip": "pixabay-34797"
+        },
+        {
+          "text": "There is also a new upscaler that reaches four K resolution.",
+          "queries": [
+            "television screen colorful video wall",
+            "tv screen bright colors",
+            "screen"
+          ],
+          "keyword": "4K UPSCALER",
+          "clip": "pixabay-5366",
+          "avoid": [
+            "coverr-4NLbov5BXJ"
+          ]
+        },
+        {
+          "text": "That means up to four thousand ninety six pixels on the longer side.",
+          "queries": [
+            "camera lens close up",
+            "photographer adjusting camera lens",
+            "camera"
+          ],
+          "keyword": "4,096 PIXELS",
+          "clip": "pixabay-211575",
+          "avoid": [
+            "pixabay-2085"
+          ]
+        },
+        {
+          "text": "Prompts can be up to four times longer than before.",
+          "queries": [
+            "writer typing long text on laptop",
+            "person writing notes at desk",
+            "writing"
+          ],
+          "keyword": "4X LONGER",
+          "clip": "pixabay-1112"
+        },
+        {
+          "text": "A thinking mode helps the model handle long, complex requests.",
+          "queries": [
+            "server room data center lights",
+            "abstract neural network animation",
+            "technology"
+          ],
+          "keyword": "THINKING MODE",
+          "clip": "pixabay-14900"
+        },
+        {
+          "text": "Text inside images, like posters and signs, should look cleaner too.",
+          "queries": [
+            "billboard advertising city street",
+            "neon sign night",
+            "billboard"
+          ],
+          "keyword": "CLEAN TEXT",
+          "clip": "pixabay-3177",
+          "avoid": [
+            "pixabay-21827"
+          ]
+        },
+        {
+          "text": "The catch is that high definition images use more GPU time.",
+          "queries": [
+            "graphics card computer fans spinning",
+            "computer hardware close up",
+            "computer chip"
+          ],
+          "keyword": "MORE GPU TIME",
+          "clip": "pixabay-22564"
+        },
+        {
+          "text": "Would you rather type a prompt, or watch it paint live?",
+          "queries": [
+            "artist painting on canvas studio",
+            "paint brush strokes close up",
+            "painting"
+          ],
+          "keyword": "YOUR PICK?",
+          "clip": "pixabay-63979"
+        }
+      ],
+      "description": "Midjourney V9 is now the default model. It adds live previews that render as you type on the website, a 4K upscaler, prompts up to four times longer, a thinking mode and better text in images. Here is what changed in under a minute.\n\n#Midjourney #AIart #AItools #Shorts",
+      "tags": [
+        "Midjourney",
+        "Midjourney V9",
+        "AI art",
+        "AI image generator",
+        "AI tools",
+        "4K upscaler",
+        "AI news",
+        "generative AI"
+      ],
+      "sheet": "daily/2026-12-12/00/videos/short-00-midjourney-sheet.jpg",
+      "file": "daily/2026-12-12/00/videos/short-00-midjourney.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/JqTxqjlE8-0",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131442592680452434"
+    },
+    {
+      "slug": "long-00-transcribe",
+      "format": "long",
+      "title": "Google Gemini Transcribe: Speech to Text for 19 Cents an Hour",
+      "hook": "Speech To Text For Pennies",
+      "scenes": [
+        {
+          "text": "Google just made turning speech into text cost pennies per hour.",
+          "queries": [
+            "podcast microphone studio close up",
+            "person speaking into microphone",
+            "microphone"
+          ],
+          "clip": "pixabay-121110"
+        },
+        {
+          "text": "On December tenth, it released two new models called Gemini Transcribe.",
+          "queries": [
+            "google office building sign",
+            "modern tech office building",
+            "office building"
+          ],
+          "keyword": "GEMINI TRANSCRIBE",
+          "clip": "pixabay-211636"
+        },
+        {
+          "text": "The first one, Transcribe One, handles recordings up to eight hours long.",
+          "queries": [
+            "audio waveform on computer screen",
+            "sound recording studio mixer",
+            "audio recording"
+          ],
+          "keyword": "8 HOURS",
+          "clip": "pixabay-109143"
+        },
+        {
+          "text": "It understands ninety three languages and adds a timestamp to every word.",
+          "queries": [
+            "diverse people talking group conversation",
+            "people talking in cafe",
+            "people talking"
+          ],
+          "keyword": "93 LANGUAGES",
+          "clip": "pixabay-137036"
+        },
+        {
+          "text": "In shorter recordings, it can tell up to eight speakers apart.",
+          "queries": [
+            "business meeting people around table talking",
+            "team meeting conference room",
+            "meeting"
+          ],
+          "keyword": "8 SPEAKERS",
+          "clip": "pixabay-137250"
+        },
+        {
+          "text": "Google estimates the cost at about nineteen cents per hour of audio.",
+          "queries": [
+            "coins falling on table close up",
+            "counting coins hand",
+            "money"
+          ],
+          "keyword": "19 CENTS AN HOUR",
+          "clip": "pixabay-12564"
+        },
+        {
+          "text": "The second model, Transcribe Live One, works in real time.",
+          "queries": [
+            "man speaking on video call laptop",
+            "video conference laptop home office",
+            "video call"
+          ],
+          "keyword": "REAL TIME",
+          "clip": "pixabay-51842",
+          "avoid": [
+            "pixabay-48891"
+          ]
+        },
+        {
+          "text": "It is built for voice agents and phone calls in eighty eight languages.",
+          "queries": [
+            "call center agent headset talking",
+            "woman talking on phone office",
+            "phone call"
+          ],
+          "keyword": "PHONE CALLS",
+          "clip": "pixabay-7269"
+        },
+        {
+          "text": "Developers can add up to one thousand custom terms per request.",
+          "queries": [
+            "programmer coding on monitor dark room",
+            "developer typing code",
+            "coding"
+          ],
+          "keyword": "1,000 CUSTOM TERMS",
+          "clip": "pixabay-1021"
+        },
+        {
+          "text": "That helps with tricky words like drug names, stock tickers and legal terms.",
+          "queries": [
+            "pharmacist shelves medicine bottles",
+            "stock market ticker screen",
+            "pharmacy"
+          ],
+          "keyword": "TRICKY WORDS",
+          "clip": "pixabay-191304"
+        },
+        {
+          "text": "Google says the new model is faster and cheaper than the last one.",
+          "queries": [
+            "fast light trails highway night",
+            "speedometer accelerating",
+            "speed"
+          ],
+          "keyword": "FASTER, CHEAPER",
+          "clip": "pixabay-5715"
+        },
+        {
+          "text": "Both models are available now in the Gemini API and AI Studio.",
+          "queries": [
+            "developer working on laptop in office",
+            "software engineer at desk",
+            "laptop work"
+          ],
+          "keyword": "AVAILABLE NOW",
+          "clip": "pixabay-6395"
+        },
+        {
+          "text": "Think about meetings, podcasts, lectures and interviews, all searchable as text.",
+          "queries": [
+            "university lecture hall students",
+            "journalist interview recording",
+            "lecture"
+          ],
+          "keyword": "SEARCHABLE",
+          "clip": "pixabay-378577"
+        },
+        {
+          "text": "Cheap, accurate transcripts could quietly change how we keep records.",
+          "queries": [
+            "archive shelves files documents",
+            "stack of paper documents office",
+            "documents"
+          ],
+          "keyword": "NEW RECORDS",
+          "clip": "pixabay-164603"
+        },
+        {
+          "text": "What would you transcribe first if it cost almost nothing?",
+          "queries": [
+            "person wearing headphones thinking at desk",
+            "person listening headphones",
+            "headphones"
+          ],
+          "keyword": "YOUR TURN",
+          "clip": "pixabay-39700"
+        }
+      ],
+      "description": "Google released Gemini Transcribe 1 and Transcribe Live 1 on December 10. The batch model handles up to eight hours of audio in 93 languages at about 19 cents per hour by Google's estimate, and the live model is built for voice agents and phone calls. Here is what that means in one minute.\n\n#Gemini #Google #AItools #SpeechToText",
+      "tags": [
+        "Gemini Transcribe",
+        "Google Gemini",
+        "speech to text",
+        "AI transcription",
+        "Google AI",
+        "AI tools",
+        "AI news",
+        "voice agents",
+        "Gemini API"
+      ],
+      "sheet": "daily/2026-12-12/00/videos/long-00-transcribe-sheet.jpg",
+      "file": "daily/2026-12-12/00/videos/long-00-transcribe.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/muKiddkGQgs",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131442834167534052"
+    }
+  ]
+}

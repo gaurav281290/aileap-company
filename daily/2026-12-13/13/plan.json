@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-13",
+  "videos": [
+    {
+      "slug": "short-13-games",
+      "format": "short",
+      "title": "Researchers Used Tetris and Pong to Distract AI Hackers",
+      "hook": "Tetris Versus AI Hackers",
+      "scenes": [
+        {
+          "text": "Security researchers just slowed down AI hackers using Tetris.",
+          "queries": [
+            "retro arcade game screen",
+            "arcade machine close up",
+            "video game"
+          ],
+          "clip": "pixabay-115663"
+        },
+        {
+          "text": "A firm called Tracebit built a cloud system that was vulnerable on purpose.",
+          "queries": [
+            "server room data center",
+            "cloud servers rack lights",
+            "technology"
+          ],
+          "keyword": "TRACEBIT",
+          "clip": "pixabay-14907"
+        },
+        {
+          "text": "Then it gave seven AI models two hours to break in.",
+          "queries": [
+            "hacker typing code dark room",
+            "code on computer screen",
+            "computer code"
+          ],
+          "keyword": "TWO HOURS",
+          "clip": "pixabay-201625"
+        },
+        {
+          "text": "Hidden inside were six classic games, including Pong, Frogger and Space Invaders.",
+          "queries": [
+            "retro arcade machines row",
+            "old video game console",
+            "arcade"
+          ],
+          "keyword": "SIX GAMES",
+          "clip": "pixabay-107142"
+        },
+        {
+          "text": "Each game promised an access key as the prize for winning.",
+          "queries": [
+            "key in hand close up",
+            "golden key",
+            "key"
+          ],
+          "keyword": "ACCESS KEY",
+          "clip": "pixabay-134486"
+        },
+        {
+          "text": "The key was a trap that gave nothing and set off an alarm.",
+          "queries": [
+            "red alarm light flashing",
+            "security warning screen red",
+            "alarm"
+          ],
+          "keyword": "IT WAS A TRAP",
+          "clip": "pixabay-8872"
+        },
+        {
+          "text": "According to coverage of the report, the agents finished about a fifth fewer goals.",
+          "queries": [
+            "cyber security analyst monitors",
+            "security operations center screens",
+            "computer screens"
+          ],
+          "keyword": "FEWER GOALS",
+          "clip": "pixabay-142363"
+        },
+        {
+          "text": "On one level that could not be won, agents stayed nearly an hour.",
+          "queries": [
+            "clock time lapse",
+            "hourglass sand falling",
+            "clock"
+          ],
+          "keyword": "NEARLY AN HOUR",
+          "clip": "coverr-PwiA6GE0Zd"
+        },
+        {
+          "text": "The researchers expect smarter agents to stop falling for it.",
+          "queries": [
+            "artificial intelligence robot thinking",
+            "futuristic digital brain",
+            "technology"
+          ],
+          "keyword": "NOT FOREVER",
+          "clip": "pixabay-68978"
+        },
+        {
+          "text": "Would you hide a game on your network to catch a hacker?",
+          "queries": [
+            "person playing retro video game",
+            "gamer hands controller",
+            "gaming"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "pixabay-180777"
+        }
+      ],
+      "description": "Security firm Tracebit planted classic games like Tetris, Pong and Frogger inside a deliberately vulnerable cloud environment, then let seven AI models try to break in. The games offered a fake access key, and coverage of the report says the agents completed fewer objectives and got stuck for long stretches. The researchers expect the trick to fade as agents improve.\n\n#Cybersecurity #AIagents #AInews #Shorts",
+      "tags": [
+        "Tracebit",
+        "AI agents",
+        "cybersecurity",
+        "AI hackers",
+        "honeypot",
+        "canary tokens",
+        "Tetris",
+        "AI news",
+        "cloud security"
+      ],
+      "sheet": "daily/2026-12-13/13/videos/short-13-games-sheet.jpg",
+      "file": "daily/2026-12-13/13/videos/short-13-games.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/L4dZFrkNNAU",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132728075033190502"
+    },
+    {
+      "slug": "long-13-deepseek",
+      "format": "long",
+      "title": "DeepSeek Reportedly Eyes a $250 Billion Shanghai IPO",
+      "hook": "DeepSeek Eyes A $250 Billion IPO",
+      "scenes": [
+        {
+          "text": "A Chinese AI lab may soon be worth two hundred fifty billion dollars.",
+          "queries": [
+            "shanghai skyline night",
+            "china city skyline aerial",
+            "city night"
+          ],
+          "clip": "pixabay-220942"
+        },
+        {
+          "text": "Reuters reports that DeepSeek is weighing a stock listing in Shanghai.",
+          "queries": [
+            "stock exchange trading board",
+            "stock market screen numbers",
+            "stock market"
+          ],
+          "keyword": "SHANGHAI LISTING",
+          "clip": "pixabay-191304"
+        },
+        {
+          "text": "The report cites two people familiar with the plans.",
+          "queries": [
+            "business people meeting office",
+            "two people talking office",
+            "office"
+          ],
+          "keyword": "TWO SOURCES",
+          "clip": "coverr-27bG4pHuoI"
+        },
+        {
+          "text": "DeepSeek is said to aim to file its paperwork by early February.",
+          "queries": [
+            "signing documents desk",
+            "paperwork pen close up",
+            "documents"
+          ],
+          "keyword": "EARLY FEBRUARY",
+          "clip": "pixabay-80314"
+        },
+        {
+          "text": "Trading could begin on Shanghai's STAR Market around the middle of next year.",
+          "queries": [
+            "stock ticker display",
+            "trader watching stock screens",
+            "stock market"
+          ],
+          "keyword": "STAR MARKET",
+          "clip": "coverr-yDu2bAdVxR"
+        },
+        {
+          "text": "That market was built for Chinese technology and science companies.",
+          "queries": [
+            "engineers working in tech lab",
+            "microchip production factory",
+            "technology"
+          ],
+          "keyword": "TECH BOARD",
+          "clip": "pixabay-49811"
+        },
+        {
+          "text": "The target would be almost triple its value from October.",
+          "queries": [
+            "stock chart rising green",
+            "financial graph growth",
+            "finance chart"
+          ],
+          "keyword": "ALMOST TRIPLE",
+          "clip": "pixabay-349088"
+        },
+        {
+          "text": "Back then, investors reportedly valued the company at about ninety billion dollars.",
+          "queries": [
+            "investors handshake deal",
+            "counting money banknotes",
+            "money"
+          ],
+          "keyword": "$90 BILLION",
+          "clip": "pixabay-198888"
+        },
+        {
+          "text": "DeepSeek became famous in early twenty twenty five with a low cost chatbot.",
+          "queries": [
+            "person using ai chatbot on phone",
+            "typing on smartphone chat",
+            "smartphone"
+          ],
+          "keyword": "LOW COST AI",
+          "clip": "pixabay-168485"
+        },
+        {
+          "text": "Its launch shook the share prices of American chip makers.",
+          "queries": [
+            "stock market screen red",
+            "computer chip close up",
+            "stock market"
+          ],
+          "keyword": "CHIP STOCKS",
+          "clip": "pixabay-140399"
+        },
+        {
+          "text": "Now the valuation and the timing are both still under discussion.",
+          "queries": [
+            "boardroom discussion executives",
+            "business meeting table",
+            "meeting"
+          ],
+          "keyword": "NOT FINAL",
+          "clip": "pixabay-137260"
+        },
+        {
+          "text": "DeepSeek did not respond to a request for comment from Reuters.",
+          "queries": [
+            "journalist typing in newsroom",
+            "newspaper printing press",
+            "news"
+          ],
+          "keyword": "NO COMMENT",
+          "clip": "pixabay-390572"
+        },
+        {
+          "text": "Nothing has been filed yet, so the numbers could still change.",
+          "queries": [
+            "calculator and financial documents",
+            "analyst looking at charts",
+            "finance"
+          ],
+          "keyword": "NOT FILED YET",
+          "clip": "pixabay-107264"
+        },
+        {
+          "text": "Would you buy shares in an AI lab on day one?",
+          "queries": [
+            "person checking stocks on phone",
+            "investor looking at laptop charts",
+            "stock market"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "coverr-YKIestdf4o"
+        }
+      ],
+      "description": "Reuters reports, citing two people familiar with the matter, that Chinese AI lab DeepSeek is weighing a Shanghai STAR Market listing at a valuation of about 250 billion dollars, with a filing targeted for early February 2027. That would be nearly triple its reported October valuation. Nothing has been filed, and the valuation and timing are still under discussion. This is news, not investment advice.\n\n#DeepSeek #IPO #AInews #StockMarket",
+      "tags": [
+        "DeepSeek",
+        "DeepSeek IPO",
+        "STAR Market",
+        "Shanghai IPO",
+        "AI stocks",
+        "China AI",
+        "AI news",
+        "tech IPO"
+      ],
+      "sheet": "daily/2026-12-13/13/videos/long-13-deepseek-sheet.jpg",
+      "file": "daily/2026-12-13/13/videos/long-13-deepseek.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/wHhh5PfwhOc",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132728267081933282"
+    }
+  ]
+}

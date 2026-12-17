@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-09",
+  "videos": [
+    {
+      "slug": "short-02-banana",
+      "format": "short",
+      "title": "Google Nano Banana 3 Is Here: Layers, Cutouts and 8K Upscaling",
+      "hook": "Nano Banana 3 Just Dropped",
+      "scenes": [
+        {
+          "text": "Google just launched Nano Banana 3, and it changes image editing.",
+          "queries": [
+            "designer editing photo on computer",
+            "photo editing software screen",
+            "technology"
+          ],
+          "clip": "pixabay-67825"
+        },
+        {
+          "text": "It is Google's most precise image model so far.",
+          "queries": [
+            "close up eye and screen reflection",
+            "person looking at monitor closely",
+            "computer screen"
+          ],
+          "keyword": "MOST PRECISE",
+          "clip": "pixabay-1021"
+        },
+        {
+          "text": "Tap, doodle, or type, and it isolates any object in a photo.",
+          "queries": [
+            "finger tapping tablet screen",
+            "drawing on tablet with stylus",
+            "tablet"
+          ],
+          "keyword": "TAP TO SELECT",
+          "clip": "pixabay-42967"
+        },
+        {
+          "text": "It can split a flat picture into separate editable layers.",
+          "queries": [
+            "graphic designer layers software",
+            "stack of transparent sheets",
+            "graphic design"
+          ],
+          "keyword": "LAYERS",
+          "clip": "pixabay-384078"
+        },
+        {
+          "text": "You can ask for transparent backgrounds, exact hex colors, and specific fonts.",
+          "queries": [
+            "color palette swatches design",
+            "typography fonts design screen",
+            "colorful paint"
+          ],
+          "keyword": "HEX COLORS",
+          "clip": "coverr-t9MmfvMoau"
+        },
+        {
+          "text": "Characters stay consistent across many edits in a row.",
+          "queries": [
+            "illustrator drawing character on tablet",
+            "animation character sketches",
+            "artist drawing"
+          ],
+          "keyword": "CONSISTENT",
+          "clip": "pixabay-88778"
+        },
+        {
+          "text": "Images generate at up to two K, then upscale to eight K.",
+          "queries": [
+            "ultra high resolution display close up",
+            "large tv screen showroom",
+            "pixels screen macro"
+          ],
+          "keyword": "8K UPSCALE",
+          "clip": "pixabay-2085"
+        },
+        {
+          "text": "It is rolling out in the Gemini app, Search, and AI Studio.",
+          "queries": [
+            "person using smartphone app",
+            "woman scrolling phone",
+            "smartphone"
+          ],
+          "keyword": "ROLLING OUT",
+          "clip": "coverr-uyN8uzbBmj"
+        },
+        {
+          "text": "Adobe and Figma are adding it to their creative tools too.",
+          "queries": [
+            "design team working on computers",
+            "creative studio office",
+            "office"
+          ],
+          "keyword": "CREATIVE TOOLS",
+          "clip": "pixabay-268230"
+        },
+        {
+          "text": "Would you still open a photo editor, or just ask?",
+          "queries": [
+            "photographer editing photos laptop",
+            "person thinking at desk",
+            "laptop"
+          ],
+          "keyword": "JUST ASK?",
+          "clip": "pixabay-126558"
+        }
+      ],
+      "description": "Google has launched Nano Banana 3, its most precise image model yet. It can isolate objects, split images into layers, make transparent backgrounds and upscale to 8K, and it is rolling out in the Gemini app, Search and AI Studio. #NanoBanana3 #Google #AI #Gemini #Shorts",
+      "tags": [
+        "Nano Banana 3",
+        "Google AI",
+        "Gemini",
+        "AI image editing",
+        "AI image generator",
+        "AI news",
+        "tech news",
+        "AiLeap"
+      ],
+      "status": "render_failed",
+      "error": "Command failed: studio/node_modules/.bin/remotion render src/index.ts AiLeap daily/2026-12-09/02/jobs/short-02-banana/render.mp4 --props=daily/2026-12-09/02/jobs/short-02-banana/props.json --public-dir=daily/2026-12-09/02/jobs/short-02-banana --concurrency=2 --crf=18 --log=error"
+    },
+    {
+      "slug": "long-02-ember",
+      "format": "long",
+      "title": "Meta Muse Ember 1.1: The Cheapest Muse Model Gets Cheaper",
+      "hook": "Meta's Cheapest AI Got Cheaper",
+      "scenes": [
+        {
+          "text": "Meta just made its cheapest AI model even cheaper, and smarter.",
+          "queries": [
+            "data center servers",
+            "server room lights",
+            "technology"
+          ],
+          "clip": "pixabay-14900"
+        },
+        {
+          "text": "It is called Muse Ember one point one, released on December eighth.",
+          "queries": [
+            "calendar december page close up",
+            "desk calendar",
+            "calendar"
+          ],
+          "keyword": "MUSE EMBER 1.1",
+          "clip": "pixabay-9085",
+          "avoid": [
+            "pixabay-63533"
+          ]
+        },
+        {
+          "text": "Ember is the smallest and most efficient model in Meta's Muse family.",
+          "queries": [
+            "small computer chip macro",
+            "microchip circuit board",
+            "circuit board"
+          ],
+          "keyword": "SMALLEST",
+          "clip": "pixabay-60574"
+        },
+        {
+          "text": "Meta says it is stronger at coding, agents, and multimodal tasks.",
+          "queries": [
+            "programmer typing code on screen",
+            "code on monitor",
+            "coding"
+          ],
+          "keyword": "CODING",
+          "clip": "pixabay-1657"
+        },
+        {
+          "text": "The headline claim is roughly half the cost for each finished task.",
+          "queries": [
+            "cutting paper in half scissors",
+            "coins stack falling",
+            "coins"
+          ],
+          "keyword": "HALF THE COST",
+          "clip": "pixabay-126332"
+        },
+        {
+          "text": "The list price drops about thirty percent compared with the first Ember.",
+          "queries": [
+            "price tag in shop close up",
+            "shopping price labels store",
+            "price tag"
+          ],
+          "keyword": "30% CHEAPER",
+          "clip": "pixabay-47600",
+          "avoid": [
+            "pixabay-99753"
+          ]
+        },
+        {
+          "text": "That works out to seven cents per million input tokens.",
+          "queries": [
+            "coins counting hand",
+            "pennies close up",
+            "money"
+          ],
+          "keyword": "7 CENTS",
+          "clip": "coverr-e7tw4gtksn"
+        },
+        {
+          "text": "Output costs thirty five cents per million tokens.",
+          "queries": [
+            "calculator and coins",
+            "accountant calculator desk",
+            "calculator"
+          ],
+          "keyword": "35 CENTS",
+          "clip": "pixabay-40811"
+        },
+        {
+          "text": "And it is free to use until December fifteenth.",
+          "queries": [
+            "calendar december close up",
+            "desk calendar pages",
+            "calendar"
+          ],
+          "keyword": "FREE FOR NOW",
+          "clip": "pixabay-38916"
+        },
+        {
+          "text": "Ember is built to work as a subagent, a fast helper.",
+          "queries": [
+            "assistant handing documents to colleague office",
+            "two coworkers working together laptop",
+            "teamwork office"
+          ],
+          "keyword": "SUBAGENT",
+          "clip": "pixabay-273922",
+          "avoid": [
+            "pixabay-204667"
+          ]
+        },
+        {
+          "text": "A bigger model plans the job, and Ember does the small steps.",
+          "queries": [
+            "team planning whiteboard",
+            "manager directing workers",
+            "teamwork office"
+          ],
+          "keyword": "PLAN + EXECUTE",
+          "clip": "pixabay-88"
+        },
+        {
+          "text": "Developers can reach it through Meta's model API and Muse Code.",
+          "queries": [
+            "developer laptop terminal",
+            "software developers working",
+            "laptop coding"
+          ],
+          "keyword": "API",
+          "clip": "pixabay-215189"
+        },
+        {
+          "text": "Independent testers at Vals moved it from twenty first to fourteenth place.",
+          "queries": [
+            "leaderboard ranking screen",
+            "podium winners",
+            "charts data screen"
+          ],
+          "keyword": "#21 TO #14",
+          "clip": "coverr-9Fto6DPno2"
+        },
+        {
+          "text": "But one early review says it also hallucinates more often.",
+          "queries": [
+            "warning sign caution",
+            "confused person looking at laptop",
+            "warning light"
+          ],
+          "keyword": "CAVEAT",
+          "clip": "pixabay-40821"
+        },
+        {
+          "text": "Is cheap and fast AI more useful than the smartest AI?",
+          "queries": [
+            "person thinking looking at laptop",
+            "futuristic ai interface",
+            "city night"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-35590"
+        }
+      ],
+      "description": "Meta released Muse Ember 1.1 on December 8, an update to its smallest Muse model with a price about 30 percent lower and free access until December 15. Here is what changed, what it costs, and the early caveat from reviewers. #MuseEmber #MetaAI #AI #AInews",
+      "tags": [
+        "Muse Ember 1.1",
+        "Meta AI",
+        "Muse Ember",
+        "AI models",
+        "AI agents",
+        "AI pricing",
+        "AI news",
+        "tech news",
+        "AiLeap"
+      ],
+      "sheet": "daily/2026-12-09/02/videos/long-02-ember-sheet.jpg",
+      "file": "daily/2026-12-09/02/videos/long-02-ember.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/FWJOm0FJ_ME",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132727317164327246"
+    }
+  ]
+}

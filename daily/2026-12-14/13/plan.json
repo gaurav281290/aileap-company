@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-14",
+  "videos": [
+    {
+      "slug": "short-13-outage",
+      "format": "short",
+      "title": "WhatsApp, Instagram and Facebook Went Down Together",
+      "hook": "Meta's Apps Just Went Dark",
+      "scenes": [
+        {
+          "text": "WhatsApp, Instagram and Facebook all went down at the same time.",
+          "queries": [
+            "social media apps on phone screen",
+            "person holding smartphone apps",
+            "smartphone"
+          ],
+          "clip": "coverr-qv7CKhlZkp"
+        },
+        {
+          "text": "The trouble started late Sunday night in the United States.",
+          "queries": [
+            "city skyline at night",
+            "night city aerial",
+            "city night"
+          ],
+          "keyword": "SUNDAY NIGHT",
+          "clip": "pixabay-204326"
+        },
+        {
+          "text": "That was Monday morning across Asia and the Gulf.",
+          "queries": [
+            "commuters morning city asia",
+            "busy street morning crowd",
+            "city morning"
+          ],
+          "keyword": "MONDAY MORNING",
+          "clip": "pixabay-170717"
+        },
+        {
+          "text": "On Downdetector, Instagram reports in America passed thirty thousand within minutes.",
+          "queries": [
+            "rising graph on computer screen",
+            "data chart monitor",
+            "charts screen"
+          ],
+          "keyword": "30,000 REPORTS",
+          "clip": "pixabay-273919"
+        },
+        {
+          "text": "People could not send messages, upload photos or refresh their feeds.",
+          "queries": [
+            "frustrated person looking at phone",
+            "woman annoyed smartphone",
+            "person using phone"
+          ],
+          "keyword": "NO MESSAGES",
+          "clip": "coverr-EwbPxnxQD0"
+        },
+        {
+          "text": "Messenger was hit too, along with tools that businesses use for ads.",
+          "queries": [
+            "small business owner laptop worried",
+            "online shop owner working laptop",
+            "office laptop"
+          ],
+          "keyword": "BUSINESS TOOLS",
+          "clip": "coverr-RFsMSOHSwg"
+        },
+        {
+          "text": "Meta's status page said engineers were investigating the problem.",
+          "queries": [
+            "engineers server room",
+            "programmers looking at monitors",
+            "data center"
+          ],
+          "keyword": "INVESTIGATING",
+          "clip": "pixabay-136264"
+        },
+        {
+          "text": "In early reports, Meta had not shared a cause.",
+          "queries": [
+            "server rack blinking lights",
+            "network cables data center",
+            "technology"
+          ],
+          "keyword": "NO CAUSE YET",
+          "clip": "pixabay-14907"
+        },
+        {
+          "text": "Some users blamed a Microsoft Azure outage, but nothing links the two.",
+          "queries": [
+            "cloud computing data center aisle",
+            "server room corridor",
+            "servers"
+          ],
+          "keyword": "NO LINK",
+          "clip": "pixabay-171"
+        },
+        {
+          "text": "Billions of people rely on a single company to stay in touch.",
+          "queries": [
+            "crowd of people using phones",
+            "people texting on phones street",
+            "crowd city"
+          ],
+          "keyword": "ONE COMPANY",
+          "clip": "coverr-20HJXvv5fi"
+        },
+        {
+          "text": "What is your backup app when Meta goes dark?",
+          "queries": [
+            "hand scrolling phone in dark",
+            "phone screen dark room",
+            "smartphone night"
+          ],
+          "keyword": "YOUR BACKUP?",
+          "clip": "pixabay-169445"
+        }
+      ],
+      "description": "Late on Sunday, December 13 (US time), WhatsApp, Instagram and Facebook went down for many users around the world, with Instagram reports on Downdetector's US site passing 30,000 within minutes. Meta's status page said engineers were investigating, and early reports gave no cause. Some users pointed to an earlier Microsoft Azure outage, but there is no evidence the two are related.\n\n#WhatsApp #Instagram #Meta #Tech #Shorts",
+      "tags": [
+        "WhatsApp down",
+        "Instagram down",
+        "Facebook down",
+        "Meta outage",
+        "Downdetector",
+        "tech news",
+        "social media",
+        "Messenger",
+        "outage"
+      ],
+      "sheet": "daily/2026-12-14/13/videos/short-13-outage-sheet.jpg",
+      "file": "daily/2026-12-14/13/videos/short-13-outage.mp4",
+      "status": "uploaded",
+      "note": "2026-12-14 14:02: YouTube Studio showed \"Daily upload limit reached\" - not uploaded, not posted on X",
+      "url": "https://youtube.com/shorts/bVc-2vgmR2w",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132736269671399833"
+    },
+    {
+      "slug": "long-13-rebellions",
+      "format": "long",
+      "title": "Samsung Weighs a $226 Million Bet on AI Chip Startup Rebellions",
+      "hook": "Samsung's Next AI Chip Bet",
+      "scenes": [
+        {
+          "text": "Samsung may back a small Korean challenger in AI chips.",
+          "queries": [
+            "computer chip close up",
+            "microchip circuit board macro",
+            "technology"
+          ],
+          "clip": "pixabay-140399"
+        },
+        {
+          "text": "Korean reports say Samsung Electronics is weighing an investment in Rebellions.",
+          "queries": [
+            "seoul city skyline",
+            "seoul skyscrapers aerial",
+            "city skyline"
+          ],
+          "keyword": "REBELLIONS",
+          "clip": "pixabay-337459"
+        },
+        {
+          "text": "The amount is about three hundred billion won.",
+          "queries": [
+            "korean won banknotes",
+            "counting money banknotes",
+            "money"
+          ],
+          "keyword": "300 BILLION WON",
+          "clip": "coverr-KqKHnqN9YY"
+        },
+        {
+          "text": "That is roughly two hundred twenty six million dollars.",
+          "queries": [
+            "dollar bills counting machine",
+            "stack of hundred dollar bills",
+            "money"
+          ],
+          "keyword": "$226 MILLION",
+          "clip": "pixabay-50625"
+        },
+        {
+          "text": "Rebellions is a fabless startup, so it designs chips but does not manufacture them.",
+          "queries": [
+            "engineer designing circuit on computer",
+            "chip design engineer monitor",
+            "engineer computer"
+          ],
+          "keyword": "FABLESS",
+          "clip": "pixabay-47221"
+        },
+        {
+          "text": "Its chips are built to run AI models inside data centers.",
+          "queries": [
+            "data center server racks",
+            "server room lights",
+            "servers"
+          ],
+          "keyword": "DATA CENTERS",
+          "clip": "pixabay-377885"
+        },
+        {
+          "text": "The deal would reportedly value the company at about five trillion won.",
+          "queries": [
+            "stock market screen numbers",
+            "financial charts trading screen",
+            "finance"
+          ],
+          "keyword": "5 TRILLION WON",
+          "clip": "pixabay-191304"
+        },
+        {
+          "text": "Samsung would end up with an estimated five to six percent stake.",
+          "queries": [
+            "business meeting pie chart",
+            "business people meeting table",
+            "office meeting"
+          ],
+          "keyword": "5 TO 6 PERCENT",
+          "clip": "pixabay-349093"
+        },
+        {
+          "text": "The money would likely go through a Samsung subsidiary in the United States.",
+          "queries": [
+            "silicon valley office buildings aerial",
+            "american city office towers",
+            "city buildings"
+          ],
+          "keyword": "US SUBSIDIARY",
+          "clip": "pixabay-219130"
+        },
+        {
+          "text": "The two companies already know each other well.",
+          "queries": [
+            "business handshake",
+            "colleagues shaking hands office",
+            "handshake"
+          ],
+          "keyword": "OLD PARTNERS",
+          "clip": "pixabay-198888"
+        },
+        {
+          "text": "Samsung's investment arms joined an earlier funding round last year.",
+          "queries": [
+            "investors signing contract",
+            "signing document pen",
+            "business documents"
+          ],
+          "keyword": "EARLIER ROUND",
+          "clip": "pixabay-198890"
+        },
+        {
+          "text": "They have also worked together on Rebellions chips, including one called Atom.",
+          "queries": [
+            "semiconductor wafer factory",
+            "chip manufacturing clean room",
+            "electronics factory"
+          ],
+          "keyword": "ATOM",
+          "clip": "pixabay-88223"
+        },
+        {
+          "text": "Rebellions is planning to go public next year.",
+          "queries": [
+            "stock exchange trading floor",
+            "stock ticker board",
+            "stock market"
+          ],
+          "keyword": "IPO NEXT YEAR",
+          "clip": "coverr-YKIestdf4o"
+        },
+        {
+          "text": "Nothing is signed yet, and Samsung has declined to confirm the talks.",
+          "queries": [
+            "empty conference room",
+            "unsigned contract on desk",
+            "office"
+          ],
+          "keyword": "NOT CONFIRMED",
+          "clip": "pixabay-390146"
+        },
+        {
+          "text": "Would you bet on a startup to challenge the AI chip leaders?",
+          "queries": [
+            "glowing processor chip",
+            "futuristic circuit animation",
+            "technology"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "pixabay-13370"
+        }
+      ],
+      "description": "Korean media reported on December 13 that Samsung Electronics is weighing an investment of about 300 billion won (roughly $226 million) in Rebellions, a South Korean fabless AI chip designer. The deal would reportedly value Rebellions at about 5 trillion won and give Samsung an estimated 5 to 6 percent stake. No agreement has been signed and Samsung has declined to confirm the talks.\n\n#AI #Samsung #Chips #Semiconductors",
+      "tags": [
+        "Samsung",
+        "Rebellions",
+        "AI chips",
+        "semiconductors",
+        "fabless",
+        "AI news",
+        "Korea tech",
+        "chip startup",
+        "IPO"
+      ],
+      "sheet": "daily/2026-12-14/13/videos/long-13-rebellions-sheet.jpg",
+      "file": "daily/2026-12-14/13/videos/long-13-rebellions.mp4",
+      "status": "uploaded",
+      "note": "2026-12-14 14:02: YouTube Studio showed \"Daily upload limit reached\" - not uploaded, not posted on X",
+      "url": "https://youtu.be/dkyPTffu5B4",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132736448126456009"
+    }
+  ]
+}

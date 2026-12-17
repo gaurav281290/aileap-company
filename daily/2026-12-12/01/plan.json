@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-12",
+  "videos": [
+    {
+      "slug": "short-01-homeview",
+      "format": "short",
+      "title": "Apple HomeView Now Runs ChatGPT, Gemini and Claude",
+      "hook": "Apple Lets Rival AI In",
+      "scenes": [
+        {
+          "text": "Apple just let rival chatbots onto its own smart home screen.",
+          "queries": [
+            "smart home display kitchen counter",
+            "smart home tablet on wall",
+            "smart home"
+          ],
+          "clip": "pixabay-387100"
+        },
+        {
+          "text": "The HomeView twenty seven point three update adds third party AI apps.",
+          "queries": [
+            "tablet screen apps close up",
+            "person using tablet at home",
+            "tablet"
+          ],
+          "keyword": "HOMEVIEW 27.3",
+          "clip": "pixabay-44224",
+          "avoid": [
+            "pixabay-41263"
+          ]
+        },
+        {
+          "text": "Reports list ChatGPT, Gemini, Claude, Grok, Copilot and Perplexity among them.",
+          "queries": [
+            "ai chatbot app on phone screen",
+            "person using ai assistant smartphone",
+            "artificial intelligence"
+          ],
+          "keyword": "RIVAL CHATBOTS",
+          "clip": "pixabay-90"
+        },
+        {
+          "text": "There is a catch: everything runs through your paired iPhone.",
+          "queries": [
+            "hand holding iphone close up",
+            "person holding smartphone at home",
+            "smartphone"
+          ],
+          "keyword": "THE CATCH",
+          "clip": "coverr-QSQk84ZESV"
+        },
+        {
+          "text": "The phone needs the chatbot app and iOS twenty seven point three.",
+          "queries": [
+            "installing app on smartphone",
+            "finger tapping phone screen",
+            "phone screen"
+          ],
+          "keyword": "iOS 27.3",
+          "clip": "pixabay-174003"
+        },
+        {
+          "text": "Conversations are voice only, using the simple layout from CarPlay.",
+          "queries": [
+            "car dashboard touchscreen display",
+            "car infotainment screen",
+            "car interior"
+          ],
+          "keyword": "VOICE ONLY",
+          "clip": "pixabay-4053"
+        },
+        {
+          "text": "You tap the screen to start, because only Siri hears a wake word.",
+          "queries": [
+            "hand touching tablet screen",
+            "woman using tablet sofa",
+            "tablet"
+          ],
+          "keyword": "TAP TO START",
+          "clip": "pixabay-130209",
+          "avoid": [
+            "pixabay-42967"
+          ]
+        },
+        {
+          "text": "The update also adds Soundscapes, with ambient sounds like rain and ocean.",
+          "queries": [
+            "rain on window cozy room",
+            "ocean waves calm",
+            "rain"
+          ],
+          "keyword": "SOUNDSCAPES",
+          "clip": "pixabay-86867"
+        },
+        {
+          "text": "And Siri can now unlock smart locks and open garage doors.",
+          "queries": [
+            "garage door opening",
+            "front door house entrance",
+            "house exterior"
+          ],
+          "keyword": "SMART LOCKS",
+          "clip": "pixabay-85428",
+          "avoid": [
+            "pixabay-85434"
+          ]
+        },
+        {
+          "text": "Which chatbot would you put on your kitchen counter? Tell me below.",
+          "queries": [
+            "modern kitchen interior",
+            "family kitchen home",
+            "kitchen"
+          ],
+          "keyword": "YOUR PICK?",
+          "clip": "pixabay-386573",
+          "avoid": [
+            "pixabay-11286"
+          ]
+        }
+      ],
+      "description": "Apple's HomeView 27.3 update lets third-party AI chatbots such as ChatGPT, Gemini and Claude appear on its smart home display. They run through a paired iPhone on iOS 27.3, are voice only, and start with a tap. The update also adds Soundscapes and a Siri fix for smart locks.\n\n#Apple #HomeView #AItools #Shorts",
+      "tags": [
+        "Apple HomeView",
+        "HomeView 27.3",
+        "Apple",
+        "ChatGPT",
+        "Gemini",
+        "Claude",
+        "smart home",
+        "AI assistant",
+        "AI news",
+        "iOS 27.3"
+      ],
+      "sheet": "daily/2026-12-12/01/videos/short-01-homeview-sheet.jpg",
+      "file": "daily/2026-12-12/01/videos/short-01-homeview.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/_YzzNRSJnA8",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132026923681501566"
+    },
+    {
+      "slug": "long-01-nasdaq",
+      "format": "long",
+      "title": "Anthropic Joins the Nasdaq-100 on December 21: What It Means",
+      "hook": "An AI Lab Joins The Nasdaq-100",
+      "scenes": [
+        {
+          "text": "An AI chatbot maker is about to join the Nasdaq one hundred.",
+          "queries": [
+            "stock exchange trading floor screens",
+            "stock market ticker board",
+            "stock market"
+          ],
+          "clip": "pixabay-148596"
+        },
+        {
+          "text": "Nasdaq confirmed on December third that Anthropic will join the index.",
+          "queries": [
+            "times square nasdaq building screens",
+            "financial district skyscrapers",
+            "city skyline"
+          ],
+          "keyword": "CONFIRMED",
+          "clip": "pixabay-220942"
+        },
+        {
+          "text": "The change takes effect before the market opens on December twenty first.",
+          "queries": [
+            "calendar december close up",
+            "desk calendar pages",
+            "calendar"
+          ],
+          "keyword": "DECEMBER 21",
+          "clip": "pixabay-9085"
+        },
+        {
+          "text": "Anthropic makes the Claude AI models and trades under the ticker A N T.",
+          "queries": [
+            "ai chatbot on laptop screen",
+            "programmer working laptop office",
+            "laptop"
+          ],
+          "keyword": "TICKER: ANT",
+          "clip": "pixabay-6395"
+        },
+        {
+          "text": "It gets in early through a rule called fast entry.",
+          "queries": [
+            "sprinter starting race track",
+            "fast highway traffic timelapse",
+            "speed"
+          ],
+          "keyword": "FAST ENTRY",
+          "clip": "pixabay-115605"
+        },
+        {
+          "text": "That rule lets very large newly listed companies join through a faster process.",
+          "queries": [
+            "business people signing documents",
+            "corporate meeting boardroom",
+            "business meeting"
+          ],
+          "keyword": "NEW LISTINGS",
+          "clip": "pixabay-198888"
+        },
+        {
+          "text": "SpaceX entered the same index through the same rule.",
+          "queries": [
+            "rocket launch",
+            "rocket lifting off launch pad",
+            "space"
+          ],
+          "keyword": "SPACEX TOO",
+          "clip": "pixabay-8"
+        },
+        {
+          "text": "Why does this matter? Funds that track the index must buy the stock.",
+          "queries": [
+            "investor looking at stock charts monitor",
+            "trader multiple screens",
+            "stock chart"
+          ],
+          "keyword": "INDEX FUNDS",
+          "clip": "pixabay-349089"
+        },
+        {
+          "text": "Reports put the money tracking this index above eight hundred billion dollars.",
+          "queries": [
+            "stack of dollar bills counting",
+            "money cash close up",
+            "money"
+          ],
+          "keyword": "$800 BILLION",
+          "clip": "pixabay-50628"
+        },
+        {
+          "text": "JPMorgan estimates more than twelve billion dollars of buying will reach Anthropic.",
+          "queries": [
+            "bank building facade",
+            "financial analyst working charts",
+            "finance"
+          ],
+          "keyword": "$12 BILLION",
+          "clip": "pixabay-216470"
+        },
+        {
+          "text": "The shares rose eight percent on the day of the announcement.",
+          "queries": [
+            "stock market screen green rising",
+            "green stock chart going up",
+            "stock chart"
+          ],
+          "keyword": "UP 8%",
+          "clip": "pixabay-191304"
+        },
+        {
+          "text": "Nasdaq publishes the full list of additions and removals after the December eleventh close.",
+          "queries": [
+            "stock ticker scrolling numbers",
+            "financial data screen",
+            "data screen"
+          ],
+          "keyword": "FULL LIST",
+          "clip": "pixabay-14214"
+        },
+        {
+          "text": "Index inclusion does not make a company safer or its price certain.",
+          "queries": [
+            "stock market screen red falling",
+            "worried investor looking at phone",
+            "stock market"
+          ],
+          "keyword": "NO GUARANTEES",
+          "clip": "pixabay-308077"
+        },
+        {
+          "text": "This is news, not financial advice, so do your own research.",
+          "queries": [
+            "person reading financial news tablet",
+            "person reading newspaper coffee",
+            "reading"
+          ],
+          "keyword": "NOT ADVICE",
+          "clip": "pixabay-846"
+        },
+        {
+          "text": "Would you want AI companies inside your index fund? Comment below.",
+          "queries": [
+            "person thinking at desk laptop",
+            "person using phone at home",
+            "people"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-215188"
+        }
+      ],
+      "description": "Nasdaq has confirmed that Anthropic, maker of the Claude AI models, will join the Nasdaq-100 before the market opens on December 21 under its fast entry rule. Index funds that track the benchmark will need to buy the stock, with JPMorgan estimating more than 12 billion dollars of demand. This video is news, not financial advice.\n\n#Anthropic #Nasdaq100 #AIstocks #Investing",
+      "tags": [
+        "Anthropic",
+        "Nasdaq-100",
+        "Nasdaq",
+        "AI stocks",
+        "index funds",
+        "Claude AI",
+        "stock market news",
+        "fast entry rule",
+        "AI news",
+        "investing"
+      ],
+      "sheet": "daily/2026-12-12/01/videos/long-01-nasdaq-sheet.jpg",
+      "file": "daily/2026-12-12/01/videos/long-01-nasdaq.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/kLijBgQt6yY",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132027125733683425"
+    }
+  ]
+}

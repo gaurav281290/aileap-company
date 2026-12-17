@@ -1,0 +1,452 @@
+{
+  "date": "2026-12-06",
+  "videos": [
+    {
+      "slug": "short-1-slopaganda",
+      "format": "short",
+      "title": "Slopaganda: The AI Word That Just Won Word of the Year",
+      "hook": "The AI Word of 2026",
+      "scenes": [
+        {
+          "text": "Oxford just picked a word of the year about AI.",
+          "queries": [
+            "open dictionary book pages",
+            "old library books",
+            "books"
+          ],
+          "clip": "pixabay-9037"
+        },
+        {
+          "text": "The word is slopaganda, and it describes your feed.",
+          "queries": [
+            "person scrolling phone social media",
+            "scrolling smartphone closeup",
+            "smartphone"
+          ],
+          "keyword": "SLOPAGANDA",
+          "clip": "pixabay-130212"
+        },
+        {
+          "text": "It blends AI slop with the word propaganda.",
+          "queries": [
+            "megaphone loudspeaker",
+            "vintage television static",
+            "television"
+          ],
+          "keyword": "SLOP + PROPAGANDA",
+          "clip": "pixabay-58011"
+        },
+        {
+          "text": "Slop means low quality content mass produced with generative AI.",
+          "queries": [
+            "factory conveyor belt products",
+            "printing press machine",
+            "factory"
+          ],
+          "keyword": "MASS PRODUCED",
+          "clip": "pixabay-69"
+        },
+        {
+          "text": "Add a message meant to sway opinion, and you get slopaganda.",
+          "queries": [
+            "crowd looking at phones",
+            "people watching screens",
+            "crowd city"
+          ],
+          "keyword": "SWAY OPINION",
+          "clip": "pixabay-83866"
+        },
+        {
+          "text": "Oxford says use of the word jumped thirteen hundred percent in one year.",
+          "queries": [
+            "stock chart rising screen",
+            "financial graph monitor",
+            "data screen"
+          ],
+          "keyword": "UP 1,300%",
+          "clip": "pixabay-349089",
+          "avoid": [
+            "coverr-4DRbuUxsWJ"
+          ]
+        },
+        {
+          "text": "It beat doomerism, microdrama and post literate on the shortlist.",
+          "queries": [
+            "person typing on laptop",
+            "writing notes on paper",
+            "laptop"
+          ],
+          "keyword": "THE SHORTLIST",
+          "clip": "pixabay-10822"
+        },
+        {
+          "text": "Last year's winner was rage bait, so the pattern is clear.",
+          "queries": [
+            "angry person looking at phone",
+            "frustrated man phone",
+            "person phone"
+          ],
+          "keyword": "RAGE BAIT",
+          "clip": "pixabay-233390"
+        },
+        {
+          "text": "Our language is tracking how machines are reshaping what we see online.",
+          "queries": [
+            "robot hand typing keyboard",
+            "artificial intelligence screen",
+            "technology"
+          ],
+          "keyword": "MACHINES",
+          "clip": "pixabay-3188"
+        },
+        {
+          "text": "Have you spotted slopaganda in your feed this week? Tell me below.",
+          "queries": [
+            "woman using smartphone night",
+            "hands holding smartphone",
+            "smartphone"
+          ],
+          "keyword": "SPOTTED IT?",
+          "clip": "coverr-6cTgF47jhe",
+          "avoid": [
+            "coverr-w1XyLRrNaf"
+          ]
+        }
+      ],
+      "description": "Oxford University Press named slopaganda its 2026 Word of the Year. It mixes AI slop with propaganda, and Oxford says its use jumped 1,300 percent in a year. Here is what it means in under a minute.\n\n#Shorts #AI #Slopaganda #WordOfTheYear #AiLeap",
+      "tags": [
+        "slopaganda",
+        "word of the year 2026",
+        "oxford word of the year",
+        "ai slop",
+        "generative ai",
+        "ai news",
+        "internet culture",
+        "ai explained"
+      ],
+      "sheet": "daily/2026-12-06/videos/short-1-slopaganda-sheet.jpg",
+      "file": "daily/2026-12-06/fixed/videos/short-1-slopaganda.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/kSAoJfSFr4E",
+      "replaced_url": "https://youtube.com/shorts/wQZDSTh4aOQ",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131462422729015365"
+    },
+    {
+      "slug": "short-2-aihacker",
+      "format": "short",
+      "publish_at": "2026-12-06T07:00",
+      "title": "An AI Agent Spent Two Weeks Trying to Hack Perplexity",
+      "hook": "An AI Tried to Rob an AI",
+      "scenes": [
+        {
+          "text": "An AI agent just spent two weeks trying to rob an AI company.",
+          "queries": [
+            "hacker dark room computer",
+            "code on screen dark",
+            "computer code"
+          ],
+          "clip": "pixabay-36503"
+        },
+        {
+          "text": "The target was Perplexity, the AI search engine.",
+          "queries": [
+            "person typing search on laptop",
+            "search bar computer screen",
+            "laptop"
+          ],
+          "keyword": "PERPLEXITY",
+          "clip": "pixabay-3576"
+        },
+        {
+          "text": "Perplexity says the attacker was an autonomous AI agent, not a human hacker.",
+          "queries": [
+            "robot using computer",
+            "artificial intelligence robot",
+            "technology"
+          ],
+          "keyword": "NO HUMAN",
+          "clip": "pixabay-1655"
+        },
+        {
+          "text": "It was hunting for cloud keys that unlock powerful AI models.",
+          "queries": [
+            "server room data center",
+            "padlock on keyboard",
+            "data center"
+          ],
+          "keyword": "CLOUD KEYS",
+          "clip": "pixabay-267745"
+        },
+        {
+          "text": "At its peak it fired about forty eight thousand requests in thirteen minutes.",
+          "queries": [
+            "server rack blinking lights",
+            "data center servers",
+            "computer code"
+          ],
+          "keyword": "48,000 REQUESTS",
+          "clip": "pixabay-68978",
+          "avoid": [
+            "pixabay-230247"
+          ]
+        },
+        {
+          "text": "It guessed thousands of hidden web addresses, looking for one open door.",
+          "queries": [
+            "long corridor many doors",
+            "hallway doors",
+            "door"
+          ],
+          "keyword": "ONE OPEN DOOR",
+          "clip": "coverr-JJpk1jFe8u"
+        },
+        {
+          "text": "Perplexity says every attempt was blocked and nothing was stolen.",
+          "queries": [
+            "security shield lock screen",
+            "closed bank vault door",
+            "padlock"
+          ],
+          "keyword": "BLOCKED",
+          "clip": "pixabay-38807"
+        },
+        {
+          "text": "But the lesson is bigger than one company.",
+          "queries": [
+            "city skyline office buildings night",
+            "office buildings",
+            "city night"
+          ],
+          "keyword": "BIGGER LESSON",
+          "clip": "pixabay-50352"
+        },
+        {
+          "text": "Attackers no longer need to sleep, and defenders need AI too.",
+          "queries": [
+            "security operations center monitors",
+            "cyber security team computers",
+            "computer monitors"
+          ],
+          "keyword": "AI VS AI",
+          "clip": "pixabay-142363"
+        },
+        {
+          "text": "Would you trust an AI to guard your accounts? Comment below.",
+          "queries": [
+            "person unlocking phone fingerprint",
+            "phone login screen",
+            "smartphone"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "pixabay-202987"
+        }
+      ],
+      "description": "Perplexity published a report about an autonomous AI agent that probed its systems for about two weeks, peaking at roughly 48,000 requests in 13 minutes. The company says every attempt was blocked and nothing was stolen. Here is what happened and why it matters.\n\n#Shorts #AI #CyberSecurity #AIAgents #AiLeap",
+      "tags": [
+        "ai agent",
+        "perplexity",
+        "cybersecurity",
+        "ai hacking",
+        "ai news",
+        "autonomous ai",
+        "cloud security",
+        "tech news",
+        "ai explained"
+      ],
+      "sheet": "daily/2026-12-06/videos/short-2-aihacker-sheet.jpg",
+      "file": "daily/2026-12-06/fixed/videos/short-2-aihacker.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/t1pv6HzPLAU",
+      "replaced_url": "https://youtube.com/shorts/1gKvmu226aQ",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131462679953084925"
+    },
+    {
+      "slug": "long-1-encryption",
+      "format": "long",
+      "publish_at": "2026-12-06T11:00",
+      "title": "Is AI About to Break Encryption? What the NSA Warning Means",
+      "hook": "The Encryption Warning, Explained",
+      "scenes": [
+        {
+          "text": "The locks that protect your bank and your messages just got a warning.",
+          "queries": [
+            "padlock on laptop keyboard",
+            "online banking phone",
+            "padlock"
+          ],
+          "clip": "pixabay-10822"
+        },
+        {
+          "text": "This week the NSA told agencies to upgrade their encryption faster.",
+          "queries": [
+            "government building washington",
+            "server room technician",
+            "data center"
+          ],
+          "keyword": "NSA ADVISORY",
+          "clip": "pixabay-15641"
+        },
+        {
+          "text": "The reason is surprising, because it involves artificial intelligence.",
+          "queries": [
+            "artificial intelligence brain animation",
+            "ai chip circuit board",
+            "technology"
+          ],
+          "keyword": "AI",
+          "clip": "pixabay-47215"
+        },
+        {
+          "text": "AI companies disclosed new math discoveries that affect some cryptographic systems in use today.",
+          "queries": [
+            "math equations chalkboard",
+            "mathematician writing formulas",
+            "blackboard"
+          ],
+          "keyword": "NEW MATH",
+          "clip": "coverr-TiRm1TihKT"
+        },
+        {
+          "text": "Encryption works because certain math problems are too hard for normal computers.",
+          "queries": [
+            "binary code screen",
+            "computer code scrolling",
+            "computer code"
+          ],
+          "keyword": "HARD MATH",
+          "clip": "pixabay-4733"
+        },
+        {
+          "text": "Quantum computers could one day solve those problems far faster.",
+          "queries": [
+            "quantum computer",
+            "science laboratory equipment",
+            "laboratory"
+          ],
+          "keyword": "QUANTUM",
+          "clip": "pixabay-262188"
+        },
+        {
+          "text": "Now AI is helping researchers find new shortcuts as well.",
+          "queries": [
+            "scientist typing computer laboratory",
+            "programmer coding screen",
+            "computer code"
+          ],
+          "keyword": "SHORTCUTS",
+          "clip": "coverr-dPO1fJS8i5",
+          "avoid": [
+            "pixabay-41263"
+          ]
+        },
+        {
+          "text": "OpenAI, Anthropic and Google publicly backed the call to upgrade.",
+          "queries": [
+            "modern tech office building glass",
+            "silicon valley office",
+            "office building"
+          ],
+          "keyword": "BIG TECH AGREES",
+          "clip": "pixabay-220941"
+        },
+        {
+          "text": "Officials also said there is no immediate and widespread threat to your data.",
+          "queries": [
+            "press conference microphones",
+            "person relaxed using phone",
+            "smartphone"
+          ],
+          "keyword": "NO IMMEDIATE THREAT",
+          "clip": "pixabay-1035"
+        },
+        {
+          "text": "So your passwords are not broken today.",
+          "queries": [
+            "typing password login screen",
+            "login screen laptop",
+            "laptop"
+          ],
+          "keyword": "STILL SAFE",
+          "clip": "pixabay-26537"
+        },
+        {
+          "text": "The fix already exists, and it is called post quantum cryptography.",
+          "queries": [
+            "cyber security lock digital",
+            "programmer coding night",
+            "computer code"
+          ],
+          "keyword": "POST-QUANTUM",
+          "clip": "pixabay-41263"
+        },
+        {
+          "text": "American standards for it were published back in twenty twenty four.",
+          "queries": [
+            "documents stack office desk",
+            "signing official document",
+            "documents"
+          ],
+          "keyword": "SINCE 2024",
+          "clip": "coverr-VqDUKNFlFb"
+        },
+        {
+          "text": "Officials want critical systems switched over by the start of twenty thirty one.",
+          "queries": [
+            "calendar pages turning",
+            "engineer server rack cables",
+            "data center"
+          ],
+          "keyword": "GOAL: 2031",
+          "clip": "pixabay-143683"
+        },
+        {
+          "text": "Markets noticed too, and Bitcoin fell sharply during the week.",
+          "queries": [
+            "bitcoin",
+            "cryptocurrency coins",
+            "stock market screen"
+          ],
+          "keyword": "BITCOIN FELL",
+          "clip": "coverr-fFUdb7akh9",
+          "avoid": [
+            "pixabay-74779"
+          ]
+        },
+        {
+          "text": "Will the world upgrade its locks in time? Follow AiLeap for more.",
+          "queries": [
+            "earth rotating space",
+            "globe spinning",
+            "city night lights aerial"
+          ],
+          "keyword": "IN TIME?",
+          "clip": "pixabay-20763",
+          "avoid": [
+            "pixabay-732"
+          ]
+        }
+      ],
+      "description": "The NSA issued new guidance urging faster upgrades to post-quantum encryption after AI companies disclosed discoveries affecting some cryptographic systems. Officials say there is no immediate and widespread threat, and the fix already exists. Here is the calm one-minute explanation.\n\n#AI #Encryption #CyberSecurity #QuantumComputing #AiLeap",
+      "tags": [
+        "encryption",
+        "nsa",
+        "post quantum cryptography",
+        "quantum computing",
+        "ai news",
+        "cybersecurity",
+        "ai explained",
+        "bitcoin",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-06/videos/long-1-encryption-sheet.jpg",
+      "file": "daily/2026-12-06/videos/long-1-encryption.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/Gp6wrz7JFxw",
+      "note": "Old-caption version still scheduled; corrected file in fixed/videos not uploaded (YouTube daily upload limit).",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2129345244059799990"
+    }
+  ]
+}

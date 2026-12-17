@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-11",
+  "videos": [
+    {
+      "slug": "short-08-layers",
+      "format": "short",
+      "title": "Google Nano Banana 3 Splits Any Image Into Editable Layers",
+      "hook": "AI Now Edits Images In Layers",
+      "scenes": [
+        {
+          "text": "Google's new image AI can pull a flat picture apart into layers.",
+          "queries": [
+            "graphic designer working at computer monitor",
+            "designer working on computer",
+            "computer screen"
+          ],
+          "clip": "coverr-0vUZhG9K3C",
+          "avoid": [
+            "pixabay-42967"
+          ]
+        },
+        {
+          "text": "It is called Nano Banana 3, and it launched on December eighth.",
+          "queries": [
+            "person using ai app on smartphone",
+            "hand scrolling phone close up",
+            "smartphone"
+          ],
+          "keyword": "NANO BANANA 3",
+          "clip": "coverr-1KvfraQt7Y"
+        },
+        {
+          "text": "Give it one flat image and it separates background, objects and text.",
+          "queries": [
+            "photographs spread on table",
+            "photographer looking at prints",
+            "photo album"
+          ],
+          "keyword": "SPLIT THE IMAGE",
+          "clip": "pixabay-170917",
+          "avoid": [
+            "pixabay-1307"
+          ]
+        },
+        {
+          "text": "Each piece becomes its own layer that you can move or edit.",
+          "queries": [
+            "designer using drawing tablet stylus",
+            "graphic design tablet close up",
+            "digital art"
+          ],
+          "keyword": "EDITABLE LAYERS",
+          "clip": "coverr-3CFskdpM08"
+        },
+        {
+          "text": "It can also create images with transparent backgrounds, saved as PNG files.",
+          "queries": [
+            "photographer shooting in studio with lights",
+            "camera on tripod studio",
+            "photo studio"
+          ],
+          "keyword": "TRANSPARENT PNG",
+          "clip": "pixabay-154384",
+          "avoid": [
+            "coverr-9Enhun4T6M"
+          ]
+        },
+        {
+          "text": "Through the API, it can output layered SVG files with editable text.",
+          "queries": [
+            "programmer typing code on laptop",
+            "code on computer screen",
+            "coding"
+          ],
+          "keyword": "LAYERED SVG",
+          "clip": "coverr-dPO1fJS8i5"
+        },
+        {
+          "text": "Google says characters, lighting and layout stay consistent across edits.",
+          "queries": [
+            "artist drawing on digital tablet",
+            "illustrator sketching",
+            "drawing"
+          ],
+          "keyword": "CONSISTENT",
+          "clip": "pixabay-37266",
+          "avoid": [
+            "coverr-LcGGQzKr7u"
+          ]
+        },
+        {
+          "text": "Images can be upscaled all the way to eight K resolution.",
+          "queries": [
+            "large tv screen colorful landscape",
+            "television screen living room",
+            "monitor screen"
+          ],
+          "keyword": "UP TO 8K",
+          "clip": "coverr-NmMcoUvLql",
+          "avoid": [
+            "coverr-4NLbov5BXJ"
+          ]
+        },
+        {
+          "text": "You can try it in the Gemini app, Flow and the Gemini API.",
+          "queries": [
+            "woman using laptop and phone at desk",
+            "person working on laptop cafe",
+            "laptop"
+          ],
+          "keyword": "TRY IT NOW",
+          "clip": "coverr-GiGXfTS1OU"
+        },
+        {
+          "text": "Would you trust AI to edit your designs? Tell us below.",
+          "queries": [
+            "creative team looking at design on screen",
+            "designers discussing in office",
+            "office team"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-337691"
+        }
+      ],
+      "description": "Google launched Nano Banana 3 on December 8, 2026. The image model can split a flat picture into separate, editable layers, create transparent PNGs, output layered SVG files through the API, and upscale images up to 8K. It is available in the Gemini app, Google Flow and the Gemini API.\n\n#NanoBanana3 #Google #AI #AIart #Shorts",
+      "tags": [
+        "nano banana 3",
+        "google ai",
+        "gemini",
+        "ai image generator",
+        "ai image editing",
+        "google deepmind",
+        "ai news",
+        "ai tools",
+        "graphic design ai"
+      ],
+      "sheet": "daily/2026-12-11/08/videos/short-08-layers-sheet.jpg",
+      "file": "daily/2026-12-11/08/videos/short-08-layers.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/aKvvCQ9ntyQ",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131440750747623864"
+    },
+    {
+      "slug": "long-08-minis",
+      "format": "long",
+      "title": "Google's Gemini Agent Goes Global, With Claude Inside",
+      "hook": "Google's Work Agent Uses Claude",
+      "scenes": [
+        {
+          "text": "Google just put Claude inside its own AI agent for work.",
+          "queries": [
+            "office workers at computers modern office",
+            "business people working laptops",
+            "office"
+          ],
+          "clip": "pixabay-136259"
+        },
+        {
+          "text": "On December ninth, Google began a global rollout of the Gemini agent.",
+          "queries": [
+            "planet earth from space",
+            "earth globe spinning",
+            "world map"
+          ],
+          "keyword": "GLOBAL ROLLOUT",
+          "clip": "pixabay-90675",
+          "avoid": [
+            "pixabay-732"
+          ]
+        },
+        {
+          "text": "It is built for businesses and lives across Google Workspace.",
+          "queries": [
+            "person typing email on laptop office",
+            "woman working on laptop documents",
+            "laptop work"
+          ],
+          "keyword": "FOR BUSINESS",
+          "clip": "pixabay-92480"
+        },
+        {
+          "text": "The rollout is phased, starting on the web and on mobile.",
+          "queries": [
+            "person using smartphone and laptop together",
+            "hand holding phone at desk",
+            "smartphone"
+          ],
+          "keyword": "WEB + MOBILE",
+          "clip": "pixabay-197"
+        },
+        {
+          "text": "Google says a native desktop app is coming soon.",
+          "queries": [
+            "desktop computer monitor on desk",
+            "man working at desktop computer",
+            "computer"
+          ],
+          "keyword": "DESKTOP SOON",
+          "clip": "pixabay-1311"
+        },
+        {
+          "text": "The big surprise is which AI models it can use.",
+          "queries": [
+            "server room data center lights",
+            "data center racks",
+            "technology"
+          ],
+          "keyword": "MODEL CHOICE",
+          "clip": "pixabay-14900"
+        },
+        {
+          "text": "The agent routes tasks across Google's Gemini models and Anthropic's Claude.",
+          "queries": [
+            "network switch cables blinking lights",
+            "fiber optic cables data",
+            "network"
+          ],
+          "keyword": "GEMINI + CLAUDE",
+          "clip": "pixabay-14907"
+        },
+        {
+          "text": "Google says OpenAI models are coming next, in preview.",
+          "queries": [
+            "person chatting with ai assistant on laptop",
+            "typing on laptop keyboard close up",
+            "keyboard"
+          ],
+          "keyword": "OPENAI NEXT",
+          "clip": "coverr-WY1Qd1RW2K"
+        },
+        {
+          "text": "So one agent can pick from rival AI labs for each job.",
+          "queries": [
+            "chess pieces on board close up",
+            "hand choosing between options",
+            "decision"
+          ],
+          "keyword": "RIVALS, ONE AGENT",
+          "clip": "pixabay-19600"
+        },
+        {
+          "text": "Google also introduced minis, which are specialized agents in preview.",
+          "queries": [
+            "robot toy walking",
+            "small robot",
+            "robot"
+          ],
+          "keyword": "MINIS",
+          "clip": "pixabay-3722",
+          "avoid": [
+            "pixabay-131988"
+          ]
+        },
+        {
+          "text": "Team minis work continuously across teammates and company systems.",
+          "queries": [
+            "team meeting collaboration office table",
+            "coworkers collaborating at whiteboard",
+            "teamwork"
+          ],
+          "keyword": "ALWAYS ON",
+          "clip": "pixabay-8252"
+        },
+        {
+          "text": "They get their own Workspace accounts and their own identities.",
+          "queries": [
+            "employee id badge lanyard",
+            "email inbox on laptop screen",
+            "office worker"
+          ],
+          "keyword": "OWN ACCOUNTS",
+          "clip": "pixabay-90"
+        },
+        {
+          "text": "Google says minis work with human approval built in.",
+          "queries": [
+            "manager signing document approval",
+            "businessman reviewing document at desk",
+            "business"
+          ],
+          "keyword": "HUMAN APPROVAL",
+          "clip": "coverr-yBYkTwhJge"
+        },
+        {
+          "text": "Admins get built-in governance controls to manage it all.",
+          "queries": [
+            "it technician working in server room laptop",
+            "engineer at computer screens office",
+            "computer office"
+          ],
+          "keyword": "GOVERNANCE",
+          "clip": "pixabay-42305",
+          "avoid": [
+            "pixabay-142363"
+          ]
+        },
+        {
+          "text": "Would you give an AI coworker its own email account? Follow for more.",
+          "queries": [
+            "robot and human handshake",
+            "futuristic robot office",
+            "future technology"
+          ],
+          "keyword": "FOLLOW AILEAP",
+          "clip": "pixabay-92778"
+        }
+      ],
+      "description": "On December 9, 2026, Google began a phased global rollout of its Gemini agent for businesses across Google Workspace. Google says it routes work across Gemini models and Anthropic's Claude, with OpenAI models coming in preview, and it introduced minis: specialized agents with their own Workspace identities and human approval.\n\n#Gemini #Google #AIagents #AI #FutureOfWork",
+      "tags": [
+        "gemini agent",
+        "google workspace",
+        "google minis",
+        "ai agents",
+        "claude",
+        "openai",
+        "google ai",
+        "ai news",
+        "future of work",
+        "enterprise ai"
+      ],
+      "sheet": "daily/2026-12-11/08/videos/long-08-minis-sheet.jpg",
+      "file": "daily/2026-12-11/08/videos/long-08-minis.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/43_dkjd0pA0",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131440937947832764"
+    }
+  ]
+}

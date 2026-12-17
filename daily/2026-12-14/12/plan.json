@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-14",
+  "videos": [
+    {
+      "slug": "short-12-goldman",
+      "format": "short",
+      "title": "Goldman Sachs May Hire 10% Fewer Junior Bankers Because of AI",
+      "hook": "AI Is Coming for Wall Street Interns",
+      "scenes": [
+        {
+          "text": "Goldman Sachs may hire at least ten percent fewer junior bankers.",
+          "queries": [
+            "wall street sign new york",
+            "financial district skyscrapers",
+            "city skyline"
+          ],
+          "clip": "pixabay-201281"
+        },
+        {
+          "text": "Bloomberg reported the plan on December eleventh, and nothing is final yet.",
+          "queries": [
+            "business news on phone screen",
+            "person reading newspaper business",
+            "newspaper"
+          ],
+          "keyword": "NOT FINAL",
+          "clip": "pixabay-211636"
+        },
+        {
+          "text": "The reason is artificial intelligence doing more of the entry level work.",
+          "queries": [
+            "artificial intelligence data visualization",
+            "code on computer screen",
+            "technology"
+          ],
+          "keyword": "AI",
+          "clip": "pixabay-79581"
+        },
+        {
+          "text": "Junior bankers build financial models and slide decks late into the night.",
+          "queries": [
+            "office worker late night computer",
+            "spreadsheet on laptop screen",
+            "office night"
+          ],
+          "keyword": "LATE NIGHTS",
+          "clip": "pixabay-215751"
+        },
+        {
+          "text": "AI tools can now finish some of that modeling in minutes.",
+          "queries": [
+            "financial charts on monitor",
+            "stock market data screen",
+            "data charts"
+          ],
+          "keyword": "MINUTES",
+          "clip": "pixabay-191303"
+        },
+        {
+          "text": "The bank is weighing fewer hires from rivals and fewer summer intern spots.",
+          "queries": [
+            "job interview office handshake",
+            "young professionals office meeting",
+            "business meeting"
+          ],
+          "keyword": "FEWER SPOTS",
+          "clip": "pixabay-137265"
+        },
+        {
+          "text": "That would start with the summer class of twenty twenty eight.",
+          "queries": [
+            "university students graduation caps",
+            "college students walking campus",
+            "students"
+          ],
+          "keyword": "CLASS OF 2028",
+          "clip": "pixabay-147133"
+        },
+        {
+          "text": "No layoffs have been reported, and trading teams are not affected.",
+          "queries": [
+            "stock traders trading floor screens",
+            "trader looking at monitors",
+            "stock market"
+          ],
+          "keyword": "NO LAYOFFS",
+          "clip": "pixabay-136256"
+        },
+        {
+          "text": "Goldman says its summer analyst program will remain a major source of talent.",
+          "queries": [
+            "business people walking office lobby",
+            "corporate office building entrance",
+            "office"
+          ],
+          "keyword": "STILL HIRING",
+          "clip": "pixabay-123945"
+        },
+        {
+          "text": "If AI takes the first job, how do beginners learn the work?",
+          "queries": [
+            "young man thinking at desk laptop",
+            "student studying laptop",
+            "person thinking"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-215189"
+        }
+      ],
+      "description": "Bloomberg reported on December 11 that Goldman Sachs is weighing a cut of at least 10% to its junior investment banker hiring as AI tools take on more entry-level work. Nothing is final, no layoffs have been reported, and the bank says its summer analyst program will remain a major source of talent.\n\n#AI #WallStreet #Jobs #Shorts",
+      "tags": [
+        "Goldman Sachs",
+        "AI jobs",
+        "junior bankers",
+        "Wall Street",
+        "investment banking",
+        "AI agents",
+        "future of work",
+        "AI news",
+        "careers"
+      ],
+      "sheet": "daily/2026-12-14/12/videos/short-12-goldman-sheet.jpg",
+      "file": "daily/2026-12-14/12/videos/short-12-goldman.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/kV6f86nQUUk",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132735898379038970"
+    },
+    {
+      "slug": "long-12-waymo",
+      "format": "long",
+      "title": "Insurers Studied 220 Million Driverless Miles. Here Is the Result",
+      "hook": "220 Million Miles, No Driver",
+      "scenes": [
+        {
+          "text": "Insurers just checked two hundred twenty million miles of driverless car trips.",
+          "queries": [
+            "self driving car interior no driver",
+            "car driving city street",
+            "city traffic"
+          ],
+          "clip": "pixabay-133699"
+        },
+        {
+          "text": "Swiss Re, one of the world's largest reinsurers, published the study on December tenth.",
+          "queries": [
+            "insurance documents on desk",
+            "business report charts paper",
+            "documents"
+          ],
+          "keyword": "SWISS RE",
+          "clip": "pixabay-80314"
+        },
+        {
+          "text": "It covers Waymo robotaxis with no human driver from twenty nineteen through March.",
+          "queries": [
+            "autonomous car sensors driving",
+            "car driving through city",
+            "traffic"
+          ],
+          "keyword": "NO DRIVER",
+          "clip": "coverr-6ZXzRVJxkS"
+        },
+        {
+          "text": "The cars drove in Phoenix, Los Angeles, Austin, Atlanta and the Bay Area.",
+          "queries": [
+            "los angeles aerial city",
+            "san francisco aerial view",
+            "city aerial"
+          ],
+          "keyword": "FIVE CITIES",
+          "clip": "pixabay-264959"
+        },
+        {
+          "text": "Over all those miles, Waymo had twelve bodily injury liability claims.",
+          "queries": [
+            "highway traffic aerial",
+            "road intersection aerial view",
+            "road"
+          ],
+          "keyword": "12 CLAIMS",
+          "clip": "coverr-0bLHJB3eiK"
+        },
+        {
+          "text": "It also had forty five property damage claims.",
+          "queries": [
+            "car bumper scratch dent",
+            "mechanic inspecting car",
+            "car repair"
+          ],
+          "keyword": "45 CLAIMS",
+          "clip": "coverr-26B5h9NdwI"
+        },
+        {
+          "text": "Human drivers in the same zip codes were the comparison.",
+          "queries": [
+            "hands on steering wheel driving",
+            "person driving car",
+            "driver"
+          ],
+          "keyword": "HUMAN DRIVERS",
+          "clip": "coverr-Ew4gTKxxjA"
+        },
+        {
+          "text": "The result was about ninety five percent fewer injury claims.",
+          "queries": [
+            "data charts on computer monitor",
+            "graph going down screen",
+            "charts"
+          ],
+          "keyword": "95% FEWER",
+          "clip": "coverr-0ktmxLBzsG"
+        },
+        {
+          "text": "Property damage claims were about ninety four percent lower.",
+          "queries": [
+            "parked cars street",
+            "cars in parking lot",
+            "cars"
+          ],
+          "keyword": "94% LOWER",
+          "clip": "coverr-CmciyVMxZO"
+        },
+        {
+          "text": "But there are caveats worth knowing.",
+          "queries": [
+            "magnifying glass on document",
+            "person reading document closely",
+            "reading"
+          ],
+          "keyword": "CAVEATS",
+          "clip": "pixabay-2340"
+        },
+        {
+          "text": "Waymo supplied the data, and the two companies have worked together for years.",
+          "queries": [
+            "business handshake office",
+            "business meeting table",
+            "meeting"
+          ],
+          "keyword": "WAYMO'S DATA",
+          "clip": "pixabay-46282"
+        },
+        {
+          "text": "The robotaxi miles were on city streets, while human numbers include highways.",
+          "queries": [
+            "highway traffic timelapse",
+            "freeway cars driving",
+            "highway"
+          ],
+          "keyword": "CITY STREETS",
+          "clip": "pixabay-220940"
+        },
+        {
+          "text": "And the study counts liability claims, not every crash.",
+          "queries": [
+            "insurance claim form pen",
+            "signing paperwork desk",
+            "paperwork"
+          ],
+          "keyword": "CLAIMS, NOT CRASHES",
+          "clip": "pixabay-198890"
+        },
+        {
+          "text": "Still, insurance claims are how risk gets priced in the real world.",
+          "queries": [
+            "calculator and money on desk",
+            "counting money cash",
+            "money"
+          ],
+          "keyword": "PRICED RISK",
+          "clip": "coverr-d1TlvfGhEe"
+        },
+        {
+          "text": "Would you trust a driverless car more than a human driver?",
+          "queries": [
+            "city street night traffic lights",
+            "night city driving",
+            "city night"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "coverr-F9C1KBdRWo"
+        }
+      ],
+      "description": "Swiss Re's third study of Waymo, published December 10, covers 220.7 million fully driverless miles in five US cities. It reports 12 bodily injury and 45 property damage liability claims, about 95% and 94% fewer than human drivers in the same zip codes. Caveats: Waymo supplied the data, the miles were on city streets, and the study counts claims, not crashes.\n\n#Waymo #SelfDriving #AI #Robotaxi",
+      "tags": [
+        "Waymo",
+        "Swiss Re",
+        "self driving cars",
+        "robotaxi",
+        "autonomous vehicles",
+        "car insurance",
+        "AI safety",
+        "driverless",
+        "AI news",
+        "tech explained"
+      ],
+      "sheet": "daily/2026-12-14/12/videos/long-12-waymo-sheet.jpg",
+      "file": "daily/2026-12-14/12/videos/long-12-waymo.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/n8xaPsXflbM",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132736082647396568"
+    }
+  ]
+}

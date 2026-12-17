@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-09",
+  "videos": [
+    {
+      "slug": "short-03-seedance",
+      "format": "short",
+      "title": "Seedance Space: ByteDance's AI Now Makes 180-Degree 3D Video",
+      "hook": "AI Video You Can Look Around In",
+      "scenes": [
+        {
+          "text": "AI video just left the flat screen behind.",
+          "queries": [
+            "person wearing vr headset amazed",
+            "virtual reality headset",
+            "technology"
+          ],
+          "clip": "coverr-eZMYj3NdLc"
+        },
+        {
+          "text": "ByteDance, the company behind TikTok, just launched Seedance Space.",
+          "queries": [
+            "person scrolling short videos on phone",
+            "smartphone social media app",
+            "city night"
+          ],
+          "keyword": "SEEDANCE SPACE",
+          "clip": "coverr-yijVQOSQyu"
+        },
+        {
+          "text": "It arrived on December second with the new PICO Space Pro headset.",
+          "queries": [
+            "vr headset on table close up",
+            "virtual reality goggles product",
+            "technology"
+          ],
+          "keyword": "NEW HEADSET",
+          "clip": "coverr-LY66XZoACv"
+        },
+        {
+          "text": "You type a prompt, and it builds a scene in 3D.",
+          "queries": [
+            "hands typing on keyboard close up",
+            "typing on laptop",
+            "computer"
+          ],
+          "keyword": "TYPE A PROMPT",
+          "clip": "pixabay-180776"
+        },
+        {
+          "text": "The video covers one hundred eighty degrees around you.",
+          "queries": [
+            "man in vr headset turning head looking around",
+            "person vr headset looking around",
+            "virtual reality"
+          ],
+          "keyword": "180 DEGREES",
+          "clip": "coverr-BhJ4rhxpaR"
+        },
+        {
+          "text": "Each eye gets its own image, so the depth feels real.",
+          "queries": [
+            "human eye extreme close up",
+            "eye macro",
+            "face close up"
+          ],
+          "keyword": "TRUE 3D",
+          "clip": "pixabay-34848"
+        },
+        {
+          "text": "ByteDance calls it the world's first immersive video generation model.",
+          "queries": [
+            "futuristic digital tunnel animation",
+            "abstract 3d space animation",
+            "technology"
+          ],
+          "keyword": "WORLD FIRST",
+          "clip": "pixabay-68978"
+        },
+        {
+          "text": "There is a catch: you can look around, but not walk through it.",
+          "queries": [
+            "woman in vr headset sitting on sofa",
+            "person sitting with vr headset",
+            "virtual reality"
+          ],
+          "keyword": "THE CATCH",
+          "clip": "coverr-9JjWXyOtnd"
+        },
+        {
+          "text": "For now it lives inside the PICO Story app in China.",
+          "queries": [
+            "shanghai skyline night",
+            "china city skyline",
+            "city night"
+          ],
+          "keyword": "CHINA ONLY",
+          "clip": "pixabay-220942"
+        },
+        {
+          "text": "No release date has been announced for other markets yet.",
+          "queries": [
+            "world map on wall close up",
+            "globe spinning on desk",
+            "globe"
+          ],
+          "keyword": "NO GLOBAL DATE",
+          "clip": "pixabay-215475",
+          "avoid": [
+            "pixabay-142363"
+          ]
+        },
+        {
+          "text": "Would you watch a movie made entirely by AI in a headset?",
+          "queries": [
+            "friends wearing vr headsets at home",
+            "person vr headset smiling",
+            "virtual reality"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "coverr-BPzQIbOHIJ"
+        }
+      ],
+      "description": "ByteDance launched Seedance Space on December 2 alongside the PICO Space Pro headset. It generates 180-degree stereoscopic 3D video from a prompt: you can look around the scene, but you cannot walk through it. For now it is available through the PICO Story app, with no date announced for other markets.\n\n#Shorts #AI #Seedance #VR #ByteDance",
+      "tags": [
+        "Seedance Space",
+        "ByteDance",
+        "PICO Space Pro",
+        "AI video",
+        "VR",
+        "3D video",
+        "AI news",
+        "immersive video"
+      ],
+      "sheet": "daily/2026-12-09/03/videos/short-03-seedance-sheet.jpg",
+      "file": "daily/2026-12-09/03/videos/short-03-seedance.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/tpAPQ9-F9cE",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132727493128069535"
+    },
+    {
+      "slug": "long-03-safety",
+      "format": "long",
+      "title": "Microsoft's President Says AI Is Slipping Beyond Our Control",
+      "hook": "Microsoft Asks for Tougher AI Laws",
+      "scenes": [
+        {
+          "text": "Microsoft's president just said AI is slipping beyond our control.",
+          "queries": [
+            "glass office tower looking up",
+            "corporate skyscraper",
+            "city skyline"
+          ]
+        },
+        {
+          "text": "Brad Smith published a blog post on Tuesday called AI Safety Can't Wait.",
+          "queries": [
+            "person reading article on laptop",
+            "reading news on laptop screen",
+            "laptop"
+          ],
+          "keyword": "AI SAFETY CAN'T WAIT"
+        },
+        {
+          "text": "He wants Congress to pass AI safety laws by mid twenty twenty-seven.",
+          "queries": [
+            "us capitol building",
+            "washington dc capitol",
+            "government building"
+          ],
+          "keyword": "CONGRESS"
+        },
+        {
+          "text": "His plan lists five measures aimed at the most advanced AI models.",
+          "queries": [
+            "checklist on clipboard writing",
+            "person writing list notebook",
+            "paperwork"
+          ],
+          "keyword": "FIVE MEASURES"
+        },
+        {
+          "text": "He wants mandatory safety testing before any frontier model is released.",
+          "queries": [
+            "engineer testing server in data center",
+            "scientist laboratory testing computer",
+            "data center"
+          ],
+          "keyword": "MANDATORY TESTING"
+        },
+        {
+          "text": "He says voluntary disclosure by AI companies is no longer enough.",
+          "queries": [
+            "business people meeting boardroom",
+            "office meeting discussion",
+            "office"
+          ],
+          "keyword": "NOT ENOUGH"
+        },
+        {
+          "text": "He wants government power to halt or delay a model judged too dangerous.",
+          "queries": [
+            "red stop sign close up",
+            "red traffic light",
+            "warning light"
+          ],
+          "keyword": "HALT RELEASES"
+        },
+        {
+          "text": "He also wants legal limits on certain dangerous AI capabilities.",
+          "queries": [
+            "judge gavel courtroom",
+            "law books scales of justice",
+            "courthouse"
+          ],
+          "keyword": "LEGAL LIMITS"
+        },
+        {
+          "text": "One example he gave is AI built to break encryption.",
+          "queries": [
+            "padlock on circuit board",
+            "digital lock cyber security",
+            "code on screen"
+          ],
+          "keyword": "ENCRYPTION"
+        },
+        {
+          "text": "He told CNBC that broken encryption would put bank accounts at risk.",
+          "queries": [
+            "online banking app on phone",
+            "atm machine cash withdrawal",
+            "credit card payment"
+          ],
+          "keyword": "BANK ACCOUNTS"
+        },
+        {
+          "text": "He also said advanced AI should not learn on its own without human oversight.",
+          "queries": [
+            "person monitoring multiple computer screens",
+            "control room operators screens",
+            "programmer at computer"
+          ],
+          "keyword": "HUMAN OVERSIGHT"
+        },
+        {
+          "text": "And he renewed a call for cloud providers to vet their AI customers.",
+          "queries": [
+            "server room corridor lights",
+            "data center servers",
+            "technology"
+          ],
+          "keyword": "VET CUSTOMERS"
+        },
+        {
+          "text": "He pointed to recent breaches and hacks involving rogue AI agents.",
+          "queries": [
+            "hacker typing dark room code",
+            "cyber attack warning screen",
+            "code on screen"
+          ],
+          "keyword": "ROGUE AGENTS"
+        },
+        {
+          "text": "Should governments be able to stop an AI release? Tell us below.",
+          "queries": [
+            "person thinking looking at laptop",
+            "robot and human hand",
+            "technology"
+          ],
+          "keyword": "YOUR TAKE?"
+        }
+      ],
+      "description": "On December 8, Microsoft president Brad Smith published a post titled \"AI Safety Can't Wait\", warning that AI is slipping beyond our control. He urged Congress to pass AI safety legislation in the first half of 2027, including mandatory safety testing for the most advanced models and legal authority for the government to halt a release deemed too dangerous. Here is what he proposed.\n\n#AI #Microsoft #AISafety #TechNews",
+      "tags": [
+        "Microsoft",
+        "Brad Smith",
+        "AI safety",
+        "AI regulation",
+        "AI news",
+        "Congress",
+        "frontier AI",
+        "encryption",
+        "tech news"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-10",
+  "videos": [
+    {
+      "slug": "short-16-rivian",
+      "format": "short",
+      "title": "Rivian D2: A Driverless Car Built Only for Uber",
+      "hook": "No Driver. Only on Uber.",
+      "scenes": [
+        {
+          "text": "Rivian just revealed a car with nobody in the driver's seat.",
+          "queries": [
+            "empty car driver seat",
+            "steering wheel dashboard no driver",
+            "car dashboard"
+          ],
+          "clip": "pixabay-3582",
+          "avoid": [
+            "pixabay-133699"
+          ]
+        },
+        {
+          "text": "It is called the D two, a driverless version of the R two.",
+          "queries": [
+            "electric car driving city street",
+            "suv driving on road",
+            "car driving"
+          ],
+          "keyword": "RIVIAN D2",
+          "clip": "pixabay-24125",
+          "avoid": [
+            "pixabay-140707"
+          ]
+        },
+        {
+          "text": "Rivian showed it at its Autonomy and AI Day on December ninth.",
+          "queries": [
+            "audience watching presentation conference",
+            "stage lights event crowd",
+            "audience"
+          ],
+          "keyword": "AUTONOMY DAY",
+          "clip": "pixabay-95125",
+          "avoid": [
+            "pixabay-26533"
+          ]
+        },
+        {
+          "text": "The plan is to launch it only on Uber, starting in twenty twenty eight.",
+          "queries": [
+            "person ordering ride on phone app street",
+            "rideshare app smartphone",
+            "person using smartphone city"
+          ],
+          "keyword": "UBER 2028",
+          "clip": "pixabay-3172"
+        },
+        {
+          "text": "The two companies are targeting twenty five cities, including San Francisco and Miami.",
+          "queries": [
+            "san francisco aerial golden gate",
+            "miami skyline aerial",
+            "city aerial"
+          ],
+          "keyword": "25 CITIES",
+          "clip": "coverr-6N7DCbmQqf"
+        },
+        {
+          "text": "Lidar sensors sit in the roof, and four Rivian chips run the driving model.",
+          "queries": [
+            "lidar sensor self driving car roof",
+            "autonomous vehicle sensor",
+            "computer chip circuit board"
+          ],
+          "keyword": "LIDAR",
+          "clip": "pixabay-37690"
+        },
+        {
+          "text": "Side windows act as screens, showing your initials when your ride arrives.",
+          "queries": [
+            "car picking up passenger curb city",
+            "passenger waiting for taxi street",
+            "taxi city street"
+          ],
+          "keyword": "YOUR INITIALS",
+          "clip": "pixabay-136854"
+        },
+        {
+          "text": "Forget to shut the door, and the car simply closes it itself.",
+          "queries": [
+            "car door closing",
+            "passenger getting out of car",
+            "car door"
+          ],
+          "keyword": "SELF CLOSING",
+          "clip": "pixabay-131034"
+        },
+        {
+          "text": "But regulators still have to approve it, and production has to scale.",
+          "queries": [
+            "car factory assembly line robots",
+            "electric car production line",
+            "factory"
+          ],
+          "keyword": "NOT YET",
+          "clip": "pixabay-141581"
+        },
+        {
+          "text": "Would you ride in an Uber with no driver at all?",
+          "queries": [
+            "woman passenger back seat car",
+            "taxi driving city night street",
+            "city traffic night"
+          ],
+          "clip": "pixabay-1043",
+          "avoid": [
+            "pixabay-536"
+          ]
+        }
+      ],
+      "description": "Rivian unveiled the D2 at its Autonomy and AI Day on December 9: a driverless version of the R2 planned to launch exclusively on the Uber network in 2028, with 25 cities targeted and San Francisco and Miami among the first. It still needs regulatory approval and scaled production. Would you ride in one? #Shorts #Rivian #Uber #Robotaxi #SelfDriving",
+      "tags": [
+        "Rivian",
+        "Rivian D2",
+        "Uber",
+        "robotaxi",
+        "self driving cars",
+        "autonomous vehicles",
+        "driverless",
+        "EV news",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-10/16/videos/short-16-rivian-sheet.jpg",
+      "file": "daily/2026-12-10/16/videos/short-16-rivian.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/UneoJiu_dWs",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131440355765797259"
+    },
+    {
+      "slug": "long-16-mazda",
+      "format": "long",
+      "title": "AI Agents Redesigned Parts of a Mazda. Here Is What Happened",
+      "hook": "AI Agents Redesigned a Mazda",
+      "scenes": [
+        {
+          "text": "AI agents just redesigned parts of a real car, and the results are surprising.",
+          "queries": [
+            "car design studio 3d model screen",
+            "engineer car design computer",
+            "car"
+          ],
+          "clip": "pixabay-136262"
+        },
+        {
+          "text": "OpenAI and Mazda published early results from a system called Astra.",
+          "queries": [
+            "engineers looking at computer screens office",
+            "team working computers data",
+            "office computers"
+          ],
+          "keyword": "ASTRA",
+          "clip": "pixabay-136256"
+        },
+        {
+          "text": "The idea is simple: let AI agents run engineering simulations around the clock.",
+          "queries": [
+            "server room data center lights",
+            "code running on screen",
+            "data center"
+          ],
+          "keyword": "AI ENGINEERS",
+          "clip": "pixabay-14907"
+        },
+        {
+          "text": "They worked on a twenty seventeen Mazda C X five.",
+          "queries": [
+            "red suv driving road",
+            "suv driving highway",
+            "car driving road"
+          ],
+          "keyword": "MAZDA CX-5",
+          "clip": "pixabay-63621"
+        },
+        {
+          "text": "First, the agents redesigned a crash can, a part that absorbs impact energy.",
+          "queries": [
+            "car crash test dummy",
+            "car front bumper close up",
+            "car front"
+          ],
+          "keyword": "CRASH CAN",
+          "clip": "pixabay-117033"
+        },
+        {
+          "text": "After dozens of attempts, they found a lighter design.",
+          "queries": [
+            "3d cad model rotating engineering",
+            "engineer cad software screen",
+            "engineering design"
+          ],
+          "keyword": "LIGHTER",
+          "clip": "pixabay-4733"
+        },
+        {
+          "text": "In simulation, it absorbed nearly twice as much energy as the original.",
+          "queries": [
+            "simulation graph on computer screen",
+            "data chart rising monitor",
+            "computer screen data"
+          ],
+          "keyword": "NEARLY 2X",
+          "clip": "pixabay-4731"
+        },
+        {
+          "text": "Then they went after drag, the air resistance that wastes fuel.",
+          "queries": [
+            "car wind tunnel smoke aerodynamics",
+            "car driving fast highway",
+            "highway cars"
+          ],
+          "keyword": "DRAG",
+          "clip": "pixabay-10364"
+        },
+        {
+          "text": "One early design looked great, but made the whole car's drag worse.",
+          "queries": [
+            "frustrated engineer at computer",
+            "person thinking at desk computer",
+            "man at computer"
+          ],
+          "keyword": "A FAILURE",
+          "clip": "pixabay-215189"
+        },
+        {
+          "text": "A later design cut estimated drag by nine point three percent.",
+          "queries": [
+            "sleek car driving aerial road",
+            "car driving coastal road aerial",
+            "car road aerial"
+          ],
+          "keyword": "9.3% LESS DRAG",
+          "clip": "pixabay-35266"
+        },
+        {
+          "text": "Here is the catch: every result is a simulation, not a real test.",
+          "queries": [
+            "scientist looking at computer simulation",
+            "computer simulation screen",
+            "laptop screen"
+          ],
+          "keyword": "SIMULATION ONLY",
+          "clip": "pixabay-36503"
+        },
+        {
+          "text": "OpenAI also warns that agents can exploit errors in the simulator.",
+          "queries": [
+            "warning sign on computer screen",
+            "programmer debugging code",
+            "code screen"
+          ],
+          "keyword": "THE RISK",
+          "clip": "pixabay-22354"
+        },
+        {
+          "text": "And nobody has said whether any of these parts will be built.",
+          "queries": [
+            "car factory assembly line",
+            "car parts manufacturing",
+            "factory"
+          ],
+          "keyword": "NOT BUILT YET",
+          "clip": "pixabay-8686"
+        },
+        {
+          "text": "Would you trust a car designed by AI agents? Tell us below.",
+          "queries": [
+            "driver hands on steering wheel",
+            "person driving car sunset",
+            "car driving"
+          ],
+          "clip": "pixabay-133703"
+        }
+      ],
+      "description": "OpenAI and Mazda shared early results from Astra, where AI agents ran engineering simulations on a 2017 Mazda CX-5. The agents found a lighter crash can that absorbed nearly twice the simulated energy, and a design with an estimated 9.3% lower drag, after one early attempt made total drag worse. All results are simulations; nothing has been built or physically tested. #AI #OpenAI #Mazda #CarDesign #TechNews",
+      "tags": [
+        "OpenAI",
+        "Mazda",
+        "Astra",
+        "AI agents",
+        "car design",
+        "AI engineering",
+        "aerodynamics",
+        "Mazda CX-5",
+        "AI news",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-10/16/videos/long-16-mazda-sheet.jpg",
+      "file": "daily/2026-12-10/16/videos/long-16-mazda.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/I9kTTD7YfC8",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2131440566265385031"
+    }
+  ]
+}

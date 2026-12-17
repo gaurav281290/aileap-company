@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-10",
+  "videos": [
+    {
+      "slug": "short-07-calls",
+      "format": "short",
+      "title": "OpenAI Is Testing a ChatGPT Agent That Makes Phone Calls",
+      "hook": "Your AI Agent Can Now Call",
+      "scenes": [
+        {
+          "text": "Your ChatGPT agent may soon pick up the phone for you.",
+          "queries": [
+            "person holding smartphone incoming call",
+            "hand holding phone close up",
+            "smartphone"
+          ],
+          "clip": "coverr-71TgHjtXAc"
+        },
+        {
+          "text": "OpenAI is testing outbound phone calls for Dots, its personal agent.",
+          "queries": [
+            "phone dialing screen close up",
+            "person using ai chat on phone",
+            "person using smartphone"
+          ],
+          "keyword": "OUTBOUND CALLS",
+          "clip": "pixabay-11288"
+        },
+        {
+          "text": "The test started this week with only a small group of users.",
+          "queries": [
+            "small group of people using phones",
+            "friends looking at smartphones",
+            "people using phones"
+          ],
+          "keyword": "SMALL TEST",
+          "clip": "pixabay-19706"
+        },
+        {
+          "text": "The idea is simple: let the agent sit on hold instead of you.",
+          "queries": [
+            "bored person waiting on phone call",
+            "frustrated woman on hold phone",
+            "person on phone call"
+          ],
+          "keyword": "NO MORE HOLD",
+          "clip": "coverr-xsTEUTBY8w"
+        },
+        {
+          "text": "Think long customer service lines and complicated support requests.",
+          "queries": [
+            "call center agents headset",
+            "customer service headset office",
+            "office workers"
+          ],
+          "keyword": "CUSTOMER SERVICE",
+          "clip": "pixabay-88139"
+        },
+        {
+          "text": "The team says the agent will identify itself as an AI on calls.",
+          "queries": [
+            "sound wave voice visualization",
+            "robot talking",
+            "artificial intelligence"
+          ],
+          "keyword": "SAYS IT'S AI",
+          "clip": "coverr-7itsvRdg2f"
+        },
+        {
+          "text": "Dots only reached ChatGPT Plus subscribers on December second.",
+          "queries": [
+            "person typing chatbot on laptop",
+            "woman using laptop at home",
+            "laptop typing"
+          ],
+          "keyword": "DEC 2",
+          "clip": "pixabay-92480"
+        },
+        {
+          "text": "Days later it got its own email address through a feature called Dotmail.",
+          "queries": [
+            "email inbox on laptop screen",
+            "person checking email on phone",
+            "email"
+          ],
+          "keyword": "DOTMAIL",
+          "clip": "pixabay-90"
+        },
+        {
+          "text": "There is no launch date, no price, and no promise of a wider rollout.",
+          "queries": [
+            "calendar pages close up",
+            "question mark sign",
+            "calendar"
+          ],
+          "keyword": "NO DATE YET",
+          "clip": "coverr-hQmn6DCN3p"
+        },
+        {
+          "text": "Would you let an AI make phone calls in your name?",
+          "queries": [
+            "person thinking looking at phone",
+            "woman looking at smartphone thoughtful",
+            "person with phone"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "pixabay-35590"
+        }
+      ],
+      "description": "OpenAI is testing outbound phone calls for Dots, the personal agent inside ChatGPT, with a small group of users. The agent is said to identify itself as an AI, and OpenAI has not committed to a wider rollout, a date or a price. Would you let an AI call businesses for you? #Shorts #OpenAI #ChatGPT #AIAgents #AI",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Dots",
+        "AI agents",
+        "AI phone calls",
+        "Dotmail",
+        "AI news",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-10/07/videos/short-07-calls-sheet.jpg",
+      "file": "daily/2026-12-10/07/videos/short-07-calls.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/EbMqDDGXy3I",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2130952003450970448"
+    },
+    {
+      "slug": "long-07-broadcom",
+      "format": "long",
+      "title": "Broadcom Made $22 Billion From AI Chips in One Quarter",
+      "hook": "$22 Billion From AI Chips",
+      "scenes": [
+        {
+          "text": "One chip company just made twenty two billion dollars from AI in three months.",
+          "queries": [
+            "computer chip macro close up",
+            "semiconductor wafer",
+            "technology"
+          ],
+          "clip": "pixabay-37690"
+        },
+        {
+          "text": "Broadcom reported its fourth quarter results, and the numbers are huge.",
+          "queries": [
+            "financial report charts on screen",
+            "business earnings chart monitor",
+            "stock market screen"
+          ],
+          "keyword": "Q4 RESULTS",
+          "clip": "pixabay-148596"
+        },
+        {
+          "text": "Total revenue hit about thirty five point four billion dollars.",
+          "queries": [
+            "counting hundred dollar bills",
+            "money cash stack",
+            "money"
+          ],
+          "keyword": "$35.4 BILLION",
+          "clip": "pixabay-50623"
+        },
+        {
+          "text": "That is up ninety seven percent from the same quarter last year.",
+          "queries": [
+            "stock chart going up green",
+            "financial graph rising screen",
+            "stock market"
+          ],
+          "keyword": "UP 97%",
+          "clip": "coverr-fFUdb7akh9",
+          "avoid": [
+            "pixabay-349091"
+          ]
+        },
+        {
+          "text": "AI chips alone brought in twenty two point three billion dollars.",
+          "queries": [
+            "circuit board processor close up",
+            "microchip manufacturing",
+            "computer chip"
+          ],
+          "keyword": "$22.3B AI CHIPS",
+          "clip": "pixabay-13370"
+        },
+        {
+          "text": "That AI number grew two hundred forty five percent in one year.",
+          "queries": [
+            "stock market screen green numbers",
+            "trading screen rising",
+            "stock market"
+          ],
+          "keyword": "UP 245%",
+          "clip": "coverr-5JGfqvdxkD"
+        },
+        {
+          "text": "AI now makes up roughly sixty three percent of Broadcom's revenue.",
+          "queries": [
+            "pie chart on tablet",
+            "business analytics dashboard",
+            "data chart"
+          ],
+          "keyword": "63% OF REVENUE",
+          "clip": "pixabay-148867"
+        },
+        {
+          "text": "Most of it comes from custom chips built for big tech companies.",
+          "queries": [
+            "data center server room",
+            "server racks blinking lights",
+            "data center"
+          ],
+          "keyword": "CUSTOM CHIPS",
+          "clip": "pixabay-14907"
+        },
+        {
+          "text": "Full year revenue reached a record of more than one hundred six billion dollars.",
+          "queries": [
+            "skyscrapers financial district",
+            "wall street buildings",
+            "city skyline"
+          ],
+          "keyword": "RECORD YEAR",
+          "clip": "pixabay-110924"
+        },
+        {
+          "text": "Then the company raised its AI forecast for next year.",
+          "queries": [
+            "growth chart arrow up screen",
+            "business chart presentation screen",
+            "stock market screen"
+          ],
+          "keyword": "FORECAST RAISED",
+          "clip": "pixabay-110124",
+          "avoid": [
+            "coverr-4DRbuUxsWJ"
+          ]
+        },
+        {
+          "text": "It now expects one hundred twenty five billion dollars in AI revenue.",
+          "queries": [
+            "semiconductor factory clean room",
+            "chip factory robot arm",
+            "factory technology"
+          ],
+          "keyword": "$125 BILLION",
+          "clip": "pixabay-3372"
+        },
+        {
+          "text": "The earlier target was one hundred fifteen billion.",
+          "queries": [
+            "calculator and financial documents",
+            "accountant calculator close up",
+            "calculator"
+          ],
+          "keyword": "WAS $115B",
+          "clip": "pixabay-107264"
+        },
+        {
+          "text": "None of this is investment advice, just a look at where AI money flows.",
+          "queries": [
+            "person reading financial news on tablet",
+            "investor looking at laptop charts",
+            "laptop charts"
+          ],
+          "keyword": "NOT ADVICE",
+          "clip": "coverr-YKIestdf4o"
+        },
+        {
+          "text": "Is the AI spending boom just getting started, or near its peak?",
+          "queries": [
+            "server room corridor",
+            "data center server racks",
+            "servers"
+          ],
+          "keyword": "BOOM OR PEAK?",
+          "clip": "pixabay-16399",
+          "avoid": [
+            "pixabay-3786"
+          ]
+        }
+      ],
+      "description": "Broadcom's fiscal fourth quarter 2026: about $35.4 billion in revenue, up 97%, with AI semiconductor revenue of $22.3 billion, up 245% and roughly 63% of the total. The company raised its fiscal 2027 AI revenue outlook to $125 billion from $115 billion. Figures are from the earnings release and call coverage; this is not investment advice. #Broadcom #AI #AIChips #TechNews #Earnings",
+      "tags": [
+        "Broadcom",
+        "AVGO",
+        "AI chips",
+        "earnings",
+        "semiconductors",
+        "AI spending",
+        "data centers",
+        "tech news",
+        "AI news"
+      ],
+      "sheet": "daily/2026-12-10/07/videos/long-07-broadcom-sheet.jpg",
+      "file": "daily/2026-12-10/07/videos/long-07-broadcom.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/RahfoWNDkGE",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2130952148850790664"
+    }
+  ]
+}

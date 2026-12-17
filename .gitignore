@@ -1,0 +1,18 @@
+# never commit: secrets, browser profiles, environments, caches, media
+.chrome-*/
+studio/config.json
+*.local
+.env
+*.env
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+studio/cache/
+studio/whisper.cpp/
+daily/**/jobs/
+*.mp4
+*.wav
+logs/
+.superpowers/
+.DS_Store

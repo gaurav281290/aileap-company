@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-15",
+  "videos": [
+    {
+      "slug": "short-14-skydive",
+      "format": "short",
+      "title": "OpenAI Skydive: ChatGPT Now Runs Your Mac by Voice",
+      "hook": "ChatGPT Now Runs Your Mac",
+      "scenes": [
+        {
+          "text": "ChatGPT can now run your Mac while you just talk to it.",
+          "queries": [
+            "person talking to laptop",
+            "man using macbook desk",
+            "laptop"
+          ],
+          "clip": "pixabay-1112"
+        },
+        {
+          "text": "OpenAI launched the feature on December fourteenth and called it Skydive.",
+          "queries": [
+            "macbook screen apps",
+            "laptop on desk office",
+            "technology"
+          ],
+          "keyword": "SKYDIVE",
+          "clip": "pixabay-22355"
+        },
+        {
+          "text": "It watches your screen as a live feed, then clicks and types for you.",
+          "queries": [
+            "cursor moving on computer screen",
+            "computer screen close up",
+            "typing keyboard"
+          ],
+          "keyword": "LIVE SCREEN",
+          "clip": "pixabay-4941"
+        },
+        {
+          "text": "You can interrupt it mid task and change the plan with your voice.",
+          "queries": [
+            "woman speaking at computer",
+            "person wearing headset talking",
+            "office worker"
+          ],
+          "keyword": "INTERRUPT IT",
+          "clip": "coverr-BU7B7SfNXG"
+        },
+        {
+          "text": "Move your mouse, and you take control back right away.",
+          "queries": [
+            "hand moving computer mouse",
+            "computer mouse close up",
+            "desk computer"
+          ],
+          "keyword": "TAKE OVER",
+          "clip": "coverr-MeSMYZ5RoH"
+        },
+        {
+          "text": "OpenAI says it responds seventeen times faster than its older computer tool.",
+          "queries": [
+            "fast light trails",
+            "speedometer accelerating",
+            "speed"
+          ],
+          "keyword": "17X FASTER",
+          "clip": "pixabay-21116"
+        },
+        {
+          "text": "That number comes from OpenAI's own tests, so wait for independent reviews.",
+          "queries": [
+            "person reading report laptop",
+            "analyst looking at charts",
+            "data screen"
+          ],
+          "keyword": "THEIR OWN TESTS",
+          "clip": "coverr-9Fto6DPno2"
+        },
+        {
+          "text": "For now it is limited to Pro and Business Premium plans on Mac.",
+          "queries": [
+            "macbook keyboard close up",
+            "person opening laptop",
+            "laptop"
+          ],
+          "keyword": "PRO ONLY",
+          "clip": "coverr-0ADskTMGUd"
+        },
+        {
+          "text": "Pro users in Europe, the UK and Switzerland do not get it yet.",
+          "queries": [
+            "europe map",
+            "london city aerial",
+            "city skyline"
+          ],
+          "keyword": "NOT IN EUROPE",
+          "clip": "pixabay-30089"
+        },
+        {
+          "text": "Would you let an AI drive your computer? Tell me in the comments.",
+          "queries": [
+            "person thinking at computer",
+            "hands off keyboard relaxing desk",
+            "computer"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "pixabay-215188"
+        }
+      ],
+      "description": "OpenAI launched Skydive on December 14: a ChatGPT feature for Mac that watches your screen as a live feed and clicks and types for you while you talk. OpenAI says it responds 17 times faster than its older computer use tool, by its own tests. It is available to Pro users outside the EEA, UK and Switzerland, and to Business Premium users.\n\n#OpenAI #ChatGPT #Skydive #AI #Shorts",
+      "tags": [
+        "OpenAI",
+        "Skydive",
+        "ChatGPT",
+        "ChatGPT Mac",
+        "computer use",
+        "AI agents",
+        "voice control",
+        "AI news",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-15/14/videos/short-14-skydive-sheet.jpg",
+      "file": "daily/2026-12-15/14/videos/short-14-skydive.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/0xuLgQVvFg0",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2133117259354968410"
+    },
+    {
+      "slug": "long-14-cloudflare",
+      "format": "long",
+      "title": "Cloudflare's $8.6 Billion AI Deal Is About CPUs, Not GPUs",
+      "hook": "An $8.6 Billion Bet on CPUs",
+      "scenes": [
+        {
+          "text": "The biggest AI deal this week is not about graphics chips at all.",
+          "queries": [
+            "server room data center",
+            "computer processor close up",
+            "technology"
+          ],
+          "clip": "pixabay-377885"
+        },
+        {
+          "text": "Cloudflare just signed a seven year contract worth more than eight point six billion dollars.",
+          "queries": [
+            "business handshake office",
+            "signing contract pen",
+            "office building"
+          ],
+          "keyword": "$8.6 BILLION",
+          "clip": "pixabay-198888"
+        },
+        {
+          "text": "The customer is an American AI company that Cloudflare has not named.",
+          "queries": [
+            "silhouette person office window",
+            "modern office building glass",
+            "skyscraper"
+          ],
+          "keyword": "MYSTERY CUSTOMER",
+          "clip": "pixabay-156"
+        },
+        {
+          "text": "About seven point nine billion dollars of it pays for CPU computing capacity.",
+          "queries": [
+            "cpu processor motherboard",
+            "circuit board macro",
+            "computer chip"
+          ],
+          "keyword": "$7.9B FOR CPUS",
+          "clip": "pixabay-60574"
+        },
+        {
+          "text": "The rest is a prepaid commitment for Cloudflare's cloud services.",
+          "queries": [
+            "cloud computing servers",
+            "network cables data center",
+            "data center"
+          ],
+          "keyword": "CLOUD SERVICES",
+          "clip": "pixabay-377883"
+        },
+        {
+          "text": "For years, the AI race has been a fight over GPUs.",
+          "queries": [
+            "graphics card close up",
+            "gpu fans spinning",
+            "computer hardware"
+          ],
+          "keyword": "GPU RACE",
+          "clip": "pixabay-15793"
+        },
+        {
+          "text": "Cloudflare argues that AI agents are different.",
+          "queries": [
+            "robot hand typing keyboard",
+            "artificial intelligence abstract network",
+            "technology"
+          ],
+          "keyword": "AI AGENTS",
+          "clip": "pixabay-10822"
+        },
+        {
+          "text": "Agents browse, run code and call tools, and much of that work runs on ordinary processors.",
+          "queries": [
+            "code scrolling on screen",
+            "programmer typing code",
+            "coding"
+          ],
+          "keyword": "ORDINARY CHIPS",
+          "clip": "pixabay-14214"
+        },
+        {
+          "text": "It is the first time Cloudflare has dedicated hardware to a single customer.",
+          "queries": [
+            "technician server rack",
+            "server rack lights",
+            "data center"
+          ],
+          "keyword": "A FIRST",
+          "clip": "pixabay-14907"
+        },
+        {
+          "text": "Building it should cost Cloudflare about two point three billion dollars in extra spending.",
+          "queries": [
+            "data center construction",
+            "construction site crane",
+            "construction"
+          ],
+          "keyword": "$2.3B TO BUILD",
+          "clip": "pixabay-169052"
+        },
+        {
+          "text": "The company expects roughly forty five percent of the capacity by mid twenty twenty seven.",
+          "queries": [
+            "calendar pages",
+            "timelapse clock",
+            "time"
+          ],
+          "keyword": "45% BY MID 2027",
+          "clip": "pixabay-9085"
+        },
+        {
+          "text": "Full deployment is planned by the end of that fiscal year.",
+          "queries": [
+            "rows of servers",
+            "data center corridor",
+            "servers"
+          ],
+          "keyword": "FULL BY END 2027",
+          "clip": "pixabay-13018"
+        },
+        {
+          "text": "Investors liked it, and the stock rose about four percent on the news.",
+          "queries": [
+            "stock market screen green",
+            "stock chart rising",
+            "finance"
+          ],
+          "keyword": "STOCK UP 4%",
+          "clip": "pixabay-191304"
+        },
+        {
+          "text": "Is the next AI shortage going to be plain old CPUs? Tell me what you think.",
+          "queries": [
+            "computer processor close up",
+            "microchip factory",
+            "technology"
+          ],
+          "keyword": "NEXT SHORTAGE?",
+          "clip": "pixabay-32443"
+        }
+      ],
+      "description": "On December 14, Cloudflare disclosed a seven-year deal worth more than $8.6 billion with an unnamed US AI company. About $7.9 billion is for CPU compute capacity, not GPUs, and the rest is a prepaid cloud services commitment. Cloudflare says AI agent workloads run mostly on CPUs, and expects about $2.3 billion in extra capital spending to build it.\n\n#Cloudflare #AI #CPU #AIAgents",
+      "tags": [
+        "Cloudflare",
+        "AI infrastructure",
+        "CPU",
+        "GPU",
+        "AI agents",
+        "data centers",
+        "AI deal",
+        "NET stock",
+        "AI news",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-15/14/videos/long-14-cloudflare-sheet.jpg",
+      "file": "daily/2026-12-15/14/videos/long-14-cloudflare.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/yFu6FhlCxNE",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2133117544634720720"
+    }
+  ]
+}

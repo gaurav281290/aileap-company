@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-13",
+  "videos": [
+    {
+      "slug": "short-14-sleepytoken",
+      "format": "short",
+      "title": "This Free Tool Puts Your Unused AI Plan to Work Overnight",
+      "hook": "Your AI Plan Works Night Shift",
+      "scenes": [
+        {
+          "text": "Your AI coding plan resets its limits whether you use them or not.",
+          "queries": [
+            "person closing laptop at night",
+            "laptop on desk dark room",
+            "technology"
+          ],
+          "clip": "pixabay-159024"
+        },
+        {
+          "text": "A free open source tool called sleepytoken wants to fix that.",
+          "queries": [
+            "code on computer screen",
+            "programmer screen close up",
+            "coding"
+          ],
+          "keyword": "SLEEPYTOKEN",
+          "clip": "coverr-QlL3TAZ5b8"
+        },
+        {
+          "text": "You start it from the command line right before bed.",
+          "queries": [
+            "typing on keyboard at night",
+            "terminal command line screen",
+            "keyboard typing"
+          ],
+          "keyword": "BEFORE BED",
+          "clip": "coverr-bTylW2OT5c"
+        },
+        {
+          "text": "It reads your notes, to do lists and old agent sessions.",
+          "queries": [
+            "notebook to do list desk",
+            "writing notes in notebook",
+            "notes"
+          ],
+          "keyword": "YOUR NOTES",
+          "clip": "pixabay-83874"
+        },
+        {
+          "text": "Then it picks ideas you kept coming back to but never started.",
+          "queries": [
+            "sticky notes on wall ideas",
+            "light bulb idea",
+            "brainstorm"
+          ],
+          "keyword": "UNSTARTED IDEAS",
+          "clip": "pixabay-215477"
+        },
+        {
+          "text": "The coding agents you already pay for build them overnight.",
+          "queries": [
+            "computer screens code dark office",
+            "server room lights night",
+            "code screen"
+          ],
+          "keyword": "OVERNIGHT",
+          "clip": "pixabay-14214"
+        },
+        {
+          "text": "When one agent hits its limit, the work passes to the next.",
+          "queries": [
+            "relay race baton handoff",
+            "robot arms factory line",
+            "teamwork hands"
+          ],
+          "keyword": "HANDOFF",
+          "clip": "pixabay-141581"
+        },
+        {
+          "text": "In the morning you get a report of what was built.",
+          "queries": [
+            "morning coffee laptop sunrise",
+            "person drinking coffee reading laptop",
+            "morning desk"
+          ],
+          "keyword": "MORNING REPORT",
+          "clip": "pixabay-368623"
+        },
+        {
+          "text": "The catch is that some agents run with automatic approval switched on.",
+          "queries": [
+            "warning sign caution",
+            "red warning light",
+            "security lock screen"
+          ],
+          "keyword": "THE CATCH",
+          "clip": "pixabay-52430"
+        },
+        {
+          "text": "So use a separate folder, and review everything before it ships.",
+          "queries": [
+            "developer reviewing code on monitor",
+            "person checking computer screen carefully",
+            "programmer working"
+          ],
+          "keyword": "REVIEW IT",
+          "clip": "pixabay-171"
+        },
+        {
+          "text": "Would you let AI agents work while you sleep?",
+          "queries": [
+            "person sleeping bed night",
+            "city night timelapse",
+            "night sky"
+          ],
+          "keyword": "WOULD YOU?",
+          "clip": "pixabay-233390"
+        }
+      ],
+      "description": "sleepytoken is a free, MIT-licensed command-line tool that reads your notes, to-do lists and past agent sessions, picks ideas you never started, and has the coding agents you already pay for build them overnight. Its own README notes the catch: some agents run with automatic approval on, so keep it in a separate folder and review the results.\n\n#AItools #CodingAgents #Productivity #Shorts",
+      "tags": [
+        "sleepytoken",
+        "AI coding agents",
+        "AI tools",
+        "open source",
+        "Claude Code",
+        "Codex",
+        "productivity",
+        "developer tools",
+        "AI news"
+      ],
+      "sheet": "daily/2026-12-13/14/videos/short-14-sleepytoken-sheet.jpg",
+      "file": "daily/2026-12-13/14/videos/short-14-sleepytoken.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/DC1K61Da9nk",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132034452746633329"
+    },
+    {
+      "slug": "long-14-proofs",
+      "format": "long",
+      "title": "OpenAI Claims AI Proofs of Famous Math Problems. What's Checked?",
+      "hook": "Did AI Just Solve Famous Math?",
+      "scenes": [
+        {
+          "text": "OpenAI says an AI model has proved some of the hardest problems in math.",
+          "queries": [
+            "hand writing equations on chalkboard",
+            "math formulas blackboard close up",
+            "equations"
+          ],
+          "clip": "pixabay-710",
+          "avoid": [
+            "pixabay-215470"
+          ]
+        },
+        {
+          "text": "On December twelfth, it added twelve new manuscripts to its public math repository.",
+          "queries": [
+            "stack of papers documents desk",
+            "scientific papers printed",
+            "documents"
+          ],
+          "keyword": "12 MANUSCRIPTS",
+          "clip": "pixabay-27096"
+        },
+        {
+          "text": "The papers claim proofs of the abc conjecture and Schanuel's conjecture.",
+          "queries": [
+            "mathematician writing equations whiteboard",
+            "hand writing math formulas",
+            "equations"
+          ],
+          "keyword": "ABC CONJECTURE",
+          "clip": "pixabay-161739"
+        },
+        {
+          "text": "Another targets the extended Riemann hypothesis, tied to a puzzle from eighteen fifty nine.",
+          "queries": [
+            "old books library shelves",
+            "antique book pages turning",
+            "library"
+          ],
+          "keyword": "RIEMANN",
+          "clip": "pixabay-818"
+        },
+        {
+          "text": "The work came from an unnamed internal model, not a human team.",
+          "queries": [
+            "artificial intelligence data visualization",
+            "server room data center",
+            "technology"
+          ],
+          "keyword": "UNNAMED MODEL",
+          "clip": "pixabay-100218"
+        },
+        {
+          "text": "OpenAI itself calls the papers raw research data, not finished mathematics.",
+          "queries": [
+            "data charts on computer monitor",
+            "analyst looking at screens",
+            "data screen"
+          ],
+          "keyword": "RAW DATA",
+          "clip": "coverr-9Fto6DPno2",
+          "avoid": [
+            "pixabay-197483"
+          ]
+        },
+        {
+          "text": "None of them has been peer reviewed yet.",
+          "queries": [
+            "professor reading paper desk",
+            "person reviewing documents with pen",
+            "reading documents"
+          ],
+          "keyword": "NOT REVIEWED",
+          "clip": "pixabay-159029"
+        },
+        {
+          "text": "The main results also come as Lean files, code that a computer can check.",
+          "queries": [
+            "code on computer screen",
+            "programming code scrolling",
+            "coding"
+          ],
+          "keyword": "LEAN PROOFS",
+          "clip": "coverr-QlL3TAZ5b8"
+        },
+        {
+          "text": "But a passing check only confirms the statement that was written down.",
+          "queries": [
+            "magnifying glass over document",
+            "hand ticking checklist paper",
+            "documents"
+          ],
+          "keyword": "ONE CAVEAT",
+          "clip": "pixabay-2340",
+          "avoid": [
+            "pixabay-170068"
+          ]
+        },
+        {
+          "text": "Experts still have to decide if that statement matches the real problem.",
+          "queries": [
+            "professors discussing whiteboard",
+            "scientists meeting discussion",
+            "university lecture hall"
+          ],
+          "keyword": "EXPERTS DECIDE",
+          "clip": "pixabay-1035"
+        },
+        {
+          "text": "Just days earlier, a similar AI assisted claim drew heavy scrutiny.",
+          "queries": [
+            "people debating conference",
+            "audience asking questions lecture",
+            "meeting discussion"
+          ],
+          "keyword": "SCRUTINY",
+          "clip": "coverr-xiUbcsdoCt"
+        },
+        {
+          "text": "So for now, solved is a claim, not a fact.",
+          "queries": [
+            "question mark",
+            "scales of justice balance",
+            "thinking person"
+          ],
+          "keyword": "CLAIM, NOT FACT",
+          "clip": "pixabay-198886"
+        },
+        {
+          "text": "If even part of it holds, AI is moving from helper to discoverer.",
+          "queries": [
+            "humanoid robot",
+            "futuristic digital network animation",
+            "technology abstract"
+          ],
+          "keyword": "DISCOVERER",
+          "clip": "pixabay-92778",
+          "avoid": [
+            "pixabay-45284"
+          ]
+        },
+        {
+          "text": "Do you think a machine just made math history? Tell us below.",
+          "queries": [
+            "person thinking looking at screen",
+            "starry night sky timelapse",
+            "night sky"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-35590"
+        }
+      ],
+      "description": "On December 12, OpenAI added twelve AI-generated manuscripts to its public math repository, claiming proofs of the abc conjecture, Schanuel's conjecture and an extended Riemann hypothesis. OpenAI calls them raw research data, none is peer reviewed, and a machine-checked Lean file only confirms the statement as written. Here is what is and is not verified so far.\n\n#OpenAI #Math #AInews #RiemannHypothesis",
+      "tags": [
+        "OpenAI",
+        "Riemann hypothesis",
+        "abc conjecture",
+        "Schanuel's conjecture",
+        "Lean",
+        "AI math",
+        "AI proofs",
+        "AI news",
+        "mathematics"
+      ],
+      "sheet": "daily/2026-12-13/14/videos/long-14-proofs-sheet.jpg",
+      "file": "daily/2026-12-13/14/videos/long-14-proofs.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/kn8a3N5qy5I",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2132034638638145764"
+    }
+  ]
+}

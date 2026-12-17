@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-17",
+  "videos": [
+    {
+      "slug": "short-04-gems",
+      "format": "short",
+      "title": "Google Just Removed Gemini Gems. Here Is What Happens to Yours",
+      "hook": "Your Gemini Gems Are Gone",
+      "scenes": [
+        {
+          "text": "If you built custom Gems in Gemini, they just disappeared.",
+          "queries": [
+            "confused man looking at laptop",
+            "man frowning at computer screen",
+            "laptop"
+          ],
+          "clip": "pixabay-42305",
+          "avoid": [
+            "pixabay-37799"
+          ]
+        },
+        {
+          "text": "As of December seventeenth, Google removes Gems from personal Gemini accounts.",
+          "queries": [
+            "calendar page close up",
+            "calendar on desk",
+            "calendar"
+          ],
+          "keyword": "DEC 17",
+          "clip": "pixabay-9085"
+        },
+        {
+          "text": "Gems were custom AI helpers with your own instructions and files.",
+          "queries": [
+            "hands typing on laptop keyboard",
+            "person working on laptop at desk",
+            "laptop"
+          ],
+          "keyword": "CUSTOM AI",
+          "clip": "coverr-UbjQv9d8RT"
+        },
+        {
+          "text": "Google is replacing them with a new feature called Skills.",
+          "queries": [
+            "smartphone app screen close up",
+            "person tapping phone screen",
+            "smartphone"
+          ],
+          "keyword": "SKILLS",
+          "clip": "coverr-F2uJ63i8Vu"
+        },
+        {
+          "text": "Existing Gems are meant to move over to Skills automatically.",
+          "queries": [
+            "files moving on computer screen",
+            "data transfer screen",
+            "computer screen"
+          ],
+          "keyword": "AUTO MIGRATION",
+          "clip": "coverr-DfP6PtRDZ3"
+        },
+        {
+          "text": "But guides warn that not everything carries over perfectly.",
+          "queries": [
+            "frustrated woman at laptop",
+            "person stressed computer",
+            "computer"
+          ],
+          "keyword": "CHECK YOURS",
+          "clip": "pixabay-1028",
+          "avoid": [
+            "pixabay-252267"
+          ]
+        },
+        {
+          "text": "So open your Skills now and check your old instructions are still there.",
+          "queries": [
+            "person checking notes on laptop",
+            "man reading laptop screen",
+            "laptop"
+          ],
+          "keyword": "CHECK NOW",
+          "clip": "coverr-8nIsCrO4yn"
+        },
+        {
+          "text": "Work and school accounts get more time, until March and June next year.",
+          "queries": [
+            "office workers using computers",
+            "students in classroom laptops",
+            "office"
+          ],
+          "keyword": "WORKSPACE: LATER",
+          "clip": "coverr-uD1Cd5fZcg"
+        },
+        {
+          "text": "Did you lose a Gem you used every day? Tell me in the comments.",
+          "queries": [
+            "person thinking looking at phone",
+            "woman using smartphone cafe",
+            "smartphone"
+          ],
+          "clip": "pixabay-35590"
+        }
+      ],
+      "description": "Google is removing Gemini Gems from personal accounts on December 17, 2026 and replacing them with Skills. Gems are set to migrate automatically, but check that your instructions carried over. Workspace accounts follow in 2027. #Shorts #Gemini #GoogleAI #AI",
+      "tags": [
+        "Gemini Gems",
+        "Google Gemini",
+        "Gemini Skills",
+        "Google AI",
+        "AI news",
+        "AI tools",
+        "Gemini update"
+      ],
+      "sheet": "daily/2026-12-17/04/videos/short-04-gems-sheet.jpg",
+      "file": "daily/2026-12-17/04/videos/short-04-gems.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/Vc1CBQ8ykK8"
+    },
+    {
+      "slug": "long-04-westpac",
+      "format": "long",
+      "title": "Westpac Says 3 People With AI Can Do the Work of 10 to 12",
+      "hook": "3 People Doing 12 People's Work",
+      "scenes": [
+        {
+          "text": "One of Australia's biggest banks says three people with AI can do the work of twelve.",
+          "queries": [
+            "bank building exterior city",
+            "office skyscraper sydney",
+            "city"
+          ],
+          "clip": "pixabay-2143"
+        },
+        {
+          "text": "The bank is Westpac, and the claim came from its chief financial officer.",
+          "queries": [
+            "businessman in suit office",
+            "executive walking corporate office",
+            "office"
+          ],
+          "keyword": "WESTPAC",
+          "clip": "pixabay-268230"
+        },
+        {
+          "text": "According to the Australian Financial Review, he said teams of ten to twelve can shrink to three.",
+          "queries": [
+            "small team meeting at table",
+            "three people working together laptop",
+            "meeting"
+          ],
+          "keyword": "12 TO 3",
+          "clip": "pixabay-2340"
+        },
+        {
+          "text": "The secret is AI agents, software that can carry out tasks on its own.",
+          "queries": [
+            "computer code on screen",
+            "programmer typing code",
+            "technology"
+          ],
+          "keyword": "AI AGENTS",
+          "clip": "coverr-HrWOLrRiqp"
+        },
+        {
+          "text": "Westpac relies on around twelve thousand offshore contractors.",
+          "queries": [
+            "call center workers headsets",
+            "large open office many workers",
+            "office"
+          ],
+          "keyword": "12,000 CONTRACTORS",
+          "clip": "pixabay-370570"
+        },
+        {
+          "text": "Many come from outsourcing firms like Infosys, TCS and Genpact.",
+          "queries": [
+            "office building india",
+            "people working in it office",
+            "office building"
+          ],
+          "keyword": "OUTSOURCING",
+          "clip": "pixabay-156839"
+        },
+        {
+          "text": "Reports say the bank plans to replace some of that work with AI agents.",
+          "queries": [
+            "robot arm working",
+            "artificial intelligence robot",
+            "robot"
+          ],
+          "keyword": "REPLACED BY AI",
+          "clip": "pixabay-88223"
+        },
+        {
+          "text": "It has not said how many roles, which vendors, or by when.",
+          "queries": [
+            "question mark on paper",
+            "person shrugging thinking",
+            "paper"
+          ],
+          "keyword": "NO NUMBERS YET",
+          "clip": "pixabay-960"
+        },
+        {
+          "text": "The bank also says it does not plan to use AI to cut local staff.",
+          "queries": [
+            "employees walking into office building",
+            "bank staff working desks",
+            "office"
+          ],
+          "keyword": "LOCAL JOBS SAFE?",
+          "clip": "coverr-BfEYeIMiL1"
+        },
+        {
+          "text": "That points to a bigger shift in where AI hits jobs first.",
+          "queries": [
+            "city skyline timelapse",
+            "busy business district",
+            "city"
+          ],
+          "keyword": "THE BIG SHIFT",
+          "clip": "coverr-SBVcvxwlNM"
+        },
+        {
+          "text": "Outsourced, repeatable back office work is the easiest work to automate.",
+          "queries": [
+            "office worker typing at computer",
+            "paperwork stack office desk",
+            "office"
+          ],
+          "keyword": "BACK OFFICE",
+          "clip": "pixabay-27092",
+          "avoid": [
+            "pixabay-170068"
+          ]
+        },
+        {
+          "text": "For outsourcing companies, that could mean less work from big clients.",
+          "queries": [
+            "stock market screen red",
+            "financial charts falling",
+            "stock market"
+          ],
+          "keyword": "OUTSOURCING RISK",
+          "clip": "pixabay-191304"
+        },
+        {
+          "text": "For workers, the safest skill may be learning to manage these AI agents.",
+          "queries": [
+            "woman working on laptop smiling",
+            "person learning online course",
+            "laptop"
+          ],
+          "keyword": "LEARN AI",
+          "clip": "coverr-H0XppKT0Sm"
+        },
+        {
+          "text": "Would you trust AI agents to run your bank's back office? Tell me in the comments.",
+          "queries": [
+            "person using banking app phone",
+            "hand holding smartphone",
+            "smartphone"
+          ],
+          "clip": "coverr-71TgHjtXAc"
+        }
+      ],
+      "description": "Westpac's CFO reportedly told staff that AI agents let three people do work that once took teams of 10 to 12, according to the Australian Financial Review. The bank plans to replace some of its roughly 12,000 offshore contractors with agentic AI, without giving numbers or a timeline. #AI #AIAgents #FutureOfWork #Banking",
+      "tags": [
+        "Westpac",
+        "AI agents",
+        "AI jobs",
+        "outsourcing",
+        "agentic AI",
+        "future of work",
+        "AI news",
+        "banking AI"
+      ],
+      "sheet": "daily/2026-12-17/04/videos/long-04-westpac-sheet.jpg",
+      "file": "daily/2026-12-17/04/videos/long-04-westpac.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/Elw9euD_o6A"
+    }
+  ]
+}

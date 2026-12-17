@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-08",
+  "videos": [
+    {
+      "slug": "short-15-siri",
+      "format": "short",
+      "title": "iOS 27.3 Beta May Cut Free Siri AI Requests by 94%",
+      "hook": "Siri AI Limits Just Shrank",
+      "scenes": [
+        {
+          "text": "Apple may be about to slash how much you can use Siri AI.",
+          "queries": [
+            "person talking to iphone voice assistant",
+            "hand holding iphone close up",
+            "smartphone"
+          ],
+          "clip": "coverr-QSQk84ZESV"
+        },
+        {
+          "text": "Testers of the iOS twenty seven point three beta spotted the change.",
+          "queries": [
+            "person scrolling phone settings",
+            "software update on phone screen",
+            "person using smartphone"
+          ],
+          "keyword": "iOS 27.3 BETA",
+          "clip": "coverr-C1mOxZnVI2"
+        },
+        {
+          "text": "Free users reportedly drop from three hundred twenty daily requests to twenty.",
+          "queries": [
+            "frustrated person looking at phone",
+            "person looking at phone disappointed",
+            "person phone"
+          ],
+          "keyword": "320 TO 20",
+          "clip": "coverr-xsTEUTBY8w"
+        },
+        {
+          "text": "That is a cut of about ninety four percent per device.",
+          "queries": [
+            "stock market chart falling red",
+            "financial chart on monitor",
+            "stock market screen"
+          ],
+          "keyword": "94% CUT",
+          "clip": "coverr-9Fto6DPno2",
+          "avoid": [
+            "pixabay-4572"
+          ]
+        },
+        {
+          "text": "Bigger iCloud Plus plans reportedly get more, up to four hundred.",
+          "queries": [
+            "server room data center",
+            "cloud storage servers",
+            "data center"
+          ],
+          "keyword": "UP TO 400",
+          "clip": "pixabay-14900"
+        },
+        {
+          "text": "One tester says three devices on a two terabyte plan fell sharply.",
+          "queries": [
+            "laptop tablet and phone on desk",
+            "apple devices on desk",
+            "desk with laptop and phone"
+          ],
+          "keyword": "THREE DEVICES",
+          "clip": "pixabay-8396"
+        },
+        {
+          "text": "Their combined allowance went from nine hundred sixty requests to one hundred forty.",
+          "queries": [
+            "person using tablet and phone together",
+            "person working with multiple devices",
+            "tablet"
+          ],
+          "keyword": "960 TO 140",
+          "clip": "coverr-c17mIhTDX7"
+        },
+        {
+          "text": "Apple has not published these numbers, and betas often change.",
+          "queries": [
+            "person testing app on smartphone",
+            "programmer coding on laptop",
+            "laptop typing"
+          ],
+          "keyword": "NOT FINAL",
+          "clip": "pixabay-130212",
+          "avoid": [
+            "pixabay-41263"
+          ]
+        },
+        {
+          "text": "Apple reportedly calls one counting problem a beta bug.",
+          "queries": [
+            "software bug code on monitor",
+            "programmer debugging code",
+            "computer code"
+          ],
+          "keyword": "BETA BUG",
+          "clip": "pixabay-171"
+        },
+        {
+          "text": "Would you pay more storage fees just to talk to Siri?",
+          "queries": [
+            "person paying with phone",
+            "credit card and smartphone",
+            "person thinking with phone"
+          ],
+          "keyword": "YOUR TAKE?",
+          "clip": "pixabay-61298"
+        }
+      ],
+      "description": "Beta testers report that iOS 27.3 cuts the free Siri AI allowance from 320 daily requests per device to 20, about 94% less, with larger iCloud+ plans reportedly getting up to 400. Apple has not published these figures and they may change before release; the EU, UK, Brazil and South Korea reportedly keep the older limits. #Shorts #Apple #Siri #iOS27 #AI",
+      "tags": [
+        "Siri AI",
+        "iOS 27.3",
+        "Apple Intelligence",
+        "iCloud+",
+        "Apple",
+        "iPhone",
+        "AI limits",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-08/15/videos/short-15-siri-sheet.jpg",
+      "file": "daily/2026-12-08/15/videos/short-15-siri.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/51yb66aYRss",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2130238339785887748"
+    },
+    {
+      "slug": "long-15-trojanpony",
+      "format": "long",
+      "title": "TrojanPony: Fake AI Coding Plugins Are Stealing Windows Passwords",
+      "hook": "Fake AI Plugins Steal Passwords",
+      "scenes": [
+        {
+          "text": "Fake AI coding plugins are stealing passwords from Windows computers.",
+          "queries": [
+            "hacker typing in dark room",
+            "hooded hacker at computer",
+            "computer code dark"
+          ],
+          "clip": "pixabay-201748"
+        },
+        {
+          "text": "Researchers at AIR Security call the campaign Trojan Pony.",
+          "queries": [
+            "cybersecurity analyst at monitors",
+            "security operations center screens",
+            "person at computer monitors"
+          ],
+          "keyword": "TROJANPONY",
+          "clip": "pixabay-2988"
+        },
+        {
+          "text": "They counted four hundred eighty seven GitHub repositories tied to it.",
+          "queries": [
+            "code scrolling on screen",
+            "programming code monitor",
+            "code on screen"
+          ],
+          "keyword": "487 REPOS",
+          "clip": "coverr-HrWOLrRiqp"
+        },
+        {
+          "text": "Most were copies of popular skills for AI coding assistants like Claude Code.",
+          "queries": [
+            "programmer coding on laptop",
+            "developer typing code",
+            "laptop typing"
+          ],
+          "keyword": "FAKE SKILLS",
+          "clip": "pixabay-41263"
+        },
+        {
+          "text": "The copies promised to be upgraded versions of the originals.",
+          "queries": [
+            "person scrolling website on laptop",
+            "hands typing on laptop",
+            "laptop screen"
+          ],
+          "keyword": "\"UPGRADED\"",
+          "clip": "coverr-moHzuZITXj",
+          "avoid": [
+            "coverr-rUaPMNSyX3"
+          ]
+        },
+        {
+          "text": "They kept working normally, so nothing looked wrong to the developer.",
+          "queries": [
+            "developer working at desk calm",
+            "programmer working office",
+            "person working laptop"
+          ],
+          "keyword": "LOOKED NORMAL",
+          "clip": "pixabay-136268"
+        },
+        {
+          "text": "Hidden inside was a Windows information stealer named Mops Stealer.",
+          "queries": [
+            "computer virus warning screen",
+            "malware red code screen",
+            "red code"
+          ],
+          "keyword": "MOPSSTEALER",
+          "clip": "pixabay-14214"
+        },
+        {
+          "text": "It abused a signed Notepad Plus Plus updater to load a malicious file.",
+          "queries": [
+            "software installing progress bar",
+            "loading bar on computer screen",
+            "computer screen close up"
+          ],
+          "keyword": "SIGNED UPDATER",
+          "clip": "pixabay-4941"
+        },
+        {
+          "text": "Five fake repositories collected nearly twenty five hundred stars, likely inflated.",
+          "queries": [
+            "social media likes on phone",
+            "five star rating",
+            "stars night sky timelapse"
+          ],
+          "keyword": "2,482 STARS",
+          "clip": "coverr-yijVQOSQyu"
+        },
+        {
+          "text": "One malicious skill reportedly passed three automated security scans.",
+          "queries": [
+            "security scan on computer screen",
+            "padlock digital security",
+            "cyber security"
+          ],
+          "keyword": "PASSED 3 SCANS",
+          "clip": "coverr-XVfhpe0jAk"
+        },
+        {
+          "text": "Other bait included a fake PC port of Grand Theft Auto six.",
+          "queries": [
+            "gamer playing on pc",
+            "gaming keyboard rgb",
+            "video game"
+          ],
+          "keyword": "GAME BAIT",
+          "clip": "pixabay-180777"
+        },
+        {
+          "text": "Plugins like these can run code with your full permissions.",
+          "queries": [
+            "typing password on keyboard",
+            "login screen laptop",
+            "keyboard typing"
+          ],
+          "keyword": "FULL ACCESS",
+          "clip": "pixabay-10822"
+        },
+        {
+          "text": "So check who published a skill before you install it.",
+          "queries": [
+            "person reading laptop screen carefully",
+            "magnifying glass over laptop",
+            "person looking at laptop"
+          ],
+          "keyword": "CHECK THE SOURCE",
+          "clip": "pixabay-156"
+        },
+        {
+          "text": "If infected, researchers advise wiping Windows and changing every password.",
+          "queries": [
+            "person changing password on phone",
+            "laptop restart screen",
+            "laptop"
+          ],
+          "keyword": "WIPE AND ROTATE",
+          "clip": "pixabay-31392"
+        },
+        {
+          "text": "Do you check the code before installing an AI plugin?",
+          "queries": [
+            "programmer thinking at desk",
+            "person thinking at computer",
+            "office computer"
+          ],
+          "keyword": "DO YOU CHECK?",
+          "clip": "pixabay-136264"
+        }
+      ],
+      "description": "Security firm AIR Security reports a campaign it calls TrojanPony: 487 public GitHub repositories, most of them counterfeit forks of popular AI coding skills, carrying a Windows information stealer called MopsStealer. The fakes kept the original features, and one reportedly passed three automated security checks. Check the publisher before installing any skill or plugin. #CyberSecurity #AI #GitHub #Coding",
+      "tags": [
+        "TrojanPony",
+        "MopsStealer",
+        "AI coding",
+        "Claude Code",
+        "GitHub malware",
+        "cybersecurity",
+        "Windows",
+        "developer security",
+        "AI agents"
+      ],
+      "sheet": "daily/2026-12-08/15/videos/long-15-trojanpony-sheet.jpg",
+      "file": "daily/2026-12-08/15/videos/long-15-trojanpony.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/yDalxvOPJP4",
+      "x_status": "posted",
+      "x_url": "https://x.com/AiLeapPro/status/2130238525660594325"
+    }
+  ]
+}

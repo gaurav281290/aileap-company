@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-17",
+  "videos": [
+    {
+      "slug": "short-20-adobe",
+      "format": "short",
+      "title": "Photoshop Now Has an Off Switch for Generative AI",
+      "hook": "Photoshop's New AI Off Switch",
+      "scenes": [
+        {
+          "text": "You can now turn off generative AI in Photoshop with one checkbox.",
+          "queries": [
+            "graphic designer editing photo on computer",
+            "photo editing software screen",
+            "computer"
+          ],
+          "clip": "pixabay-109143"
+        },
+        {
+          "text": "Adobe added the switch in Photoshop version twenty eight point one.",
+          "queries": [
+            "designer working at desk with monitor",
+            "creative studio computer",
+            "office"
+          ],
+          "keyword": "PHOTOSHOP 28.1",
+          "clip": "pixabay-215188"
+        },
+        {
+          "text": "Lightroom and Lightroom Classic got the same option this week.",
+          "queries": [
+            "photographer looking at photos on laptop",
+            "camera lens close up",
+            "camera"
+          ],
+          "keyword": "LIGHTROOM TOO",
+          "clip": "pixabay-234920",
+          "avoid": [
+            "pixabay-27091"
+          ]
+        },
+        {
+          "text": "Open Preferences and uncheck the box that enables generative AI features.",
+          "queries": [
+            "hand clicking computer mouse close up",
+            "person using mouse at desk",
+            "computer mouse"
+          ],
+          "keyword": "PREFERENCES",
+          "clip": "coverr-ZqCnT7HXPc"
+        },
+        {
+          "text": "That turns off tools like Generative Fill and Generative Remove.",
+          "queries": [
+            "woman editing photo on monitor",
+            "designer retouching image computer",
+            "monitor"
+          ],
+          "keyword": "GEN FILL OFF",
+          "clip": "coverr-4NLbov5BXJ",
+          "avoid": [
+            "pixabay-1625"
+          ]
+        },
+        {
+          "text": "Helpful tools like Select Subject and masking still keep working.",
+          "queries": [
+            "portrait photo on screen",
+            "photographer reviewing pictures",
+            "photography"
+          ],
+          "keyword": "SELECT SUBJECT STAYS",
+          "clip": "pixabay-42967"
+        },
+        {
+          "text": "The switch is on by default, so nothing changes unless you flip it.",
+          "queries": [
+            "hand turning off light switch",
+            "light switch",
+            "switch"
+          ],
+          "keyword": "ON BY DEFAULT",
+          "clip": "coverr-xXOZvODmpL",
+          "avoid": [
+            "coverr-LA85tMphbA"
+          ]
+        },
+        {
+          "text": "Adobe says Illustrator and InDesign get the option in January.",
+          "queries": [
+            "illustrator drawing on tablet",
+            "graphic designer drawing tablet",
+            "design"
+          ],
+          "keyword": "JANUARY",
+          "clip": "pixabay-130209"
+        },
+        {
+          "text": "Premiere and After Effects should follow in the spring.",
+          "queries": [
+            "video editor timeline on screen",
+            "video editing workstation",
+            "video editing"
+          ],
+          "keyword": "SPRING",
+          "clip": "pixabay-190002"
+        },
+        {
+          "text": "Will you switch the AI off? Tell me in the comments.",
+          "queries": [
+            "designer thinking at computer",
+            "woman looking at laptop thinking",
+            "laptop"
+          ],
+          "clip": "coverr-QRvwUdtInN"
+        }
+      ],
+      "description": "Adobe now lets you turn off generative AI features in Photoshop 28.1 and Lightroom from Preferences, while non-generative tools like Select Subject keep working. Illustrator and InDesign get the option in January, Premiere and After Effects in spring. #Shorts #Adobe #Photoshop #AI",
+      "tags": [
+        "Adobe",
+        "Photoshop",
+        "Lightroom",
+        "generative AI",
+        "Generative Fill",
+        "AI news",
+        "Photoshop 28.1",
+        "creative tools"
+      ],
+      "sheet": "daily/2026-12-17/20/videos/short-20-adobe-sheet.jpg",
+      "file": "daily/2026-12-17/20/videos/short-20-adobe.mp4",
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/cXcFOPPZvNs"
+    },
+    {
+      "slug": "long-20-ftc",
+      "format": "long",
+      "title": "Google Agrees to a Record $1 Billion Penalty Over Gemini and Kids",
+      "hook": "Google's Record $1 Billion Penalty",
+      "scenes": [
+        {
+          "text": "Google has agreed to pay one billion dollars over how Gemini reached young children.",
+          "queries": [
+            "google office building",
+            "tech company headquarters",
+            "city"
+          ],
+          "clip": "pixabay-179458"
+        },
+        {
+          "text": "The Federal Trade Commission calls it the largest penalty ever under a children's privacy law.",
+          "queries": [
+            "government building washington",
+            "courthouse columns",
+            "building"
+          ],
+          "keyword": "RECORD PENALTY",
+          "clip": "pixabay-239278"
+        },
+        {
+          "text": "The law protects the data of kids under thirteen online.",
+          "queries": [
+            "child using tablet at home",
+            "kid with tablet on couch",
+            "tablet"
+          ],
+          "keyword": "UNDER 13",
+          "clip": "pixabay-44224"
+        },
+        {
+          "text": "Regulators say Google switched on Gemini for those kids by default.",
+          "queries": [
+            "child holding smartphone",
+            "little girl using phone",
+            "child"
+          ],
+          "keyword": "ON BY DEFAULT",
+          "clip": "pixabay-168343",
+          "avoid": [
+            "pixabay-47023"
+          ]
+        },
+        {
+          "text": "They say parents and schools were not properly told or asked for consent.",
+          "queries": [
+            "parent and child looking at laptop",
+            "mother with child at computer",
+            "family"
+          ],
+          "keyword": "NO CONSENT",
+          "clip": "pixabay-11283"
+        },
+        {
+          "text": "Under the deal, schools can pick a version of Search with no AI features.",
+          "queries": [
+            "students using laptops classroom",
+            "school classroom computers",
+            "classroom"
+          ],
+          "keyword": "AI FREE SEARCH",
+          "clip": "pixabay-49395"
+        },
+        {
+          "text": "That means no AI Overviews, no AI Mode and no Google Lens.",
+          "queries": [
+            "person searching on laptop",
+            "typing in search bar",
+            "laptop"
+          ],
+          "keyword": "NO AI MODE",
+          "clip": "pixabay-92480"
+        },
+        {
+          "text": "Parents are promised similar controls, including turning Gemini on and off.",
+          "queries": [
+            "mother and daughter using smartphone",
+            "parent helping child with tablet",
+            "family"
+          ],
+          "keyword": "PARENT CONTROLS",
+          "clip": "coverr-jJ0PqczpOp",
+          "avoid": [
+            "coverr-Hbx5W31HlI"
+          ]
+        },
+        {
+          "text": "Google must also delete data collected from kids through Gemini without consent.",
+          "queries": [
+            "server room data center",
+            "data center racks lights",
+            "technology"
+          ],
+          "keyword": "DELETE DATA",
+          "clip": "pixabay-377885"
+        },
+        {
+          "text": "Just last month, Google said AI and Search were too connected to separate.",
+          "queries": [
+            "calendar pages turning",
+            "calendar on desk",
+            "calendar"
+          ],
+          "keyword": "U TURN",
+          "clip": "pixabay-143683"
+        },
+        {
+          "text": "A federal judge in California still has to approve the order.",
+          "queries": [
+            "judge gavel courtroom",
+            "gavel on wooden desk",
+            "court"
+          ],
+          "keyword": "COURT APPROVAL",
+          "clip": "pixabay-162047"
+        },
+        {
+          "text": "The changes are expected to roll out over the coming months.",
+          "queries": [
+            "clock ticking close up",
+            "time lapse city traffic",
+            "city"
+          ],
+          "keyword": "COMING MONTHS",
+          "clip": "pixabay-43295"
+        },
+        {
+          "text": "For AI companies, it is a costly warning about turning features on for kids by default.",
+          "queries": [
+            "children walking to school",
+            "kids playing outside",
+            "children"
+          ],
+          "keyword": "OPT IN",
+          "clip": "pixabay-57245"
+        },
+        {
+          "text": "Should AI in search be off by default for kids? Tell me in the comments.",
+          "queries": [
+            "family using tablet together",
+            "child and parent with tablet",
+            "tablet"
+          ],
+          "clip": "pixabay-85336"
+        }
+      ],
+      "description": "Google agreed to a record $1 billion civil penalty to settle FTC charges that it turned on Gemini for children under 13 without proper parental consent. Schools and parents will get a Search option with no AI features, pending court approval. #AI #Google #Gemini #Privacy",
+      "tags": [
+        "Google",
+        "FTC",
+        "Gemini",
+        "COPPA",
+        "children's privacy",
+        "AI Mode",
+        "Google Search",
+        "AI news",
+        "Google settlement"
+      ],
+      "sheet": "daily/2026-12-17/20/videos/long-20-ftc-sheet.jpg",
+      "file": "daily/2026-12-17/20/videos/long-20-ftc.mp4",
+      "status": "uploaded",
+      "url": "https://youtu.be/twi6OD6dkfg"
+    }
+  ]
+}
