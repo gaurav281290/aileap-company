@@ -6,28 +6,48 @@ Record company/published/<key>.json: {"youtube": {state, url|error, attempts}, "
 States: uploading -> done | failed | needs_check. A job left in "uploading" (machine
 killed mid-upload) becomes needs_check and is never retried automatically.
 """
+from __future__ import annotations
+
 import csv
 import datetime as dt
 import json
+import re
 from pathlib import Path
 
 MAX_ATTEMPTS = 2
 MAX_X_POSTS_PER_DAY = 5
 WINDOW_DAYS = 3
+KEY_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")
+ASSET_RE = re.compile(r"^https://github\.com/gaurav281290/aileap-company/releases/download/"
+                      r"run-[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{2}/[a-z0-9][a-z0-9-]{0,80}\.mp4$")
+
+
+def valid_key(key: str) -> bool:
+    return bool(KEY_RE.match(key or ""))
+
+
+def valid_asset(url: str) -> bool:
+    return bool(ASSET_RE.match(url or ""))
 
 
 def _pub(root: Path) -> Path:
     return Path(root) / "company/published"
 
 
+def _path(root: Path, key: str) -> Path:
+    if not valid_key(key):
+        raise ValueError(f"bad record key {key!r}")
+    return _pub(root) / f"{key}.json"
+
+
 def load(root: Path, key: str) -> dict:
-    p = _pub(root) / f"{key}.json"
+    p = _path(root, key)
     return json.loads(p.read_text()) if p.exists() else {}
 
 
 def _save(root: Path, key: str, rec: dict) -> None:
     _pub(root).mkdir(parents=True, exist_ok=True)
-    (_pub(root) / f"{key}.json").write_text(json.dumps(rec, indent=1) + "\n")
+    _path(root, key).write_text(json.dumps(rec, indent=1) + "\n")
 
 
 def _now() -> str:
@@ -35,6 +55,7 @@ def _now() -> str:
 
 
 def start(root: Path, key: str, platform: str) -> None:
+    _path(root, key)
     rec = load(root, key)
     p = rec.setdefault(platform, {})
     p.update(state="uploading", started=_now(), attempts=p.get("attempts", 0) + 1)
@@ -120,7 +141,9 @@ def pending(root: Path, today: str) -> list[dict]:
         if not (first <= date <= today):
             continue
         for v in json.loads(plan_path.read_text()).get("videos", []):
-            if v.get("status") != "rendered" or not v.get("asset_url") or v.get("hold"):
+            if v.get("status") != "rendered" or v.get("hold"):
+                continue
+            if not valid_key(v.get("slug", "")) or not valid_asset(v.get("asset_url", "")):
                 continue
             rec = load(root, v["slug"])
             yt = rec.get("youtube", {})
@@ -141,6 +164,8 @@ def pending(root: Path, today: str) -> list[dict]:
             continue
         post = json.loads(f.read_text())
         key = f"xpost-{f.stem}"
+        if not valid_key(key):
+            continue
         if post.get("status") != "ready" or not _can_try(load(root, key).get("x", {})):
             continue
         if posted_today.get(date, 0) >= MAX_X_POSTS_PER_DAY:

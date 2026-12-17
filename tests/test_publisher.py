@@ -27,7 +27,8 @@ def plan(root, videos, hour="08", date=TODAY):
 
 
 def vid(slug, **kw):
-    return {"slug": slug, "status": "rendered", "asset_url": f"https://x/{slug}.mp4", "title": slug, **kw}
+    url = f"https://github.com/gaurav281290/aileap-company/releases/download/run-{TODAY}-08/{slug}.mp4"
+    return {"slug": slug, "status": "rendered", "asset_url": url, "title": slug, **kw}
 
 
 def kinds(jobs):
@@ -134,3 +135,29 @@ def test_classify_sign_in_and_limits_as_blocked():
 def test_wrong_x_account_is_blocked():
     from publisher import publish
     assert publish.classify("WRONG_ACCOUNT: @someoneelse") == "blocked"
+
+
+@pytest.mark.parametrize("url", [
+    "file:///etc/passwd",
+    "http://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-08/a.mp4",
+    "https://evil.example/releases/download/run-1/a.mp4",
+    "https://github.com/someone/else/releases/download/run-2026-12-18-08/a.mp4",
+    "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-08/../a.mp4",
+])
+def test_only_this_repos_release_mp4s_are_downloadable(root, url):
+    plan(root, [vid("short-08-a", asset_url=url)])
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_good_release_url_accepted(root):
+    url = "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-08/short-08-a.mp4"
+    plan(root, [vid("short-08-a", asset_url=url)])
+    assert len(records.pending(root, today=TODAY)) == 1
+
+
+@pytest.mark.parametrize("slug", ["../../etc/x", "a/b", "A b", ""])
+def test_bad_slugs_ignored_and_never_written(root, slug):
+    plan(root, [vid(slug)])
+    assert records.pending(root, today=TODAY) == []
+    with pytest.raises(ValueError):
+        records.start(root, slug, "youtube")

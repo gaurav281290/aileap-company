@@ -53,6 +53,8 @@ def alert(text: str) -> None:
 
 
 def download(url: str) -> str:
+    if not records.valid_asset(url):
+        raise ValueError(f"refusing to download {url!r}")
     WORK.mkdir(parents=True, exist_ok=True)
     dest = WORK / Path(url).name
     if not dest.exists():
