@@ -21,6 +21,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from publisher.records import fingerprint  # noqa: E402
+
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")
 KEEP_DAYS = 4
 
@@ -41,13 +44,13 @@ def _write(p: Path, data: dict) -> None:
 def finish(root: Path, date: str, hour: str, repo: str, dry: bool, success: bool, upload=gh_upload) -> list[str]:
     root = Path(root)
     live_ok = success and not dry
-    released: list[str] = []
+    released: dict[str, str] = {}
 
     xp = root / "company/xposts" / f"{date}-{hour}.json"
     if xp.exists():
         post = json.loads(xp.read_text())
         if live_ok and not post.get("hold"):
-            released.append(f"xpost-{date}-{hour}")
+            released[f"xpost-{date}-{hour}"] = fingerprint(post)
         else:
             post["hold"] = True
             _write(xp, post)
@@ -64,7 +67,9 @@ def finish(root: Path, date: str, hour: str, repo: str, dry: bool, success: bool
             ok = (v.get("status") == "rendered" and v.get("checked") is True and SLUG_RE.match(slug)
                   and f is not None and not f.is_symlink() and f.suffix == ".mp4" and f.is_file()
                   and f.resolve().parent == videos_dir and f.name == f"{slug}.mp4")
-            if ok and not v.get("asset_url"):
+            expected = f"https://github.com/{repo}/releases/download/{tag}/{slug}.mp4"
+            if ok and v.get("asset_url") != expected:
+                v.pop("asset_url", None)  # only this run's own upload counts
                 todo.append(v)
                 files.append(str(f.resolve()))
             elif not ok:
@@ -76,16 +81,19 @@ def finish(root: Path, date: str, hour: str, repo: str, dry: bool, success: bool
             if not live_ok:
                 v["hold"] = True
             elif not v.get("hold") and v.get("asset_url", "").split("/download/")[-1].startswith("run-"):
-                released.append(f"{date}-{hour}-{v['slug']}")
+                released[f"{date}-{hour}-{v['slug']}"] = fingerprint(v)
         _write(plan_path, plan)
 
     state_path = root / "company/state.json"
     state = json.loads(state_path.read_text()) if state_path.exists() else {}
     cutoff = (dt.date.fromisoformat(date) - dt.timedelta(days=KEEP_DAYS)).isoformat()
-    keep = [k for k in state.get("released", []) if k.removeprefix("xpost-")[:10] >= cutoff]
-    state["released"] = keep + [k for k in released if k not in keep]
+    old = state.get("released", {})
+    old = old if isinstance(old, dict) else {}
+    keep = {k: h for k, h in old.items() if k.removeprefix("xpost-")[:10] >= cutoff}
+    keep.update(released)
+    state["released"] = keep
     _write(state_path, state)
-    return released
+    return list(released)
 
 
 if __name__ == "__main__":

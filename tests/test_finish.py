@@ -58,7 +58,7 @@ def test_dry_run_uses_a_dryrun_tag_and_releases_nothing(root):
     ups = []
     run(root, dry=True, ok=True, uploads=ups)
     assert ups[0][0] == f"dryrun-{DATE}-{HOUR}"
-    assert state(root).get("released", []) == []
+    assert state(root).get("released", {}) == {}
     assert xpost(root)["hold"] is True
     assert all(v.get("hold") for v in plan(root)["videos"])
 
@@ -67,12 +67,12 @@ def test_failed_run_holds_everything_even_without_a_plan(root):
     (root / f"daily/{DATE}/{HOUR}/plan.json").unlink()
     run(root, dry=False, ok=False, uploads=[])
     assert xpost(root)["hold"] is True
-    assert state(root).get("released", []) == []
+    assert state(root).get("released", {}) == {}
 
 
 def test_released_list_keeps_only_recent_days(root):
     st = state(root)
-    st["released"] = ["2026-12-01-08-short-08-old", "xpost-2026-12-01-08", "2026-12-17-08-short-08-x"]
+    st["released"] = {"2026-12-01-08-short-08-old": "h", "xpost-2026-12-01-08": "h", "2026-12-17-08-short-08-x": "h"}
     (root / "company/state.json").write_text(json.dumps(st))
     run(root, dry=False, ok=True, uploads=[])
     rel = state(root)["released"]
@@ -88,4 +88,20 @@ def test_bad_slug_is_never_attached(root):
     ups = []
     run(root, dry=False, ok=True, uploads=ups)
     assert ups == [] or ups == [(f"run-{DATE}-{HOUR}", [])]
-    assert state(root).get("released", []) == [f"xpost-{DATE}-{HOUR}"]
+    assert list(state(root).get("released", {})) == [f"xpost-{DATE}-{HOUR}"]
+
+
+def test_existing_asset_url_must_be_this_runs_exact_link(root):
+    p = root / f"daily/{DATE}/{HOUR}/plan.json"
+    d = json.loads(p.read_text())
+    d["videos"][0]["asset_url"] = "https://github.com/o/r/releases/download/run-2026-12-01-08/other.mp4"
+    p.write_text(json.dumps(d))
+    run(root, dry=False, ok=True, uploads=[])
+    v = json.loads(p.read_text())["videos"][0]
+    assert v["asset_url"] == f"https://github.com/o/r/releases/download/run-{DATE}-{HOUR}/short-08-a.mp4"
+
+
+def test_release_records_a_fingerprint_of_the_content(root):
+    run(root, dry=False, ok=True, uploads=[])
+    rel = state(root)["released"]
+    assert isinstance(rel, dict) and len(rel[f"{DATE}-{HOUR}-short-08-a"]) == 64

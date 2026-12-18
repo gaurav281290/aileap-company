@@ -49,4 +49,4 @@ def ensure_chrome(profile: str, port: int, platform: str = sys.platform) -> None
 def stop_chrome(port: int, platform: str = sys.platform) -> None:
     if platform == "darwin":
         return
-    subprocess.run(["pkill", "-f", f"--remote-debugging-port={port}"], check=False)
+    subprocess.run(["pkill", "-f", "--", f"--remote-debugging-port={port}"], check=False)

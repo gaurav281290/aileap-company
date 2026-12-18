@@ -116,13 +116,19 @@ def _x_paths(root: Path) -> list[str]:
 
 
 def blocked(root: Path, reason: str) -> None:
-    """X refused us (limit, login, lock): stop X, and put any post in progress back in line
-    for after the owner replies 'resume x' (X refused it, so it was not published)."""
+    """X refused us (limit, login, lock): stop X. A post in progress may or may not have gone
+    out, so it is marked needs_check (never retried automatically)."""
     for f in sorted((Path(root) / "company/published").glob("*.x.json")):
         key = f.name[: -len(".x.json")]
         if records.load(root, key).get("x", {}).get("state") == "uploading":
-            records.finish(root, key, "x", "waiting", error=reason)
+            records.finish(root, key, "x", "needs_check", error=reason)
     records.block(root, "x", reason)
+
+
+def waiting(root: Path, key: str, reason: str) -> None:
+    """Blocked before anything was submitted: retry after 'resume x'. Only from 'uploading'."""
+    if records.load(root, key).get("x", {}).get("state") == "uploading":
+        records.finish(root, key, "x", "waiting", error=reason)
 
 
 def sync(root: Path) -> None:
@@ -151,7 +157,7 @@ def main(argv: list[str]) -> None:
     elif cmd == "blocked" and args:
         blocked(ROOT, " ".join(args))
     elif cmd == "waiting" and len(args) >= 2:  # blocked before anything was posted: retry after resume
-        records.finish(ROOT, args[0], "x", "waiting", error=" ".join(args[1:]))
+        waiting(ROOT, args[0], " ".join(args[1:]))
     elif cmd == "sync":
         sync(ROOT)
     else:

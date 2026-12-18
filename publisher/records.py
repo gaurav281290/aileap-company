@@ -42,6 +42,19 @@ def valid_asset(url: str) -> bool:
     return bool(ASSET_RE.match(url or ""))
 
 
+def fingerprint(item: dict) -> str:
+    """What a release approves: the exact public content of a video or post."""
+    import hashlib
+    fields = ("title", "description", "tags", "asset_url", "format", "text", "quote_url")
+    data = {k: item.get(k) for k in fields}
+    return hashlib.sha256(json.dumps(data, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+
+
+def _released(root: Path) -> dict:
+    rel = _state(root).get("released", {})
+    return rel if isinstance(rel, dict) else {}
+
+
 def video_key(date: str, hour: str, slug: str) -> str:
     return f"{date}-{hour}-{slug}"
 
@@ -167,7 +180,7 @@ def _can_try(p: dict) -> bool:
 
 def pending(root: Path, today: str, platforms=frozenset({"youtube", "x"})) -> list[dict]:
     root = Path(root)
-    released = set(_state(root).get("released", []))
+    released = _released(root)
     yt_ok = "youtube" in platforms and not is_blocked(root, "youtube")
     x_ok = "x" in platforms and not is_blocked(root, "x")
     first = (dt.date.fromisoformat(today) - dt.timedelta(days=WINDOW_DAYS - 1)).isoformat()
@@ -182,7 +195,7 @@ def pending(root: Path, today: str, platforms=frozenset({"youtube", "x"})) -> li
             if v.get("status") != "rendered" or v.get("hold") or not SLUG_RE.match(slug):
                 continue
             key = video_key(date, hour, slug)
-            if key not in released or not valid_asset(v.get("asset_url", "")):
+            if released.get(key) != fingerprint(v) or not valid_asset(v.get("asset_url", "")):
                 continue
             rec = load(root, key)
             yt = rec.get("youtube", {})
@@ -204,6 +217,8 @@ def pending(root: Path, today: str, platforms=frozenset({"youtube", "x"})) -> li
         if not (first <= date <= today) or not valid_key(key) or key not in released:
             continue
         post = json.loads(f.read_text())
+        if released.get(key) != fingerprint(post):
+            continue
         if post.get("status") != "ready" or post.get("hold") or not _can_try(load(root, key).get("x", {})):
             continue
         if posted.get(date, 0) >= MAX_X_POSTS_PER_DAY:

@@ -22,10 +22,18 @@ def root(tmp_path):
     return tmp_path
 
 
-def release(root, *keys):
+def release(root, items):
+    """items: {key: content dict}; records the content fingerprint like the Finish step does."""
     st = json.loads((root / "company/state.json").read_text())
-    st.setdefault("released", []).extend(keys)
+    rel = st.setdefault("released", {})
+    for key, content in items.items():
+        rel[key] = records.fingerprint(content)
     (root / "company/state.json").write_text(json.dumps(st))
+
+
+def release_post(root, date_hour):
+    p = root / f"company/xposts/{date_hour}.json"
+    release(root, {f"xpost-{date_hour}": json.loads(p.read_text())})
 
 
 def plan(root, videos, hour="08", date=TODAY, released=True):
@@ -33,7 +41,7 @@ def plan(root, videos, hour="08", date=TODAY, released=True):
     d.mkdir(parents=True, exist_ok=True)
     (d / "plan.json").write_text(json.dumps({"date": date, "videos": videos}))
     if released:
-        release(root, *[records.video_key(date, hour, v["slug"]) for v in videos])
+        release(root, {records.video_key(date, hour, v["slug"]): v for v in videos})
 
 
 def vid(slug, **kw):
@@ -121,7 +129,8 @@ def test_x_post_needs_release_and_is_limited_to_5_per_date(root):
     for h in ["20", "00", "04", "08", "12", "16"]:
         (root / f"company/xposts/{TODAY}-{h}.json").write_text(json.dumps({"text": "hi", "status": "ready"}))
     assert records.pending(root, today=TODAY) == []
-    release(root, *[f"xpost-{TODAY}-{h}" for h in ["20", "00", "04", "08", "12", "16"]])
+    for h in ["20", "00", "04", "08", "12", "16"]:
+        release_post(root, f"{TODAY}-{h}")
     jobs = [j for j in records.pending(root, today=TODAY) if j["kind"] == "x_post"]
     assert len(jobs) == 5
     for j in jobs:
@@ -131,7 +140,7 @@ def test_x_post_needs_release_and_is_limited_to_5_per_date(root):
 
 def test_held_x_post_skipped(root):
     (root / f"company/xposts/{TODAY}-04.json").write_text(json.dumps({"text": "hi", "status": "ready", "hold": True}))
-    release(root, f"xpost-{TODAY}-04")
+    release_post(root, f"{TODAY}-04")
     assert records.pending(root, today=TODAY) == []
 
 
@@ -314,7 +323,7 @@ def test_xqueue_lists_x_jobs_with_caption(root):
     plan(root, [vid("short-08-a", description="d #AI #Tech #Shorts")])
     records.finish(root, K, "youtube", "done", url="https://youtu.be/abcd1234")
     (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps({"text": "hello", "status": "ready"}))
-    release(root, f"xpost-{TODAY}-08")
+    release_post(root, f"{TODAY}-08")
     jobs = xqueue.list_jobs(root, TODAY)
     assert [j["key"] for j in jobs] == [K, f"xpost-{TODAY}-08"]
     assert "https://youtu.be/abcd1234" in jobs[0]["text"] and "#AI" in jobs[0]["text"] and "#Shorts" not in jobs[0]["text"]
@@ -339,7 +348,7 @@ def test_xqueue_interrupted_post_not_listed_again(root):
 def test_xqueue_rejects_unsafe_posts(root, post):
     from publisher import xqueue
     (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps(post))
-    release(root, f"xpost-{TODAY}-08")
+    release_post(root, f"{TODAY}-08")
     assert xqueue.list_jobs(root, TODAY) == []
 
 
@@ -348,7 +357,7 @@ def test_xqueue_allows_emoji_sequences_and_real_quotes(root):
     (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps(
         {"text": "AI \U0001F468‍\U0001F4BB tips ❤️", "status": "ready",
          "quote_url": "https://x.com/OpenAI/status/1234567890"}))
-    release(root, f"xpost-{TODAY}-08")
+    release_post(root, f"{TODAY}-08")
     assert len(xqueue.list_jobs(root, TODAY)) == 1
 
 
@@ -363,11 +372,29 @@ def test_xqueue_rejects_unsafe_video_captions(root, title, yt):
     assert xqueue.list_jobs(root, TODAY) == []
 
 
-def test_xqueue_blocked_puts_the_started_post_back_in_line(root):
+def test_content_changed_after_release_is_not_published(root):
+    v = vid("short-08-a", description="real")
+    plan(root, [v])
+    release(root, {K: v})
+    assert len(records.pending(root, today=TODAY)) == 1
+    p = root / f"daily/{TODAY}/08/plan.json"
+    d = json.loads(p.read_text())
+    d["videos"][0]["title"] = "changed by someone later"
+    p.write_text(json.dumps(d))
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_xqueue_blocked_marks_in_progress_post_needs_check(root):
     from publisher import xqueue
     plan(root, [vid("short-08-a")])
     records.finish(root, K, "youtube", "done", url="https://youtu.be/abcd1234")
     xqueue.start(root, K)
     xqueue.blocked(root, "X says: rate limit")
-    assert records.load(root, K)["x"]["state"] == "waiting"
-    assert records.is_blocked(root, "x") is True
+    assert records.load(root, K)["x"]["state"] == "needs_check"
+
+
+def test_waiting_only_from_uploading(root):
+    from publisher import xqueue
+    records.finish(root, K, "x", "done", url="u")
+    xqueue.waiting(root, K, "limit")
+    assert records.load(root, K)["x"]["state"] == "done"

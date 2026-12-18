@@ -30,3 +30,10 @@ def test_mac_uses_yt_chrome_script(monkeypatch):
     monkeypatch.setattr(chrome.subprocess, "run", lambda cmd, check: ran.append(cmd))
     chrome.ensure_chrome("youtube", 9333, platform="darwin")
     assert ran and ran[0][0].endswith("pipeline/yt_chrome.sh")
+
+
+def test_stop_uses_end_of_options_before_the_pattern(monkeypatch):
+    ran = []
+    monkeypatch.setattr(chrome.subprocess, "run", lambda cmd, check: ran.append(cmd))
+    chrome.stop_chrome(9333, platform="linux")
+    assert ran[0][:3] == ["pkill", "-f", "--"] and ran[0][3] == "--remote-debugging-port=9333"

@@ -43,6 +43,14 @@ async def type_into(page: Page, box, text: str):
             await page.keyboard.insert_text(line)
 
 
+BLOCKING_SCREENS = ["Verify it's you", "Verify it’s you", "Daily upload limit reached", "Sign in"]
+
+
+def blocking_screen(text: str):
+    """A Google/YouTube screen that stops uploads (needs the owner), or None."""
+    return next((s for s in BLOCKING_SCREENS if s.lower() in text.lower()), None)
+
+
 async def upload_one(page: Page, v: dict) -> str:
     await page.goto(f"https://studio.youtube.com/channel/{CHANNEL}/videos/upload?d=ud")
     await page.wait_for_timeout(5000)
@@ -51,6 +59,9 @@ async def upload_one(page: Page, v: dict) -> str:
         if await b.count():
             await b.first.click()
             await page.wait_for_timeout(500)
+    screen = blocking_screen(await page.locator("body").inner_text())
+    if screen:  # stop before handing over the file
+        raise RuntimeError(f"NOT_SIGNED_IN: YouTube shows '{screen}'")
     await page.locator("input[type=file]").first.set_input_files(v["file"])
     v["_handed_off"] = True  # from here on YouTube may have the video: never retry blindly
 

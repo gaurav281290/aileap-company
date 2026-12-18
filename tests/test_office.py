@@ -68,7 +68,9 @@ def test_ci_marks_the_workspace_trusted():
 
 def test_state_files_are_well_formed():
     state = json.loads((REPO / "company/state.json").read_text())
-    assert set(state) == {"telegram_offset"} and isinstance(state["telegram_offset"], int)
+    assert isinstance(state["telegram_offset"], int)
+    assert set(state) <= {"telegram_offset", "released", "resumes"}
+    assert isinstance(state.get("released", {}), dict)
     dec = json.loads((REPO / "company/decisions.json").read_text())
     assert isinstance(dec["next"], int) and isinstance(dec["items"], dict)
 
