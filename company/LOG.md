@@ -10,3 +10,6 @@ Append-only. One row per job. Newest at the bottom.
 | 04:56 | 2026-12-18 04 production | native X post | writer | done: educational post on Duplex 1 | company/xposts/2026-12-18-04.json |
 | 04:56 | 2026-12-18 04 production | render | producer | done: both rendered under 9.5 MB after 1 re-render; 4 weak frames remain | daily/2026-12-18/04/videos/ |
 | 04:56 | 2026-12-18 04 production | run check | growth | done: no metrics yet, no double-down | - |
+| 05:10 | 2026-12-18 scouts | morning scouts | research | done: 5 ideas, niche scout empty (X unreadable) | company/scouts/2026-12-18.md |
+| 05:12 | 2026-12-18 scouts | growth notes | growth | done: no metrics, no double-down | company/scouts/2026-12-18.md |
+| 05:13 | 2026-12-18 scouts | Level 2: record metrics in published/*.json | manager | decided: needed for Sunday baseline | company/reports/2026-12-18-scouts.md |
