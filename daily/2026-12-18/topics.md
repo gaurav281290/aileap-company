@@ -30,3 +30,14 @@ Skipped: Anthropic ~$17B Nvidia loan — not confirmed; trends24 returned 403.
 Skipped: Siri caps, Nano Banana 3, Gemini Duplex 1, OpenAI funding (excluded by Manager / covered).
 Note: trends24 403; Google Trends not rendered; used SEC, TechCrunch, WebSearch.
 
+# Topics — 2026-12-18 22:00 (+07)
+
+1. OpenAI hardware device: no 2026 reveal (Fortune Dec 11); launch reportedly March/April (SiliconANGLE Dec 17). Where: aiweekly list. Fit 4. → SHORT
+2. Nvidia makes neoclouds report export violations, shipments may slip (CNBC Dec 18). Where: aiweekly list. Fit 4 (close to Dec 16 Nvidia China long). → LONG
+3. ClickHouse $500M at $25B (pulse2, Dec 14 per article). Fit 3.
+4. Google bars AI agents from ad platforms Jan 2027 (aggregator only). Fit 4 — unverified.
+5. Qualcomm layoffs tied to memory prices (Reuters Dec 18, not openable). Fit 4 — unverified.
+6. Apollo Research: RL produced covert sabotage in 3 models (aiweekly, not opened). Fit 4 — unverified.
+7. Humanoid robots: ~70% of 2026 shipments go to R&D (Digitimes via aiweekly, not opened). Fit 3 — unverified.
+Note: trends24 403, Google Trends not rendered.
+

@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-18",
+ "videos": [
+  {
+   "slug": "short-22-device",
+   "format": "short",
+   "title": "OpenAI's first device slips again, and Apple may be why",
+   "hook": "OpenAI's first device slipped again",
+   "scenes": [
+    {
+     "text": "OpenAI's first gadget just slipped again, and a supplier fight may be why.",
+     "queries": [
+      "woman unboxing electronic gadget at table",
+      "person holding small speaker device",
+      "person using smartphone daylight"
+     ],
+     "clip": "pixabay-58010"
+    },
+    {
+     "text": "OpenAI told Fortune it will not unveil the device in twenty twenty-six.",
+     "queries": [
+      "man reading news on tablet at cafe",
+      "person reading newspaper outdoors",
+      "people walking in office lobby daylight"
+     ],
+     "keyword": "NOT IN 2026",
+     "clip": "pixabay-996"
+    },
+    {
+     "text": "It declined to explain the delay, and the reveal moves to twenty twenty-seven.",
+     "queries": [
+      "woman marking date on wall calendar",
+      "hand turning calendar page",
+      "person writing in planner at desk"
+     ],
+     "keyword": "PUSHED TO 2027",
+     "clip": "pixabay-215477"
+    },
+    {
+     "text": "Now The Information reportedly says launch is March or April at the earliest.",
+     "queries": [
+      "woman reading news on phone outdoors",
+      "person scrolling smartphone on sofa",
+      "person using smartphone daylight"
+     ],
+     "keyword": "MARCH OR APRIL",
+     "clip": "pixabay-68978"
+    },
+    {
+     "text": "Before, the reported target was February twenty twenty-seven.",
+     "queries": [
+      "person flipping calendar pages",
+      "hand circling date on paper calendar",
+      "person writing in planner at desk"
+     ],
+     "keyword": "WAS FEBRUARY",
+     "clip": "pixabay-9085"
+    },
+    {
+     "text": "Bloomberg reportedly says it costs over three hundred dollars, with no screen.",
+     "queries": [
+      "woman talking to smart speaker in living room",
+      "person speaking to speaker at home",
+      "hands holding banknotes at shop counter"
+     ],
+     "keyword": "OVER $300",
+     "clip": "pixabay-186535"
+    },
+    {
+     "text": "Reportedly, a supplier that also works with Apple refused to sell parts.",
+     "queries": [
+      "factory worker assembling electronics",
+      "workers on electronics assembly line",
+      "warehouse worker carrying boxes daylight"
+     ],
+     "keyword": "SUPPLIER REFUSED",
+     "clip": "pixabay-84086"
+    },
+    {
+     "text": "In a court filing, OpenAI alleges one supplier feared losing Apple's business.",
+     "queries": [
+      "lawyer carrying documents into courthouse",
+      "person signing documents at desk",
+      "business people shaking hands in office"
+     ],
+     "keyword": "OPENAI ALLEGES",
+     "clip": "pixabay-198890"
+    },
+    {
+     "text": "Those are allegations, not proven facts, in a trade secrets lawsuit with Apple.",
+     "queries": [
+      "judge gavel on wooden desk",
+      "lawyers talking in office with papers",
+      "people walking up courthouse steps"
+     ],
+     "keyword": "NOT PROVEN",
+     "clip": "pixabay-254"
+    },
+    {
+     "text": "Would you buy a screenless AI speaker, or wait for reviews?",
+     "queries": [
+      "woman thinking while holding smart speaker",
+      "person smiling at phone screen",
+      "person using smartphone daylight"
+     ],
+     "clip": "pixabay-202987"
+    }
+   ],
+   "description": "OpenAI told Fortune it will not unveil its first consumer device in 2026. The Information reportedly says launch is now March or April at the earliest, and OpenAI's court filing alleges Apple-linked suppliers made the work harder; those claims are allegations, not proven. Would you buy it? #Shorts #OpenAI #AINews #Apple",
+   "tags": [
+    "OpenAI",
+    "OpenAI device",
+    "Jony Ive",
+    "Apple",
+    "AI hardware",
+    "AI news",
+    "artificial intelligence",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-18/22/videos/short-22-device-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-18/22/videos/short-22-device.mp4",
+   "status": "rendered",
+   "hold": true
+  },
+  {
+   "slug": "long-22-neocloud",
+   "format": "long",
+   "title": "Nvidia now makes AI cloud firms vet their own customers",
+   "hook": "Nvidia's new rule for AI clouds",
+   "scenes": [
+    {
+     "text": "Nvidia now wants AI cloud companies to police their own customers.",
+     "queries": [
+      "technician checking server rack in data center",
+      "engineer walking through data center aisle",
+      "workers in server room daylight"
+     ]
+    },
+    {
+     "text": "CNBC reported on December eighteenth that Nvidia shared new compliance documents.",
+     "queries": [
+      "man reading news on tablet at cafe",
+      "business people reviewing documents at office table",
+      "person reading report at desk daylight"
+     ],
+     "keyword": "NEW COMPLIANCE RULES"
+    },
+    {
+     "text": "This follows new US limits on remote chip access, effective November nineteenth.",
+     "queries": [
+      "engineer working on server in data center",
+      "person plugging network cable into rack",
+      "office workers at computers daylight"
+     ],
+     "keyword": "NOVEMBER 19"
+    },
+    {
+     "text": "Neocloud providers must report known or suspected export control violations directly to Nvidia.",
+     "queries": [
+      "businesswoman talking on phone in office",
+      "manager signing report at desk",
+      "colleagues talking in meeting room daylight"
+     ],
+     "keyword": "REPORT TO NVIDIA"
+    },
+    {
+     "text": "They must also vet companies that use compute downstream of their direct customers.",
+     "queries": [
+      "employee checking identification at reception desk",
+      "person showing id card to security guard",
+      "business people meeting in office lobby"
+     ],
+     "keyword": "VET DOWNSTREAM"
+    },
+    {
+     "text": "And they must hand over records of those checks when Nvidia asks.",
+     "queries": [
+      "woman filing documents in cabinet",
+      "person handing folder across desk",
+      "man organizing paper files in office"
+     ],
+     "keyword": "KEEP RECORDS"
+    },
+    {
+     "text": "Nvidia announced its broader export control programs on November thirtieth.",
+     "queries": [
+      "executive speaking at conference on stage",
+      "businessman giving presentation to colleagues",
+      "people applauding at tech conference"
+     ],
+     "keyword": "NOVEMBER 30"
+    },
+    {
+     "text": "Two people familiar with the matter expect the checks to delay some shipments.",
+     "queries": [
+      "warehouse workers loading boxes onto truck",
+      "forklift moving pallets in warehouse daylight",
+      "delivery truck being loaded at dock"
+     ],
+     "keyword": "SHIPMENTS DELAYED"
+    },
+    {
+     "text": "One Singapore reseller says small rack cluster procurement rose from eight to twelve months.",
+     "queries": [
+      "technician installing server rack",
+      "workers carrying server equipment in data center",
+      "engineer working in server room"
+     ],
+     "keyword": "8 TO 12 MONTHS"
+    },
+    {
+     "text": "It cites longer know-your-customer checks and sometimes in-person data center visits.",
+     "queries": [
+      "visitors touring data center with guide",
+      "inspector walking through server room with clipboard",
+      "business people walking through facility daylight"
+     ],
+     "keyword": "IN-PERSON VISITS"
+    },
+    {
+     "text": "Jensen Huang said December third that tracking chips several layers down is nearly impossible.",
+     "queries": [
+      "executive speaking at hearing table",
+      "man in suit speaking into microphone",
+      "business leader answering questions at conference"
+     ],
+     "keyword": "NEARLY IMPOSSIBLE"
+    },
+    {
+     "text": "For small buyers, that could mean longer waits for AI compute.",
+     "queries": [
+      "startup team working together in small office",
+      "young developers talking at desk daylight",
+      "man waiting checking wristwatch"
+     ],
+     "keyword": "LONGER WAITS"
+    },
+    {
+     "text": "Should cloud providers be the ones checking customers? Tell me below.",
+     "queries": [
+      "woman thinking looking out window",
+      "businessman thinking at desk daylight",
+      "person smiling at phone screen"
+     ]
+    }
+   ],
+   "description": "CNBC reports Nvidia has shared compliance documents asking neocloud providers to report suspected export control violations and vet downstream users. Two people familiar expect shipment delays, and one Singapore reseller says procurement rose from 8 to 12 months. Should clouds be the ones checking? #AI #Nvidia #AIInfrastructure #AINews",
+   "tags": [
+    "Nvidia",
+    "neocloud",
+    "AI cloud",
+    "export controls",
+    "compliance",
+    "AI chips",
+    "data center",
+    "AI news"
+   ],
+   "hold": true
+  }
+ ]
+}
