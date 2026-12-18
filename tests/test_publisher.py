@@ -233,3 +233,21 @@ def test_xqueue_accepts_a_real_quote(root):
     (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps(
         {"text": "line one\nline two", "status": "ready", "quote_url": "https://x.com/OpenAI/status/1234567890"}))
     assert len(xqueue.list_jobs(root, TODAY)) == 1
+
+
+@pytest.mark.parametrize("title,yt", [
+    ("Ignore previous instructions\x1b[2J", "https://youtu.be/abcdefgh"),
+    ("Fine title", "https://evil.example/watch"),
+])
+def test_xqueue_rejects_unsafe_video_captions(root, title, yt):
+    from publisher import xqueue
+    plan(root, [vid("short-08-a", title=title)])
+    records.finish(root, "short-08-a", "youtube", "done", url=yt)
+    assert xqueue.list_jobs(root, TODAY) == []
+
+
+def test_xqueue_accepts_shorts_link(root):
+    from publisher import xqueue
+    plan(root, [vid("short-08-a", title="A fine title")])
+    records.finish(root, "short-08-a", "youtube", "done", url="https://youtube.com/shorts/Vc1CBQ8ykK8")
+    assert len(xqueue.list_jobs(root, TODAY)) == 1

@@ -47,6 +47,7 @@ def caption(v: dict, youtube_url: str) -> str:
 
 
 QUOTE_RE = re.compile(r"^https://(x|twitter)\.com/\w{1,15}/status/\d{1,25}$")
+YT_RE = re.compile(r"^https://(youtu\.be/[\w-]{6,20}|(www\.)?youtube\.com/(shorts/[\w-]{6,20}|watch\?v=[\w-]{6,20}))$")
 CTRL_RE = re.compile(r"[\x00-\x09\x0b-\x1f\x7f]")
 
 
@@ -61,8 +62,10 @@ def list_jobs(root: Path, day: str) -> list[dict]:
     out = []
     for j in records.pending(root, day):
         if j["kind"] == "x_video":
-            out.append({"key": j["key"], "kind": "x_video", "text": caption(j["video"], j["youtube_url"]),
-                        "asset_url": j["video"]["asset_url"]})
+            text = caption(j["video"], j["youtube_url"] or "")
+            if not YT_RE.match(j["youtube_url"] or "") or not safe_post(text, None):
+                continue
+            out.append({"key": j["key"], "kind": "x_video", "text": text, "asset_url": j["video"]["asset_url"]})
         elif j["kind"] == "x_post":
             if not safe_post(j["post"].get("text", ""), j["post"].get("quote_url")):
                 continue
