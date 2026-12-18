@@ -1,9 +1,9 @@
 {
  "youtube": {
-  "state": "needs_check",
+  "state": "waiting",
   "started": "2026-12-18T13:40:33+07:00",
-  "attempts": 1,
+  "attempts": 0,
   "finished": "2026-12-18T13:41:33+07:00",
-  "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#title-textarea #textbox\")\n    - locator resolved to <div id=\"textbox\" slot=\"input\" tabindex=\"0\" role=\"textbox\" aria-required=\"true\" aria-invalid=\"false\" aria-disabled=\"false\" contenteditable=\"true\" class=\"style-scope ytcp-s"
+  "error": "owner builder: confirmed not on YouTube (blocked by Verify it's you before upload)"
  }
 }
