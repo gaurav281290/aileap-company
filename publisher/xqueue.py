@@ -20,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -51,9 +52,23 @@ YT_RE = re.compile(r"^https://(youtu\.be/[\w-]{6,20}|(www\.)?youtube\.com/(short
 CTRL_RE = re.compile(r"[\x00-\x09\x0b-\x1f\x7f]")
 
 
+EMOJI_JOINERS = {"\u200d", "\ufe0f"}  # zero-width joiner and emoji presentation selector
+
+
+def _hidden_chars(text: str) -> bool:
+    """Control, format, private-use or line/paragraph-separator characters (except newline
+    and the two characters emoji need) can hide or reorder text: reject them."""
+    for ch in text:
+        if ch == "\n" or ch in EMOJI_JOINERS:
+            continue
+        if unicodedata.category(ch)[0] == "C" or unicodedata.category(ch) in ("Zl", "Zp"):
+            return True
+    return False
+
+
 def safe_post(text: str, quote_url: str | None) -> bool:
-    """Only plain post text: under 280 chars, no control characters, a real X status link."""
-    if not text or len(text) > 280 or CTRL_RE.search(text):
+    """Only plain post text: under 280 chars, no hidden characters, a real X status link."""
+    if not text or len(text) > 280 or CTRL_RE.search(text) or _hidden_chars(text):
         return False
     return quote_url is None or bool(QUOTE_RE.match(quote_url))
 

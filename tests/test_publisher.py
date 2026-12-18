@@ -198,11 +198,11 @@ def test_platform_filter(monkeypatch):
 def test_xqueue_lists_x_jobs_with_caption(root):
     from publisher import xqueue
     plan(root, [vid("short-08-a", description="d #AI #Tech #Shorts")])
-    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/1")
+    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/abcd1234")
     (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps({"text": "hello", "status": "ready"}))
     jobs = xqueue.list_jobs(root, TODAY)
     assert [j["key"] for j in jobs] == ["short-08-a", f"xpost-{TODAY}-08"]
-    assert "https://youtu.be/1" in jobs[0]["text"] and "#AI" in jobs[0]["text"] and "#Shorts" not in jobs[0]["text"]
+    assert "https://youtu.be/abcd1234" in jobs[0]["text"] and "#AI" in jobs[0]["text"] and "#Shorts" not in jobs[0]["text"]
     assert jobs[0]["asset_url"].endswith("short-08-a.mp4")
     assert jobs[1]["text"] == "hello" and jobs[1]["asset_url"] is None
 
@@ -250,4 +250,17 @@ def test_xqueue_accepts_shorts_link(root):
     from publisher import xqueue
     plan(root, [vid("short-08-a", title="A fine title")])
     records.finish(root, "short-08-a", "youtube", "done", url="https://youtube.com/shorts/Vc1CBQ8ykK8")
+    assert len(xqueue.list_jobs(root, TODAY)) == 1
+
+
+@pytest.mark.parametrize("text", ["hi\u202eevil", "hi\u200bthere", "a\u2028b", "x\ufeff"])
+def test_xqueue_rejects_hidden_unicode(root, text):
+    from publisher import xqueue
+    (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps({"text": text, "status": "ready"}))
+    assert xqueue.list_jobs(root, TODAY) == []
+
+
+def test_xqueue_allows_emoji_sequences(root):
+    from publisher import xqueue
+    (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps({"text": "AI \U0001F468\u200d\U0001F4BB tips \u2764\ufe0f", "status": "ready"}))
     assert len(xqueue.list_jobs(root, TODAY)) == 1
