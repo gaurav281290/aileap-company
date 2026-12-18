@@ -1,0 +1,261 @@
+{
+ "date": "2026-12-19",
+ "videos": [
+  {
+   "slug": "short-03-rattle",
+   "format": "short",
+   "title": "Anthropic's Rattle: a language that proves code is correct",
+   "hook": "Code that comes with a proof",
+   "scenes": [
+    {
+     "text": "Anthropic just released a programming language that tries to prove code correct.",
+     "queries": [
+      "two developers reviewing code at bright office window",
+      "programmers working together at desk daylight",
+      "office workers talking daylight"
+     ],
+     "clip": "pixabay-68978"
+    },
+    {
+     "text": "It is called Rattle, and it is a research preview, not a finished product.",
+     "queries": [
+      "engineer testing prototype on workbench",
+      "man examining prototype in workshop",
+      "people working in bright office"
+     ],
+     "keyword": "RESEARCH PREVIEW",
+     "clip": "pixabay-273921"
+    },
+    {
+     "text": "Functions carry contracts that become proofs, checked by a proof assistant called AnTT.",
+     "queries": [
+      "hand ticking checklist on paper at sunny desk",
+      "person signing contract at table",
+      "person writing notes at desk daylight"
+     ],
+     "keyword": "CONTRACTS BECOME PROOFS",
+     "clip": "pixabay-26771"
+    },
+    {
+     "text": "Those proofs reach all the way down to x86 machine code.",
+     "queries": [
+      "engineer inspecting circuit board with magnifier",
+      "technician examining computer chip close up",
+      "person working on electronics workbench"
+     ],
+     "keyword": "DOWN TO MACHINE CODE",
+     "clip": "pixabay-150347"
+    },
+    {
+     "text": "So the compiler's promise is checked, not just trusted.",
+     "queries": [
+      "inspector checking bolts on steel bridge",
+      "mechanic inspecting engine with checklist",
+      "construction worker using level on site"
+     ],
+     "keyword": "CHECKED, NOT TRUSTED",
+     "clip": "pixabay-135892"
+    },
+    {
+     "text": "Stated goals: memory safety by default, and debug builds ten times faster than Rust.",
+     "queries": [
+      "programmer typing code at bright desk",
+      "man and woman discussing work at sunny office",
+      "people working at desks daylight"
+     ],
+     "keyword": "10X FASTER DEBUG",
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "Remember, those are goals, not measured results.",
+     "queries": [
+      "person writing goals on whiteboard",
+      "woman pointing at notes on wall daylight",
+      "people planning in bright office"
+     ],
+     "keyword": "GOALS, NOT RESULTS",
+     "clip": "pixabay-136269"
+    },
+    {
+     "text": "A verified zlib demo decompresses about one point five times faster than libdeflate.",
+     "queries": [
+      "runner crossing finish line daylight",
+      "stopwatch in hand at running track",
+      "people running outdoors morning"
+     ],
+     "keyword": "1.5X FASTER ZLIB",
+     "clip": "pixabay-139361"
+    },
+    {
+     "text": "That benchmark is preliminary, and the README says not to use it for deployment.",
+     "queries": [
+      "worker holding stop sign at construction site",
+      "person shaking head no outdoors",
+      "builder inspecting site daylight"
+     ],
+     "keyword": "NOT FOR DEPLOYMENT",
+     "clip": "pixabay-23087"
+    },
+    {
+     "text": "Would you trust code that comes with a proof? Tell me below.",
+     "queries": [
+      "developer smiling at colleague in sunny office",
+      "person closing laptop walking out of bright building",
+      "people walking outdoors daylight"
+     ],
+     "clip": "pixabay-7621"
+    }
+   ],
+   "description": "Anthropic released Rattle, a research-preview programming language that tries to prove a program correct down to x86 machine code. Its speed and safety targets are stated goals, and the README says not to use it for deployment. Would you trust code that comes with a proof? #Shorts #AI #Anthropic #AINews",
+   "tags": [
+    "Anthropic",
+    "Rattle",
+    "programming language",
+    "formal verification",
+    "Rust",
+    "AI news",
+    "artificial intelligence",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/03/videos/short-03-rattle-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/03/videos/short-03-rattle.mp4",
+   "status": "rendered",
+   "hold": true
+  },
+  {
+   "slug": "long-03-helium",
+   "format": "long",
+   "title": "Gemini Helium: Google's cheap, fast model, and what it costs",
+   "hook": "Google's cheap, fast AI worker",
+   "scenes": [
+    {
+     "text": "Google's newest AI model is built to be the fast, cheap worker.",
+     "queries": [
+      "courier scanning parcels in warehouse daylight",
+      "warehouse worker scanning packages",
+      "delivery worker carrying boxes outdoors"
+     ]
+    },
+    {
+     "text": "It is called Gemini Helium, and it launched on December eighteenth.",
+     "queries": [
+      "developer and colleague at sunny window desk",
+      "two coworkers talking at bright office",
+      "people working in office daylight"
+     ],
+     "keyword": "GEMINI HELIUM"
+    },
+    {
+     "text": "Google says it is made for high-volume work, like many tool calls at once.",
+     "queries": [
+      "busy warehouse workers sorting parcels",
+      "conveyor belt with packages daylight",
+      "many workers in busy factory"
+     ],
+     "keyword": "HIGH VOLUME"
+    },
+    {
+     "text": "Pricing is one dollar fifty per million input tokens, seven fifty for output.",
+     "queries": [
+      "coins and receipt close up on table",
+      "hand holding receipt at cafe counter",
+      "person paying at shop counter"
+     ],
+     "keyword": "$1.50 IN, $7.50 OUT"
+    },
+    {
+     "text": "Google says Helium matches Gemini Hydrogen's score using over forty percent fewer output tokens.",
+     "queries": [
+      "two runners side by side outdoors",
+      "cyclist riding fast on road daylight",
+      "people racing outdoors"
+     ],
+     "keyword": "40% FEWER TOKENS"
+    },
+    {
+     "text": "In Google's agent test, the median task cost one dollar twenty-five versus two forty-two.",
+     "queries": [
+      "grocery shopper comparing prices in supermarket",
+      "woman comparing price tags in store",
+      "person shopping daylight"
+     ],
+     "keyword": "$1.25 VS $2.42"
+    },
+    {
+     "text": "On a long-context test, it scored eighty-six point eight percent versus fifty-eight point five.",
+     "queries": [
+      "student reading long stack of papers at desk",
+      "person flipping through thick book in library",
+      "woman reading documents at sunny table"
+     ],
+     "keyword": "86.8 VS 58.5"
+    },
+    {
+     "text": "Prompt-injection attacks worked one point three percent of the time, versus three point seven.",
+     "queries": [
+      "security guard checking entrance daylight",
+      "person locking door outdoors",
+      "guard at building gate"
+     ],
+     "keyword": "1.3% VS 3.7%"
+    },
+    {
+     "text": "Developers can use it in the Gemini API, Google AI Studio, and Antigravity.",
+     "queries": [
+      "developer working with colleague at sunny window",
+      "programmers collaborating at bright office",
+      "people typing at desks daylight"
+     ],
+     "keyword": "FOR DEVELOPERS"
+    },
+    {
+     "text": "Free Gemini app users get it through auto model selection when it fits.",
+     "queries": [
+      "woman using smartphone at cafe",
+      "small business owner checking phone at cafe counter",
+      "person using smartphone daylight"
+     ],
+     "keyword": "FREE IN GEMINI APP"
+    },
+    {
+     "text": "Google also positions it as a fast helper beside bigger models like Gemini Neon.",
+     "queries": [
+      "barista working beside cafe owner at counter",
+      "two chefs cooking together in kitchen",
+      "coworkers helping each other daylight"
+     ],
+     "keyword": "FAST HELPER"
+    },
+    {
+     "text": "All of these benchmark numbers come from Google, not independent testers.",
+     "queries": [
+      "person reading report with skeptical look",
+      "man reviewing documents at sunny desk",
+      "woman checking paperwork at table"
+     ],
+     "keyword": "COMPANY-REPORTED"
+    },
+    {
+     "text": "Would you use a cheaper, faster model? Tell me below.",
+     "queries": [
+      "woman thinking looking out sunny window",
+      "person smiling at phone outdoors",
+      "people talking at cafe table"
+     ]
+    }
+   ],
+   "description": "Google says Gemini Helium, launched December 18, is a fast, cheap model for high-volume work, priced at 1.50 dollars per million input tokens and 7.50 for output. The benchmark numbers in this video are company-reported. Would you use a cheaper, faster model? #AI #Gemini #Google #AINews",
+   "tags": [
+    "Gemini Helium",
+    "Google",
+    "Gemini",
+    "AI pricing",
+    "AI models",
+    "AI news",
+    "artificial intelligence",
+    "tech news"
+   ],
+   "hold": true
+  }
+ ]
+}
