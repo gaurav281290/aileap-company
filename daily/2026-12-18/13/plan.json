@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-18",
+  "videos": [
+    {
+      "slug": "short-13-inkling",
+      "format": "short",
+      "title": "A new AI that listens while it talks: Inkling Interaction",
+      "hook": "An AI that listens while it talks",
+      "scenes": [
+        {
+          "text": "Mira Murati's AI lab just previewed a model that listens while talking.",
+          "queries": [
+            "woman talking to smartphone outdoors",
+            "person speaking to phone assistant",
+            "person using smartphone daylight"
+          ],
+          "clip": "coverr-aOXPr5dSHE"
+        },
+        {
+          "text": "It is called Inkling Interaction, from Thinking Machines Lab, launched December seventeenth.",
+          "queries": [
+            "laptop on desk showing website",
+            "person typing on laptop in office",
+            "person using computer daylight"
+          ],
+          "keyword": "INKLING INTERACTION",
+          "clip": "pixabay-29879"
+        },
+        {
+          "text": "It decides from context whether to speak or stay quiet.",
+          "queries": [
+            "two friends talking at cafe table",
+            "person listening to colleague",
+            "people talking outdoors"
+          ],
+          "keyword": "SPEAK OR STAY QUIET",
+          "clip": "coverr-rC6nfdYJsf"
+        },
+        {
+          "text": "It can hand harder tasks to background agents while you keep talking.",
+          "queries": [
+            "person talking while typing on laptop",
+            "woman working on laptop at desk",
+            "office workers at computers"
+          ],
+          "keyword": "BACKGROUND AGENTS",
+          "clip": "coverr-GiGXfTS1OU"
+        },
+        {
+          "text": "The free web demo is open to people in the United States.",
+          "queries": [
+            "person using laptop at home",
+            "woman browsing website on laptop",
+            "hands typing on keyboard"
+          ],
+          "keyword": "FREE DEMO",
+          "clip": "pixabay-92480"
+        },
+        {
+          "text": "Sessions are capped at six minutes and fifteen per day.",
+          "queries": [
+            "hand holding stopwatch",
+            "wall clock close up",
+            "person looking at wristwatch"
+          ],
+          "keyword": "SIX MINUTES",
+          "clip": "pixabay-43295"
+        },
+        {
+          "text": "The company says it scores eighty-six point nine against Google's eighty-six point six.",
+          "queries": [
+            "data chart on laptop screen",
+            "analyst looking at graph on monitor",
+            "person reviewing charts at desk"
+          ],
+          "keyword": "COMPANY SAYS",
+          "clip": "coverr-YKIestdf4o"
+        },
+        {
+          "text": "It starts speaking slower: zero point five five seconds, versus zero point four one.",
+          "queries": [
+            "person waiting looking at phone",
+            "man checking wristwatch waiting",
+            "hourglass sand falling"
+          ],
+          "keyword": "SLOWER TO SPEAK",
+          "clip": "pixabay-83869"
+        },
+        {
+          "text": "The demo checks video once per second, so it can miss fast motion.",
+          "queries": [
+            "person waving at webcam video call",
+            "woman on video call laptop",
+            "webcam on laptop close up"
+          ],
+          "keyword": "MISSES FAST MOTION",
+          "clip": "pixabay-130649"
+        },
+        {
+          "text": "Would you talk to an AI that knows when to stay quiet?",
+          "queries": [
+            "woman thinking looking at smartphone",
+            "person smiling at phone screen",
+            "person using smartphone daylight"
+          ],
+          "clip": "pixabay-154834"
+        }
+      ],
+      "description": "Thinking Machines Lab opened a limited preview of Inkling Interaction, a real-time model for voice, video and screen sharing that listens and talks at once. There is a free six-minute web demo in the U.S.; the benchmark numbers against Google are company-reported, and it starts speaking slower. Would you use it? #Shorts #AI #ThinkingMachines #AINews",
+      "tags": [
+        "Thinking Machines",
+        "Inkling Interaction",
+        "Mira Murati",
+        "voice AI",
+        "real-time AI",
+        "AI news",
+        "artificial intelligence",
+        "tech news"
+      ],
+      "sheet": "daily/2026-12-18/13/videos/short-13-inkling-sheet.jpg",
+      "file": "daily/2026-12-18/13/videos/short-13-inkling.mp4",
+      "status": "rendered",
+      "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-13/short-13-inkling.mp4"
+    },
+    {
+      "slug": "long-13-micron",
+      "format": "long",
+      "title": "Micron's quarter: $63.6B in sales, up from $13.6B a year ago",
+      "hook": "Micron's profit now beats last year's sales",
+      "scenes": [
+        {
+          "text": "Micron's adjusted profit last quarter was bigger than its revenue a year earlier.",
+          "queries": [
+            "computer memory chip close up",
+            "circuit board macro",
+            "semiconductor chip on motherboard"
+          ],
+          "clip": "pixabay-60574"
+        },
+        {
+          "text": "Micron reported its fiscal first quarter results on December seventeenth.",
+          "queries": [
+            "office building exterior glass daylight",
+            "business people walking into office",
+            "corporate office building daytime"
+          ],
+          "keyword": "Q1 RESULTS",
+          "clip": "pixabay-123938"
+        },
+        {
+          "text": "Revenue hit sixty-three point six billion dollars, versus thirteen point six a year ago.",
+          "queries": [
+            "stack of dollar bills",
+            "financial chart rising on monitor",
+            "hands counting money"
+          ],
+          "keyword": "63.6 BILLION",
+          "clip": "coverr-x72d8Prmz2"
+        },
+        {
+          "text": "That is about four point seven times last year's figure.",
+          "queries": [
+            "bar chart growing on screen",
+            "business growth graph presentation",
+            "analyst pointing at chart"
+          ],
+          "keyword": "4.7 TIMES",
+          "clip": "pixabay-268230"
+        },
+        {
+          "text": "It is also up seventeen percent from the previous quarter's fifty-four point two billion.",
+          "queries": [
+            "person reading financial report",
+            "businessman reviewing documents desk",
+            "calculator and papers on desk"
+          ],
+          "keyword": "UP 17 PERCENT",
+          "clip": "pixabay-273927"
+        },
+        {
+          "text": "Adjusted net income was forty-five point nine billion, on an eighty-seven percent gross margin.",
+          "queries": [
+            "accountant using calculator",
+            "financial analyst at computer",
+            "stock market data on monitor"
+          ],
+          "keyword": "87 PERCENT MARGIN",
+          "clip": "pixabay-40811"
+        },
+        {
+          "text": "A year earlier, that margin was fifty-six point eight percent.",
+          "queries": [
+            "line graph on laptop screen",
+            "person comparing charts on paper",
+            "business meeting looking at graphs"
+          ],
+          "keyword": "WAS 56.8",
+          "clip": "pixabay-29879"
+        },
+        {
+          "text": "Over the year, adjusted free cash flow rose to thirty-six point five billion.",
+          "queries": [
+            "cash register money close up",
+            "person holding banknotes",
+            "businesswoman reviewing finances laptop"
+          ],
+          "keyword": "36.5 BILLION CASH",
+          "clip": "pixabay-172892"
+        },
+        {
+          "text": "Core data center revenue jumped from two point four to twenty point nine billion.",
+          "queries": [
+            "server racks in data center",
+            "rows of servers blinking lights",
+            "data center technician walking"
+          ],
+          "keyword": "DATA CENTER",
+          "clip": "pixabay-14900"
+        },
+        {
+          "text": "That is roughly eight point eight times higher in one year.",
+          "queries": [
+            "server room corridor",
+            "network cables in server rack",
+            "engineer checking servers"
+          ],
+          "keyword": "8.8 TIMES",
+          "clip": "pixabay-14907"
+        },
+        {
+          "text": "Next quarter, Micron guides revenue near sixty-eight billion, give or take one point five.",
+          "queries": [
+            "person looking ahead at horizon",
+            "businessman looking at skyline daytime",
+            "stock chart on monitor close up"
+          ],
+          "keyword": "GUIDE 68 BILLION",
+          "clip": "coverr-YKIestdf4o"
+        },
+        {
+          "text": "The CEO says revenue and earnings per share beat the top of guidance.",
+          "queries": [
+            "executive speaking at conference",
+            "businessman giving presentation",
+            "man in suit speaking microphone"
+          ],
+          "keyword": "BEAT GUIDANCE",
+          "clip": "pixabay-95126"
+        },
+        {
+          "text": "Is this a lasting memory boom, or a peak? Tell me below.",
+          "queries": [
+            "person thinking at desk",
+            "woman thinking looking out window",
+            "businessman thinking with laptop"
+          ],
+          "clip": "pixabay-215188"
+        }
+      ],
+      "description": "Micron's fiscal Q1 2027 filing shows revenue of 63.6 billion dollars, up from 13.6 billion a year earlier, with an 87 percent non-GAAP gross margin. The company guides about 68 billion dollars for next quarter. Is this a lasting boom or a peak? #AI #Micron #Semiconductors #AINews",
+      "tags": [
+        "Micron",
+        "memory chips",
+        "earnings",
+        "AI chips",
+        "data center",
+        "semiconductors",
+        "tech news",
+        "AI news"
+      ],
+      "sheet": "daily/2026-12-18/13/videos/long-13-micron-sheet.jpg",
+      "file": "daily/2026-12-18/13/videos/long-13-micron.mp4",
+      "status": "rendered",
+      "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-13/long-13-micron.mp4"
+    }
+  ]
+}

@@ -13,3 +13,8 @@ Append-only. One row per job. Newest at the bottom.
 | 05:10 | 2026-12-18 scouts | morning scouts | research | done: 5 ideas, niche scout empty (X unreadable) | company/scouts/2026-12-18.md |
 | 05:12 | 2026-12-18 scouts | growth notes | growth | done: no metrics, no double-down | company/scouts/2026-12-18.md |
 | 05:13 | 2026-12-18 scouts | Level 2: record metrics in published/*.json | manager | decided: needed for Sunday baseline | company/reports/2026-12-18-scouts.md |
+| 13:40 | 2026-12-18 13 production | trend check | research | done: Inkling Interaction (short), Micron Q1 FY2027 (long) | daily/2026-12-18/13/research.md |
+| 13:40 | 2026-12-18 13 production | plan.json | writer | done: Manager gate checked (10/13 scenes, titles 58/60 chars, figures match SEC 8-K facts; 17% QoQ verified 63,613/54,229) | daily/2026-12-18/13/plan.json |
+| 13:40 | 2026-12-18 13 production | native X post | manager | skipped: hour 13 not an X-post hour | - |
+| 13:40 | 2026-12-18 13 production | render | producer | done with flaws: both rendered (8.78/8.81 MB); re-render round not run (Bash permission denied); 5 weak frames remain | daily/2026-12-18/13/videos/ |
+| 13:40 | 2026-12-18 13 production | run check | growth | done: no metrics, no double-down | - |

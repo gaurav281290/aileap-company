@@ -20,3 +20,13 @@ Note: Google Trends page did not render via fetch; used trends24 + WebSearch.
 6. Anthropic internal agents 43,000 vs 5,300 staff (aggregator only). Fit 3 — unverified.
 Skipped: Anthropic ~$17B Nvidia loan — not confirmed; trends24 returned 403.
 
+# Topics — 2026-12-18 13:10 (+07)
+
+1. Micron fiscal Q1 2027: revenue $63.6B vs $13.6B a year ago, Q2 guide $68B (SEC 8-K, Dec 17). Fit 5. → LONG
+2. Thinking Machines launches Inkling Interaction real-time model, limited preview, free US demo (TechCrunch, Dec 17). Fit 5. → SHORT
+3. CES 2027 preview (LG 116-inch Micro RGB TV, LG 45-inch OLED, HP Nova Lake laptop; Notebookcheck through Dec 17). Fit 4 — better closer to Jan 6.
+4. Thinking Machines raising at ~$40B valuation (Wired via TechCrunch). Fit 3 — secondhand.
+5. Micron stock reaction / HBM detail — unverified, not found for Dec 2026. Fit 3.
+Skipped: Siri caps, Nano Banana 3, Gemini Duplex 1, OpenAI funding (excluded by Manager / covered).
+Note: trends24 403; Google Trends not rendered; used SEC, TechCrunch, WebSearch.
+
