@@ -14,6 +14,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -55,6 +56,7 @@ def finish(root: Path, date: str, hour: str, repo: str, dry: bool, success: bool
             post["hold"] = True
             _write(xp, post)
 
+    old_rel = json.loads((root / "company/state.json").read_text()).get("released", {}) if (root / "company/state.json").exists() else {}
     plan_path = root / "daily" / date / hour / "plan.json"
     if plan_path.exists():
         plan = json.loads(plan_path.read_text())
@@ -67,8 +69,11 @@ def finish(root: Path, date: str, hour: str, repo: str, dry: bool, success: bool
             ok = (v.get("status") == "rendered" and v.get("checked") is True and SLUG_RE.match(slug)
                   and f is not None and not f.is_symlink() and f.suffix == ".mp4" and f.is_file()
                   and f.resolve().parent == videos_dir and f.name == f"{slug}.mp4")
+            if ok and f"{date}-{hour}-{slug}" in old_rel:
+                continue  # already approved: never replace a released file
             if ok:  # always upload this run's own checked file; never trust a link from the plan
                 v.pop("asset_url", None)
+                v["sha256"] = hashlib.sha256(f.read_bytes()).hexdigest()
                 todo.append(v)
                 files.append(str(f.resolve()))
             elif not ok:
@@ -79,7 +84,8 @@ def finish(root: Path, date: str, hour: str, repo: str, dry: bool, success: bool
         for v in plan["videos"]:
             if not live_ok:
                 v["hold"] = True
-            elif not v.get("hold") and v.get("asset_url", "").split("/download/")[-1].startswith("run-"):
+            elif (not v.get("hold") and v.get("sha256") and f"{date}-{hour}-{v['slug']}" not in old_rel
+                  and v.get("asset_url", "").split("/download/")[-1].startswith("run-")):
                 released[f"{date}-{hour}-{v['slug']}"] = fingerprint(v)
         _write(plan_path, plan)
 

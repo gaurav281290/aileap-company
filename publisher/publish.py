@@ -69,7 +69,9 @@ def download_path(url: str) -> Path:
     return WORK / tag / name
 
 
-def download(url: str) -> str:
+def download(url: str, sha256: str) -> str:
+    """Download a release MP4 and refuse it unless it is exactly the approved file."""
+    import hashlib
     if not records.valid_asset(url):
         raise ValueError(f"refusing to download {url!r}")
     dest = download_path(url)
@@ -78,6 +80,9 @@ def download(url: str) -> str:
         tmp = dest.with_suffix(".part")
         urllib.request.urlretrieve(url, tmp)
         tmp.rename(dest)
+    if hashlib.sha256(dest.read_bytes()).hexdigest() != sha256:
+        dest.unlink()
+        raise ValueError("downloaded video does not match the approved file")
     return str(dest)
 
 
@@ -148,7 +153,7 @@ async def run_one(page, platform: str, job: dict) -> None:
     records.start(ROOT, key, platform)
     try:
         if job["kind"] == "youtube":
-            v = {**job["video"], "file": download(job["video"]["asset_url"])}
+            v = {**job["video"], "file": download(job["video"]["asset_url"], job["video"]["sha256"])}
             url = await upload.upload_one(page, v)  # sets v["_handed_off"] once the file is given to YouTube
             records.finish(ROOT, key, platform, "done", url=url)
             records.log_csv(ROOT, key, v, job["date"], url)
@@ -158,7 +163,7 @@ async def run_one(page, platform: str, job: dict) -> None:
             who = await x_account(page)
             if f"@{HANDLE}".lower() not in who.lower():
                 raise RuntimeError(f"WRONG_ACCOUNT: {who.strip()[:40]}")
-            v = {**job["video"], "file": download(job["video"]["asset_url"]), "url": job["youtube_url"]}
+            v = {**job["video"], "file": download(job["video"]["asset_url"], job["video"]["sha256"]), "url": job["youtube_url"]}
             records.finish(ROOT, key, platform, "done", url=await post_x.post_one(page, v))
         else:
             text = job["post"]["text"] + (f"\n\n{job['post']['quote_url']}" if job["post"].get("quote_url") else "")

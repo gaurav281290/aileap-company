@@ -198,7 +198,8 @@ def pending(root: Path, today: str, platforms=frozenset({"youtube", "x"})) -> li
             if v.get("status") != "rendered" or v.get("hold") or not SLUG_RE.match(slug):
                 continue
             key = video_key(date, hour, slug)
-            if released.get(key) != fingerprint(v) or not valid_asset(v.get("asset_url", "")):
+            if (released.get(key) != fingerprint(v) or not valid_asset(v.get("asset_url", ""))
+                    or not re.fullmatch(r"[0-9a-f]{64}", v.get("sha256", ""))):
                 continue
             rec = load(root, key)
             yt = rec.get("youtube", {})

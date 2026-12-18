@@ -115,3 +115,17 @@ def test_live_run_always_uploads_its_own_checked_file(root):
     ups = []
     run(root, dry=False, ok=True, uploads=ups)
     assert ups == [(f"run-{DATE}-{HOUR}", ["short-08-a.mp4"])]
+
+
+def test_video_gets_a_file_checksum_before_approval(root):
+    import hashlib
+    run(root, dry=False, ok=True, uploads=[])
+    v = plan(root)["videos"][0]
+    assert v["sha256"] == hashlib.sha256(b"x").hexdigest()
+
+
+def test_already_released_video_is_not_uploaded_again(root):
+    run(root, dry=False, ok=True, uploads=[])
+    ups = []
+    run(root, dry=False, ok=True, uploads=ups)
+    assert ups == [] or all(files == [] for _, files in ups)

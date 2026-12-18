@@ -81,7 +81,8 @@ def list_jobs(root: Path, day: str) -> list[dict]:
             text = caption(j["video"], j["youtube_url"] or "")
             if not YT_RE.match(j["youtube_url"] or "") or not safe_post(text, None):
                 continue
-            out.append({"key": j["key"], "kind": "x_video", "text": text, "asset_url": j["video"]["asset_url"]})
+            out.append({"key": j["key"], "kind": "x_video", "text": text, "asset_url": j["video"]["asset_url"],
+                        "sha256": j["video"]["sha256"]})
         elif j["kind"] == "x_post":
             if not safe_post(j["post"].get("text", ""), j["post"].get("quote_url")):
                 continue
@@ -105,6 +106,10 @@ def fetch(root: Path, key: str) -> str:
         tmp = dest.with_suffix(".part")
         urllib.request.urlretrieve(job["asset_url"], tmp)
         tmp.rename(dest)
+    import hashlib
+    if hashlib.sha256(dest.read_bytes()).hexdigest() != job["sha256"]:
+        dest.unlink()
+        raise ValueError("downloaded video does not match the approved file")
     return str(dest)
 
 

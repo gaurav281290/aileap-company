@@ -45,7 +45,7 @@ def plan(root, videos, hour="08", date=TODAY, released=True):
 
 
 def vid(slug, **kw):
-    return {"slug": slug, "status": "rendered", "asset_url": ASSET.format(slug), "title": slug, **kw}
+    return {"slug": slug, "status": "rendered", "asset_url": ASSET.format(slug), "title": slug, "sha256": "0" * 64, **kw}
 
 
 K = "2026-12-18-08-short-08-a"
@@ -407,3 +407,23 @@ def test_fingerprint_covers_every_field_except_bookkeeping():
     assert records.fingerprint({**v, "slug": "other"}) != fp
     for k in ["status", "hold", "error", "url", "file", "sheet", "checked", "warning"]:
         assert records.fingerprint({**v, k: "anything"}) == fp, k
+
+
+def test_downloaded_file_must_match_the_approved_checksum(tmp_path, monkeypatch):
+    import hashlib
+    from publisher import publish
+    monkeypatch.setattr(publish, "WORK", tmp_path)
+    url = ASSET.format("short-08-a")
+    def fake(u, dest):
+        Path(dest).write_bytes(b"tampered")
+    monkeypatch.setattr(publish.urllib.request, "urlretrieve", fake)
+    with pytest.raises(ValueError):
+        publish.download(url, hashlib.sha256(b"original").hexdigest())
+    assert publish.download(url, hashlib.sha256(b"tampered").hexdigest()).endswith("short-08-a.mp4")
+
+
+def test_video_without_checksum_is_not_pending(root):
+    v = vid("short-08-a")
+    v.pop("sha256", None)
+    plan(root, [v])
+    assert records.pending(root, today=TODAY) == []
