@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""X posting queue for the owner's Mac (X refuses logins from the VPS).
+
+A scheduled Claude task on the Mac posts with Claude in Chrome (the owner's normal
+Chrome, signed in as @AiLeapPro) and records each post here:
+
+    python3 -m publisher.xqueue list               # JSON: pending X jobs (key, kind, text, asset_url)
+    python3 -m publisher.xqueue fetch <key>        # download the job's video, print its local path
+    python3 -m publisher.xqueue start <key>        # mark started (an interrupted post is never retried)
+    python3 -m publisher.xqueue done <key> <url>
+    python3 -m publisher.xqueue failed <key> <reason>
+    python3 -m publisher.xqueue blocked <reason>   # X limit / lock / login page: stop X, alert owner
+    python3 -m publisher.xqueue sync               # commit company/published/*.x.json and push
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.request
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO))
+from publisher import records  # noqa: E402
+
+ROOT = Path(os.environ.get("AILEAP_ROOT") or REPO)
+WORK = Path(os.environ.get("AILEAP_WORK", Path.home() / ".aileap-work"))
+
+
+def today() -> str:
+    return dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).strftime("%Y-%m-%d")
+
+
+def caption(v: dict, youtube_url: str) -> str:
+    """Title + YouTube link + up to 3 hashtags, under 280 characters (a link counts as 23)."""
+    tags = [t for t in re.findall(r"#\w+", v.get("description", "")) if t.lower() != "#shorts"][:3] or ["#AI", "#Tech"]
+    tail = " ".join(tags)
+    head = v["title"].strip()
+    budget = 280 - 23 - len(tail) - 4
+    if len(head) > budget:
+        head = head[: budget - 1].rstrip() + "…"
+    return f"{head}\n\n{youtube_url}\n{tail}"
+
+
+def list_jobs(root: Path, day: str) -> list[dict]:
+    out = []
+    for j in records.pending(root, day):
+        if j["kind"] == "x_video":
+            out.append({"key": j["key"], "kind": "x_video", "text": caption(j["video"], j["youtube_url"]),
+                        "asset_url": j["video"]["asset_url"]})
+        elif j["kind"] == "x_post":
+            text = j["post"]["text"] + (f"\n\n{j['post']['quote_url']}" if j["post"].get("quote_url") else "")
+            out.append({"key": j["key"], "kind": "x_post", "text": text, "asset_url": None})
+    return out
+
+
+def start(root: Path, key: str) -> None:
+    records.start(root, key, "x")
+
+
+def fetch(root: Path, key: str) -> str:
+    job = next(j for j in list_jobs(root, today()) if j["key"] == key)
+    if not job["asset_url"] or not records.valid_asset(job["asset_url"]):
+        raise ValueError("this job has no downloadable video")
+    WORK.mkdir(parents=True, exist_ok=True)
+    dest = WORK / Path(job["asset_url"]).name
+    if not dest.exists():
+        urllib.request.urlretrieve(job["asset_url"], dest)
+    return str(dest)
+
+
+def sync(root: Path) -> None:
+    git = lambda *a: subprocess.run(["git", *a], cwd=root, capture_output=True, text=True)  # noqa: E731
+    git("add", "company/published")
+    if git("diff", "--cached", "--quiet").returncode != 0:
+        git("commit", "-qm", f"x-poster: {dt.datetime.now():%Y-%m-%d %H:%M}")
+    for _ in range(3):
+        if git("pull", "-q", "--rebase").returncode == 0 and git("push", "-q").returncode == 0:
+            return
+    raise SystemExit("push failed")
+
+
+def main(argv: list[str]) -> None:
+    cmd, args = (argv[0] if argv else ""), argv[1:]
+    if cmd == "list":
+        subprocess.run(["git", "pull", "-q", "--rebase"], cwd=ROOT)
+        for key, platform in records.recover(ROOT):
+            if platform == "x":
+                print(f"warning: {key} was interrupted mid-post; check x.com/AiLeapPro", file=sys.stderr)
+        print(json.dumps(list_jobs(ROOT, today()), indent=1, ensure_ascii=False))
+    elif cmd == "fetch" and len(args) == 1:
+        print(fetch(ROOT, args[0]))
+    elif cmd == "start" and len(args) == 1:
+        start(ROOT, args[0])
+    elif cmd == "done" and len(args) == 2:
+        records.finish(ROOT, args[0], "x", "done", url=args[1])
+    elif cmd == "failed" and len(args) >= 2:
+        records.finish(ROOT, args[0], "x", "failed", error=" ".join(args[1:]))
+    elif cmd == "blocked" and args:
+        records.block(ROOT, "x", " ".join(args))
+    elif cmd == "sync":
+        sync(ROOT)
+    else:
+        sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

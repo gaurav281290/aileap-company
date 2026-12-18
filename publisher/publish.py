@@ -7,6 +7,8 @@ git pull -> recover interrupted jobs -> publish what is ready (YouTube first, th
     python3 -m publisher.publish            # one tick
     python3 -m publisher.publish --check    # list pending jobs + check both sign-ins, publish nothing
 """
+from __future__ import annotations
+
 import asyncio
 import datetime as dt
 import fcntl
@@ -30,6 +32,12 @@ X_PORT = int(os.environ.get("AILEAP_X_PORT", "9335"))
 HANDLE = "AiLeapPro"
 BLOCK_WORDS = ["not_signed_in", "sign in", "verify it's you", "verify it’s you", "upload limit", "limit reached",
                "locked", "suspended", "unusual activity", "strike", "refused the post", "wrong_account"]
+
+
+def allowed_platforms() -> set[str]:
+    """AILEAP_PLATFORMS=youtube on the VPS (X logins from it are refused); default both."""
+    raw = os.environ.get("AILEAP_PLATFORMS", "youtube,x")
+    return {p.strip() for p in raw.split(",") if p.strip() in ("youtube", "x")}
 
 
 def classify(error_text: str) -> str:
@@ -188,7 +196,8 @@ async def tick(check_only: bool) -> None:
         return
     for key, platform in records.recover(ROOT):
         alert(f"{key} on {platform} was interrupted mid-upload. Check the channel; it will not be retried.")
-    jobs = records.pending(ROOT, today())
+    allowed = allowed_platforms()
+    jobs = [j for j in records.pending(ROOT, today()) if ("youtube" if j["kind"] == "youtube" else "x") in allowed]
     print(f"{len(jobs)} pending: " + ", ".join(f"{j['kind']}:{j['key']}" for j in jobs))
     if not jobs and not check_only:
         commit_and_push()
@@ -203,11 +212,12 @@ async def tick(check_only: bool) -> None:
                 await page.close()
                 chrome.stop_chrome(port)
             return
+        allowed = allowed_platforms()
         yt = [j for j in jobs if j["kind"] == "youtube"]
-        if yt:
+        if yt and "youtube" in allowed:
             await run_platform(p, "youtube", yt)
         x_jobs = [j for j in records.pending(ROOT, today()) if j["kind"] in ("x_video", "x_post")]
-        if x_jobs:
+        if x_jobs and "x" in allowed:
             await run_platform(p, "x", x_jobs)
     commit_and_push()
 

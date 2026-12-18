@@ -176,3 +176,41 @@ def test_tick_with_nothing_pending_never_starts_a_browser(root, monkeypatch):
 def test_held_x_post_skipped(root):
     (root / f"company/xposts/{TODAY}-04.json").write_text(json.dumps({"text": "hi", "status": "ready", "hold": True}))
     assert records.pending(root, today=TODAY) == []
+
+
+def test_x_records_live_in_their_own_file(root):
+    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/1")
+    records.finish(root, "short-08-a", "x", "done", url="https://x.com/AiLeapPro/status/1")
+    assert json.loads((root / "company/published/short-08-a.json").read_text()) .get("x") is None
+    assert json.loads((root / "company/published/short-08-a.x.json").read_text())["x"]["state"] == "done"
+    rec = records.load(root, "short-08-a")
+    assert rec["youtube"]["state"] == "done" and rec["x"]["state"] == "done"
+
+
+def test_platform_filter(monkeypatch):
+    from publisher import publish
+    monkeypatch.setenv("AILEAP_PLATFORMS", "youtube")
+    assert publish.allowed_platforms() == {"youtube"}
+    monkeypatch.delenv("AILEAP_PLATFORMS")
+    assert publish.allowed_platforms() == {"youtube", "x"}
+
+
+def test_xqueue_lists_x_jobs_with_caption(root):
+    from publisher import xqueue
+    plan(root, [vid("short-08-a", description="d #AI #Tech #Shorts")])
+    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/1")
+    (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps({"text": "hello", "status": "ready"}))
+    jobs = xqueue.list_jobs(root, TODAY)
+    assert [j["key"] for j in jobs] == ["short-08-a", f"xpost-{TODAY}-08"]
+    assert "https://youtu.be/1" in jobs[0]["text"] and "#AI" in jobs[0]["text"] and "#Shorts" not in jobs[0]["text"]
+    assert jobs[0]["asset_url"].endswith("short-08-a.mp4")
+    assert jobs[1]["text"] == "hello" and jobs[1]["asset_url"] is None
+
+
+def test_xqueue_done_and_interrupted(root):
+    from publisher import xqueue
+    plan(root, [vid("short-08-a")])
+    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/1")
+    xqueue.start(root, "short-08-a")
+    assert records.recover(root) == [("short-08-a", "x")]
+    assert xqueue.list_jobs(root, TODAY) == []

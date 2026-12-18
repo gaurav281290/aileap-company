@@ -34,20 +34,26 @@ def _pub(root: Path) -> Path:
     return Path(root) / "company/published"
 
 
-def _path(root: Path, key: str) -> Path:
+def _path(root: Path, key: str, platform: str = "youtube") -> Path:
+    """YouTube records in <key>.json (written by the VPS), X records in <key>.x.json
+    (written by whichever machine posts to X), so the two never edit the same file."""
     if not valid_key(key):
         raise ValueError(f"bad record key {key!r}")
-    return _pub(root) / f"{key}.json"
+    return _pub(root) / (f"{key}.x.json" if platform == "x" else f"{key}.json")
 
 
 def load(root: Path, key: str) -> dict:
-    p = _path(root, key)
-    return json.loads(p.read_text()) if p.exists() else {}
+    rec = {}
+    for platform in ("youtube", "x"):
+        p = _path(root, key, platform)
+        if p.exists():
+            rec[platform] = json.loads(p.read_text()).get(platform, {})
+    return {k: v for k, v in rec.items() if v}
 
 
-def _save(root: Path, key: str, rec: dict) -> None:
+def _save_platform(root: Path, key: str, platform: str, data: dict) -> None:
     _pub(root).mkdir(parents=True, exist_ok=True)
-    _path(root, key).write_text(json.dumps(rec, indent=1) + "\n")
+    _path(root, key, platform).write_text(json.dumps({platform: data}, indent=1) + "\n")
 
 
 def _now() -> str:
@@ -55,22 +61,20 @@ def _now() -> str:
 
 
 def start(root: Path, key: str, platform: str) -> None:
-    _path(root, key)
-    rec = load(root, key)
-    p = rec.setdefault(platform, {})
+    _path(root, key, platform)
+    p = load(root, key).get(platform, {})
     p.update(state="uploading", started=_now(), attempts=p.get("attempts", 0) + 1)
-    _save(root, key, rec)
+    _save_platform(root, key, platform, p)
 
 
 def finish(root: Path, key: str, platform: str, state: str, url: str | None = None, error: str | None = None) -> None:
-    rec = load(root, key)
-    p = rec.setdefault(platform, {})
+    p = load(root, key).get(platform, {})
     p.update(state=state, finished=_now())
     if url:
         p["url"] = url
     if error:
         p["error"] = error[:500]
-    _save(root, key, rec)
+    _save_platform(root, key, platform, p)
 
 
 def recover(root: Path) -> list[tuple[str, str]]:
@@ -79,15 +83,12 @@ def recover(root: Path) -> list[tuple[str, str]]:
     for f in sorted(_pub(root).glob("*.json")):
         if f.name.startswith("_"):
             continue
-        rec = json.loads(f.read_text())
-        changed = False
-        for platform, p in rec.items():
+        key = f.name[:-len(".x.json")] if f.name.endswith(".x.json") else f.stem
+        for platform, p in json.loads(f.read_text()).items():
             if isinstance(p, dict) and p.get("state") == "uploading":
                 p["state"] = "needs_check"
-                found.append((f.stem, platform))
-                changed = True
-        if changed:
-            _save(root, f.stem, rec)
+                _save_platform(root, key, platform, p)
+                found.append((key, platform))
     return found
 
 
@@ -154,7 +155,7 @@ def pending(root: Path, today: str) -> list[dict]:
             elif "youtube" not in stop and v["slug"] not in csv_done and _can_try(yt):
                 jobs.append({"kind": "youtube", "key": v["slug"], "video": v, "plan": str(plan_path), "date": date})
     posted_today: dict[str, int] = {}
-    for f in sorted(root.glob("company/published/xpost-*.json")):
+    for f in sorted(root.glob("company/published/xpost-*.x.json")):
         if json.loads(f.read_text()).get("x", {}).get("state") == "done":
             d = f.stem[len("xpost-"):len("xpost-") + 10]
             posted_today[d] = posted_today.get(d, 0) + 1
