@@ -1,8 +1,7 @@
 name: weekly
 on:
-  # Schedules stay off until switch-over (plan Task 7).
-  # schedule:
-  #   - cron: "0 2 * * 0"
+  schedule:
+    - cron: "0 2 * * 0"
   workflow_dispatch:
     inputs:
       dry_run:

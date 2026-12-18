@@ -1,8 +1,7 @@
 name: scouts
 on:
-  # Schedules stay off until switch-over (plan Task 7).
-  # schedule:
-  #   - cron: "0 12 * * *"
+  schedule:
+    - cron: "0 12 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
