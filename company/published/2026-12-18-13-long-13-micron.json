@@ -1,9 +1,10 @@
 {
  "youtube": {
-  "state": "waiting",
-  "started": "2026-12-18T13:41:39+07:00",
-  "attempts": 0,
-  "finished": "2026-12-18T13:42:44+07:00",
-  "error": "owner builder: confirmed not on YouTube (blocked by Verify it's you before upload)"
+  "state": "done",
+  "started": "2026-12-18T13:57:32+07:00",
+  "attempts": 1,
+  "finished": "2026-12-18T13:58:30+07:00",
+  "error": "owner builder: confirmed not on YouTube (blocked by Verify it's you before upload)",
+  "url": "https://youtu.be/_cNvrBsozdg"
  }
 }
