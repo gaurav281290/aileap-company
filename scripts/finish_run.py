@@ -67,9 +67,8 @@ def finish(root: Path, date: str, hour: str, repo: str, dry: bool, success: bool
             ok = (v.get("status") == "rendered" and v.get("checked") is True and SLUG_RE.match(slug)
                   and f is not None and not f.is_symlink() and f.suffix == ".mp4" and f.is_file()
                   and f.resolve().parent == videos_dir and f.name == f"{slug}.mp4")
-            expected = f"https://github.com/{repo}/releases/download/{tag}/{slug}.mp4"
-            if ok and v.get("asset_url") != expected:
-                v.pop("asset_url", None)  # only this run's own upload counts
+            if ok:  # always upload this run's own checked file; never trust a link from the plan
+                v.pop("asset_url", None)
                 todo.append(v)
                 files.append(str(f.resolve()))
             elif not ok:

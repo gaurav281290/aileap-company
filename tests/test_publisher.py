@@ -398,3 +398,12 @@ def test_waiting_only_from_uploading(root):
     records.finish(root, K, "x", "done", url="u")
     xqueue.waiting(root, K, "limit")
     assert records.load(root, K)["x"]["state"] == "done"
+
+
+def test_fingerprint_covers_every_field_except_bookkeeping():
+    v = vid("short-08-a")
+    fp = records.fingerprint(v)
+    assert records.fingerprint({**v, "publish_at": "2027-01-01T00:00"}) != fp
+    assert records.fingerprint({**v, "slug": "other"}) != fp
+    for k in ["status", "hold", "error", "url", "file", "sheet", "checked", "warning"]:
+        assert records.fingerprint({**v, k: "anything"}) == fp, k

@@ -105,3 +105,13 @@ def test_release_records_a_fingerprint_of_the_content(root):
     run(root, dry=False, ok=True, uploads=[])
     rel = state(root)["released"]
     assert isinstance(rel, dict) and len(rel[f"{DATE}-{HOUR}-short-08-a"]) == 64
+
+
+def test_live_run_always_uploads_its_own_checked_file(root):
+    p = root / f"daily/{DATE}/{HOUR}/plan.json"
+    d = json.loads(p.read_text())
+    d["videos"][0]["asset_url"] = f"https://github.com/o/r/releases/download/run-{DATE}-{HOUR}/short-08-a.mp4"
+    p.write_text(json.dumps(d))
+    ups = []
+    run(root, dry=False, ok=True, uploads=ups)
+    assert ups == [(f"run-{DATE}-{HOUR}", ["short-08-a.mp4"])]

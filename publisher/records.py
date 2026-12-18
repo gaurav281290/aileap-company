@@ -42,11 +42,14 @@ def valid_asset(url: str) -> bool:
     return bool(ASSET_RE.match(url or ""))
 
 
+BOOKKEEPING = {"status", "hold", "error", "url", "file", "sheet", "checked", "warning", "x_status", "x_url", "x_error"}
+
+
 def fingerprint(item: dict) -> str:
-    """What a release approves: the exact public content of a video or post."""
+    """What a release approves: everything about a video or post except bookkeeping fields,
+    so any field added later is covered by default."""
     import hashlib
-    fields = ("title", "description", "tags", "asset_url", "format", "text", "quote_url")
-    data = {k: item.get(k) for k in fields}
+    data = {k: val for k, val in item.items() if k not in BOOKKEEPING and not k.startswith("_")}
     return hashlib.sha256(json.dumps(data, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
 
 
