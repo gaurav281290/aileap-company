@@ -1,10 +1,20 @@
-"""Publish bookkeeping. The publisher machine is the only writer of
-company/published/*.json and uploads.csv (the GitHub runs never touch them), and these
-records are the guard against ever uploading or posting anything twice.
+"""Publish bookkeeping: the guard against ever uploading or posting anything twice.
 
-Record company/published/<key>.json: {"youtube": {state, url|error, attempts}, "x": {...}}
-States: uploading -> done | failed | needs_check. A job left in "uploading" (machine
-killed mid-upload) becomes needs_check and is never retried automatically.
+Writers (one per file, so pushes never conflict):
+- company/published/<key>.json, _status.youtube.json, uploads.csv  -> the YouTube publisher (VPS)
+- company/published/<key>.x.json, _status.x.json                     -> the X publisher (owner's Mac)
+- company/state.json ("released", "resumes", "telegram_offset")      -> GitHub runs only (agents denied)
+
+A video or native post publishes only if its key is in state.json "released" (written by the
+workflow's Finish step after a successful, non-dry run), its asset is a real run-* release
+MP4, and it is not held.
+
+Record states: uploading -> done | failed | waiting | needs_check.
+- failed: before hand-off; retried up to MAX_ATTEMPTS.
+- waiting: stopped by a platform block before hand-off; retried after the owner resumes,
+  without using an attempt.
+- needs_check: the platform may already have it (interrupted, or failed after hand-off);
+  never retried automatically.
 """
 from __future__ import annotations
 
@@ -17,9 +27,11 @@ from pathlib import Path
 MAX_ATTEMPTS = 2
 MAX_X_POSTS_PER_DAY = 5
 WINDOW_DAYS = 3
-KEY_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")
+KEY_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,100}$")
+SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")
 ASSET_RE = re.compile(r"^https://github\.com/gaurav281290/aileap-company/releases/download/"
                       r"run-[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]{2}/[a-z0-9][a-z0-9-]{0,80}\.mp4$")
+TZ = dt.timezone(dt.timedelta(hours=7))
 
 
 def valid_key(key: str) -> bool:
@@ -30,16 +42,27 @@ def valid_asset(url: str) -> bool:
     return bool(ASSET_RE.match(url or ""))
 
 
+def video_key(date: str, hour: str, slug: str) -> str:
+    return f"{date}-{hour}-{slug}"
+
+
 def _pub(root: Path) -> Path:
     return Path(root) / "company/published"
 
 
 def _path(root: Path, key: str, platform: str = "youtube") -> Path:
-    """YouTube records in <key>.json (written by the VPS), X records in <key>.x.json
-    (written by whichever machine posts to X), so the two never edit the same file."""
     if not valid_key(key):
         raise ValueError(f"bad record key {key!r}")
     return _pub(root) / (f"{key}.x.json" if platform == "x" else f"{key}.json")
+
+
+def _now() -> str:
+    return dt.datetime.now(TZ).isoformat(timespec="seconds")
+
+
+def _state(root: Path) -> dict:
+    p = Path(root) / "company/state.json"
+    return json.loads(p.read_text()) if p.exists() else {}
 
 
 def load(root: Path, key: str) -> dict:
@@ -47,72 +70,83 @@ def load(root: Path, key: str) -> dict:
     for platform in ("youtube", "x"):
         p = _path(root, key, platform)
         if p.exists():
-            rec[platform] = json.loads(p.read_text()).get(platform, {})
-    return {k: v for k, v in rec.items() if v}
+            data = json.loads(p.read_text()).get(platform)
+            if data:
+                rec[platform] = data
+    return rec
 
 
-def _save_platform(root: Path, key: str, platform: str, data: dict) -> None:
+def _save(root: Path, key: str, platform: str, data: dict) -> None:
     _pub(root).mkdir(parents=True, exist_ok=True)
     _path(root, key, platform).write_text(json.dumps({platform: data}, indent=1) + "\n")
-
-
-def _now() -> str:
-    return dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).isoformat(timespec="seconds")
 
 
 def start(root: Path, key: str, platform: str) -> None:
     _path(root, key, platform)
     p = load(root, key).get(platform, {})
     p.update(state="uploading", started=_now(), attempts=p.get("attempts", 0) + 1)
-    _save_platform(root, key, platform, p)
+    _save(root, key, platform, p)
 
 
 def finish(root: Path, key: str, platform: str, state: str, url: str | None = None, error: str | None = None) -> None:
     p = load(root, key).get(platform, {})
     p.update(state=state, finished=_now())
+    if state == "waiting":  # a platform block is not the job's fault: give the attempt back
+        p["attempts"] = max(0, p.get("attempts", 1) - 1)
     if url:
         p["url"] = url
     if error:
         p["error"] = error[:500]
-    _save_platform(root, key, platform, p)
+    _save(root, key, platform, p)
 
 
-def recover(root: Path) -> list[tuple[str, str]]:
-    """Mark jobs interrupted mid-upload as needs_check; return them (alert once)."""
+def recover(root: Path, platforms: set[str]) -> list[tuple[str, str]]:
+    """Jobs this machine left in 'uploading' (it was killed): mark needs_check, return them."""
     found = []
     for f in sorted(_pub(root).glob("*.json")):
         if f.name.startswith("_"):
             continue
-        key = f.name[:-len(".x.json")] if f.name.endswith(".x.json") else f.stem
-        for platform, p in json.loads(f.read_text()).items():
-            if isinstance(p, dict) and p.get("state") == "uploading":
-                p["state"] = "needs_check"
-                _save_platform(root, key, platform, p)
-                found.append((key, platform))
+        platform = "x" if f.name.endswith(".x.json") else "youtube"
+        if platform not in platforms:
+            continue
+        key = f.name[: -len(".x.json")] if platform == "x" else f.stem
+        p = json.loads(f.read_text()).get(platform, {})
+        if p.get("state") == "uploading":
+            p["state"] = "needs_check"
+            _save(root, key, platform, p)
+            found.append((key, platform))
     return found
 
 
-def _status(root: Path) -> dict:
-    p = _pub(root) / "_status.json"
-    return json.loads(p.read_text()) if p.exists() else {}
-
-
-def blocked(root: Path) -> dict:
-    return _status(root).get("blocked", {})
+def _status_path(root: Path, platform: str) -> Path:
+    return _pub(root) / f"_status.{platform}.json"
 
 
 def block(root: Path, platform: str, reason: str) -> bool:
     """Stop a platform until the owner replies 'resume <platform>'. True if newly blocked."""
-    st = _status(root)
-    b = st.setdefault("blocked", {})
-    if platform in b:
+    p = _status_path(root, platform)
+    if p.exists():
         return False
-    b[platform] = f"{reason} ({_now()})"
-    (_pub(root) / "_status.json").write_text(json.dumps(st) + "\n")
+    _pub(root).mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps({"blocked": reason[:300], "at": _now()}) + "\n")
     return True
 
 
-def _csv_slugs(root: Path) -> set[str]:
+def is_blocked(root: Path, platform: str) -> bool:
+    """Blocked unless the owner's resume (recorded by the GitHub run) is newer than the block.
+    A cleared block's file is removed (only by the platform's own machine)."""
+    p = _status_path(root, platform)
+    if not p.exists():
+        return False
+    at = json.loads(p.read_text()).get("at", "")
+    resumed = _state(root).get("resumes", {}).get(platform, "")
+    if resumed and resumed > at:
+        p.unlink()
+        return False
+    return True
+
+
+def _csv_keys(root: Path) -> set[str]:
     p = Path(root) / "uploads.csv"
     if not p.exists():
         return set()
@@ -120,57 +154,60 @@ def _csv_slugs(root: Path) -> set[str]:
         return {row[1] for row in csv.reader(f) if len(row) > 1}
 
 
-def log_csv(root: Path, video: dict, date: str, url: str) -> None:
+def log_csv(root: Path, key: str, video: dict, date: str, url: str) -> None:
     with (Path(root) / "uploads.csv").open("a", newline="") as f:
-        csv.writer(f).writerow([date, video["slug"], video.get("format", ""), video.get("title", ""), url])
+        csv.writer(f).writerow([date, key, video.get("format", ""), video.get("title", ""), url])
 
 
 def _can_try(p: dict) -> bool:
-    if not p:
+    if not p or p.get("state") == "waiting":
         return True
     return p.get("state") == "failed" and p.get("attempts", 0) < MAX_ATTEMPTS
 
 
-def pending(root: Path, today: str) -> list[dict]:
+def pending(root: Path, today: str, platforms=frozenset({"youtube", "x"})) -> list[dict]:
     root = Path(root)
-    stop = blocked(root)
+    released = set(_state(root).get("released", []))
+    yt_ok = "youtube" in platforms and not is_blocked(root, "youtube")
+    x_ok = "x" in platforms and not is_blocked(root, "x")
     first = (dt.date.fromisoformat(today) - dt.timedelta(days=WINDOW_DAYS - 1)).isoformat()
-    csv_done = _csv_slugs(root)
+    done_csv = _csv_keys(root)
     jobs = []
     for plan_path in sorted(root.glob("daily/*/*/plan.json")):
-        date = plan_path.parent.parent.name
+        date, hour = plan_path.parent.parent.name, plan_path.parent.name
         if not (first <= date <= today):
             continue
         for v in json.loads(plan_path.read_text()).get("videos", []):
-            if v.get("status") != "rendered" or v.get("hold"):
+            slug = v.get("slug", "")
+            if v.get("status") != "rendered" or v.get("hold") or not SLUG_RE.match(slug):
                 continue
-            if not valid_key(v.get("slug", "")) or not valid_asset(v.get("asset_url", "")):
+            key = video_key(date, hour, slug)
+            if key not in released or not valid_asset(v.get("asset_url", "")):
                 continue
-            rec = load(root, v["slug"])
+            rec = load(root, key)
             yt = rec.get("youtube", {})
             if yt.get("state") == "done":
-                if "x" not in stop and _can_try(rec.get("x", {})):
-                    jobs.append({"kind": "x_video", "key": v["slug"], "video": v, "plan": str(plan_path),
+                if x_ok and _can_try(rec.get("x", {})):
+                    jobs.append({"kind": "x_video", "key": key, "video": v, "plan": str(plan_path),
                                  "date": date, "youtube_url": yt.get("url")})
-            elif "youtube" not in stop and v["slug"] not in csv_done and _can_try(yt):
-                jobs.append({"kind": "youtube", "key": v["slug"], "video": v, "plan": str(plan_path), "date": date})
-    posted_today: dict[str, int] = {}
-    for f in sorted(root.glob("company/published/xpost-*.x.json")):
-        if json.loads(f.read_text()).get("x", {}).get("state") == "done":
-            d = f.stem[len("xpost-"):len("xpost-") + 10]
-            posted_today[d] = posted_today.get(d, 0) + 1
+            elif yt_ok and key not in done_csv and _can_try(yt):
+                jobs.append({"kind": "youtube", "key": key, "video": v, "plan": str(plan_path), "date": date})
+    if not x_ok:
+        return jobs
+    posted: dict[str, int] = {}
+    for f in sorted(_pub(root).glob("xpost-*.x.json")):
+        if json.loads(f.read_text()).get("x", {}).get("state") in ("done", "uploading", "needs_check"):
+            d = f.name[len("xpost-"):len("xpost-") + 10]
+            posted[d] = posted.get(d, 0) + 1
     for f in sorted(root.glob("company/xposts/*.json")):
-        date = f.stem[:10]
-        if not (first <= date <= today) or "x" in stop:
+        date, key = f.stem[:10], f"xpost-{f.stem}"
+        if not (first <= date <= today) or not valid_key(key) or key not in released:
             continue
         post = json.loads(f.read_text())
-        key = f"xpost-{f.stem}"
-        if not valid_key(key):
-            continue
         if post.get("status") != "ready" or post.get("hold") or not _can_try(load(root, key).get("x", {})):
             continue
-        if posted_today.get(date, 0) >= MAX_X_POSTS_PER_DAY:
+        if posted.get(date, 0) >= MAX_X_POSTS_PER_DAY:
             continue
-        posted_today[date] = posted_today.get(date, 0) + 1
+        posted[date] = posted.get(date, 0) + 1
         jobs.append({"kind": "x_post", "key": key, "post": post, "date": date})
     return jobs

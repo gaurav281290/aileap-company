@@ -91,3 +91,19 @@ def test_run_details_are_written_into_the_prompt():
         assert "envsubst '$RUN_DATE $RUN_HOUR $DRY_RUN'" in wf, rhythm
         assert "RUN RESULT: complete" in wf, rhythm  # outcome comes from the Manager's own verdict
     assert "Environment:" not in (REPO / ".claude/prompts/production.md").read_text()
+
+
+def test_finish_step_guards():
+    sh = (REPO / "scripts/ci_finish.sh").read_text()
+    assert "gitleaks protect --staged" in sh
+    assert "finish_run.py" in sh
+    assert 'OUTCOME="failure (push)"' in sh
+    import yaml
+    wf = yaml.safe_load((REPO / ".github/workflows/production.yml").read_text())
+    manager = next(s for s in wf["jobs"]["run"]["steps"] if s.get("id") == "manager")
+    assert manager["timeout-minutes"] <= 55
+
+
+def test_producer_marks_checked_and_manager_resumes_unfinished_runs():
+    assert '"checked": true' in (REPO / ".claude/agents/producer.md").read_text()
+    assert "last 24 hours" in (REPO / ".claude/prompts/production.md").read_text()

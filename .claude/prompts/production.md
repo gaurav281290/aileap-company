@@ -9,7 +9,9 @@ Run folder: `daily/$RUN_DATE/$RUN_HOUR/`. Ignore folders from other hours (e.g. 
 Read `company/CHARTER.md`, `company/playbooks/manager.md`, the last 40 rows of
 `company/LOG.md`, `company/PROPOSALS.md` (confirm any approval with `python3 company/tools/proposals.py status N` before acting on it), and the latest
 `company/scouts/*.md`. If the run folder's `plan.json` already has both videos
-`rendered`, skip to step 5. If it is partly done, resume from where it stopped.
+`rendered` and `checked`, skip to step 5. If it is partly done, resume from where it stopped.
+Also look at run folders from the last 24 hours: if one has videos that are not `checked`
+and have no `asset_url` (a run cut short), tell the owner in your report; do not re-render it.
 
 ## 1. Research → topics
 Delegate to the `research` agent (Task tool): trend check for this run. Give it the run
@@ -30,7 +32,7 @@ educational).
 
 ## 4. Producer → videos
 Delegate to the `producer` agent: render and check the plan. Accept only when both
-videos are `rendered`, under 9.5 MB, and the contact-sheet check is done.
+videos are `rendered`, under 9.5 MB, the contact-sheet check is done, and each has `"checked": true`.
 If rendering fails twice, log it and continue with what exists.
 
 ## 5. Growth → run check

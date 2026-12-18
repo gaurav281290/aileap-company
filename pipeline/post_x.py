@@ -67,6 +67,7 @@ async def post_one(page: Page, v: dict) -> str:
     else:
         raise RuntimeError("video never finished processing on X")
     await page.wait_for_timeout(1500)
+    v["_handed_off"] = True  # from here on X may have posted it: never retry blindly
     await btn.click()
     # confirmation toast with a "View" link to the new post
     view = page.locator("[data-testid='toast'] a[href*='/status/']").first

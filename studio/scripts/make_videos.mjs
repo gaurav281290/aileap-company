@@ -17,6 +17,7 @@ import { KokoroTTS } from "kokoro-js";
 import { transcribe, toCaptions } from "@remotion/install-whisper-cpp";
 import { findClip, resetUsed } from "./footage.mjs";
 import { loadConfig } from "./config.mjs";
+import { jobDir } from "./safe.mjs";
 
 const STUDIO = path.resolve(import.meta.dirname, "..");
 const CONFIG = loadConfig();
@@ -53,7 +54,7 @@ function scenesFromLegacy(v) {
 
 async function makeOne(v, planDir, log) {
   const portrait = v.format !== "long";
-  const job = path.join(planDir, "jobs", v.slug);
+  const job = jobDir(planDir, v.slug); // refuses unsafe slugs before anything is deleted
   fs.rmSync(job, { recursive: true, force: true });
   fs.mkdirSync(path.join(job, "clips"), { recursive: true });
   const scenes = v.scenes?.length ? v.scenes : scenesFromLegacy(v);

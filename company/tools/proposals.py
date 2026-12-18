@@ -101,13 +101,9 @@ def apply_replies() -> list[tuple[int, str]]:
                 done.append((int(m.group(2)), it["status"]))
             continue
         m = RESUME.match(text)
-        if m:
+        if m:  # recorded here; each publisher clears its own block when it sees a newer resume
             platform = m.group(1).lower()
-            path = _root() / "company/published/_status.json"
-            st = json.loads(path.read_text()) if path.exists() else {}
-            if platform in st.get("blocked", {}):
-                del st["blocked"][platform]
-                path.write_text(json.dumps(st) + "\n")
+            state.setdefault("resumes", {})[platform] = dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).isoformat(timespec="seconds")
             done.append((0, f"resume {platform}"))
     _write("state.json", state)
     if any(n for n, _ in done):

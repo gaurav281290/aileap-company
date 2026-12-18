@@ -90,13 +90,14 @@ def test_unknown_proposal_number_changes_nothing(office, monkeypatch):
     assert json.loads((root / "company/decisions.json").read_text())["items"] == {}
 
 
-def test_resume_clears_blocked_platform(office, monkeypatch):
+def test_resume_is_recorded_in_state_not_in_publisher_files(office, monkeypatch):
     root, _ = office
-    status = root / "company/published/_status.json"
-    status.write_text(json.dumps({"blocked": {"x": "login page", "youtube": "verify"}}))
+    status = root / "company/published/_status.x.json"
+    status.write_text(json.dumps({"blocked": "login page", "at": "2026-12-18T05:00:00+07:00"}))
     monkeypatch.setattr(telegram, "_call", lambda m, p: {"ok": True, "result": updates((OWNER, "resume x"))})
     assert proposals.apply_replies() == [(0, "resume x")]
-    assert json.loads(status.read_text()) == {"blocked": {"youtube": "verify"}}
+    assert json.loads(status.read_text())["blocked"] == "login page"  # the publisher clears its own file
+    assert json.loads((root / "company/state.json").read_text())["resumes"]["x"] > "2026-12-18T05:00:00+07:00"
 
 
 def test_setup_picks_latest_private_chat():

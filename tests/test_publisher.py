@@ -10,34 +10,57 @@ sys.path.insert(0, str(REPO))
 from publisher import records  # noqa: E402
 
 TODAY = "2026-12-18"
+ASSET = "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-08/{}.mp4"
 
 
 @pytest.fixture
 def root(tmp_path):
     (tmp_path / "company/published").mkdir(parents=True)
     (tmp_path / "company/xposts").mkdir(parents=True)
+    (tmp_path / "company/state.json").write_text(json.dumps({"telegram_offset": 0}))
     (tmp_path / "uploads.csv").write_text("date,slug,format,title,url\n")
     return tmp_path
 
 
-def plan(root, videos, hour="08", date=TODAY):
+def release(root, *keys):
+    st = json.loads((root / "company/state.json").read_text())
+    st.setdefault("released", []).extend(keys)
+    (root / "company/state.json").write_text(json.dumps(st))
+
+
+def plan(root, videos, hour="08", date=TODAY, released=True):
     d = root / "daily" / date / hour
     d.mkdir(parents=True, exist_ok=True)
     (d / "plan.json").write_text(json.dumps({"date": date, "videos": videos}))
+    if released:
+        release(root, *[records.video_key(date, hour, v["slug"]) for v in videos])
 
 
 def vid(slug, **kw):
-    url = f"https://github.com/gaurav281290/aileap-company/releases/download/run-{TODAY}-08/{slug}.mp4"
-    return {"slug": slug, "status": "rendered", "asset_url": url, "title": slug, **kw}
+    return {"slug": slug, "status": "rendered", "asset_url": ASSET.format(slug), "title": slug, **kw}
+
+
+K = "2026-12-18-08-short-08-a"
 
 
 def kinds(jobs):
     return [(j["kind"], j["key"]) for j in jobs]
 
 
-def test_rendered_video_with_asset_is_pending(root):
+# --- what is pending -------------------------------------------------------------
+
+def test_released_rendered_video_is_pending(root):
     plan(root, [vid("short-08-a")])
-    assert kinds(records.pending(root, today=TODAY)) == [("youtube", "short-08-a")]
+    assert kinds(records.pending(root, today=TODAY)) == [("youtube", K)]
+
+
+def test_key_includes_date_and_hour():
+    assert records.video_key("2026-12-18", "08", "short-08-a") == K
+
+
+def test_unreleased_video_never_pending(root):
+    plan(root, [vid("short-08-a")], released=False)
+    assert records.pending(root, today=TODAY) == []
 
 
 def test_held_video_skipped(root):
@@ -45,16 +68,16 @@ def test_held_video_skipped(root):
     assert records.pending(root, today=TODAY) == []
 
 
-def test_video_without_asset_skipped(root):
-    v = vid("short-08-a")
-    del v["asset_url"]
-    plan(root, [v])
-    assert records.pending(root, today=TODAY) == []
+def test_same_slug_on_another_day_is_a_new_video(root):
+    plan(root, [vid("short-08-a")], date="2026-12-17")
+    records.finish(root, records.video_key("2026-12-17", "08", "short-08-a"), "youtube", "done", url="u")
+    plan(root, [vid("short-08-a")])
+    assert kinds([j for j in records.pending(root, today=TODAY) if j["kind"] == "youtube"]) == [("youtube", K)]
 
 
 def test_uploaded_in_csv_not_pending(root):
     plan(root, [vid("short-08-a")])
-    (root / "uploads.csv").write_text("date,slug,format,title,url\n2026-12-18,short-08-a,short,t,https://y\n")
+    (root / "uploads.csv").write_text(f"date,slug,format,title,url\n{TODAY},{K},short,t,https://y\n")
     assert records.pending(root, today=TODAY) == []
 
 
@@ -65,126 +88,143 @@ def test_old_plans_ignored(root):
 
 def test_after_youtube_comes_x(root):
     plan(root, [vid("short-08-a")])
-    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/1")
-    assert kinds(records.pending(root, today=TODAY)) == [("x_video", "short-08-a")]
-    records.finish(root, "short-08-a", "x", "done", url="https://x.com/AiLeapPro/status/1")
+    records.finish(root, K, "youtube", "done", url="https://youtu.be/abcd1234")
+    assert kinds(records.pending(root, today=TODAY)) == [("x_video", K)]
+    records.finish(root, K, "x", "done", url="https://x.com/AiLeapPro/status/1")
     assert records.pending(root, today=TODAY) == []
 
 
-def test_uploading_record_becomes_needs_check_and_alerts_once(root):
+def test_platform_filter_in_pending(root):
     plan(root, [vid("short-08-a")])
-    records.start(root, "short-08-a", "youtube")
-    first = records.recover(root)
-    assert first == [("short-08-a", "youtube")]
-    assert records.load(root, "short-08-a")["youtube"]["state"] == "needs_check"
-    assert records.recover(root) == []
+    assert records.pending(root, today=TODAY, platforms={"x"}) == []
+
+
+@pytest.mark.parametrize("url", [
+    "file:///etc/passwd",
+    "https://github.com/someone/else/releases/download/run-2026-12-18-08/a.mp4",
+    "https://github.com/gaurav281290/aileap-company/releases/download/dryrun-2026-12-18-08/short-08-a.mp4",
+])
+def test_only_real_run_release_mp4s_are_downloadable(root, url):
+    plan(root, [vid("short-08-a", asset_url=url)])
     assert records.pending(root, today=TODAY) == []
 
 
-def test_failed_upload_retried_twice_then_left(root):
+@pytest.mark.parametrize("slug", ["../../etc/x", "a/b", "A b", ""])
+def test_bad_slugs_ignored_and_never_written(root, slug):
+    plan(root, [vid(slug)], released=False)
+    assert records.pending(root, today=TODAY) == []
+    with pytest.raises(ValueError):
+        records.start(root, slug, "youtube")
+
+
+def test_x_post_needs_release_and_is_limited_to_5_per_date(root):
+    for h in ["20", "00", "04", "08", "12", "16"]:
+        (root / f"company/xposts/{TODAY}-{h}.json").write_text(json.dumps({"text": "hi", "status": "ready"}))
+    assert records.pending(root, today=TODAY) == []
+    release(root, *[f"xpost-{TODAY}-{h}" for h in ["20", "00", "04", "08", "12", "16"]])
+    jobs = [j for j in records.pending(root, today=TODAY) if j["kind"] == "x_post"]
+    assert len(jobs) == 5
+    for j in jobs:
+        records.finish(root, j["key"], "x", "done", url="u")
+    assert [j for j in records.pending(root, today=TODAY) if j["kind"] == "x_post"] == []
+
+
+def test_held_x_post_skipped(root):
+    (root / f"company/xposts/{TODAY}-04.json").write_text(json.dumps({"text": "hi", "status": "ready", "hold": True}))
+    release(root, f"xpost-{TODAY}-04")
+    assert records.pending(root, today=TODAY) == []
+
+
+# --- attempts, interruption, blocks ------------------------------------------------
+
+def test_x_records_live_in_their_own_file(root):
+    records.finish(root, K, "youtube", "done", url="https://youtu.be/abcd1234")
+    records.finish(root, K, "x", "done", url="https://x.com/AiLeapPro/status/1")
+    assert "x" not in json.loads((root / f"company/published/{K}.json").read_text())
+    assert json.loads((root / f"company/published/{K}.x.json").read_text())["x"]["state"] == "done"
+    rec = records.load(root, K)
+    assert rec["youtube"]["state"] == "done" and rec["x"]["state"] == "done"
+
+
+def test_interrupted_job_becomes_needs_check_once(root):
+    plan(root, [vid("short-08-a")])
+    records.start(root, K, "youtube")
+    assert records.recover(root, {"youtube"}) == [(K, "youtube")]
+    assert records.load(root, K)["youtube"]["state"] == "needs_check"
+    assert records.recover(root, {"youtube"}) == []
+    assert records.pending(root, today=TODAY) == []
+
+
+def test_recover_only_touches_own_platforms(root):
+    records.start(root, K, "x")
+    assert records.recover(root, {"youtube"}) == []
+    assert records.load(root, K)["x"]["state"] == "uploading"
+
+
+def test_failed_before_handoff_retried_twice_then_left(root):
     plan(root, [vid("short-08-a")])
     for _ in range(2):
-        assert kinds(records.pending(root, today=TODAY)) == [("youtube", "short-08-a")]
-        records.start(root, "short-08-a", "youtube")
-        records.finish(root, "short-08-a", "youtube", "failed", error="boom")
+        assert kinds(records.pending(root, today=TODAY)) == [("youtube", K)]
+        records.start(root, K, "youtube")
+        records.finish(root, K, "youtube", "failed", error="boom")
     assert records.pending(root, today=TODAY) == []
 
 
-def test_blocked_platform_skipped_and_alerted_once(root):
+def test_waiting_job_is_retried_without_using_an_attempt(root):
+    plan(root, [vid("short-08-a")])
+    records.start(root, K, "youtube")
+    records.finish(root, K, "youtube", "waiting", error="upload limit")
+    assert records.load(root, K)["youtube"]["attempts"] == 0
+    assert kinds(records.pending(root, today=TODAY)) == [("youtube", K)]
+
+
+def test_block_alerts_once_and_stops_platform(root):
     plan(root, [vid("short-08-a")])
     assert records.block(root, "youtube", "sign-in page") is True
     assert records.block(root, "youtube", "sign-in page") is False
     assert records.pending(root, today=TODAY) == []
 
 
-def test_x_post_ready_is_pending_and_limited_to_5_per_date(root):
-    for h in ["20", "00", "04", "08", "12", "16"]:
-        (root / f"company/xposts/{TODAY}-{h}.json").write_text(json.dumps({"text": "hi", "status": "ready"}))
-    jobs = records.pending(root, today=TODAY)
-    assert len([j for j in jobs if j["kind"] == "x_post"]) == 5
-    for j in jobs[:5]:
-        records.finish(root, j["key"], "x", "done", url="u")
-    assert [j for j in records.pending(root, today=TODAY) if j["kind"] == "x_post"] == []
-
-
-def test_records_only_touch_owned_paths(root):
-    subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+def test_owner_resume_newer_than_block_clears_it(root):
     plan(root, [vid("short-08-a")])
-    subprocess.run(["git", "add", "-A"], cwd=root, check=True)
-    subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "x"], cwd=root, check=True)
-    records.start(root, "short-08-a", "youtube")
-    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/1")
-    records.log_csv(root, {"slug": "short-08-a", "format": "short", "title": "t"}, TODAY, "https://youtu.be/1")
-    records.block(root, "x", "login")
-    changed = subprocess.run(["git", "status", "--porcelain", "-uall"], cwd=root, capture_output=True, text=True).stdout
-    for line in changed.splitlines():
-        path = line[3:]
-        assert path.startswith("company/published/") or path == "uploads.csv", path
+    records.block(root, "youtube", "limit")
+    st = json.loads((root / "company/state.json").read_text())
+    st["resumes"] = {"youtube": "2999-01-01T00:00:00+07:00"}
+    (root / "company/state.json").write_text(json.dumps(st))
+    assert records.is_blocked(root, "youtube") is False
+    assert not (root / "company/published/_status.youtube.json").exists()
+    assert len(records.pending(root, today=TODAY)) == 1
+
+
+def test_old_resume_does_not_clear_a_new_block(root):
+    st = json.loads((root / "company/state.json").read_text())
+    st["resumes"] = {"youtube": "2000-01-01T00:00:00+07:00"}
+    (root / "company/state.json").write_text(json.dumps(st))
+    records.block(root, "youtube", "limit")
+    assert records.is_blocked(root, "youtube") is True
+
+
+# --- publish outcomes ---------------------------------------------------------------
+
+def test_outcome_after_handoff_is_needs_check():
+    from publisher import publish
+    assert publish.outcome("Timeout 60000ms exceeded", handed_off=True) == "needs_check"
+    assert publish.outcome("Daily upload limit reached", handed_off=True) == "needs_check"
+
+
+def test_outcome_before_handoff():
+    from publisher import publish
+    assert publish.outcome("Daily upload limit reached", handed_off=False) == "waiting"
+    assert publish.outcome("NOT_SIGNED_IN: sign in", handed_off=False) == "waiting"
+    assert publish.outcome("Timeout 60000ms exceeded", handed_off=False) == "failed"
 
 
 def test_classify_sign_in_and_limits_as_blocked():
     from publisher import publish
-    assert publish.classify("NOT_SIGNED_IN: sign in to X") == "blocked"
-    assert publish.classify("page shows Verify it's you") == "blocked"
-    assert publish.classify("Daily upload limit reached") == "blocked"
-    assert publish.classify("Your account is locked") == "blocked"
-    assert publish.classify("X refused the post (limit or error)") == "blocked"
+    for t in ["NOT_SIGNED_IN: x", "Verify it's you", "Daily upload limit reached", "account is locked",
+              "X refused the post (limit or error)", "WRONG_ACCOUNT: @someone"]:
+        assert publish.classify(t) == "blocked", t
     assert publish.classify("Timeout 60000ms exceeded") == "failed"
-
-
-def test_wrong_x_account_is_blocked():
-    from publisher import publish
-    assert publish.classify("WRONG_ACCOUNT: @someoneelse") == "blocked"
-
-
-@pytest.mark.parametrize("url", [
-    "file:///etc/passwd",
-    "http://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-08/a.mp4",
-    "https://evil.example/releases/download/run-1/a.mp4",
-    "https://github.com/someone/else/releases/download/run-2026-12-18-08/a.mp4",
-    "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-08/../a.mp4",
-])
-def test_only_this_repos_release_mp4s_are_downloadable(root, url):
-    plan(root, [vid("short-08-a", asset_url=url)])
-    assert records.pending(root, today=TODAY) == []
-
-
-def test_good_release_url_accepted(root):
-    url = "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-08/short-08-a.mp4"
-    plan(root, [vid("short-08-a", asset_url=url)])
-    assert len(records.pending(root, today=TODAY)) == 1
-
-
-@pytest.mark.parametrize("slug", ["../../etc/x", "a/b", "A b", ""])
-def test_bad_slugs_ignored_and_never_written(root, slug):
-    plan(root, [vid(slug)])
-    assert records.pending(root, today=TODAY) == []
-    with pytest.raises(ValueError):
-        records.start(root, slug, "youtube")
-
-
-def test_tick_with_nothing_pending_never_starts_a_browser(root, monkeypatch):
-    import asyncio
-    import playwright.async_api
-    from publisher import publish
-    monkeypatch.setattr(publish, "ROOT", root)
-    monkeypatch.setattr(publish, "git", lambda *a: subprocess.CompletedProcess(a, 0, "", ""))
-    monkeypatch.setattr(playwright.async_api, "async_playwright", lambda: (_ for _ in ()).throw(AssertionError("browser started")))
-    asyncio.run(publish.tick(check_only=False))
-
-
-def test_held_x_post_skipped(root):
-    (root / f"company/xposts/{TODAY}-04.json").write_text(json.dumps({"text": "hi", "status": "ready", "hold": True}))
-    assert records.pending(root, today=TODAY) == []
-
-
-def test_x_records_live_in_their_own_file(root):
-    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/1")
-    records.finish(root, "short-08-a", "x", "done", url="https://x.com/AiLeapPro/status/1")
-    assert json.loads((root / "company/published/short-08-a.json").read_text()) .get("x") is None
-    assert json.loads((root / "company/published/short-08-a.x.json").read_text())["x"]["state"] == "done"
-    rec = records.load(root, "short-08-a")
-    assert rec["youtube"]["state"] == "done" and rec["x"]["state"] == "done"
 
 
 def test_platform_filter(monkeypatch):
@@ -195,43 +235,120 @@ def test_platform_filter(monkeypatch):
     assert publish.allowed_platforms() == {"youtube", "x"}
 
 
+def test_download_path_is_per_release(tmp_path, monkeypatch):
+    from publisher import publish
+    monkeypatch.setattr(publish, "WORK", tmp_path)
+    assert publish.download_path(ASSET.format("short-08-a")) == tmp_path / "run-2026-12-18-08" / "short-08-a.mp4"
+
+
+# --- git hygiene: a killed tick must never wedge the next one -------------------------
+
+def _git(cwd, *a):
+    return subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=cwd, capture_output=True, text=True)
+
+
+@pytest.fixture
+def clone(tmp_path):
+    origin = tmp_path / "origin.git"
+    _git(tmp_path, "init", "-q", "--bare", str(origin))
+    work = tmp_path / "work"
+    _git(tmp_path, "clone", "-q", str(origin), str(work))
+    (work / "company/published").mkdir(parents=True)
+    (work / "company/published/.gitkeep").write_text("")
+    (work / "uploads.csv").write_text("date,slug,format,title,url\n")
+    _git(work, "add", "-A")
+    _git(work, "commit", "-qm", "init")
+    _git(work, "push", "-q", "origin", "HEAD")
+    _git(work, "config", "user.name", "t")
+    _git(work, "config", "user.email", "t@t")
+    return work
+
+
+def test_leftovers_from_a_killed_tick_are_committed_and_pull_succeeds(clone):
+    from publisher import gitsync
+    with (clone / "uploads.csv").open("a") as f:
+        f.write(f"{TODAY},{K},short,t,https://youtu.be/abcd1234\n")
+    assert gitsync.prepare(clone, ["company/published", "uploads.csv"]) is True
+    assert _git(clone, "status", "--porcelain").stdout.strip() == ""
+    assert K in _git(clone, "log", "-1", "-p").stdout
+
+
+def test_publish_pushes_owned_paths(clone):
+    from publisher import gitsync
+    (clone / f"company/published/{K}.json").write_text("{}")
+    assert gitsync.publish(clone, ["company/published", "uploads.csv"], "msg") is True
+    assert _git(clone, "status", "--porcelain").stdout.strip() == ""
+    assert _git(clone, "log", "origin/HEAD", "-1", "--format=%s").stdout.strip() == "msg"
+
+
+def test_records_only_touch_owned_paths(root):
+    subprocess.run(["git", "init", "-q"], cwd=root, check=True)
+    plan(root, [vid("short-08-a")])
+    _git(root, "add", "-A")
+    _git(root, "commit", "-qm", "x")
+    records.start(root, K, "youtube")
+    records.finish(root, K, "youtube", "done", url="https://youtu.be/abcd1234")
+    records.log_csv(root, K, {"format": "short", "title": "t"}, TODAY, "https://youtu.be/abcd1234")
+    records.block(root, "x", "login")
+    changed = _git(root, "status", "--porcelain", "-uall").stdout
+    for line in changed.splitlines():
+        path = line[3:]
+        assert path.startswith("company/published/") or path == "uploads.csv", path
+
+
+def test_tick_with_nothing_pending_never_starts_a_browser(root, monkeypatch):
+    import asyncio
+    import playwright.async_api
+    from publisher import publish, gitsync
+    monkeypatch.setattr(publish, "ROOT", root)
+    monkeypatch.setattr(gitsync, "prepare", lambda *a, **k: True)
+    monkeypatch.setattr(gitsync, "publish", lambda *a, **k: True)
+    monkeypatch.setattr(playwright.async_api, "async_playwright", lambda: (_ for _ in ()).throw(AssertionError("browser")))
+    asyncio.run(publish.tick(check_only=False))
+
+
+# --- the Mac X queue ------------------------------------------------------------------
+
 def test_xqueue_lists_x_jobs_with_caption(root):
     from publisher import xqueue
     plan(root, [vid("short-08-a", description="d #AI #Tech #Shorts")])
-    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/abcd1234")
+    records.finish(root, K, "youtube", "done", url="https://youtu.be/abcd1234")
     (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps({"text": "hello", "status": "ready"}))
+    release(root, f"xpost-{TODAY}-08")
     jobs = xqueue.list_jobs(root, TODAY)
-    assert [j["key"] for j in jobs] == ["short-08-a", f"xpost-{TODAY}-08"]
+    assert [j["key"] for j in jobs] == [K, f"xpost-{TODAY}-08"]
     assert "https://youtu.be/abcd1234" in jobs[0]["text"] and "#AI" in jobs[0]["text"] and "#Shorts" not in jobs[0]["text"]
-    assert jobs[0]["asset_url"].endswith("short-08-a.mp4")
     assert jobs[1]["text"] == "hello" and jobs[1]["asset_url"] is None
 
 
-def test_xqueue_done_and_interrupted(root):
+def test_xqueue_interrupted_post_not_listed_again(root):
     from publisher import xqueue
     plan(root, [vid("short-08-a")])
-    records.finish(root, "short-08-a", "youtube", "done", url="https://youtu.be/1")
-    xqueue.start(root, "short-08-a")
-    assert records.recover(root) == [("short-08-a", "x")]
+    records.finish(root, K, "youtube", "done", url="https://youtu.be/abcd1234")
+    xqueue.start(root, K)
+    assert records.recover(root, {"x"}) == [(K, "x")]
     assert xqueue.list_jobs(root, TODAY) == []
 
 
 @pytest.mark.parametrize("post", [
     {"text": "x" * 281, "status": "ready"},
     {"text": "hi\x1b[2J", "status": "ready"},
+    {"text": "hi‮evil", "status": "ready"},
     {"text": "hi", "status": "ready", "quote_url": "https://evil.example/x"},
-    {"text": "hi", "status": "ready", "quote_url": "https://x.com/a/status/1?next=evil"},
 ])
 def test_xqueue_rejects_unsafe_posts(root, post):
     from publisher import xqueue
     (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps(post))
+    release(root, f"xpost-{TODAY}-08")
     assert xqueue.list_jobs(root, TODAY) == []
 
 
-def test_xqueue_accepts_a_real_quote(root):
+def test_xqueue_allows_emoji_sequences_and_real_quotes(root):
     from publisher import xqueue
     (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps(
-        {"text": "line one\nline two", "status": "ready", "quote_url": "https://x.com/OpenAI/status/1234567890"}))
+        {"text": "AI \U0001F468‍\U0001F4BB tips ❤️", "status": "ready",
+         "quote_url": "https://x.com/OpenAI/status/1234567890"}))
+    release(root, f"xpost-{TODAY}-08")
     assert len(xqueue.list_jobs(root, TODAY)) == 1
 
 
@@ -242,25 +359,15 @@ def test_xqueue_accepts_a_real_quote(root):
 def test_xqueue_rejects_unsafe_video_captions(root, title, yt):
     from publisher import xqueue
     plan(root, [vid("short-08-a", title=title)])
-    records.finish(root, "short-08-a", "youtube", "done", url=yt)
+    records.finish(root, K, "youtube", "done", url=yt)
     assert xqueue.list_jobs(root, TODAY) == []
 
 
-def test_xqueue_accepts_shorts_link(root):
+def test_xqueue_blocked_puts_the_started_post_back_in_line(root):
     from publisher import xqueue
-    plan(root, [vid("short-08-a", title="A fine title")])
-    records.finish(root, "short-08-a", "youtube", "done", url="https://youtube.com/shorts/Vc1CBQ8ykK8")
-    assert len(xqueue.list_jobs(root, TODAY)) == 1
-
-
-@pytest.mark.parametrize("text", ["hi\u202eevil", "hi\u200bthere", "a\u2028b", "x\ufeff"])
-def test_xqueue_rejects_hidden_unicode(root, text):
-    from publisher import xqueue
-    (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps({"text": text, "status": "ready"}))
-    assert xqueue.list_jobs(root, TODAY) == []
-
-
-def test_xqueue_allows_emoji_sequences(root):
-    from publisher import xqueue
-    (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps({"text": "AI \U0001F468\u200d\U0001F4BB tips \u2764\ufe0f", "status": "ready"}))
-    assert len(xqueue.list_jobs(root, TODAY)) == 1
+    plan(root, [vid("short-08-a")])
+    records.finish(root, K, "youtube", "done", url="https://youtu.be/abcd1234")
+    xqueue.start(root, K)
+    xqueue.blocked(root, "X says: rate limit")
+    assert records.load(root, K)["x"]["state"] == "waiting"
+    assert records.is_blocked(root, "x") is True

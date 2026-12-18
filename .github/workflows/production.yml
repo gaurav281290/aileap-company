@@ -70,6 +70,7 @@ jobs:
           node studio/scripts/make_videos.mjs "daily/$RUN_DATE/$RUN_HOUR/plan.json"
       - name: Manager
         id: manager
+        timeout-minutes: 55
         if: inputs.render_only_plan == '' || github.event_name == 'schedule'
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}

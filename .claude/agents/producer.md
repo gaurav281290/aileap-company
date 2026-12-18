@@ -27,7 +27,8 @@ subject, something unrelated (a soda can for "an AI voice"), or an empty shot.
 For each failed frame: add its `clip` id to that scene's `"avoid": [...]`, improve its
 `queries`, set the video's `status` to `""`. Then rerun once with `--only <slug>` and
 check again. At most 1 re-render round per video; after that, report remaining weak
-frames instead of rendering again. Confirm each MP4 is under 9.5 MB.
+frames instead of rendering again. Confirm each MP4 is under 9.5 MB. When a video passes the check (or you accept its remaining
+weak frames), set `"checked": true` on it in plan.json. Only checked videos are ever published.
 
 ## Rules
 

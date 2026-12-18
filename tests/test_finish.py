@@ -1,0 +1,91 @@
+import json
+import sys
+from pathlib import Path
+
+import pytest
+
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO / "scripts"))
+import finish_run  # noqa: E402
+
+DATE, HOUR = "2026-12-18", "08"
+
+
+@pytest.fixture
+def root(tmp_path):
+    (tmp_path / "company/xposts").mkdir(parents=True)
+    (tmp_path / "company/state.json").write_text(json.dumps({"telegram_offset": 3}))
+    d = tmp_path / f"daily/{DATE}/{HOUR}/videos"
+    d.mkdir(parents=True)
+    vids = []
+    for slug, checked in [("short-08-a", True), ("long-08-b", False)]:
+        (d / f"{slug}.mp4").write_bytes(b"x")
+        vids.append({"slug": slug, "status": "rendered", "file": f"daily/{DATE}/{HOUR}/videos/{slug}.mp4", "checked": checked})
+    (tmp_path / f"daily/{DATE}/{HOUR}/plan.json").write_text(json.dumps({"date": DATE, "videos": vids}))
+    (tmp_path / f"company/xposts/{DATE}-{HOUR}.json").write_text(json.dumps({"text": "hi", "status": "ready"}))
+    return tmp_path
+
+
+def run(root, dry, ok, uploads):
+    return finish_run.finish(root, DATE, HOUR, repo="o/r", dry=dry, success=ok,
+                             upload=lambda tag, files: uploads.append((tag, [Path(f).name for f in files])))
+
+
+def state(root):
+    return json.loads((root / "company/state.json").read_text())
+
+
+def plan(root):
+    return json.loads((root / f"daily/{DATE}/{HOUR}/plan.json").read_text())
+
+
+def xpost(root):
+    return json.loads((root / f"company/xposts/{DATE}-{HOUR}.json").read_text())
+
+
+def test_successful_live_run_releases_only_checked_videos_and_the_post(root):
+    ups = []
+    run(root, dry=False, ok=True, uploads=ups)
+    assert ups == [(f"run-{DATE}-{HOUR}", ["short-08-a.mp4"])]
+    assert set(state(root)["released"]) == {f"{DATE}-{HOUR}-short-08-a", f"xpost-{DATE}-{HOUR}"}
+    v = {x["slug"]: x for x in plan(root)["videos"]}
+    assert v["short-08-a"]["asset_url"].endswith(f"run-{DATE}-{HOUR}/short-08-a.mp4")
+    assert v["long-08-b"].get("hold") is True and "asset_url" not in v["long-08-b"]
+    assert state(root)["telegram_offset"] == 3
+
+
+def test_dry_run_uses_a_dryrun_tag_and_releases_nothing(root):
+    ups = []
+    run(root, dry=True, ok=True, uploads=ups)
+    assert ups[0][0] == f"dryrun-{DATE}-{HOUR}"
+    assert state(root).get("released", []) == []
+    assert xpost(root)["hold"] is True
+    assert all(v.get("hold") for v in plan(root)["videos"])
+
+
+def test_failed_run_holds_everything_even_without_a_plan(root):
+    (root / f"daily/{DATE}/{HOUR}/plan.json").unlink()
+    run(root, dry=False, ok=False, uploads=[])
+    assert xpost(root)["hold"] is True
+    assert state(root).get("released", []) == []
+
+
+def test_released_list_keeps_only_recent_days(root):
+    st = state(root)
+    st["released"] = ["2026-12-01-08-short-08-old", "xpost-2026-12-01-08", "2026-12-17-08-short-08-x"]
+    (root / "company/state.json").write_text(json.dumps(st))
+    run(root, dry=False, ok=True, uploads=[])
+    rel = state(root)["released"]
+    assert "2026-12-01-08-short-08-old" not in rel and "xpost-2026-12-01-08" not in rel
+    assert "2026-12-17-08-short-08-x" in rel
+
+
+def test_bad_slug_is_never_attached(root):
+    p = root / f"daily/{DATE}/{HOUR}/plan.json"
+    d = json.loads(p.read_text())
+    d["videos"][0]["slug"] = "../../evil"
+    p.write_text(json.dumps(d))
+    ups = []
+    run(root, dry=False, ok=True, uploads=ups)
+    assert ups == [] or ups == [(f"run-{DATE}-{HOUR}", [])]
+    assert state(root).get("released", []) == [f"xpost-{DATE}-{HOUR}"]

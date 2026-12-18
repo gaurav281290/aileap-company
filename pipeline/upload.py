@@ -52,6 +52,7 @@ async def upload_one(page: Page, v: dict) -> str:
             await b.first.click()
             await page.wait_for_timeout(500)
     await page.locator("input[type=file]").first.set_input_files(v["file"])
+    v["_handed_off"] = True  # from here on YouTube may have the video: never retry blindly
 
     title_box = page.locator("#title-textarea #textbox")
     try:
