@@ -1,3 +1,7 @@
 {
- "telegram_offset": 568133951
+ "telegram_offset": 568133951,
+ "released": [
+  "2026-12-18-13-short-13-inkling",
+  "2026-12-18-13-long-13-micron"
+ ]
 }

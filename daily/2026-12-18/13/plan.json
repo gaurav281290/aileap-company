@@ -120,7 +120,8 @@
       "sheet": "daily/2026-12-18/13/videos/short-13-inkling-sheet.jpg",
       "file": "daily/2026-12-18/13/videos/short-13-inkling.mp4",
       "status": "rendered",
-      "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-13/short-13-inkling.mp4"
+      "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-13/short-13-inkling.mp4",
+      "checked": true
     },
     {
       "slug": "long-13-micron",
@@ -271,7 +272,8 @@
       "sheet": "daily/2026-12-18/13/videos/long-13-micron-sheet.jpg",
       "file": "daily/2026-12-18/13/videos/long-13-micron.mp4",
       "status": "rendered",
-      "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-13/long-13-micron.mp4"
+      "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-18-13/long-13-micron.mp4",
+      "checked": true
     }
   ]
 }
