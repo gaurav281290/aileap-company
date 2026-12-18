@@ -214,3 +214,22 @@ def test_xqueue_done_and_interrupted(root):
     xqueue.start(root, "short-08-a")
     assert records.recover(root) == [("short-08-a", "x")]
     assert xqueue.list_jobs(root, TODAY) == []
+
+
+@pytest.mark.parametrize("post", [
+    {"text": "x" * 281, "status": "ready"},
+    {"text": "hi\x1b[2J", "status": "ready"},
+    {"text": "hi", "status": "ready", "quote_url": "https://evil.example/x"},
+    {"text": "hi", "status": "ready", "quote_url": "https://x.com/a/status/1?next=evil"},
+])
+def test_xqueue_rejects_unsafe_posts(root, post):
+    from publisher import xqueue
+    (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps(post))
+    assert xqueue.list_jobs(root, TODAY) == []
+
+
+def test_xqueue_accepts_a_real_quote(root):
+    from publisher import xqueue
+    (root / f"company/xposts/{TODAY}-08.json").write_text(json.dumps(
+        {"text": "line one\nline two", "status": "ready", "quote_url": "https://x.com/OpenAI/status/1234567890"}))
+    assert len(xqueue.list_jobs(root, TODAY)) == 1

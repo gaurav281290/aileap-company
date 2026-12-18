@@ -46,6 +46,17 @@ def caption(v: dict, youtube_url: str) -> str:
     return f"{head}\n\n{youtube_url}\n{tail}"
 
 
+QUOTE_RE = re.compile(r"^https://(x|twitter)\.com/\w{1,15}/status/\d{1,25}$")
+CTRL_RE = re.compile(r"[\x00-\x09\x0b-\x1f\x7f]")
+
+
+def safe_post(text: str, quote_url: str | None) -> bool:
+    """Only plain post text: under 280 chars, no control characters, a real X status link."""
+    if not text or len(text) > 280 or CTRL_RE.search(text):
+        return False
+    return quote_url is None or bool(QUOTE_RE.match(quote_url))
+
+
 def list_jobs(root: Path, day: str) -> list[dict]:
     out = []
     for j in records.pending(root, day):
@@ -53,6 +64,8 @@ def list_jobs(root: Path, day: str) -> list[dict]:
             out.append({"key": j["key"], "kind": "x_video", "text": caption(j["video"], j["youtube_url"]),
                         "asset_url": j["video"]["asset_url"]})
         elif j["kind"] == "x_post":
+            if not safe_post(j["post"].get("text", ""), j["post"].get("quote_url")):
+                continue
             text = j["post"]["text"] + (f"\n\n{j['post']['quote_url']}" if j["post"].get("quote_url") else "")
             out.append({"key": j["key"], "kind": "x_post", "text": text, "asset_url": None})
     return out
