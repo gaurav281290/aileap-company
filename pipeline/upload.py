@@ -51,6 +51,46 @@ def blocking_screen(text: str):
     return next((s for s in BLOCKING_SCREENS if s.lower() in text.lower()), None)
 
 
+CONFIRMATIONS = ["Video published", "Video processing", "Video scheduled"]
+
+
+def publish_confirmed(text: str) -> bool:
+    return any(c.lower() in text.lower() for c in CONFIRMATIONS)
+
+
+def video_id(url: str) -> str:
+    return url.rstrip("/").split("/")[-1].split("?v=")[-1].split("&")[0]
+
+
+async def _confirmation(page: Page, seconds: int = 30) -> bool:
+    for _ in range(seconds // 3):
+        if publish_confirmed(await page.locator("body").inner_text()):
+            return True
+        await page.wait_for_timeout(3000)
+    return False
+
+
+async def finish_draft(page: Page, url: str, public: bool = True) -> bool:
+    """Open a draft's upload dialog, go to Visibility, publish, and confirm."""
+    await page.goto(f"https://studio.youtube.com/video/{video_id(url)}/edit")
+    await page.wait_for_timeout(8000)
+    draft = page.get_by_role("button", name="Edit draft")
+    if not await draft.count():
+        return "draft state" not in (await page.locator("body").inner_text()).lower()
+    await draft.first.click()
+    await page.wait_for_timeout(5000)
+    for _ in range(3):
+        nb = page.locator("#next-button")
+        if await nb.is_visible():
+            await nb.click()
+            await page.wait_for_timeout(2000)
+    if public:
+        await page.locator("tp-yt-paper-radio-button[name='PUBLIC']").click()
+        await page.wait_for_timeout(1500)
+    await page.locator("#done-button").click()
+    return await _confirmation(page)
+
+
 async def upload_one(page: Page, v: dict) -> str:
     await page.goto(f"https://studio.youtube.com/channel/{CHANNEL}/videos/upload?d=ud")
     await page.wait_for_timeout(5000)
@@ -135,7 +175,10 @@ async def upload_one(page: Page, v: dict) -> str:
             break
         await page.wait_for_timeout(5000)
     await done.click()
-    await page.wait_for_timeout(4000)
+    if not await _confirmation(page):
+        # The click did not publish (seen on the VPS): finish the draft the reliable way.
+        if not await finish_draft(page, url.strip(), public=not v.get("publish_at")):
+            raise RuntimeError(f"NOT_PUBLISHED: {url.strip()} stayed a draft")
     try:  # "Video processing" / "Video published" dialog
         await page.get_by_role("button", name="Close", exact=True).filter(visible=True).first.click(timeout=8000)
     except Exception:
