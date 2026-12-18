@@ -171,3 +171,8 @@ def test_tick_with_nothing_pending_never_starts_a_browser(root, monkeypatch):
     monkeypatch.setattr(publish, "git", lambda *a: subprocess.CompletedProcess(a, 0, "", ""))
     monkeypatch.setattr(playwright.async_api, "async_playwright", lambda: (_ for _ in ()).throw(AssertionError("browser started")))
     asyncio.run(publish.tick(check_only=False))
+
+
+def test_held_x_post_skipped(root):
+    (root / f"company/xposts/{TODAY}-04.json").write_text(json.dumps({"text": "hi", "status": "ready", "hold": True}))
+    assert records.pending(root, today=TODAY) == []

@@ -63,3 +63,14 @@ def test_files_outside_the_runs_videos_folder_are_never_uploaded(tmp_path):
     uploaded = []
     attach_videos.attach(plan, root=tmp_path, repo="o/r", tag="t", hold=False, upload=lambda tag, files: uploaded.extend(files))
     assert [Path(f).name for f in uploaded] == ["v0.mp4"]
+
+
+def test_dry_run_holds_the_runs_x_post(tmp_path):
+    xp = tmp_path / "company/xposts"
+    xp.mkdir(parents=True)
+    (xp / "2026-12-18-04.json").write_text(json.dumps({"text": "hi", "status": "ready"}))
+    (xp / "2026-12-18-00.json").write_text(json.dumps({"text": "old", "status": "ready"}))
+    attach_videos.hold_xpost(tmp_path, "2026-12-18", "04")
+    assert json.loads((xp / "2026-12-18-04.json").read_text())["hold"] is True
+    assert "hold" not in json.loads((xp / "2026-12-18-00.json").read_text())
+    attach_videos.hold_xpost(tmp_path, "2026-12-18", "08")  # no post this run: no error

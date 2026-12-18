@@ -66,10 +66,21 @@ def attach(plan_path: Path, root: Path, repo: str, tag: str, hold: bool, upload=
     return files
 
 
+def hold_xpost(root: Path, date: str, hour: str) -> None:
+    """Dry runs: keep this run's native X post from being published."""
+    p = Path(root) / "company/xposts" / f"{date}-{hour}.json"
+    if p.exists():
+        post = json.loads(p.read_text())
+        post["hold"] = True
+        p.write_text(json.dumps(post, indent=1, ensure_ascii=False) + "\n")
+
+
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if len(args) != 2:
         sys.exit(__doc__)
     root = Path(os.environ.get("AILEAP_ROOT", "."))
     done = attach(Path(args[0]), root, os.environ["GITHUB_REPOSITORY"], args[1], "--hold" in sys.argv)
+    if "--hold" in sys.argv:
+        hold_xpost(root, os.environ["RUN_DATE"], os.environ["RUN_HOUR"])
     print(f"attached {len(done)} video(s)")

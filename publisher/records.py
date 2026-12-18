@@ -166,7 +166,7 @@ def pending(root: Path, today: str) -> list[dict]:
         key = f"xpost-{f.stem}"
         if not valid_key(key):
             continue
-        if post.get("status") != "ready" or not _can_try(load(root, key).get("x", {})):
+        if post.get("status") != "ready" or post.get("hold") or not _can_try(load(root, key).get("x", {})):
             continue
         if posted_today.get(date, 0) >= MAX_X_POSTS_PER_DAY:
             continue
