@@ -54,6 +54,8 @@ jobs:
           COVERR_KEY: ${{ secrets.COVERR_KEY }}
           PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
         run: |
+          # Wait for background renders past the 10-minute default; timeout-minutes is the limit.
+          export CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS=0
           claude -p "$(envsubst '$RUN_DATE $RUN_HOUR $DRY_RUN' < .claude/prompts/scouts.md)" --max-turns 300 --output-format text | tee manager.out
           tail -n 5 manager.out | grep -q "RUN RESULT: complete" || { echo "::error::Manager reported the run incomplete"; exit 1; }
       - name: Finish (commit, attach, report)
