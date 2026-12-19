@@ -24,3 +24,8 @@ Append-only. One row per job. Newest at the bottom.
 | 14:10 | 2026-12-19 20 production | native X post | writer | done: visual post on Anthropic $2T close (hedged) | company/xposts/2026-12-19-20.json |
 | 14:10 | 2026-12-19 20 production | render | producer | failed: both rendered (8.88/8.83 MB) but not checked; after 1 re-render round short has 5 weak frames (scenes 3,4,6,8,9) and long 3 failed (2,10,11); not marked checked | daily/2026-12-19/20/videos/ |
 | 14:10 | 2026-12-19 20 production | run check | growth | done: no metrics, no double-down | - |
+| 22:20 | 2026-12-19 21 production | trend check | research | done: ServiceNow flaw exploited (short), Microsoft quantum-safe deadline 2027 (long) | daily/2026-12-19/21/research.md |
+| 22:20 | 2026-12-19 21 production | plan.json | writer | done: Manager gate checked (9/13 scenes, titles 55/59 chars, facts match research.md; 2033 CNBC-only, attributed) | daily/2026-12-19/21/plan.json |
+| 22:20 | 2026-12-19 21 production | native X post | manager | skipped: hour 21 not an X-post hour | - |
+| 22:20 | 2026-12-19 21 production | render | producer | failed: both rendered (8.87/8.89 MB) but not checked; after 1 re-render round short has 3 weak frames (scenes 4,5,8), long 2 (7,10) + 1 marginal | daily/2026-12-19/21/videos/ |
+| 22:20 | 2026-12-19 21 production | run check | growth | done: no metrics, no double-down | - |

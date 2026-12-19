@@ -37,3 +37,13 @@ Note: trends24 403; Google Trends not rendered; used aiweekly + primary pages.
 6. Amazon backs 960 MW small reactors at Vistra PA plant (gurufocus via aiweekly, unopened). Fit 3, unverified.
 7. Microsoft post-quantum deadline moved to 2027 (CNBC Dec 18 via aiweekly, unopened). Fit 3, unverified.
 Note: trends24 403; Google Trends not rendered; aiweekly Dec 19 used for the list.
+
+# Topics — 2026-12-19 21:00 (+07)
+
+1. Microsoft moves quantum-safe target to end of 2027, from 2029 (CNBC Dec 18). https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html Fit 4 -> LONG. Nadella ties it to AI; clear timeline; not same as Dec 6 NSA video.
+2. ServiceNow AI Platform critical sandbox-escape flaw, CVSS 9.3, limited exploitation (The Hacker News Dec 18). https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html Fit 3 -> SHORT. Single source; hedge.
+3. Siri AI daily limits, what counts as advanced (9to5mac Nov 18; Macworld Dec 1: 320 to 20 on beta). Fit 3, backup short. Siri covered 12-08 and 12-17; release status unverified.
+4. Meta Muse Glimmer 1.5 (artificialanalysis.ai Dec 18). Fit 2. Conflicts with other coverage (only Aug 30B model found); unverified.
+5. Neel Nanda leaves DeepMind for METR (Gizmodo via aiweekly Dec 19, unopened). Fit 2.
+6. Anthropic restricts next Opus from pretraining research (anthropic.com Dec 18, unopened). Fit 2-3.
+Note: trends24 403; Google Trends not rendered; aiweekly Dec 19 used.

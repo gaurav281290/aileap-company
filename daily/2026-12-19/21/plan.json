@@ -1,0 +1,367 @@
+{
+ "date": "2026-12-19",
+ "videos": [
+  {
+   "slug": "short-21-servicenow",
+   "format": "short",
+   "title": "ServiceNow Critical Flaw Was Exploited Before the Patch",
+   "hook": "Critical bug exploited before the patch",
+   "scenes": [
+    {
+     "text": "A critical ServiceNow flaw was reportedly exploited before the fix arrived.",
+     "queries": [
+      "IT administrator working at server rack in data center",
+      "IT staff looking at monitors in bright office",
+      "business people working in bright office"
+     ],
+     "clip": "pixabay-14900"
+    },
+    {
+     "text": "The Hacker News reports it scores nine point three out of ten.",
+     "queries": [
+      "engineers reviewing a printed sheet at desk daylight",
+      "two coworkers reviewing report at sunny desk",
+      "business people working in bright office"
+     ],
+     "keyword": "9.3 SEVERITY",
+     "clip": "pixabay-273921"
+    },
+    {
+     "text": "An unauthenticated attacker can escape a script sandbox and run arbitrary code.",
+     "queries": [
+      "programmer typing code at desk in bright office",
+      "IT staff looking at monitors in bright office",
+      "business people working in bright office"
+     ],
+     "keyword": "RUN ANY CODE",
+     "clip": "pixabay-215189"
+    },
+    {
+     "text": "The Hacker News reports ServiceNow saw limited exploitation before remediation.",
+     "queries": [
+      "IT staff discussing problem at monitors in office",
+      "man working on laptop at desk in bright office",
+      "business people working in bright office"
+     ],
+     "keyword": "LIMITED EXPLOITATION",
+     "avoid": [
+      "pixabay-84086",
+      "pixabay-7269",
+      "pixabay-68978",
+      "pixabay-23087",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-1035",
+      "pixabay-27023"
+     ],
+     "clip": "pixabay-10822"
+    },
+    {
+     "text": "ServiceNow reportedly notified affected customers directly.",
+     "queries": [
+      "businessman talking on phone in bright office",
+      "customer support agent with headset at desk",
+      "business people working in bright office"
+     ],
+     "keyword": "CUSTOMERS NOTIFIED",
+     "avoid": [
+      "pixabay-84086",
+      "pixabay-7269",
+      "pixabay-68978",
+      "pixabay-23087",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-1035",
+      "pixabay-27023"
+     ],
+     "clip": "pixabay-52743"
+    },
+    {
+     "text": "It has not said when attacks began or how many organizations were hit.",
+     "queries": [
+      "worried manager reading report in office daylight",
+      "colleagues looking at documents in meeting room daylight",
+      "business people working in bright office"
+     ],
+     "keyword": "STILL UNKNOWN",
+     "clip": "pixabay-225948"
+    },
+    {
+     "text": "Hosted instances are already updated, but self-hosted customers and partners must patch themselves.",
+     "queries": [
+      "IT staff working on computers in bright office",
+      "man typing on laptop at desk daylight",
+      "business people working in bright office"
+     ],
+     "keyword": "SELF-HOSTED MUST PATCH",
+     "avoid": [
+      "pixabay-84086",
+      "pixabay-7269",
+      "pixabay-68978",
+      "pixabay-23087",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-1035",
+      "pixabay-27023"
+     ],
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "Two more flaws were fixed too, scoring six point nine and eight point seven.",
+     "queries": [
+      "software developers discussing code at desk",
+      "two coworkers reviewing report at sunny desk",
+      "business people working in bright office"
+     ],
+     "keyword": "TWO MORE FIXED",
+     "avoid": [
+      "pixabay-84086",
+      "pixabay-7269",
+      "pixabay-68978",
+      "pixabay-23087",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-1035",
+      "pixabay-27023"
+     ],
+     "clip": "pixabay-58010"
+    },
+    {
+     "text": "If your company self-hosts ServiceNow, has anyone checked that patch yet?",
+     "queries": [
+      "IT team meeting around table in bright office",
+      "man thinking at desk in office daylight",
+      "business people working in bright office"
+     ],
+     "avoid": [
+      "pixabay-84086",
+      "pixabay-7269",
+      "pixabay-68978",
+      "pixabay-23087",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-1035",
+      "pixabay-27023"
+     ],
+     "clip": "pixabay-268230"
+    }
+   ],
+   "description": "The Hacker News reports ServiceNow patched a critical AI Platform flaw, CVE-2026-138442, after limited exploitation. Hosted instances are updated, but self-hosted customers must apply the patch themselves. Is your team on it? #Shorts #Cybersecurity #ServiceNow #TechNews",
+   "tags": [
+    "ServiceNow",
+    "ServiceNow vulnerability",
+    "CVE-2026-138442",
+    "cybersecurity",
+    "critical vulnerability",
+    "patch",
+    "The Hacker News",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/21/videos/short-21-servicenow-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/21/videos/short-21-servicenow.mp4",
+   "status": "rendered",
+   "hold": true
+  },
+  {
+   "slug": "long-21-quantum",
+   "format": "long",
+   "title": "Microsoft Pulls Its Quantum-Safe Deadline Up to End of 2027",
+   "hook": "Microsoft just moved its quantum deadline",
+   "scenes": [
+    {
+     "text": "Microsoft just moved its quantum-safe encryption deadline to the end of twenty twenty-seven.",
+     "queries": [
+      "IT administrator working at server rack in data center",
+      "engineers walking through data center aisle",
+      "business people working in bright office"
+     ],
+     "clip": "pixabay-14900"
+    },
+    {
+     "text": "CNBC reports the old target was twenty twenty-nine, so the clock got shorter.",
+     "queries": [
+      "calendar pages flipping on desk daylight",
+      "woman marking date on wall calendar",
+      "business people working in bright office"
+     ],
+     "keyword": "2029 TO 2027",
+     "clip": "pixabay-273921"
+    },
+    {
+     "text": "Microsoft's June blog set that twenty twenty-nine goal for its products.",
+     "queries": [
+      "woman writing on calendar at sunny desk",
+      "business team planning at table daylight",
+      "business people working in bright office"
+     ],
+     "keyword": "JUNE: 2029",
+     "clip": "pixabay-268230"
+    },
+    {
+     "text": "CNBC says that June target had itself moved up from twenty thirty-three.",
+     "queries": [
+      "two coworkers reviewing schedule at sunny desk",
+      "woman marking date on wall calendar",
+      "business people working in bright office"
+     ],
+     "keyword": "FROM 2033",
+     "avoid": [
+      "pixabay-84086",
+      "pixabay-7269",
+      "pixabay-68978",
+      "pixabay-23087",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-1035",
+      "pixabay-27023"
+     ],
+     "clip": "pixabay-17926"
+    },
+    {
+     "text": "CNBC reports the NSA urged vendors this month to speed up their timelines.",
+     "queries": [
+      "government officials talking in office daylight",
+      "man in suit reading documents at desk daylight",
+      "business people working in bright office"
+     ],
+     "keyword": "NSA URGED VENDORS",
+     "avoid": [
+      "pixabay-84086",
+      "pixabay-7269",
+      "pixabay-68978",
+      "pixabay-23087",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-1035",
+      "pixabay-27023"
+     ],
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Eight companies, including Google, Apple and OpenAI, backed that guidance, CNBC says.",
+     "queries": [
+      "colleagues shaking hands in meeting room",
+      "business team meeting at table daylight",
+      "business people working in bright office"
+     ],
+     "keyword": "EIGHT COMPANIES",
+     "avoid": [
+      "pixabay-84086",
+      "pixabay-7269",
+      "pixabay-68978",
+      "pixabay-23087",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-1035",
+      "pixabay-27023"
+     ],
+     "clip": "pixabay-225948"
+    },
+    {
+     "text": "On X, Satya Nadella said AI progress needs security with equal urgency, CNBC reports.",
+     "queries": [
+      "executive speaking at conference daylight",
+      "businessman reading statement at desk",
+      "business people working in bright office"
+     ],
+     "keyword": "EQUAL URGENCY",
+     "avoid": [
+      "pixabay-84086",
+      "pixabay-7269",
+      "pixabay-68978",
+      "pixabay-23087",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-1035",
+      "pixabay-27023"
+     ],
+     "clip": "pixabay-4938"
+    },
+    {
+     "text": "Microsoft's Mark Russinovich advises moving workloads off on-premises data centers.",
+     "queries": [
+      "IT administrator working at server rack in data center",
+      "technician walking in server room",
+      "business people working in bright office"
+     ],
+     "keyword": "LEAVE ON-PREM",
+     "clip": "pixabay-14907"
+    },
+    {
+     "text": "He also says to install patches quickly and isolate vulnerable systems.",
+     "queries": [
+      "office workers installing updates at computers",
+      "IT staff working on computers in bright office",
+      "business people working in bright office"
+     ],
+     "keyword": "PATCH FAST",
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "Companies should inventory which protocols and algorithms they use today, CNBC reports.",
+     "queries": [
+      "two coworkers reviewing report at sunny desk",
+      "man writing a checklist at desk daylight",
+      "business people working in bright office"
+     ],
+     "keyword": "TAKE INVENTORY",
+     "avoid": [
+      "pixabay-84086",
+      "pixabay-7269",
+      "pixabay-68978",
+      "pixabay-23087",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-1035",
+      "pixabay-27023"
+     ],
+     "clip": "pixabay-58010"
+    },
+    {
+     "text": "Microsoft says it will share its plan and roadmap in late January.",
+     "queries": [
+      "team planning on whiteboard in bright office",
+      "woman presenting plan to colleagues daylight",
+      "business people working in bright office"
+     ],
+     "keyword": "ROADMAP IN JANUARY",
+     "clip": "pixabay-137265"
+    },
+    {
+     "text": "Microsoft has worked on post-quantum cryptography since twenty fourteen, CNBC says.",
+     "queries": [
+      "researchers working at computers in bright lab",
+      "scientist taking notes in laboratory daylight",
+      "business people working in bright office"
+     ],
+     "keyword": "SINCE 2014",
+     "clip": "pixabay-197489"
+    },
+    {
+     "text": "Nothing to do today as a regular user, but will companies hit this deadline?",
+     "queries": [
+      "woman thinking looking out window",
+      "person thinking at desk daylight",
+      "business people working in bright office"
+     ],
+     "clip": "pixabay-140803"
+    }
+   ],
+   "description": "CNBC reports Microsoft now aims to protect its products against quantum attacks on encryption by the end of 2027, up from 2029. Microsoft says it will share its plan and roadmap in late January. Will companies hit the deadline? #AI #Cybersecurity #Microsoft #Encryption",
+   "tags": [
+    "Microsoft",
+    "quantum-safe",
+    "post-quantum cryptography",
+    "encryption",
+    "NSA",
+    "cybersecurity",
+    "Satya Nadella",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/21/videos/long-21-quantum-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/21/videos/long-21-quantum.mp4",
+   "status": "rendered",
+   "hold": true
+  }
+ ]
+}
