@@ -29,3 +29,8 @@ Append-only. One row per job. Newest at the bottom.
 | 22:20 | 2026-12-19 21 production | native X post | manager | skipped: hour 21 not an X-post hour | - |
 | 22:20 | 2026-12-19 21 production | render | producer | failed: both rendered (8.87/8.89 MB) but not checked; after 1 re-render round short has 3 weak frames (scenes 4,5,8), long 2 (7,10) + 1 marginal | daily/2026-12-19/21/videos/ |
 | 22:20 | 2026-12-19 21 production | run check | growth | done: no metrics, no double-down | - |
+| 19:00 | 2026-12-20 01 production | trend check | research | done: CreateMe zero-stitch T-shirt (short), Atlas 98% Hyundai test (long) | daily/2026-12-20/01/research.md |
+| 19:00 | 2026-12-20 01 production | plan.json | writer | done: Manager gate checked (10/13 scenes, titles 52/58 chars, facts match research.md; unverified items left out) | daily/2026-12-20/01/plan.json |
+| 19:00 | 2026-12-20 01 production | native X post | manager | skipped: hour 01 not an X-post hour | - |
+| 19:00 | 2026-12-20 01 production | render | producer | partial: both rendered (8.8/8.8 MB); short checked (voice 54.9 s, over 50 s); long NOT checked, 5 of 13 weak frames after 1 re-render round | daily/2026-12-20/01/videos/ |
+| 19:00 | 2026-12-20 01 production | run check | growth | done: no metrics, no double-down | - |

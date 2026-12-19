@@ -1,0 +1,431 @@
+{
+ "date": "2026-12-20",
+ "videos": [
+  {
+   "slug": "short-01-tshirt",
+   "format": "short",
+   "title": "A T-Shirt With Zero Stitches, Built by Robots, for $75",
+   "hook": "A T-shirt with no stitches",
+   "scenes": [
+    {
+     "text": "This T-shirt has no stitches, and robots put it together.",
+     "queries": [
+      "black t-shirt on hanger",
+      "folded t-shirts on table daylight",
+      "cotton fabric close up"
+     ],
+     "clip": "pixabay-86378",
+     "avoid": [
+      "pixabay-380106",
+      "pixabay-110272",
+      "pixabay-83865",
+      "pixabay-115790"
+     ]
+    },
+    {
+     "text": "CreateMe launched it on December sixteenth, and it costs seventy-five dollars.",
+     "queries": [
+      "price tag on clothes in store",
+      "shopping for t-shirts in store daylight",
+      "folded t-shirts on table daylight"
+     ],
+     "keyword": "$75",
+     "avoid": [
+      "pixabay-380106",
+      "pixabay-110272",
+      "pixabay-83865",
+      "pixabay-115790"
+     ],
+     "clip": "pixabay-140595"
+    },
+    {
+     "text": "Instead of thread, adhesive dots about one millimeter wide hold the seams.",
+     "queries": [
+      "sewing machine stitching fabric close up",
+      "hands holding cotton fabric close up",
+      "cotton fabric close up"
+     ],
+     "keyword": "NO THREAD",
+     "clip": "pixabay-70515",
+     "avoid": [
+      "pixabay-380106",
+      "pixabay-110272",
+      "pixabay-83865",
+      "pixabay-115790"
+     ]
+    },
+    {
+     "text": "A robotic platform called MeRA bonds the flat fabric panels first.",
+     "queries": [
+      "robot arm working in factory",
+      "robot arm in warehouse",
+      "factory worker at production line daylight"
+     ],
+     "keyword": "ROBOT ASSEMBLY",
+     "clip": "pixabay-88223",
+     "avoid": [
+      "pixabay-380106",
+      "pixabay-110272",
+      "pixabay-83865",
+      "pixabay-115790"
+     ]
+    },
+    {
+     "text": "Then it bonds the remaining seams while custom forms hold the shape.",
+     "queries": [
+      "garment factory worker handling fabric",
+      "factory worker at production line daylight",
+      "hands holding cotton fabric close up"
+     ],
+     "keyword": "SEAMS BONDED",
+     "clip": "pixabay-271463",
+     "avoid": [
+      "pixabay-380106",
+      "pixabay-110272",
+      "pixabay-83865",
+      "pixabay-115790"
+     ]
+    },
+    {
+     "text": "The cotton is American-grown, and the shirt is assembled in Newark, California.",
+     "queries": [
+      "cotton plant field white bolls",
+      "cotton harvest close up",
+      "textile mill fabric rolls"
+     ],
+     "keyword": "MADE IN CALIFORNIA",
+     "avoid": [
+      "pixabay-380106",
+      "pixabay-110272",
+      "pixabay-83865",
+      "pixabay-115790"
+     ],
+     "clip": "pixabay-219313"
+    },
+    {
+     "text": "The company says seams stayed intact after fifty wash-and-dry cycles.",
+     "queries": [
+      "washing machine laundry clothes daylight",
+      "woman folding laundry at home",
+      "folded t-shirts on table daylight"
+     ],
+     "keyword": "50 WASHES",
+     "clip": "pixabay-37972",
+     "avoid": [
+      "pixabay-380106",
+      "pixabay-110272",
+      "pixabay-83865",
+      "pixabay-115790"
+     ]
+    },
+    {
+     "text": "It also says bonded seams beat sewn ones in force tests on two knit blends.",
+     "queries": [
+      "hands stretching fabric",
+      "tailor checking seam on fabric",
+      "hands holding cotton fabric close up"
+     ],
+     "keyword": "STRONGER SEAMS",
+     "avoid": [
+      "pixabay-380106",
+      "pixabay-110272",
+      "pixabay-83865",
+      "pixabay-115790"
+     ],
+     "clip": "pixabay-206029"
+    },
+    {
+     "text": "Right now it is men's sizes only, extra small to double extra large.",
+     "queries": [
+      "man trying on t-shirt in clothing store",
+      "t-shirts on hangers in shop",
+      "folded t-shirts on table daylight"
+     ],
+     "keyword": "MEN'S SIZES",
+     "clip": "pixabay-1006",
+     "avoid": [
+      "pixabay-380106",
+      "pixabay-110272",
+      "pixabay-83865",
+      "pixabay-115790"
+     ]
+    },
+    {
+     "text": "Would you wear a shirt held together by adhesive instead of thread?",
+     "queries": [
+      "man wearing black t-shirt",
+      "young man in t-shirt walking outdoors daylight",
+      "folded t-shirts on table daylight"
+     ],
+     "avoid": [
+      "pixabay-380106",
+      "pixabay-110272",
+      "pixabay-83865",
+      "pixabay-115790"
+     ],
+     "clip": "pixabay-31924"
+    }
+   ],
+   "description": "CreateMe says its new zero-stitch T-shirt is assembled by robots using adhesive dots instead of thread. It costs $75 and is made in Newark, California, per Textile World. Would you wear it? #Shorts #AI #Robotics #Fashion",
+   "tags": [
+    "CreateMe",
+    "zero-stitch T-shirt",
+    "robots",
+    "robotic assembly",
+    "garment manufacturing",
+    "MeRA",
+    "made in USA",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/short-01-tshirt-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/short-01-tshirt.mp4",
+   "checked": true,
+   "status": "rendered",
+   "sha256": "6eef1bfef2709463734252ee984f8d20faeb844b87c83e0e5803966b6d32f18d",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-20-01/short-01-tshirt.mp4",
+   "hold": true
+  },
+  {
+   "slug": "long-01-atlas",
+   "format": "long",
+   "title": "Atlas Robot Scored 98% at a Hyundai Plant, but Is Too Slow",
+   "hook": "Atlas got 98%, but it is too slow",
+   "scenes": [
+    {
+     "text": "Boston Dynamics says its Atlas robot completed ninety-eight percent of its car-parts tasks.",
+     "queries": [
+      "humanoid robot walking in factory",
+      "robot arm working in factory",
+      "factory worker at production line daylight"
+     ],
+     "clip": "pixabay-88223",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ]
+    },
+    {
+     "text": "That happened over about a week at a Hyundai test center in Georgia.",
+     "queries": [
+      "car factory assembly line daylight",
+      "automotive factory workers daylight",
+      "factory worker at production line daylight"
+     ],
+     "keyword": "ONE WEEK",
+     "clip": "pixabay-8686",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ]
+    },
+    {
+     "text": "Journal ARTA reports the test area is not connected to live vehicle production.",
+     "queries": [
+      "empty factory floor daylight",
+      "factory building exterior daylight",
+      "warehouse interior daylight"
+     ],
+     "keyword": "TEST AREA",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ],
+     "clip": "pixabay-20267"
+    },
+    {
+     "text": "Atlas pulled car interior parts from supplier storage and scanned each one.",
+     "queries": [
+      "worker scanning barcode on box in warehouse",
+      "robot arm in warehouse",
+      "warehouse shelves with boxes daylight"
+     ],
+     "keyword": "SCAN PARTS",
+     "clip": "pixabay-3372",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ]
+    },
+    {
+     "text": "Then it set each part on a dolly and reported back to Hyundai's system.",
+     "queries": [
+      "worker pushing cart with parts in factory",
+      "robot arm placing box in warehouse",
+      "factory conveyor with parts daylight"
+     ],
+     "keyword": "SEQUENCE DOLLY",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ],
+     "clip": "pixabay-6294"
+    },
+    {
+     "text": "Misplaced parts were lifted and set aside for humans to review.",
+     "queries": [
+      "factory worker inspecting parts daylight",
+      "worker checking car part in factory",
+      "factory worker at production line daylight"
+     ],
+     "keyword": "HUMAN REVIEW",
+     "clip": "pixabay-265354",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ]
+    },
+    {
+     "text": "Humans still helped in nine point five percent of cases, roughly every twenty minutes.",
+     "queries": [
+      "engineer helping robot in factory",
+      "technician working next to robot arm",
+      "factory worker at production line daylight"
+     ],
+     "keyword": "9.5% HELP",
+     "clip": "pixabay-40054",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ]
+    },
+    {
+     "text": "Interesting Engineering says that help was mostly by voice command, not remote control.",
+     "queries": [
+      "worker with headset in factory",
+      "technician talking near robot arm",
+      "engineer with tablet in factory"
+     ],
+     "keyword": "VOICE COMMANDS",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ],
+     "clip": "pixabay-135849"
+    },
+    {
+     "text": "The bigger problem is speed, which is about half what an industrial line needs.",
+     "queries": [
+      "car assembly line robots",
+      "conveyor belt with boxes in factory",
+      "factory worker at production line daylight"
+     ],
+     "keyword": "HALF SPEED",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ],
+     "clip": "pixabay-88221"
+    },
+    {
+     "text": "Boston Dynamics says the goal now is to double that speed.",
+     "queries": [
+      "industrial robot arm welding car",
+      "robot arm working in factory",
+      "factory worker at production line daylight"
+     ],
+     "keyword": "DOUBLE IT",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ],
+     "clip": "pixabay-262484"
+    },
+    {
+     "text": "The company's target is a production-ready Atlas in twenty twenty-seven.",
+     "queries": [
+      "engineers working on robot in lab daylight",
+      "robot arm assembly in workshop",
+      "factory worker at production line daylight"
+     ],
+     "keyword": "READY IN 2027",
+     "clip": "pixabay-141581",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ]
+    },
+    {
+     "text": "Hyundai plans to use Atlas for parts sequencing in Georgia from twenty twenty-eight.",
+     "queries": [
+      "car factory assembly line daylight",
+      "automotive factory workers daylight",
+      "factory worker at production line daylight"
+     ],
+     "keyword": "PLANT USE 2028",
+     "clip": "pixabay-88220",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ]
+    },
+    {
+     "text": "Would you trust a robot that needs help every twenty minutes on your factory floor?",
+     "queries": [
+      "factory manager looking at robot arm",
+      "man thinking in factory daylight",
+      "factory worker at production line daylight"
+     ],
+     "clip": "pixabay-122389",
+     "avoid": [
+      "pixabay-138497",
+      "pixabay-81241",
+      "pixabay-265356",
+      "pixabay-98445",
+      "pixabay-267357"
+     ]
+    }
+   ],
+   "description": "Boston Dynamics says Atlas completed 98% of car-parts handling tasks in about a week at a Hyundai test center, per Journal ARTA and Interesting Engineering. Humans still helped about every twenty minutes, and speed must double. Would you trust it? #AI #Robotics #Hyundai #BostonDynamics",
+   "tags": [
+    "Boston Dynamics",
+    "Atlas robot",
+    "Hyundai",
+    "humanoid robot",
+    "factory automation",
+    "Metaplant",
+    "robotics",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/long-01-atlas-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/long-01-atlas.mp4",
+   "status": "rendered",
+   "hold": true
+  }
+ ]
+}

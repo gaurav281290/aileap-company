@@ -1,0 +1,54 @@
+[18:24:29] short-01-tshirt: voice 54.9s, 10 scenes
+[18:24:38] short-01-tshirt: scene 1: "black t-shirt on hanger" -> pixabay-86378
+[18:24:38] short-01-tshirt: scene 2: "woman holding black t-shirt in clothing store" -> pixabay-83865
+[18:24:39] short-01-tshirt: scene 3: "sewing machine stitching fabric close up" -> pixabay-70515
+[18:24:39] short-01-tshirt: scene 4: "robot arm working in factory" -> pixabay-88223
+[18:24:40] short-01-tshirt: scene 5: "garment factory worker handling fabric" -> pixabay-271463
+[18:24:41] short-01-tshirt: scene 6: "cotton field harvest daylight" -> pixabay-380106
+[18:24:41] short-01-tshirt: scene 7: "washing machine laundry clothes daylight" -> pixabay-37972
+[18:24:42] short-01-tshirt: scene 8: "hands pulling fabric to test strength" -> pixabay-115790
+[18:24:42] short-01-tshirt: scene 9: "man trying on t-shirt in clothing store" -> pixabay-1006
+[18:24:44] short-01-tshirt: scene 10: "man wearing black t-shirt outdoors daylight" -> pixabay-110272
+[18:29:03] short-01-tshirt: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/short-01-tshirt.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/short-01-tshirt-sheet.jpg
+[18:29:58] long-01-atlas: voice 74.4s, 13 scenes
+[18:30:09] long-01-atlas: scene 1: "humanoid robot walking in factory" -> pixabay-88223
+[18:30:09] long-01-atlas: scene 2: "car factory assembly line daylight" -> pixabay-8686
+[18:30:10] long-01-atlas: scene 3: "empty factory floor daylight" -> pixabay-138497
+[18:30:10] long-01-atlas: scene 4: "worker scanning barcode on box in warehouse" -> pixabay-3372
+[18:30:11] long-01-atlas: scene 5: "worker pushing cart with parts in factory" -> pixabay-81241
+[18:30:12] long-01-atlas: scene 6: "factory worker inspecting parts daylight" -> pixabay-265354
+[18:30:13] long-01-atlas: scene 7: "engineer helping robot in factory" -> pixabay-40054
+[18:30:14] long-01-atlas: scene 8: "man speaking commands to robot in factory" -> pixabay-265356
+[18:30:14] long-01-atlas: scene 9: "fast moving factory assembly line" -> pixabay-98445
+[18:30:15] long-01-atlas: scene 10: "robot arm moving quickly in factory" -> pixabay-267357
+[18:30:16] long-01-atlas: scene 11: "engineers working on robot in lab daylight" -> pixabay-141581
+[18:30:16] long-01-atlas: scene 12: "car factory assembly line daylight" -> pixabay-88220
+[18:30:17] long-01-atlas: scene 13: "factory manager looking at robot arm" -> pixabay-122389
+[18:36:49] long-01-atlas: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/long-01-atlas.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/long-01-atlas-sheet.jpg
+[18:40:30] short-01-tshirt: voice 54.9s, 10 scenes
+[18:40:39] short-01-tshirt: scene 1: "black t-shirt on hanger" -> pixabay-86378 (kept)
+[18:40:40] short-01-tshirt: scene 2: "price tag on clothes in store" -> pixabay-140595
+[18:40:40] short-01-tshirt: scene 3: "sewing machine stitching fabric close up" -> pixabay-70515 (kept)
+[18:40:40] short-01-tshirt: scene 4: "robot arm working in factory" -> pixabay-88223 (kept)
+[18:40:40] short-01-tshirt: scene 5: "garment factory worker handling fabric" -> pixabay-271463 (kept)
+[18:40:40] short-01-tshirt: scene 6: "cotton plant field white bolls" -> pixabay-219313
+[18:40:40] short-01-tshirt: scene 7: "washing machine laundry clothes daylight" -> pixabay-37972 (kept)
+[18:40:41] short-01-tshirt: scene 8: "hands stretching fabric" -> pixabay-206029
+[18:40:41] short-01-tshirt: scene 9: "man trying on t-shirt in clothing store" -> pixabay-1006 (kept)
+[18:40:41] short-01-tshirt: scene 10: "man wearing black t-shirt" -> pixabay-31924
+[18:45:20] short-01-tshirt: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/short-01-tshirt.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/short-01-tshirt-sheet.jpg
+[18:46:16] long-01-atlas: voice 74.4s, 13 scenes
+[18:46:28] long-01-atlas: scene 1: "humanoid robot walking in factory" -> pixabay-88223 (kept)
+[18:46:28] long-01-atlas: scene 2: "car factory assembly line daylight" -> pixabay-8686 (kept)
+[18:46:29] long-01-atlas: scene 3: "empty factory floor daylight" -> pixabay-20267
+[18:46:29] long-01-atlas: scene 4: "worker scanning barcode on box in warehouse" -> pixabay-3372 (kept)
+[18:46:31] long-01-atlas: scene 5: "worker pushing cart with parts in factory" -> pixabay-6294
+[18:46:31] long-01-atlas: scene 6: "factory worker inspecting parts daylight" -> pixabay-265354 (kept)
+[18:46:31] long-01-atlas: scene 7: "engineer helping robot in factory" -> pixabay-40054 (kept)
+[18:46:32] long-01-atlas: scene 8: "worker with headset in factory" -> pixabay-135849
+[18:46:32] long-01-atlas: scene 9: "car assembly line robots" -> pixabay-88221
+[18:46:33] long-01-atlas: scene 10: "industrial robot arm welding car" -> pixabay-262484
+[18:46:33] long-01-atlas: scene 11: "engineers working on robot in lab daylight" -> pixabay-141581 (kept)
+[18:46:33] long-01-atlas: scene 12: "car factory assembly line daylight" -> pixabay-88220 (kept)
+[18:46:33] long-01-atlas: scene 13: "factory manager looking at robot arm" -> pixabay-122389 (kept)
+[18:52:34] long-01-atlas: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/long-01-atlas.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/01/videos/long-01-atlas-sheet.jpg
