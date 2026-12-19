@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-19",
+ "videos": [
+  {
+   "slug": "short-06-firmware",
+   "format": "short",
+   "title": "AI wrote exploits for 45% of devices, a security firm says",
+   "hook": "Company says AI hacked 45% of devices",
+   "scenes": [
+    {
+     "text": "A security firm says AI hacked forty-five percent of the devices it tested.",
+     "queries": [
+      "person checking home router near window",
+      "woman plugging in wifi router at home",
+      "person using laptop at home daylight"
+     ],
+     "clip": "coverr-MJLoRFP4ur"
+    },
+    {
+     "text": "Finite State announced the results on December seventeenth.",
+     "queries": [
+      "security analyst working at office desk daylight",
+      "business people working in bright office",
+      "person typing on laptop in office"
+     ],
+     "keyword": "FINITE STATE",
+     "clip": "pixabay-156"
+    },
+    {
+     "text": "It says it studied over one hundred seventy thousand public firmware and software images.",
+     "queries": [
+      "engineer working on circuit board at desk",
+      "technician with laptop and electronics",
+      "person typing on laptop in office"
+     ],
+     "keyword": "170,000 IMAGES",
+     "clip": "pixabay-86257"
+    },
+    {
+     "text": "AI agents reverse engineered the code, found flaws, then wrote and ran exploits.",
+     "queries": [
+      "programmer typing code on laptop cafe",
+      "developer working at sunny desk",
+      "person typing on laptop in office"
+     ],
+     "keyword": "AI WRITES EXPLOITS",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Other AI agents tried to disprove each finding, and humans reviewed it.",
+     "queries": [
+      "two coworkers reviewing laptop together",
+      "colleagues discussing at office desk",
+      "business people working in bright office"
+     ],
+     "keyword": "HUMAN REVIEW",
+     "clip": "pixabay-27095"
+    },
+    {
+     "text": "The company says sixty-three percent had an identified path to remote takeover.",
+     "queries": [
+      "doorbell camera on front door daylight",
+      "security camera on building exterior",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "63 PERCENT",
+     "clip": "pixabay-20466"
+    },
+    {
+     "text": "It also says seventy-two percent of findings had no prior public disclosure.",
+     "queries": [
+      "person reading report at desk daylight",
+      "hands flipping through documents",
+      "person typing on laptop in office"
+     ],
+     "keyword": "72 PERCENT NEW",
+     "clip": "pixabay-10822"
+    },
+    {
+     "text": "Categories included networking gear, doorbell cameras, and industrial automation equipment.",
+     "queries": [
+      "technician at factory control cabinet",
+      "worker checking industrial machine in factory",
+      "engineer in factory daylight"
+     ],
+     "keyword": "ROUTERS AND CAMERAS",
+     "clip": "pixabay-159674"
+    },
+    {
+     "text": "It is a vendor study, and the release does not say how many devices.",
+     "queries": [
+      "person reading press release on laptop",
+      "woman thinking at desk by window",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "VENDOR STUDY",
+     "clip": "pixabay-58010"
+    },
+    {
+     "text": "Findings go privately to manufacturers, so keep your own firmware updated.",
+     "queries": [
+      "hand tapping update on smartphone",
+      "person updating phone software",
+      "person using smartphone daylight"
+     ],
+     "keyword": "UPDATE FIRMWARE",
+     "clip": "pixabay-214736"
+    },
+    {
+     "text": "Do you ever update your router or camera firmware?",
+     "queries": [
+      "woman holding wifi router at home",
+      "person thinking looking at smartphone",
+      "person using smartphone daylight"
+     ],
+     "clip": "pixabay-68978"
+    }
+   ],
+   "description": "Security company Finite State says its AI agents reverse engineered public firmware and proved a full remote takeover on 45 percent of the devices it assessed. These are the company's own figures from a promotional release, and it does not say how many devices were tested. Do you update your router firmware? #Shorts #AI #CyberSecurity #AINews",
+   "tags": [
+    "Finite State",
+    "firmware security",
+    "AI agents",
+    "cybersecurity",
+    "router security",
+    "IoT security",
+    "AI news",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/06/videos/short-06-firmware-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/06/videos/short-06-firmware.mp4",
+   "status": "rendered",
+   "hold": true
+  },
+  {
+   "slug": "long-06-clickhouse",
+   "format": "long",
+   "title": "ClickHouse raises $500M at a $25B valuation, up from $15B",
+   "hook": "A database company just hit $25 billion",
+   "scenes": [
+    {
+     "text": "Most people never heard of this database company, now valued at twenty-five billion dollars.",
+     "queries": [
+      "data center technician walking server aisle",
+      "engineer working in server room bright light",
+      "server racks in data center"
+     ]
+    },
+    {
+     "text": "ClickHouse announced a five hundred million dollar Series E on December fourteenth.",
+     "queries": [
+      "software team meeting in sunny office",
+      "business people shaking hands in office",
+      "people working in bright office"
+     ],
+     "keyword": "SERIES E"
+    },
+    {
+     "text": "Back in January, its Series D valued it at fifteen billion dollars.",
+     "queries": [
+      "calendar page turning on desk",
+      "person writing in notebook at desk daylight",
+      "person reading documents at desk"
+     ],
+     "keyword": "15 BILLION IN JANUARY"
+    },
+    {
+     "text": "That is about a sixty-seven percent jump in under a year.",
+     "queries": [
+      "analyst at window desk looking at charts",
+      "business growth graph presentation",
+      "person reviewing charts at desk"
+     ],
+     "keyword": "UP 67 PERCENT"
+    },
+    {
+     "text": "Goldman Sachs Alternatives led the round, with new investors Qube Research and Archerman Capital.",
+     "queries": [
+      "bank tower skyline daytime",
+      "investment bankers walking outside office building",
+      "financial district skyscrapers daylight"
+     ],
+     "keyword": "GOLDMAN SACHS LED"
+    },
+    {
+     "text": "It makes a real-time analytics database for AI applications, based in San Francisco.",
+     "queries": [
+      "developers working together at sunny whiteboard",
+      "programmers collaborating in modern office",
+      "software team working at desks"
+     ],
+     "keyword": "REAL-TIME DATABASE"
+    },
+    {
+     "text": "It says over five thousand customers use it, including Tesla, Meta, and Visa.",
+     "queries": [
+      "driver in electric car on road daytime",
+      "card payment at shop counter",
+      "people using smartphones on street daylight"
+     ],
+     "keyword": "5,000 CUSTOMERS"
+    },
+    {
+     "text": "In the company's examples, Visa cut reporting from multiple days to near-instant.",
+     "queries": [
+      "customer paying by card at store counter",
+      "person tapping credit card on payment terminal",
+      "cashier handing receipt to customer"
+     ],
+     "keyword": "COMPANY CLAIM"
+    },
+    {
+     "text": "The company also says Cisco cut infrastructure costs seventy-five percent on one security workload.",
+     "queries": [
+      "network engineer in server room",
+      "technician checking cables in data center",
+      "engineer working at computer in office"
+     ],
+     "keyword": "75 PERCENT CHEAPER"
+    },
+    {
+     "text": "Nikesh Arora, CEO of Palo Alto Networks, joined the board.",
+     "queries": [
+      "executive walking into boardroom",
+      "business leaders around meeting table daylight",
+      "man in suit speaking at conference"
+     ],
+     "keyword": "NEW BOARD MEMBER"
+    },
+    {
+     "text": "Goldman's Mike Reilly said, AI is only as good as the data underneath it.",
+     "queries": [
+      "businessman speaking in office window light",
+      "man in suit talking in meeting",
+      "executive speaking at conference"
+     ],
+     "keyword": "DATA UNDERNEATH"
+    },
+    {
+     "text": "The money goes to research and development, international expansion, and commercial operations.",
+     "queries": [
+      "engineers working on laptops in sunny office",
+      "team planning at whiteboard",
+      "people working in bright office"
+     ],
+     "keyword": "WHERE IT GOES"
+    },
+    {
+     "text": "Is data the next big place AI money lands?",
+     "queries": [
+      "woman thinking looking out window",
+      "person thinking at desk daylight",
+      "businessman thinking with laptop"
+     ]
+    }
+   ],
+   "description": "ClickHouse, a San Francisco real-time analytics database company, announced a 500 million dollar Series E led by Goldman Sachs Alternatives at a 25 billion dollar valuation, up from 15 billion in January. Customer results here are the company's own claims. Is data the next place AI money lands? #AI #ClickHouse #Startups #AINews",
+   "tags": [
+    "ClickHouse",
+    "Series E",
+    "Goldman Sachs",
+    "database",
+    "AI infrastructure",
+    "startup funding",
+    "tech news",
+    "AI news"
+   ],
+   "hold": true
+  }
+ ]
+}

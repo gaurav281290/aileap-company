@@ -1,0 +1,27 @@
+[00:01:14] short-06-firmware: voice 63.7s, 11 scenes
+[00:01:25] short-06-firmware: scene 1: "person checking home router near window" -> coverr-MJLoRFP4ur
+[00:01:26] short-06-firmware: scene 2: "security analyst working at office desk daylight" -> pixabay-156
+[00:01:27] short-06-firmware: scene 3: "engineer working on circuit board at desk" -> pixabay-86257
+[00:01:28] short-06-firmware: scene 4: "programmer typing code on laptop cafe" -> pixabay-92480
+[00:01:29] short-06-firmware: scene 5: "two coworkers reviewing laptop together" -> pixabay-27095
+[00:01:29] short-06-firmware: scene 6: "doorbell camera on front door daylight" -> pixabay-20466
+[00:01:30] short-06-firmware: scene 7: "person reading report at desk daylight" -> pixabay-10822
+[00:01:30] short-06-firmware: scene 8: "technician at factory control cabinet" -> pixabay-159674
+[00:01:32] short-06-firmware: scene 9: "person reading press release on laptop" -> pixabay-58010
+[00:01:32] short-06-firmware: scene 10: "hand tapping update on smartphone" -> pixabay-214736
+[00:01:33] short-06-firmware: scene 11: "woman holding wifi router at home" -> pixabay-68978
+[00:05:34] short-06-firmware: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-19/06/videos/short-06-firmware.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-19/06/videos/short-06-firmware-sheet.jpg
+[00:06:12] long-06-clickhouse: voice 79.1s, 13 scenes
+[00:06:25] long-06-clickhouse: scene 1: "data center technician walking server aisle" -> pixabay-14900
+[00:06:26] long-06-clickhouse: scene 2: "software team meeting in sunny office" -> pixabay-273921
+[00:06:26] long-06-clickhouse: scene 3: "calendar page turning on desk" -> pixabay-38916
+[00:06:27] long-06-clickhouse: scene 4: "analyst at window desk looking at charts" -> pixabay-268230
+[00:06:27] long-06-clickhouse: scene 5: "bank tower skyline daytime" -> pixabay-219339
+[00:06:28] long-06-clickhouse: scene 6: "developers working together at sunny whiteboard" -> pixabay-136259
+[00:06:28] long-06-clickhouse: scene 7: "driver in electric car on road daytime" -> pixabay-133691
+[00:06:29] long-06-clickhouse: scene 8: "customer paying by card at store counter" -> pixabay-68978
+[00:06:30] long-06-clickhouse: scene 9: "network engineer in server room" -> pixabay-136264
+[00:06:31] long-06-clickhouse: scene 10: "executive walking into boardroom" -> pixabay-1035
+[00:06:31] long-06-clickhouse: scene 11: "businessman speaking in office window light" -> pixabay-137254
+[00:06:32] long-06-clickhouse: scene 12: "engineers working on laptops in sunny office" -> pixabay-137265
+[00:06:33] long-06-clickhouse: scene 13: "woman thinking looking out window" -> pixabay-140803
