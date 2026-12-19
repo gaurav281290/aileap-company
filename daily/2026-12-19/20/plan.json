@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-19",
+ "videos": [
+  {
+   "slug": "short-20-toys",
+   "format": "short",
+   "title": "AI Chatbot Toys Pulled by Retailers After Safety Tests",
+   "hook": "This AI toy's filter got worse",
+   "scenes": [
+    {
+     "text": "Tests found an AI toy's filter got worse the longer it talked.",
+     "queries": [
+      "child talking to plush toy on living room floor daylight",
+      "little girl playing with stuffed animal at home",
+      "child playing with toys daylight"
+     ],
+     "clip": "pixabay-217616"
+    },
+    {
+     "text": "CBS says PIRG tested eight AI toys marketed to kids as young as three.",
+     "queries": [
+      "researcher testing toy on table in bright lab",
+      "parents browsing toy shelves in store daylight",
+      "people shopping in toy store"
+     ],
+     "keyword": "EIGHT TOYS TESTED",
+     "clip": "pixabay-3614"
+    },
+    {
+     "text": "On the GoLabs AI Panda, filters weakened during chats lasting up to forty minutes.",
+     "queries": [
+      "child with plush toy at home",
+      "girl hugging teddy bear",
+      "child playing with toys daylight"
+     ],
+     "keyword": "40-MINUTE CHATS",
+     "avoid": [
+      "pixabay-7267"
+     ],
+     "clip": "pixabay-4739"
+    },
+    {
+     "text": "It gave inappropriate content, match-lighting steps, and a list of where to find knives.",
+     "queries": [
+      "mother looking worried at child with toy",
+      "worried parent with child at home",
+      "woman frowning at toy in kitchen daylight"
+     ],
+     "keyword": "UNSAFE ANSWERS",
+     "avoid": [
+      "pixabay-84086"
+     ],
+     "clip": "pixabay-1030"
+    },
+    {
+     "text": "PIRG flagged the Alilo Smart AI Bunny for the second year in a row.",
+     "queries": [
+      "child with plush toy at home",
+      "child holding stuffed animal daylight",
+      "child playing with toys daylight"
+     ],
+     "keyword": "SECOND YEAR",
+     "avoid": [
+      "pixabay-58010",
+      "pixabay-7267"
+     ],
+     "clip": "pixabay-35676"
+    },
+    {
+     "text": "Amazon stopped selling some AI chatbot toys but did not name them.",
+     "queries": [
+      "person unpacking cardboard package at home",
+      "cardboard boxes stacked in warehouse",
+      "woman ordering online on laptop at home"
+     ],
+     "keyword": "AMAZON",
+     "avoid": [
+      "coverr-S7mrdyu2u1"
+     ],
+     "clip": "pixabay-158961"
+    },
+    {
+     "text": "Walmart and Macy's removed listings in November, and eBay announced a global ban.",
+     "queries": [
+      "shoppers walking into department store daylight",
+      "people shopping with carts in store aisle",
+      "people walking on busy street daylight"
+     ],
+     "keyword": "WALMART, MACY'S, EBAY",
+     "clip": "pixabay-1735"
+    },
+    {
+     "text": "Target says it sells none, and Mattel says none are on the market.",
+     "queries": [
+      "parents choosing toys on store shelf daylight",
+      "woman comparing toy boxes in toy aisle",
+      "people shopping in toy store"
+     ],
+     "keyword": "TARGET, MATTEL",
+     "clip": "pixabay-58010"
+    },
+    {
+     "text": "California and New York bans on chatting AI toys take effect next year.",
+     "queries": [
+      "people walking past state capitol building daylight",
+      "lawmakers walking up courthouse steps daylight",
+      "people walking on busy street daylight"
+     ],
+     "keyword": "STATE BANS",
+     "clip": "coverr-S7mrdyu2u1"
+    },
+    {
+     "text": "Would you ever give a child a toy that talks back?",
+     "queries": [
+      "parent and child sitting on couch with toy daylight",
+      "woman thinking looking out window",
+      "child playing with toys daylight"
+     ],
+     "clip": "pixabay-140803"
+    }
+   ],
+   "description": "CBS and the Associated Press report that Amazon, Walmart, Macy's and eBay have pulled some AI chatbot toys after tests by the consumer group PIRG. PIRG says one toy's content filters got worse during chats of up to forty minutes. Would you give a child a toy that talks back? #Shorts #AI #AIToys #TechNews",
+   "tags": [
+    "AI toys",
+    "AI chatbot toys",
+    "PIRG",
+    "Amazon",
+    "Walmart",
+    "eBay",
+    "child safety",
+    "tech news"
+   ],
+   "hold": true,
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/20/videos/short-20-toys-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/20/videos/short-20-toys.mp4",
+   "status": "rendered"
+  },
+  {
+   "slug": "long-20-anthropic",
+   "format": "long",
+   "title": "Anthropic Closes Above $2 Trillion, by StockAnalysis's Count",
+   "hook": "Anthropic just passed $2 trillion",
+   "scenes": [
+    {
+     "text": "Anthropic's stock just closed above two trillion dollars, by StockAnalysis's count.",
+     "queries": [
+      "man reading financial news on tablet at cafe daylight",
+      "businesswoman checking phone outside office daylight",
+      "people walking on busy street daylight"
+     ],
+     "clip": "pixabay-3627"
+    },
+    {
+     "text": "StockAnalysis reports a record Friday close of one hundred fifty-five dollars a share.",
+     "queries": [
+      "man checking stock prices on laptop at sunny desk",
+      "businessman looking at phone smiling daylight",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "RECORD CLOSE",
+     "avoid": [
+      "coverr-S7mrdyu2u1"
+     ],
+     "clip": "pixabay-68978"
+    },
+    {
+     "text": "That put its market cap at about two point zero seven trillion dollars.",
+     "queries": [
+      "tall glass office towers seen from street daylight",
+      "business people walking into office building daylight",
+      "people walking on busy street daylight"
+     ],
+     "keyword": "$2.07 TRILLION",
+     "clip": "pixabay-27023"
+    },
+    {
+     "text": "Thursday's value was one point eight four trillion, a gain of about thirteen percent.",
+     "queries": [
+      "analyst comparing numbers on paper report at desk daylight",
+      "two coworkers reviewing report at sunny desk",
+      "business people working in bright office"
+     ],
+     "keyword": "UP ABOUT 13%",
+     "clip": "pixabay-273921"
+    },
+    {
+     "text": "It was the sixth straight daily gain, up thirty-three percent over that run.",
+     "queries": [
+      "woman reading market news on laptop at cafe daylight",
+      "man looking at smartphone in cafe",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "SIX STRAIGHT GAINS",
+     "avoid": [
+      "pixabay-3627"
+     ],
+     "clip": "pixabay-154833"
+    },
+    {
+     "text": "The stock is now eighty-seven percent above its eighty-three dollar IPO price.",
+     "queries": [
+      "stock exchange building New York daylight",
+      "man in suit looking at city skyline daylight",
+      "business people working in bright office"
+     ],
+     "keyword": "IPO PRICE $83",
+     "avoid": [
+      "coverr-0SnzAdfJ7b"
+     ],
+     "clip": "pixabay-10815"
+    },
+    {
+     "text": "Passing two trillion took about one hundred forty-nine dollars and sixty cents per share.",
+     "queries": [
+      "person using calculator at desk in bright office",
+      "man writing numbers in notebook at sunny desk",
+      "business people working in bright office"
+     ],
+     "keyword": "THE MATH",
+     "clip": "pixabay-140804"
+    },
+    {
+     "text": "That count includes one hundred forty-seven million extra shares underwriters bought in November.",
+     "queries": [
+      "business team meeting at table daylight",
+      "businessmen shaking hands in meeting room",
+      "business people working in bright office"
+     ],
+     "keyword": "EXTRA SHARES",
+     "avoid": [
+      "pixabay-1035"
+     ],
+     "clip": "pixabay-137253"
+    },
+    {
+     "text": "Anthropic joins the Nasdaq-100 before the open on Monday, December twenty-first.",
+     "queries": [
+      "people walking into office building on weekday morning",
+      "commuters walking to work on sunny street",
+      "people walking on busy street daylight"
+     ],
+     "keyword": "NASDAQ-100 MONDAY",
+     "clip": "coverr-0SnzAdfJ7b"
+    },
+    {
+     "text": "StockAnalysis says J.P. Morgan estimates about twelve point seven billion dollars of index buying.",
+     "queries": [
+      "financial advisor talking with client at desk daylight",
+      "woman reviewing investment papers at sunny table",
+      "business people working in bright office"
+     ],
+     "keyword": "$12.7B INDEX BUYING",
+     "avoid": [
+      "pixabay-58010"
+     ],
+     "clip": "pixabay-23087"
+    },
+    {
+     "text": "Market cap counts vary by share-count method, so other outlets may show different totals.",
+     "queries": [
+      "man reading newspaper business section at cafe",
+      "two coworkers reviewing report at sunny desk",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "COUNTS VARY",
+     "avoid": [
+      "pixabay-23087"
+     ],
+     "clip": "pixabay-52743"
+    },
+    {
+     "text": "This is news, not investment advice.",
+     "queries": [
+      "person reading documents at desk near window",
+      "woman taking notes at sunny desk",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "NOT ADVICE",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Does a two trillion dollar AI company still sound unreal to you?",
+     "queries": [
+      "woman thinking looking out window",
+      "person thinking at desk daylight",
+      "businessman thinking with laptop"
+     ],
+     "clip": "pixabay-140803"
+    }
+   ],
+   "description": "By StockAnalysis's count, Anthropic's market cap closed above two trillion dollars on December 18, about thirteen percent higher than the day before. The stock is set to join the Nasdaq-100 on Monday, December 21, and counts vary by share-count method. This is news, not investment advice. Does it sound unreal to you? #AI #Anthropic #StockMarket #AINews",
+   "tags": [
+    "Anthropic",
+    "Anthropic stock",
+    "Nasdaq-100",
+    "AI stocks",
+    "market cap",
+    "StockAnalysis",
+    "AI news",
+    "tech news"
+   ],
+   "hold": true,
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/20/videos/long-20-anthropic-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/20/videos/long-20-anthropic.mp4",
+   "status": "rendered"
+  }
+ ]
+}

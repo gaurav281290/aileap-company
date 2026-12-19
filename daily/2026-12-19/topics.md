@@ -26,3 +26,14 @@
 6. Bridge Data Centres ends Zenlayer contract over export rules (Bloomberg Dec 18, blocked). Fit 2, near neocloud topic.
 7. Qualcomm layoffs incl. ~5% of Alphawave (Reuters Dec 18, blocked). Fit 3, unverified.
 Note: trends24 403; Google Trends not rendered; used aiweekly + primary pages.
+
+# Topics — 2026-12-19 20:00 (+07)
+
+1. AI chatbot toys pulled by Amazon, Walmart, Macy's, eBay after PIRG tests (CBS/AP Dec 18; aiweekly). https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/ Fit 4 -> SHORT. Parents/holiday relevance, filters worsened over 40 min.
+2. Anthropic closes above $2T market cap ($155.07, +12.8%), joins Nasdaq-100 Dec 21 (StockAnalysis Dec 18). https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/ Fit 4 -> LONG. Single source for the close; hedge.
+3. CoreWeave $46.9B debt, $709M Q3 loss (NYT via Startup Fortune Dec 18). https://startupfortune.com/the-new-york-times-asks-what-happens-to-the-ai-boom-if-coreweave-collapses/ Fit 3. Backlog figure conflicts; backup.
+4. JPMorgan: AI stocks 34% of average US retail portfolio (FT via aiweekly, Dec 19, unopened). Fit 3, unverified.
+5. Morgan Stanley Claude agents fix 18,000 reconciliation breaks (unite.ai via aiweekly, unopened). Fit 3, unverified.
+6. Amazon backs 960 MW small reactors at Vistra PA plant (gurufocus via aiweekly, unopened). Fit 3, unverified.
+7. Microsoft post-quantum deadline moved to 2027 (CNBC Dec 18 via aiweekly, unopened). Fit 3, unverified.
+Note: trends24 403; Google Trends not rendered; aiweekly Dec 19 used for the list.

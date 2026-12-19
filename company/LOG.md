@@ -18,3 +18,9 @@ Append-only. One row per job. Newest at the bottom.
 | 13:40 | 2026-12-18 13 production | native X post | manager | skipped: hour 13 not an X-post hour | - |
 | 13:40 | 2026-12-18 13 production | render | producer | done with flaws: both rendered (8.78/8.81 MB); re-render round not run (Bash permission denied); 5 weak frames remain | daily/2026-12-18/13/videos/ |
 | 13:40 | 2026-12-18 13 production | run check | growth | done: no metrics, no double-down | - |
+| 14:10 | 2026-12-19 20 production | trend check | research | done: AI chatbot toys pulled (short), Anthropic closes above $2T (long) | daily/2026-12-19/20/research.md |
+| 14:10 | 2026-12-19 20 production | plan.json | writer | done: Manager gate checked (10/13 scenes, titles 54/60 chars, numbers match research.md) | daily/2026-12-19/20/plan.json |
+| 14:10 | 2026-12-19 20 production | quote candidate | growth | done: none (X unreadable) | - |
+| 14:10 | 2026-12-19 20 production | native X post | writer | done: visual post on Anthropic $2T close (hedged) | company/xposts/2026-12-19-20.json |
+| 14:10 | 2026-12-19 20 production | render | producer | failed: both rendered (8.88/8.83 MB) but not checked; after 1 re-render round short has 5 weak frames (scenes 3,4,6,8,9) and long 3 failed (2,10,11); not marked checked | daily/2026-12-19/20/videos/ |
+| 14:10 | 2026-12-19 20 production | run check | growth | done: no metrics, no double-down | - |
