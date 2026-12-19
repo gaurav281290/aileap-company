@@ -52,8 +52,9 @@ async function coverr(query, portrait, key) {
   });
 }
 
-const STOP = new Set(["a", "an", "the", "of", "on", "in", "and", "with", "for", "to", "at", "close", "up"]);
-function relevance(c, query) {
+const STOP = new Set(["a", "an", "the", "of", "on", "in", "and", "with", "for", "to", "at", "close", "up",
+  "from", "near", "while", "daylight", "bright", "sunny"]); // look words: stock tags rarely carry them
+export function relevance(c, query) {
   const tags = c.tags.toLowerCase();
   const words = query.toLowerCase().split(/\s+/).filter((w) => w && !STOP.has(w));
   if (!words.length) return 0;
@@ -80,31 +81,65 @@ async function download(c) {
   return file;
 }
 
+const GOOD = 0.66; // share of the query's words that a clip's tags must contain
+
+/** Best group of candidates for one query: [{...clip, rel, score}], best first. */
+export function rank(cands, { portrait, needSec, query }) {
+  return cands
+    .map((c) => ({ ...c, rel: relevance(c, query), score: score(c, portrait, needSec, query) }))
+    .sort((a, b) => b.score - a.score);
+}
+
 /**
  * queries: ordered list of search phrases for this scene (most specific first)
- * returns absolute path to a cached mp4, or null
+ * Takes the first query with a good match; if none has one, the closest match seen across
+ * all of them, rather than whatever the last query happens to return.
+ * returns { file, id } of a cached mp4, or null
  */
-export async function findClip(queries, { portrait, needSec, pexelsKey, pixabayKey, coverrKey, avoid = [] }) {
-  for (const q of queries) {
-    const cands = [...(await pexels(q, portrait, pexelsKey)), ...(await coverr(q, portrait, coverrKey)), ...(await pixabay(q, portrait, pixabayKey))]
-      .filter((c) => !used.has(c.id) && !avoid.includes(c.id));
-    if (!cands.length) continue;
-    for (const c of cands) c.score = score(c, portrait, needSec, q);
-    cands.sort((a, b) => b.score - a.score);
-    // need at least half the query words in the clip's tags, else try the next (broader) query
-    if (relevance(cands[0], q) < 0.66 && q !== queries.at(-1)) continue;
-    const top = cands.filter((c) => c.score >= cands[0].score - 1.5);
-    // a little variety among the top results
-    const pick = top[Math.floor(Math.random() * Math.min(3, top.length))];
-    used.add(pick.id);
-    try {
-      const file = await download(pick);
-      return { file, id: pick.id };
-    } catch {
-      continue;
+export async function findClip(queries, { portrait, needSec, pexelsKey, pixabayKey, coverrKey, avoid = [], search, fetchClip = download }) {
+  search ??= async (q) => (await Promise.all([pexels(q, portrait, pexelsKey), coverr(q, portrait, coverrKey), pixabay(q, portrait, pixabayKey)])).flat();
+  const take = async (ranked) => {
+    const top = ranked.filter((c) => c.score >= ranked[0].score - 1.5).slice(0, 3);
+    // a little variety among the top results; the rest are backups if a download fails
+    const first = top[Math.floor(Math.random() * top.length)];
+    for (const c of [first, ...ranked.filter((x) => x !== first).slice(0, 4)]) {
+      try {
+        const file = await fetchClip(c);
+        used.add(c.id);
+        return { file, id: c.id };
+      } catch { /* try the next one */ }
     }
+    return null;
+  };
+  const weak = [];
+  for (const q of queries) {
+    const cands = (await search(q)).filter((c) => !used.has(c.id) && !avoid.includes(c.id));
+    const ranked = rank(cands, { portrait, needSec, query: q });
+    const good = ranked.filter((c) => c.rel >= GOOD);
+    const clip = good.length ? await take(good) : null;
+    if (clip) return clip;
+    weak.push(...ranked);
   }
-  return null;
+  weak.sort((a, b) => b.rel - a.rel || b.score - a.score);
+  const closest = weak.filter((c) => c.rel === weak[0].rel);
+  return closest.length ? take(closest) : null;
+}
+
+/**
+ * On a re-render, keep every scene's earlier clip unless it was rejected. A clip rejected in
+ * one scene is rejected for the whole video. Kept clips are reserved so no other scene takes them.
+ * returns { avoid: [ids], kept: [{ file, id } | null per scene] }
+ */
+export function keepClips(scenes, { cacheDir = CACHE } = {}) {
+  const avoid = [...new Set(scenes.flatMap((s) => s.avoid || []))];
+  const kept = scenes.map((s) => {
+    if (!s.clip || !/^[\w-]+$/.test(s.clip) || avoid.includes(s.clip) || used.has(s.clip)) return null;
+    const file = path.join(cacheDir, `${s.clip}.mp4`);
+    if (!fs.existsSync(file)) return null;
+    used.add(s.clip);
+    return { file, id: s.clip };
+  });
+  return { avoid, kept };
 }
 
 export function resetUsed() {

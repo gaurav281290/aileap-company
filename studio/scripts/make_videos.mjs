@@ -15,7 +15,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { KokoroTTS } from "kokoro-js";
 import { transcribe, toCaptions } from "@remotion/install-whisper-cpp";
-import { findClip, resetUsed } from "./footage.mjs";
+import { findClip, keepClips, resetUsed } from "./footage.mjs";
 import { loadConfig } from "./config.mjs";
 import { jobDir } from "./safe.mjs";
 
@@ -133,22 +133,23 @@ async function makeOne(v, planDir, log) {
 
   // 3. footage per scene
   resetUsed();
+  const { avoid, kept } = keepClips(scenes);
   const outScenes = [];
   for (let i = 0; i < scenes.length; i++) {
     const s = scenes[i];
     const t = sceneTimes[i];
-    const queries = [...(s.queries || []), ...(v.fallbackQueries || []), "technology abstract"];
+    const queries = [...(s.queries || []), ...(v.fallbackQueries || []), "person using laptop", "people walking city"];
     let src = null;
-    const clip = await findClip(queries, {
+    const clip = kept[i] || await findClip(queries, {
       portrait, needSec: t.dur, pexelsKey: CONFIG.pexelsKey, pixabayKey: CONFIG.pixabayKey, coverrKey: CONFIG.coverrKey,
-      avoid: s.avoid || [],
+      avoid,
     });
     if (clip) {
       src = `clips/s${i}.mp4`;
       fs.copyFileSync(clip.file, path.join(job, src));
     }
     s.clip = clip?.id || null; // recorded in plan.json; add to "avoid" to swap it
-    log(`scene ${i + 1}: "${queries[0]}" -> ${clip ? clip.id : "none"}`);
+    log(`scene ${i + 1}: "${queries[0]}" -> ${clip ? clip.id : "none"}${kept[i] ? " (kept)" : ""}`);
     const startFrame = Math.round(t.start * FPS);
     const endFrame = i === scenes.length - 1 ? Math.ceil((audioSec + 0.6) * FPS) : Math.round((t.start + t.dur) * FPS);
     outScenes.push({ src, kind: "video", startFrame, durationInFrames: endFrame - startFrame, keyword: s.keyword || "" });
