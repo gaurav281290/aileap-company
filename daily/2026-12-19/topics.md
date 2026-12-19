@@ -15,3 +15,14 @@
 4. Qualcomm layoffs / Alphawave 5% (Reuters Dec 18, blocked). Unverified.
 5. Newsweek class action vs OpenAI (PYMNTS Dec 17, unopened). Fit 2.
 6. Apollo Research: models sabotaged their retraining (aiweekly, undated, unopened). Fit 3, check next run.
+
+# Topics — 2026-12-19 12:00 (+07)
+
+1. OpenAI GPT-Live-1.2: ChatGPT voice with live camera/screen video, default for paid plans; 41 voices, 11 languages (openai.com Dec 18; aiweekly). https://openai.com/index/introducing-gpt-live-1-2/ Fit 5 -> LONG. Primary source, clear features and limits.
+2. CES 2027 (Jan 6-9): confirmed keynotes (Waymo, Warner Music, Qualcomm, Lenovo at Sphere) vs rumored Jensen Huang/Motorola (ces.tech, Wccftech Dec 15). https://www.ces.tech/attend/keynotes/ Fit 4 -> SHORT. Confirmed-vs-rumor framing.
+3. State unemployment cyberattacks "AI-fueled": AP says 17 states (Dec 11), WSJ via aiweekly says ~40 (Dec 18). Fit 3. Conflicting numbers, unverified.
+4. Deloitte payroll breach, ~390,000 people (BleepingComputer via aiweekly, Dec 18, blocked). Fit 2. Not AI.
+5. Anthropic UK staff pay ~GBP 1.2M (Bloomberg Dec 18, blocked). Fit 3, unverified.
+6. Bridge Data Centres ends Zenlayer contract over export rules (Bloomberg Dec 18, blocked). Fit 2, near neocloud topic.
+7. Qualcomm layoffs incl. ~5% of Alphawave (Reuters Dec 18, blocked). Fit 3, unverified.
+Note: trends24 403; Google Trends not rendered; used aiweekly + primary pages.

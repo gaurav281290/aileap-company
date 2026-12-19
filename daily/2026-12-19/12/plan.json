@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-19",
+ "videos": [
+  {
+   "slug": "short-12-ces",
+   "format": "short",
+   "title": "CES 2027: What Is Actually Confirmed vs Only Rumored",
+   "hook": "CES 2027: confirmed or just rumor?",
+   "scenes": [
+    {
+     "text": "Only a few CES twenty twenty-seven keynotes are actually confirmed so far.",
+     "queries": [
+      "crowd of people walking through convention hall",
+      "visitors walking at tech trade show",
+      "people walking in bright hall"
+     ],
+     "clip": "pixabay-58010"
+    },
+    {
+     "text": "CES runs January sixth to ninth in Las Vegas, its sixtieth year.",
+     "queries": [
+      "tourists walking Las Vegas strip daytime",
+      "Las Vegas hotels street daylight",
+      "people walking on busy street daylight"
+     ],
+     "keyword": "LAS VEGAS",
+     "clip": "pixabay-10831"
+    },
+    {
+     "text": "The official keynote page lists Waymo co-CEO Tekedra Mawakana on January fifth.",
+     "queries": [
+      "white self-driving car driving on street daylight",
+      "passenger riding in autonomous car",
+      "car driving on city road daytime"
+     ],
+     "keyword": "WAYMO CONFIRMED",
+     "clip": "pixabay-63621"
+    },
+    {
+     "text": "Qualcomm CEO Cristiano Amon headlines the first CES Foundry keynote on January sixth.",
+     "queries": [
+      "person holding smartphone with chip close up",
+      "engineer holding circuit board in bright lab",
+      "person using smartphone daylight"
+     ],
+     "keyword": "QUALCOMM CONFIRMED",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "Lenovo's Tech World keynote at the Sphere is listed too, with a separate ticket.",
+     "queries": [
+      "audience applauding at conference stage",
+      "people sitting in auditorium watching presentation",
+      "business people at conference daylight"
+     ],
+     "keyword": "LENOVO CONFIRMED",
+     "clip": "pixabay-1630"
+    },
+    {
+     "text": "The same page lists Warner Music's Robert Kyncl and Take-Two's Strauss Zelnick.",
+     "queries": [
+      "man speaking on stage at conference",
+      "person playing video game at home daylight",
+      "executive speaking at conference"
+     ],
+     "keyword": "ALSO LISTED",
+     "clip": "pixabay-95126"
+    },
+    {
+     "text": "Nvidia's Jensen Huang is only reported to attend, and Nvidia has announced nothing.",
+     "queries": [
+      "person assembling computer graphics card at desk",
+      "man installing computer hardware in bright room",
+      "person typing on laptop in office"
+     ],
+     "keyword": "NVIDIA: RUMOR",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Samsung has not announced its CES event, so humanoid talk is only rumor.",
+     "queries": [
+      "person watching television in bright living room",
+      "family watching TV at home daylight",
+      "person using smartphone daylight"
+     ],
+     "keyword": "SAMSUNG: RUMOR",
+     "clip": "pixabay-68978"
+    },
+    {
+     "text": "Until it is on the official list, treat it as a rumor.",
+     "queries": [
+      "person scrolling news on smartphone daylight",
+      "woman reading list on tablet near window",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "OFFICIAL LIST ONLY",
+     "clip": "pixabay-129289"
+    },
+    {
+     "text": "Which CES keynote would you actually watch?",
+     "queries": [
+      "woman thinking looking out window",
+      "person thinking at desk daylight",
+      "person using smartphone daylight"
+     ],
+     "clip": "pixabay-140803"
+    }
+   ],
+   "description": "CES 2027 runs January 6 to 9 in Las Vegas. Only the keynotes on the official CES page are confirmed, including Waymo, Qualcomm and Lenovo, while Nvidia's Jensen Huang and Samsung's plans are still unconfirmed reports. Which keynote would you watch? #Shorts #CES2027 #TechNews #AI",
+   "tags": [
+    "CES 2027",
+    "CES keynotes",
+    "Las Vegas",
+    "Waymo",
+    "Qualcomm",
+    "Lenovo",
+    "Nvidia",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/12/videos/short-12-ces-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-19/12/videos/short-12-ces.mp4",
+   "status": "rendered",
+   "hold": true
+  },
+  {
+   "slug": "long-12-gptlive",
+   "format": "long",
+   "title": "ChatGPT voice can now see through your camera: GPT-Live-1.2",
+   "hook": "ChatGPT voice can now see your screen",
+   "scenes": [
+    {
+     "text": "ChatGPT voice can now see through your camera while you talk.",
+     "queries": [
+      "woman talking to smartphone camera at home daylight",
+      "person holding smartphone pointing camera at object",
+      "person using smartphone daylight"
+     ]
+    },
+    {
+     "text": "OpenAI announced GPT-Live-1.2 on December eighteenth.",
+     "queries": [
+      "person reading news on smartphone near window",
+      "man reading news on laptop at desk daylight",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "GPT-LIVE-1.2"
+    },
+    {
+     "text": "It listens, speaks, and sees at the same time, using full-duplex video.",
+     "queries": [
+      "two people having video call on laptop daylight",
+      "woman talking on video call at desk",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "FULL-DUPLEX VIDEO"
+    },
+    {
+     "text": "It reads camera or shared-screen frames during a voice conversation.",
+     "queries": [
+      "person sharing screen on laptop in office",
+      "woman pointing smartphone camera at laptop screen",
+      "person typing on laptop in office"
+     ],
+     "keyword": "CAMERA AND SCREEN"
+    },
+    {
+     "text": "OpenAI names step-by-step troubleshooting, translating written text, and proactive feedback as uses.",
+     "queries": [
+      "man fixing kitchen sink at home daylight",
+      "tourist pointing phone camera at street sign",
+      "person pointing smartphone camera at wall"
+     ],
+     "keyword": "REAL USES"
+    },
+    {
+     "text": "You control when the camera is active.",
+     "queries": [
+      "finger tapping camera button on smartphone",
+      "hand holding smartphone taking video",
+      "person using smartphone daylight"
+     ],
+     "keyword": "YOU CONTROL IT"
+    },
+    {
+     "text": "It is now the default voice for Plus, Pro, Business, and Enterprise.",
+     "queries": [
+      "people working at laptops in sunny office",
+      "business team talking at desk daylight",
+      "business people working in bright office"
+     ],
+     "keyword": "PAID PLANS"
+    },
+    {
+     "text": "Live video and screen sharing arrive on iOS and Android.",
+     "queries": [
+      "woman holding smartphone walking outside daylight",
+      "man using smartphone on sunny street",
+      "person using smartphone daylight"
+     ],
+     "keyword": "IOS AND ANDROID"
+    },
+    {
+     "text": "Free and Go users get GPT-Live-1.2 Quip instead.",
+     "queries": [
+      "student using smartphone at cafe daylight",
+      "person typing on phone at sunny table",
+      "person using smartphone daylight"
+     ],
+     "keyword": "FREE: QUIP"
+    },
+    {
+     "text": "There are fifteen new ChatGPT voices, for forty-one total across eleven languages.",
+     "queries": [
+      "person speaking into smartphone microphone outdoors",
+      "woman wearing earbuds talking on street daylight",
+      "person using smartphone daylight"
+     ],
+     "keyword": "41 VOICES"
+    },
+    {
+     "text": "Developers get full-duplex video in the API, plus a speech eagerness setting.",
+     "queries": [
+      "programmer typing code on laptop at sunny desk",
+      "developers working together at office desk",
+      "person typing on laptop in office"
+     ],
+     "keyword": "API FOR DEVELOPERS"
+    },
+    {
+     "text": "OpenAI says it leads or ties rivals on four of five video benchmarks.",
+     "queries": [
+      "analyst looking at charts on monitor in office",
+      "two coworkers reviewing report at desk",
+      "business people working in bright office"
+     ],
+     "keyword": "OPENAI SAYS"
+    },
+    {
+     "text": "OpenAI also lists limits: it may miss quick movements or misread small text.",
+     "queries": [
+      "person squinting at small text on phone",
+      "man reading small print on paper at desk",
+      "person using smartphone daylight"
+     ],
+     "keyword": "KNOWN LIMITS"
+    },
+    {
+     "text": "It can also wrongly claim a skipped step was completed.",
+     "queries": [
+      "person checking list with pen at desk daylight",
+      "man frowning at laptop screen at desk",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "CHECK ITS WORK"
+    },
+    {
+     "text": "Would you let ChatGPT watch your screen while you work?",
+     "queries": [
+      "woman thinking looking out window",
+      "person thinking at desk daylight",
+      "businessman thinking with laptop"
+     ]
+    }
+   ],
+   "description": "OpenAI announced GPT-Live-1.2 on December 18, a ChatGPT voice model that can listen, speak and see through your camera or shared screen. It is the default voice on paid plans, and OpenAI lists limits such as missing quick movements and misreading small text. Would you let it watch your screen? #AI #ChatGPT #OpenAI #AINews",
+   "tags": [
+    "GPT-Live-1.2",
+    "ChatGPT voice",
+    "OpenAI",
+    "live video",
+    "full-duplex",
+    "AI voice assistant",
+    "AI news",
+    "tech news"
+   ],
+   "hold": true
+  }
+ ]
+}
