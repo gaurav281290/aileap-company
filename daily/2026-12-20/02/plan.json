@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-20",
+ "videos": [
+  {
+   "slug": "short-02-ringdrone",
+   "format": "short",
+   "title": "Ring's $249.99 Flying Indoor Camera Ships January 27, 2027",
+   "hook": "A home camera that flies",
+   "scenes": [
+    {
+     "text": "Ring's flying home camera costs under two hundred fifty dollars.",
+     "queries": [
+      "small drone flying indoors in living room",
+      "quadcopter drone flying close up daylight",
+      "person holding small drone in hands"
+     ],
+     "clip": "pixabay-27363"
+    },
+    {
+     "text": "It ships January twenty-seventh, twenty twenty-seven.",
+     "queries": [
+      "hand writing in paper planner on desk",
+      "wall calendar page close up",
+      "person writing in notebook at desk daylight"
+     ],
+     "keyword": "JAN 27, 2027",
+     "avoid": [
+      "pixabay-9085",
+      "coverr-iR9wTrORoi",
+      "pixabay-3180",
+      "pixabay-129288",
+      "pixabay-234918"
+     ],
+     "clip": "coverr-hQmn6DCN3p"
+    },
+    {
+     "text": "It weighs one hundred sixty-five grams, basically a tiny quadcopter.",
+     "queries": [
+      "small quadcopter drone on table close up",
+      "drone propellers spinning close up",
+      "person holding small drone in hands"
+     ],
+     "keyword": "165 GRAMS",
+     "clip": "pixabay-126412"
+    },
+    {
+     "text": "A two K camera faces forward, another sits underneath.",
+     "queries": [
+      "camera lens close up",
+      "drone camera lens close up",
+      "person looking at camera lens"
+     ],
+     "keyword": "TWO CAMERAS",
+     "clip": "pixabay-211575"
+    },
+    {
+     "text": "It flies on schedule, or when a motion sensor trips.",
+     "queries": [
+      "person walking through hallway at home daylight",
+      "security camera on wall close up",
+      "small drone flying indoors in living room"
+     ],
+     "keyword": "MOTION TRIGGER",
+     "avoid": [
+      "pixabay-9085",
+      "coverr-iR9wTrORoi",
+      "pixabay-3180",
+      "pixabay-129288",
+      "pixabay-234918"
+     ],
+     "clip": "pixabay-11467"
+    },
+    {
+     "text": "Tap a spot on the home map and it plans a route.",
+     "queries": [
+      "hand tapping smartphone screen close up",
+      "person holding tablet in living room",
+      "person using phone at kitchen table"
+     ],
+     "keyword": "TAP TO FLY",
+     "avoid": [
+      "pixabay-9085",
+      "coverr-iR9wTrORoi",
+      "pixabay-3180",
+      "pixabay-129288",
+      "pixabay-234918"
+     ],
+     "clip": "pixabay-88686"
+    },
+    {
+     "text": "The catch is flight time, only eight to ten minutes.",
+     "queries": [
+      "stopwatch close up hand",
+      "clock on wall close up",
+      "wristwatch close up on wrist"
+     ],
+     "keyword": "8-10 MINUTES",
+     "avoid": [
+      "pixabay-9085",
+      "coverr-iR9wTrORoi",
+      "pixabay-3180",
+      "pixabay-129288",
+      "pixabay-234918"
+     ],
+     "clip": "pixabay-43295"
+    },
+    {
+     "text": "Eight minutes of charging buys about one minute of flying.",
+     "queries": [
+      "drone battery charging on desk",
+      "hand plugging charging cable into device",
+      "person plugging in phone charger at home"
+     ],
+     "keyword": "8 MIN = 1 MIN",
+     "clip": "coverr-tjofJ4LNws"
+    },
+    {
+     "text": "In its base, the camera turns off until a flight starts.",
+     "queries": [
+      "drone landing on table indoors",
+      "small drone on landing pad close up",
+      "person at home in living room daylight"
+     ],
+     "keyword": "CAMERA OFF",
+     "avoid": [
+      "pixabay-9085",
+      "coverr-iR9wTrORoi",
+      "pixabay-3180",
+      "pixabay-129288",
+      "pixabay-234918"
+     ],
+     "clip": "pixabay-293085"
+    },
+    {
+     "text": "Would you let a flying camera guard your home?",
+     "queries": [
+      "family relaxing in living room daylight",
+      "person looking up at ceiling in living room",
+      "house exterior daylight"
+     ],
+     "clip": "pixabay-363823"
+    }
+   ],
+   "description": "Ring's Drone Cam is a tiny indoor quadcopter priced at $249.99 that ships January 27, 2027, per Engadget. It flies for about 8 to 10 minutes per charge and turns its camera off in the base. Would you use one? #Shorts #SmartHome #Drone #Tech",
+   "tags": [
+    "Ring Drone Cam",
+    "indoor security drone",
+    "home security",
+    "smart home",
+    "quadcopter",
+    "Amazon Ring",
+    "home camera",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/02/videos/short-02-ringdrone-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/02/videos/short-02-ringdrone.mp4",
+   "status": "rendered",
+   "hold": true
+  },
+  {
+   "slug": "long-02-jpmorgan",
+   "format": "long",
+   "title": "JPMorgan: AI Stocks Were 34% of the Average Investor's Portfolio",
+   "hook": "34% of the average portfolio is AI",
+   "scenes": [
+    {
+     "text": "The average self-directed investor in JPMorgan's sample held thirty-four percent in AI stocks.",
+     "queries": [
+      "person checking phone at desk daylight",
+      "person looking at phone investing app",
+      "young person on laptop at home daylight"
+     ],
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "It covers nearly four hundred fifty thousand self-directed investors, as of September twenty twenty-six.",
+     "queries": [
+      "crowd of people walking on city street daylight",
+      "people using phones in coffee shop",
+      "person checking phone at desk daylight"
+     ],
+     "keyword": "450,000 INVESTORS",
+     "clip": "pixabay-3630"
+    },
+    {
+     "text": "The figure counts direct holdings plus ETFs and mutual funds they own.",
+     "queries": [
+      "person reviewing paper statements at desk",
+      "older couple at kitchen table reading papers",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "DIRECT PLUS FUNDS",
+     "clip": "pixabay-129288"
+    },
+    {
+     "text": "Weighted by dollars instead, the AI share rises to thirty-seven percent.",
+     "queries": [
+      "person using calculator at desk",
+      "stack of coins on table close up",
+      "hand counting banknotes on table"
+     ],
+     "keyword": "37% BY DOLLARS",
+     "clip": "coverr-pYiqw5nXmG"
+    },
+    {
+     "text": "Leave out fixed-income assets, and it climbs to forty-eight percent.",
+     "queries": [
+      "person using calculator and notebook at desk",
+      "hand writing numbers in notebook",
+      "coins stacked on table daylight"
+     ],
+     "keyword": "48% WITHOUT BONDS",
+     "clip": "pixabay-1046"
+    },
+    {
+     "text": "The study tracked forty-two AI-related stocks picked by J.P. Morgan Research.",
+     "queries": [
+      "person reading stock list on computer monitor",
+      "analyst working at computer in office daylight",
+      "person typing on laptop in office"
+     ],
+     "keyword": "42 STOCKS",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Ages eighteen to twenty-nine had the highest total exposure to AI stocks.",
+     "queries": [
+      "young person on laptop at home daylight",
+      "young woman checking phone outdoors daylight",
+      "students using phones on campus"
+     ],
+     "keyword": "AGES 18-29",
+     "clip": "coverr-TgdecI1zik"
+    },
+    {
+     "text": "Their direct holdings averaged sixteen percent, and funds added another twenty-three.",
+     "queries": [
+      "young man using phone at desk",
+      "person tapping phone screen close up",
+      "young person on laptop at home daylight"
+     ],
+     "keyword": "16% + 23%",
+     "clip": "pixabay-736"
+    },
+    {
+     "text": "Together, that is about thirty-nine percent for the youngest group.",
+     "queries": [
+      "person writing sum on notepad with calculator",
+      "hand pressing calculator buttons close up",
+      "young person on laptop at home daylight"
+     ],
+     "keyword": "ABOUT 39%",
+     "clip": "pixabay-173387"
+    },
+    {
+     "text": "Investors sixty and up also held sixteen percent directly, but only nine through funds.",
+     "queries": [
+      "older couple at kitchen table with papers",
+      "senior man using tablet at home daylight",
+      "older woman using phone at home"
+     ],
+     "keyword": "AGES 60+",
+     "clip": "coverr-iR9wTrORoi"
+    },
+    {
+     "text": "JPMorgan cautions that these portfolios cover only part of what investors own.",
+     "queries": [
+      "person sorting folders at desk daylight",
+      "hand flipping through documents on table",
+      "person reviewing paperwork at kitchen table"
+     ],
+     "keyword": "PARTIAL PICTURE",
+     "clip": "pixabay-110272"
+    },
+    {
+     "text": "This is general information, not investment advice, and it names no stocks.",
+     "queries": [
+      "person reading newspaper at table daylight",
+      "person reading on tablet at home",
+      "person checking phone at desk daylight"
+     ],
+     "clip": "pixabay-140807"
+    },
+    {
+     "text": "How much AI do you think is hidden inside your own funds?",
+     "queries": [
+      "person thinking while looking at laptop daylight",
+      "woman looking at phone and smiling at home",
+      "older couple at kitchen table"
+     ],
+     "clip": "pixabay-130650"
+    }
+   ],
+   "description": "JPMorgan Chase Institute analyzed nearly 450,000 self-directed investors and found the average held 34% in AI stocks, counting direct holdings plus ETFs and mutual funds. Ages 18-29 had the highest exposure, about 39%. General information only, not investment advice. #AI #Investing #Finance #JPMorgan",
+   "tags": [
+    "JPMorgan",
+    "AI stocks",
+    "retail investors",
+    "index funds",
+    "ETFs",
+    "portfolio exposure",
+    "JPMorgan Chase Institute",
+    "finance news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/02/videos/long-02-jpmorgan-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/02/videos/long-02-jpmorgan.mp4",
+   "status": "rendered",
+   "checked": true,
+   "sha256": "9062143abb5d81630c9d916a133a387a222ba3dfb0b183344639eca464f9bae2",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-20-02/long-02-jpmorgan.mp4",
+   "hold": true
+  }
+ ]
+}

@@ -34,3 +34,8 @@ Append-only. One row per job. Newest at the bottom.
 | 19:00 | 2026-12-20 01 production | native X post | manager | skipped: hour 01 not an X-post hour | - |
 | 19:00 | 2026-12-20 01 production | render | producer | partial: both rendered (8.8/8.8 MB); short checked (voice 54.9 s, over 50 s); long NOT checked, 5 of 13 weak frames after 1 re-render round | daily/2026-12-20/01/videos/ |
 | 19:00 | 2026-12-20 01 production | run check | growth | done: no metrics, no double-down | - |
+| 20:30 | 2026-12-20 02 production | trend check | research | done: Ring Drone Cam (short), JPMorgan AI-stock share of retail portfolios (long) | daily/2026-12-20/02/research.md |
+| 20:30 | 2026-12-20 02 production | plan.json | writer | done: Manager gate checked (10/13 scenes, titles 58/64 chars, ~96/~154 words, figures match research.md; unverified items left out) | daily/2026-12-20/02/plan.json |
+| 20:30 | 2026-12-20 02 production | native X post | manager | skipped: hour 02 not an X-post hour | - |
+| 20:30 | 2026-12-20 02 production | render | producer | partial: both rendered (8.8/8.8 MB); long checked (voice 78.3 s); short NOT checked, 3 weak frames (scenes 2,5,9) after 1 re-render round | daily/2026-12-20/02/videos/ |
+| 20:30 | 2026-12-20 02 production | run check | growth | done: no metrics, no double-down | - |
