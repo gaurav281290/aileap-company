@@ -55,3 +55,5 @@ Append-only. One row per job. Newest at the bottom.
 | 21:50 | 2026-12-20 21 production | native X post | manager | skipped: hour 21 not an X-post hour | - |
 | 21:50 | 2026-12-20 21 production | render | producer | failed gate: both rendered (8.9/9.0 MB); after 1 re-render round short has 3 weak frames (7,8,9; voice 51.9 s), long 1 (4; 54.7 s); not marked checked | daily/2026-12-20/21/videos/ |
 | 21:50 | 2026-12-20 21 production | run check | growth | done: no metrics, no double-down | - |
+| 19:00 | 2026-12-20 scouts | niche/outside-niche/trend scouts | research | done: 3 usable ideas (data-center opposition long; Astribot short, repeat risk; MSI monitor, weak); X unreadable so no niche outliers | company/scouts/2026-12-20.md |
+| 19:00 | 2026-12-20 scouts | growth notes | growth | done: no metrics, no double-down; suggests result-first format test | company/scouts/2026-12-20.md |
