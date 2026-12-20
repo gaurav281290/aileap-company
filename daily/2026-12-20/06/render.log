@@ -1,0 +1,52 @@
+[23:45:07] short-06-supersonic: voice 50.4s, 10 scenes
+[23:45:15] short-06-supersonic: scene 1: "humanoid robot walking indoors" -> pixabay-123514
+[23:45:16] short-06-supersonic: scene 2: "person typing on laptop next to robot" -> pixabay-92480
+[23:45:17] short-06-supersonic: scene 3: "backpack on back of walking person close up" -> pixabay-217095
+[23:45:17] short-06-supersonic: scene 4: "person walking up stairs outdoors daylight" -> pixabay-199106
+[23:45:18] short-06-supersonic: scene 5: "robot arm picking up object from table" -> pixabay-238823
+[23:45:18] short-06-supersonic: scene 6: "hand opening wooden door daylight" -> pixabay-68056
+[23:45:18] short-06-supersonic: scene 7: "person standing up from the floor indoors" -> coverr-0AFvgw2k2Y
+[23:45:19] short-06-supersonic: scene 8: "industrial robot arm close up" -> pixabay-88223
+[23:45:19] short-06-supersonic: scene 9: "programmer typing code on laptop" -> coverr-dPO1fJS8i5
+[23:45:19] short-06-supersonic: scene 10: "family in living room daylight" -> pixabay-363823
+[23:48:44] short-06-supersonic: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/short-06-supersonic.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/short-06-supersonic-sheet.jpg
+[23:49:11] long-06-amazonglasses: voice 56.6s, 12 scenes
+[23:49:22] long-06-amazonglasses: scene 1: "delivery driver carrying package to door daylight" -> pixabay-24333
+[23:49:23] long-06-amazonglasses: scene 2: "delivery vans parked in a row daylight" -> coverr-DwQZ5Kaa3q
+[23:49:24] long-06-amazonglasses: scene 3: "group of delivery drivers talking outdoors" -> coverr-iR9wTrORoi
+[23:49:25] long-06-amazonglasses: scene 4: "delivery driver parking van on street" -> pixabay-7048
+[23:49:25] long-06-amazonglasses: scene 5: "delivery driver loading boxes in van" -> pixabay-129288
+[23:49:26] long-06-amazonglasses: scene 6: "dog behind gate barking daylight" -> pixabay-154222
+[23:49:27] long-06-amazonglasses: scene 7: "delivery person leaving package at door" -> pixabay-132299
+[23:49:28] long-06-amazonglasses: scene 8: "delivery driver handing package to customer" -> pixabay-110272
+[23:49:29] long-06-amazonglasses: scene 9: "person wearing glasses walking on street" -> pixabay-63239
+[23:49:29] long-06-amazonglasses: scene 10: "hand pressing switch close up" -> pixabay-51136
+[23:49:29] long-06-amazonglasses: scene 11: "delivery worker in safety vest outdoors" -> pixabay-67460
+[23:49:30] long-06-amazonglasses: scene 12: "delivery driver smiling outdoors daylight" -> pixabay-35590
+[23:52:55] long-06-amazonglasses: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/long-06-amazonglasses.mp4 8.7 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/long-06-amazonglasses-sheet.jpg
+[23:54:12] short-06-supersonic: voice 50.4s, 10 scenes
+[23:54:20] short-06-supersonic: scene 1: "humanoid robot walking" -> coverr-iR9wTrORoi
+[23:54:20] short-06-supersonic: scene 2: "person typing on laptop next to robot" -> pixabay-92480 (kept)
+[23:54:21] short-06-supersonic: scene 3: "person wearing backpack walking daylight" -> pixabay-64980
+[23:54:21] short-06-supersonic: scene 4: "person walking up stairs" -> pixabay-147560
+[23:54:22] short-06-supersonic: scene 5: "robot arm picking up object" -> pixabay-118229
+[23:54:22] short-06-supersonic: scene 6: "hand opening door handle" -> pixabay-120731
+[23:54:22] short-06-supersonic: scene 7: "person getting up from the ground" -> pixabay-3171
+[23:54:22] short-06-supersonic: scene 8: "industrial robot arm close up" -> pixabay-88223 (kept)
+[23:54:22] short-06-supersonic: scene 9: "programmer typing code on laptop" -> coverr-dPO1fJS8i5 (kept)
+[23:54:22] short-06-supersonic: scene 10: "family in living room daylight" -> pixabay-363823 (kept)
+[23:57:26] short-06-supersonic: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/short-06-supersonic.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/short-06-supersonic-sheet.jpg
+[23:57:55] long-06-amazonglasses: voice 56.6s, 12 scenes
+[23:58:04] long-06-amazonglasses: scene 1: "delivery driver carrying package to door daylight" -> pixabay-24333 (kept)
+[23:58:04] long-06-amazonglasses: scene 2: "delivery vans parked in a row daylight" -> coverr-DwQZ5Kaa3q (kept)
+[23:58:05] long-06-amazonglasses: scene 3: "delivery driver with van outdoors" -> pixabay-92480
+[23:58:05] long-06-amazonglasses: scene 4: "delivery driver parking van on street" -> pixabay-7048 (kept)
+[23:58:06] long-06-amazonglasses: scene 5: "courier lifting box into van" -> pixabay-8686
+[23:58:06] long-06-amazonglasses: scene 6: "dog behind gate barking daylight" -> pixabay-154222 (kept)
+[23:58:07] long-06-amazonglasses: scene 7: "package on doorstep" -> pixabay-2543
+[23:58:08] long-06-amazonglasses: scene 8: "courier handing parcel to woman at door" -> pixabay-36510
+[23:58:08] long-06-amazonglasses: scene 9: "person wearing glasses walking on street" -> pixabay-63239 (kept)
+[23:58:08] long-06-amazonglasses: scene 10: "person wearing glasses on street" -> pixabay-53441
+[23:58:10] long-06-amazonglasses: scene 11: "courier in orange vest with parcel" -> pixabay-999
+[23:58:10] long-06-amazonglasses: scene 12: "delivery driver smiling outdoors daylight" -> pixabay-35590 (kept)
+[00:01:19] long-06-amazonglasses: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/long-06-amazonglasses.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/long-06-amazonglasses-sheet.jpg

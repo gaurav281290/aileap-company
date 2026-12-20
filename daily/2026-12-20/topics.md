@@ -12,3 +12,11 @@
 - Apple FLiTo image-to-3D, 3.2 s on M5 Max | aiweekly.co/alerts | https://huggingface.co/apple/FLiTo | fit 3 | page opened; release date not on page (backup)
 - China humanoid robot standards, 100+ by 2028 | aiweekly.co/alerts | https://digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html | fit 2 | paywalled, no visuals
 - Siri AI cap 320 to 20 requests/day (iOS 27.3 beta 2) | search | https://9to5mac.com/2026/11/18/ios-27-3-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit/ | fit 2 | third Siri topic in 11 days, third-party beta analysis only
+
+# Topics — 2026-12-20 06:00 (+07)
+- NVIDIA SuperSONIC: one policy drives a Unitree G1 up stairs, through doors, picks objects (171/176 stairs, 178/184 nav) | Humanoids Daily Dec 19; aiweekly.co/alerts Dec 18 | https://www.humanoidsdaily.com/news/nvidia-supersonic-unitree-g1-single-policy-loco-manipulation | fit 4 | physical humanoid, concrete numbers; single source, NVIDIA's own results (CHOSEN, Short)
+- Amazon AI smart glasses for delivery drivers, 5,000 now, 20,000+ by end 2027 | aiweekly.co/alerts Dec 18 (WSJ, not opened); Retail Dive Nov 9 | https://www.aboutamazon.com/news/transportation/smart-glasses-amazon-delivery-drivers | fit 4 | wearable, filmable step-by-step; rollout news is 6 weeks old, no "this week" claim (CHOSEN, Long)
+- SpaceX attempt to catch both Starship stages, scheduled Sun Dec 20 | Interesting Engineering front page | https://interestingengineering.com/space/spacex-targets-historic-double-rocket-catch | fit 3 | article not opened, outcome unknown by publish time; backup
+- AMD Ryzen AI Max+ PRO 495 192GB runs DeepSeek V4.1 Flash at 32 tok/s | aiweekly.co/alerts Dec 18 | https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html | fit 3 | vendor claim, AMD page timed out, not opened
+- Amazon FAR-1 62B robot base model, ~500 Amazon robots | search Dec 4 | no URL opened | fit 2 | stale, unverified
+- Sharon AI $400M GPU-backed loan at 12.67% (from 9.95%) | aiweekly.co/alerts Dec 18 | https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67 | fit 2 | abstract finance, not opened

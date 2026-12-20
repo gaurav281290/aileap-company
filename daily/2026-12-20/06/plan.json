@@ -1,0 +1,449 @@
+{
+ "date": "2026-12-20",
+ "videos": [
+  {
+   "slug": "short-06-supersonic",
+   "format": "short",
+   "title": "NVIDIA's SuperSONIC Humanoid Climbed 171 of 176 Stair Flights",
+   "hook": "One AI brain, a whole humanoid",
+   "scenes": [
+    {
+     "text": "One AI policy runs a humanoid up stairs and through doors.",
+     "queries": [
+      "humanoid robot walking",
+      "toy robot walking on floor daylight",
+      "person standing next to robot"
+     ],
+     "avoid": [
+      "pixabay-123514",
+      "pixabay-217095",
+      "pixabay-199106",
+      "pixabay-238823",
+      "pixabay-68056",
+      "coverr-0AFvgw2k2Y"
+     ],
+     "clip": "coverr-iR9wTrORoi"
+    },
+    {
+     "text": "NVIDIA's SuperSONIC controls a Unitree G1 from short text prompts.",
+     "queries": [
+      "person typing on laptop next to robot",
+      "small humanoid robot on table close up",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "SUPERSONIC",
+     "clip": "pixabay-92480",
+     "avoid": [
+      "pixabay-123514",
+      "pixabay-217095",
+      "pixabay-199106",
+      "pixabay-238823",
+      "pixabay-68056",
+      "coverr-0AFvgw2k2Y"
+     ]
+    },
+    {
+     "text": "The computer rides in a backpack on the robot.",
+     "queries": [
+      "person wearing backpack walking daylight",
+      "student with backpack on back",
+      "hiker backpack from behind"
+     ],
+     "keyword": "BACKPACK BRAIN",
+     "avoid": [
+      "pixabay-123514",
+      "pixabay-217095",
+      "pixabay-199106",
+      "pixabay-238823",
+      "pixabay-68056",
+      "coverr-0AFvgw2k2Y"
+     ],
+     "clip": "pixabay-64980"
+    },
+    {
+     "text": "NVIDIA says it climbed one hundred seventy-one of one hundred seventy-six flights.",
+     "queries": [
+      "person walking up stairs",
+      "stone steps staircase outdoors",
+      "woman climbing stairs daylight"
+     ],
+     "keyword": "171 OF 176",
+     "avoid": [
+      "pixabay-123514",
+      "pixabay-217095",
+      "pixabay-199106",
+      "pixabay-238823",
+      "pixabay-68056",
+      "coverr-0AFvgw2k2Y"
+     ],
+     "clip": "pixabay-147560"
+    },
+    {
+     "text": "Tabletop pickups worked ninety-four times in one hundred, with retries allowed.",
+     "queries": [
+      "robot arm picking up object",
+      "hand picking up a box from table",
+      "person picking up cup from desk"
+     ],
+     "keyword": "94 OF 100",
+     "avoid": [
+      "pixabay-123514",
+      "pixabay-217095",
+      "pixabay-199106",
+      "pixabay-238823",
+      "pixabay-68056",
+      "coverr-0AFvgw2k2Y"
+     ],
+     "clip": "pixabay-118229"
+    },
+    {
+     "text": "Doors and drawers opened seventy-eight percent of the time.",
+     "queries": [
+      "hand opening door handle",
+      "person opening a door at home",
+      "hand pulling kitchen drawer"
+     ],
+     "keyword": "78%",
+     "avoid": [
+      "pixabay-123514",
+      "pixabay-217095",
+      "pixabay-199106",
+      "pixabay-238823",
+      "pixabay-68056",
+      "coverr-0AFvgw2k2Y"
+     ],
+     "clip": "pixabay-120731"
+    },
+    {
+     "text": "It recovered from forty of forty falls, the older model zero of forty.",
+     "queries": [
+      "person getting up from the ground",
+      "man standing up after sitting on floor",
+      "child standing up daylight"
+     ],
+     "keyword": "40 OF 40",
+     "avoid": [
+      "pixabay-123514",
+      "pixabay-217095",
+      "pixabay-199106",
+      "pixabay-238823",
+      "pixabay-68056",
+      "coverr-0AFvgw2k2Y"
+     ],
+     "clip": "pixabay-3171"
+    },
+    {
+     "text": "NVIDIA's researcher admits humanoids still lag robotic arms at tabletop work.",
+     "queries": [
+      "industrial robot arm close up",
+      "robot arm moving in factory daylight",
+      "robot arm picking up box"
+     ],
+     "keyword": "STILL LAGGING",
+     "clip": "pixabay-88223",
+     "avoid": [
+      "pixabay-123514",
+      "pixabay-217095",
+      "pixabay-199106",
+      "pixabay-238823",
+      "pixabay-68056",
+      "coverr-0AFvgw2k2Y"
+     ]
+    },
+    {
+     "text": "Code is coming soon, with no release date.",
+     "queries": [
+      "programmer typing code on laptop",
+      "person typing on laptop at desk daylight",
+      "hands typing on keyboard close up"
+     ],
+     "keyword": "NO DATE YET",
+     "clip": "coverr-dPO1fJS8i5",
+     "avoid": [
+      "pixabay-123514",
+      "pixabay-217095",
+      "pixabay-199106",
+      "pixabay-238823",
+      "pixabay-68056",
+      "coverr-0AFvgw2k2Y"
+     ]
+    },
+    {
+     "text": "Would you trust one at home?",
+     "queries": [
+      "family in living room daylight",
+      "woman thinking at home daylight",
+      "house exterior daylight"
+     ],
+     "clip": "pixabay-363823",
+     "avoid": [
+      "pixabay-123514",
+      "pixabay-217095",
+      "pixabay-199106",
+      "pixabay-238823",
+      "pixabay-68056",
+      "coverr-0AFvgw2k2Y"
+     ]
+    }
+   ],
+   "description": "NVIDIA researchers announced SuperSONIC on December 18, 2026, a single policy that drives a Unitree G1 humanoid through stairs, doors and pickups. All success rates are NVIDIA's own lab results, reported by Humanoids Daily. Would you trust a humanoid at home? #Shorts #AI #Robotics #NVIDIA",
+   "tags": [
+    "NVIDIA SuperSONIC",
+    "humanoid robot",
+    "Unitree G1",
+    "NVIDIA robotics",
+    "robot AI",
+    "SONIC",
+    "Jetson Thor",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/short-06-supersonic-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/short-06-supersonic.mp4",
+   "status": "rendered",
+   "checked": true,
+   "sha256": "2e2646827cc45f44e382d7e9729736e532c56a269203f2fd9e24faa781fd5cdf",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-20-06/short-06-supersonic.mp4",
+   "hold": true
+  },
+  {
+   "slug": "long-06-amazonglasses",
+   "format": "long",
+   "title": "Amazon's Delivery Driver Smart Glasses: 5,000 Planned, 20,000+ Next",
+   "hook": "Amazon drivers get AI glasses",
+   "scenes": [
+    {
+     "text": "Amazon is giving delivery drivers AI smart glasses.",
+     "queries": [
+      "delivery driver carrying package to door daylight",
+      "delivery van on street daylight",
+      "city street daylight"
+     ],
+     "clip": "pixabay-24333",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ]
+    },
+    {
+     "text": "Amazon plans five thousand pairs this year and over twenty thousand by twenty twenty-seven.",
+     "queries": [
+      "delivery vans parked in a row daylight",
+      "cardboard boxes stacked in warehouse",
+      "city traffic daylight"
+     ],
+     "keyword": "5,000 TO 20,000+",
+     "clip": "coverr-DwQZ5Kaa3q",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ]
+    },
+    {
+     "text": "Hundreds of drivers at over three hundred partners have used them.",
+     "queries": [
+      "delivery driver with van outdoors",
+      "courier standing next to van",
+      "two delivery workers with boxes"
+     ],
+     "keyword": "300+ PARTNERS",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ],
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Once parked, the display shows directions and instructions like gate codes.",
+     "queries": [
+      "delivery driver parking van on street",
+      "delivery driver walking to front door with box",
+      "van parked on residential street daylight"
+     ],
+     "keyword": "GATE CODES",
+     "clip": "pixabay-7048",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ]
+    },
+    {
+     "text": "It confirms the right packages are in the van.",
+     "queries": [
+      "courier lifting box into van",
+      "man carrying cardboard box",
+      "delivery driver loading boxes in van"
+     ],
+     "keyword": "RIGHT PACKAGES",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ],
+     "clip": "pixabay-8686"
+    },
+    {
+     "text": "A paw icon and audio alert warn of a pet.",
+     "queries": [
+      "dog behind gate barking daylight",
+      "dog sitting on porch daylight",
+      "dog close up outdoors"
+     ],
+     "keyword": "PET ALERT",
+     "clip": "pixabay-154222",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ]
+    },
+    {
+     "text": "A warning appears if a package is left at the wrong address.",
+     "queries": [
+      "package on doorstep",
+      "courier putting parcel at front door",
+      "cardboard box at house door"
+     ],
+     "keyword": "WRONG ADDRESS",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ],
+     "clip": "pixabay-2543"
+    },
+    {
+     "text": "Proof of delivery is captured automatically.",
+     "queries": [
+      "courier handing parcel to woman at door",
+      "delivery man giving package to customer",
+      "person receiving parcel at door"
+     ],
+     "keyword": "AUTO PROOF",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ],
+     "clip": "pixabay-36510"
+    },
+    {
+     "text": "Amazon says it takes still images only, no video or audio.",
+     "queries": [
+      "person wearing glasses walking on street",
+      "man wearing glasses close up outdoors",
+      "person wearing glasses portrait"
+     ],
+     "keyword": "STILL IMAGES ONLY",
+     "clip": "pixabay-63239",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ]
+    },
+    {
+     "text": "Faces and license plates are blurred, and a switch turns the camera off.",
+     "queries": [
+      "person wearing glasses on street",
+      "cars parked on street",
+      "pedestrians on city sidewalk"
+     ],
+     "keyword": "BLURRED, SWITCH OFF",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ],
+     "clip": "pixabay-53441"
+    },
+    {
+     "text": "Retail Dive reports use is optional for drivers.",
+     "queries": [
+      "courier in orange vest with parcel",
+      "delivery worker wearing vest holding box",
+      "worker in high visibility vest walking street"
+     ],
+     "keyword": "OPTIONAL",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ],
+     "clip": "pixabay-999"
+    },
+    {
+     "text": "Would you wear these glasses on a delivery route?",
+     "queries": [
+      "delivery driver smiling outdoors daylight",
+      "person thinking outdoors daylight",
+      "city street daylight"
+     ],
+     "clip": "pixabay-35590",
+     "avoid": [
+      "coverr-iR9wTrORoi",
+      "pixabay-129288",
+      "pixabay-132299",
+      "pixabay-110272",
+      "pixabay-51136",
+      "pixabay-67460"
+     ]
+    }
+   ],
+   "description": "Amazon says it plans to deploy 5,000 pairs of AI smart glasses to delivery drivers this year and aims for more than 20,000 by the end of 2027. The glasses show navigation, warn about pets and wrong addresses, and capture proof of delivery, per Amazon and Retail Dive. Would you wear them? #AI #Amazon #SmartGlasses #Tech",
+   "tags": [
+    "Amazon smart glasses",
+    "delivery drivers",
+    "AI glasses",
+    "Amazon delivery",
+    "wearable tech",
+    "last mile delivery",
+    "privacy",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/long-06-amazonglasses-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/06/videos/long-06-amazonglasses.mp4",
+   "status": "rendered",
+   "checked": true,
+   "sha256": "b7924a1fcc69ae1c20e136f2520cb6cf51cb2d76cf3bdfaa082b0f94a5fff460",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-20-06/long-06-amazonglasses.mp4",
+   "hold": true
+  }
+ ]
+}

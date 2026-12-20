@@ -1,1 +1,13 @@
-{"next": 1, "items": {}}
+{
+ "next": 2,
+ "items": {
+  "1": {
+   "title": "Clear YouTube 'Verify it's you' block on uploads",
+   "why": "Published records for 2026-12-18 micron/inkling carry error 'blocked by Verify it's you before upload' yet have youtube_url; videos may not be live. Platform block = Level 3.",
+   "change": "Owner completes YouTube verification on the publisher machine account, confirms the two 2026-12-18 URLs are live, and says whether to re-upload.",
+   "status": "open",
+   "raised": "2026-12-20",
+   "notified": true
+  }
+ }
+}
