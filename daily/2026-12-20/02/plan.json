@@ -303,12 +303,12 @@
     "finance news"
    ],
    "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/02/videos/long-02-jpmorgan-sheet.jpg",
-   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/02/videos/long-02-jpmorgan.mp4",
+   "file": "daily/2026-12-20/02/videos/long-02-jpmorgan.mp4",
    "status": "rendered",
    "checked": true,
    "sha256": "9062143abb5d81630c9d916a133a387a222ba3dfb0b183344639eca464f9bae2",
-   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-20-02/long-02-jpmorgan.mp4",
-   "hold": true
+   "weak_frames": [],
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-20-02/long-02-jpmorgan.mp4"
   }
  ]
 }
