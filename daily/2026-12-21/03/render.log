@@ -1,0 +1,50 @@
+[20:26:11] short-03-carmax: voice 42.9s, 9 scenes
+[20:26:18] short-03-carmax: scene 1: "woman talking on phone at home daylight" -> pixabay-186535
+[20:26:19] short-03-carmax: scene 2: "businessman speaking at conference table daylight" -> pixabay-95126
+[20:26:19] short-03-carmax: scene 3: "woman with headset talking at desk" -> pixabay-204420
+[20:26:20] short-03-carmax: scene 4: "used cars parked in car lot daylight" -> pixabay-51131
+[20:26:21] short-03-carmax: scene 5: "customer service worker with headset smiling" -> pixabay-137253
+[20:26:21] short-03-carmax: scene 6: "call center workers with headsets at desks" -> pixabay-88139
+[20:26:22] short-03-carmax: scene 7: "empty office desks with computers daylight" -> pixabay-215751
+[20:26:22] short-03-carmax: scene 8: "man frowning while talking on phone daylight" -> coverr-TgdecI1zik
+[20:26:23] short-03-carmax: scene 9: "woman thinking at kitchen table daylight" -> pixabay-130210
+[20:30:07] short-03-carmax: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/short-03-carmax.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/short-03-carmax-sheet.jpg
+[20:30:51] long-03-datacenters: voice 57.9s, 12 scenes
+[20:31:01] long-03-datacenters: scene 1: "residents at town hall meeting daylight" -> pixabay-1112
+[20:31:02] long-03-datacenters: scene 2: "data center server racks" -> pixabay-197208
+[20:31:02] long-03-datacenters: scene 3: "man writing notes at desk daylight" -> pixabay-131989
+[20:31:03] long-03-datacenters: scene 4: "residents raising hands at town hall meeting" -> pixabay-6407
+[20:31:04] long-03-datacenters: scene 5: "power lines against blue sky" -> coverr-I9ZfrL4rTK
+[20:31:04] long-03-datacenters: scene 6: "city council members at meeting table" -> pixabay-215751
+[20:31:04] long-03-datacenters: scene 7: "neighbors talking on residential street daylight" -> pixabay-7048
+[20:31:06] long-03-datacenters: scene 8: "construction site with crane daylight" -> pixabay-204588
+[20:31:07] long-03-datacenters: scene 9: "bulldozer working at construction site" -> coverr-xXUFr8zdWO
+[20:31:07] long-03-datacenters: scene 10: "man writing on whiteboard in office" -> pixabay-137265
+[20:31:08] long-03-datacenters: scene 11: "electric meter on house wall daylight" -> pixabay-34630
+[20:31:08] long-03-datacenters: scene 12: "woman thinking at kitchen table daylight" -> pixabay-130210
+[20:36:03] long-03-datacenters: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/long-03-datacenters.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/long-03-datacenters-sheet.jpg
+[20:40:36] short-03-carmax: voice 42.9s, 9 scenes
+[20:40:44] short-03-carmax: scene 1: "woman talking on phone at home daylight" -> pixabay-186535 (kept)
+[20:40:44] short-03-carmax: scene 2: "businessman speaking at conference table daylight" -> pixabay-95126 (kept)
+[20:40:44] short-03-carmax: scene 3: "woman with headset talking at desk" -> pixabay-204420 (kept)
+[20:40:45] short-03-carmax: scene 4: "used cars parked in car lot daylight" -> pixabay-110272
+[20:40:46] short-03-carmax: scene 5: "woman wearing headset talking at desk daylight" -> pixabay-87592
+[20:40:46] short-03-carmax: scene 6: "call center workers with headsets at desks" -> pixabay-88139 (kept)
+[20:40:46] short-03-carmax: scene 7: "empty office desks with computers daylight" -> pixabay-215751 (kept)
+[20:40:46] short-03-carmax: scene 8: "man frowning while talking on phone daylight" -> coverr-TgdecI1zik (kept)
+[20:40:46] short-03-carmax: scene 9: "woman thinking at kitchen table daylight" -> pixabay-130210 (kept)
+[20:44:31] short-03-carmax: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/short-03-carmax.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/short-03-carmax-sheet.jpg
+[20:45:18] long-03-datacenters: voice 57.9s, 12 scenes
+[20:45:29] long-03-datacenters: scene 1: "people sitting in community meeting room" -> pixabay-19706
+[20:45:30] long-03-datacenters: scene 2: "data center server racks" -> pixabay-197208 (kept)
+[20:45:30] long-03-datacenters: scene 3: "man writing notes at desk daylight" -> pixabay-131989 (kept)
+[20:45:31] long-03-datacenters: scene 4: "people holding signs at community protest daylight" -> pixabay-129288
+[20:45:32] long-03-datacenters: scene 5: "high voltage power lines daylight" -> pixabay-108006
+[20:45:32] long-03-datacenters: scene 6: "city council members at meeting table" -> pixabay-215751 (kept)
+[20:45:32] long-03-datacenters: scene 7: "neighbors talking on residential street daylight" -> pixabay-7048 (kept)
+[20:45:32] long-03-datacenters: scene 8: "tower crane at construction site" -> pixabay-52888
+[20:45:32] long-03-datacenters: scene 9: "bulldozer working at construction site" -> coverr-xXUFr8zdWO (kept)
+[20:45:32] long-03-datacenters: scene 10: "man writing on whiteboard in office" -> pixabay-137265 (kept)
+[20:45:32] long-03-datacenters: scene 11: "electric meter on house wall daylight" -> pixabay-34630 (kept)
+[20:45:32] long-03-datacenters: scene 12: "woman thinking at kitchen table daylight" -> pixabay-130210 (kept)
+[20:50:37] long-03-datacenters: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/long-03-datacenters.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/long-03-datacenters-sheet.jpg

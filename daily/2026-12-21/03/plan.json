@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-21",
+ "videos": [
+  {
+   "slug": "short-03-carmax",
+   "format": "short",
+   "title": "CarMax Says AI Now Answers Every Inbound Call",
+   "hook": "AI answers every CarMax call",
+   "scenes": [
+    {
+     "text": "CarMax says AI now answers every inbound call.",
+     "queries": [
+      "woman talking on phone at home daylight",
+      "man talking on smartphone outdoors daylight",
+      "person using phone daylight"
+     ],
+     "clip": "pixabay-186535"
+    },
+    {
+     "text": "The CEO said so on the December seventeenth earnings call.",
+     "queries": [
+      "businessman speaking at conference table daylight",
+      "man in suit talking in office daylight",
+      "people in meeting room daylight"
+     ],
+     "keyword": "EARNINGS CALL",
+     "clip": "pixabay-95126"
+    },
+    {
+     "text": "Its voice agents, built by Sierra, went live in May.",
+     "queries": [
+      "woman with headset talking at desk",
+      "man talking on phone at desk daylight",
+      "person talking on phone in office"
+     ],
+     "keyword": "LIVE IN MAY",
+     "clip": "pixabay-204420"
+    },
+    {
+     "text": "They handle questions like store hours and car availability.",
+     "queries": [
+      "used cars parked in car lot daylight",
+      "man walking between cars at dealership",
+      "row of cars parked outdoors daylight"
+     ],
+     "keyword": "STORE HOURS",
+     "clip": "pixabay-110272"
+    },
+    {
+     "text": "If needed, they transfer callers to a human associate.",
+     "queries": [
+      "woman wearing headset talking at desk daylight",
+      "man in shirt talking to customer at desk",
+      "two colleagues at table in office daylight"
+     ],
+     "keyword": "HUMAN HANDOFF",
+     "avoid": [
+      "pixabay-137253",
+      "pixabay-51131"
+     ],
+     "clip": "pixabay-87592"
+    },
+    {
+     "text": "As reported by AIM Media House, call center staff fell from over three thousand.",
+     "queries": [
+      "call center workers with headsets at desks",
+      "office workers at computers daylight",
+      "people working in office daylight"
+     ],
+     "keyword": "OVER 3,000",
+     "clip": "pixabay-88139"
+    },
+    {
+     "text": "Down to nine hundred associates, the CFO said, citing technology and efficiency.",
+     "queries": [
+      "empty office desks with computers daylight",
+      "woman with headset working at desk",
+      "man working at computer in office daylight"
+     ],
+     "keyword": "900 ASSOCIATES",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "CarMax gave no figures on resolved calls.",
+     "queries": [
+      "man frowning while talking on phone daylight",
+      "woman waiting on phone call at home",
+      "person looking at phone daylight"
+     ],
+     "keyword": "NO NUMBERS",
+     "clip": "coverr-TgdecI1zik"
+    },
+    {
+     "text": "Would you rather talk to AI or a person?",
+     "queries": [
+      "woman thinking at kitchen table daylight",
+      "man talking on phone at home daylight",
+      "person at home daylight"
+     ],
+     "clip": "pixabay-130210"
+    }
+   ],
+   "description": "CarMax's CEO said on the December 17 earnings call that AI now handles every inbound call. The CFO's reported drop in call center staff, from over 3,000 to 900, comes from AIM Media House, and CarMax gave no resolution numbers. Would you rather talk to AI or a person? #Shorts #AI #CarMax #CustomerService",
+   "tags": [
+    "CarMax",
+    "AI call center",
+    "AI voice agents",
+    "customer service AI",
+    "AI and jobs",
+    "Sierra AI",
+    "AI news",
+    "earnings call"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/short-03-carmax-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/short-03-carmax.mp4",
+   "status": "rendered",
+   "weak_frames": [
+    4,
+    5
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-03-datacenters",
+   "format": "long",
+   "title": "Neighbors, Not Power, Are Stopping AI Data Centers",
+   "hook": "Neighbors are stopping AI data centers",
+   "scenes": [
+    {
+     "text": "AI data centers are being stopped more by neighbors than by power.",
+     "queries": [
+      "people sitting in community meeting room",
+      "group of neighbors talking outdoors daylight",
+      "people talking outdoors in neighborhood daylight"
+     ],
+     "avoid": [
+      "pixabay-1112",
+      "pixabay-6407",
+      "coverr-I9ZfrL4rTK",
+      "pixabay-204588"
+     ],
+     "clip": "pixabay-19706"
+    },
+    {
+     "text": "Modo Energy tracked two hundred thirty-two paused, canceled or withdrawn US data centers.",
+     "queries": [
+      "data center server racks",
+      "technician walking in server room",
+      "rows of servers in data center"
+     ],
+     "keyword": "232 PROJECTS",
+     "clip": "pixabay-197208"
+    },
+    {
+     "text": "That count runs from January through the end of November.",
+     "queries": [
+      "man writing notes at desk daylight",
+      "woman reading report at desk daylight",
+      "person typing on laptop at desk daylight"
+     ],
+     "keyword": "JAN TO NOV",
+     "clip": "pixabay-131989"
+    },
+    {
+     "text": "Modo attributes sixty-two percent of them to local opposition and moratoria.",
+     "queries": [
+      "people holding signs at community protest daylight",
+      "people sitting at meeting table raising hands",
+      "group of people talking in meeting room daylight"
+     ],
+     "keyword": "62% LOCAL OPPOSITION",
+     "clip": "pixabay-129288"
+    },
+    {
+     "text": "Only three percent were attributed to power constraints.",
+     "queries": [
+      "high voltage power lines daylight",
+      "electric pylons in field",
+      "electric utility worker on power pole"
+     ],
+     "keyword": "3% POWER",
+     "clip": "pixabay-108006"
+    },
+    {
+     "text": "Eighty-seven percent had not yet won zoning approval.",
+     "queries": [
+      "city council members at meeting table",
+      "man signing papers at desk daylight",
+      "people reviewing documents at table"
+     ],
+     "keyword": "87% NO ZONING YET",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "Neighbors and local officials are deciding these projects early.",
+     "queries": [
+      "neighbors talking on residential street daylight",
+      "residents standing outside houses daylight",
+      "people walking in suburban neighborhood"
+     ],
+     "keyword": "DECIDED EARLY",
+     "clip": "pixabay-7048"
+    },
+    {
+     "text": "Disruptions rose from point four per day in the first quarter.",
+     "queries": [
+      "tower crane at construction site",
+      "workers at construction site daylight",
+      "construction workers building daylight"
+     ],
+     "keyword": "0.4 PER DAY",
+     "clip": "pixabay-52888"
+    },
+    {
+     "text": "To about point nine per day from July through November.",
+     "queries": [
+      "bulldozer working at construction site",
+      "construction workers building daylight",
+      "construction site aerial daylight"
+     ],
+     "keyword": "0.9 PER DAY",
+     "clip": "coverr-xXUFr8zdWO"
+    },
+    {
+     "text": "That is nearly one project paused or canceled every day.",
+     "queries": [
+      "man writing on whiteboard in office",
+      "person checking list on clipboard daylight",
+      "woman working at laptop daylight"
+     ],
+     "keyword": "NEARLY DAILY",
+     "clip": "pixabay-137265"
+    },
+    {
+     "text": "Power still matters, but Modo's data points to neighbors first.",
+     "queries": [
+      "electric meter on house wall daylight",
+      "power lines over residential street",
+      "houses in neighborhood daylight"
+     ],
+     "keyword": "NEIGHBORS FIRST",
+     "clip": "pixabay-34630"
+    },
+    {
+     "text": "Would you accept a data center in your town?",
+     "queries": [
+      "woman thinking at kitchen table daylight",
+      "man looking out window daylight",
+      "people on small town street daylight"
+     ],
+     "clip": "pixabay-130210"
+    }
+   ],
+   "description": "Modo Energy tracked 232 US data center projects paused, canceled or withdrawn from January 1 to November 30, 2026. Modo attributes 62% to local opposition and moratoria and 3% to power constraints, and 87% had not yet won zoning approval. Would you accept a data center in your town? #AI #DataCenters #Tech #AIInfrastructure",
+   "tags": [
+    "AI data centers",
+    "Modo Energy",
+    "data center opposition",
+    "data center moratorium",
+    "local opposition",
+    "AI infrastructure",
+    "AI power demand",
+    "AI news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/long-03-datacenters-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/03/videos/long-03-datacenters.mp4",
+   "status": "rendered",
+   "weak_frames": [
+    1,
+    4
+   ],
+   "hold": true
+  }
+ ]
+}

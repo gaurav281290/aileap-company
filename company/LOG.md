@@ -57,3 +57,8 @@ Append-only. One row per job. Newest at the bottom.
 | 21:50 | 2026-12-20 21 production | run check | growth | done: no metrics, no double-down | - |
 | 19:00 | 2026-12-20 scouts | niche/outside-niche/trend scouts | research | done: 3 usable ideas (data-center opposition long; Astribot short, repeat risk; MSI monitor, weak); X unreadable so no niche outliers | company/scouts/2026-12-20.md |
 | 19:00 | 2026-12-20 scouts | growth notes | growth | done: no metrics, no double-down; suggests result-first format test | company/scouts/2026-12-20.md |
+| 20:55 | 2026-12-21 03 production | trend check | research | done: CarMax AI answers all inbound calls (short), local opposition vs power stops US data centers, Modo Energy (long) | daily/2026-12-21/03/research.md |
+| 20:55 | 2026-12-21 03 production | plan.json | writer | done: Manager gate checked (9/12 scenes, titles 46/51 chars, 87/120 words, figures match research.md; replaced one calendar query) | daily/2026-12-21/03/plan.json |
+| 20:55 | 2026-12-21 03 production | native X post | manager | skipped: hour 03 not an X-post hour | - |
+| 20:55 | 2026-12-21 03 production | render | producer | failed gate: both rendered (8.8/8.9 MB; voice 42.9/57.9 s); after 1 re-render round short has 2 weak frames (4,5), long 2 (1,4); not marked checked | daily/2026-12-21/03/videos/ |
+| 20:55 | 2026-12-21 03 production | run check | growth | done: no metrics, no double-down | - |
