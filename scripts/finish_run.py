@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """The workflow's Finish step for a production run (agents cannot edit what this writes).
 
-- Videos are attached only if rendered, checked by the Producer ("checked": true), and named
-  safely. Live runs use the release tag run-<date>-<HH>; dry runs use dryrun-<date>-<HH>,
-  which the publishers never download.
+- Videos are attached only if rendered, checked by the Producer ("checked": true with
+  "weak_frames": []), and named safely. Each video is judged on its own.
+- Live runs use the release tag run-<date>-<HH>; dry runs use dryrun-<date>-<HH>, which
+  the publishers never download.
 - Anything from a dry or unsuccessful run is held, including the run's native X post, even
   when no plan exists.
 - Only a successful live run adds its videos and X post to company/state.json "released";
@@ -66,7 +67,8 @@ def finish(root: Path, date: str, hour: str, repo: str, dry: bool, success: bool
         for v in plan["videos"]:
             slug = v.get("slug", "")
             f = (root / v.get("file", "")) if v.get("file") else None
-            ok = (v.get("status") == "rendered" and v.get("checked") is True and SLUG_RE.match(slug)
+            ok = (v.get("status") == "rendered" and v.get("checked") is True
+                  and v.get("weak_frames") == [] and SLUG_RE.match(slug)
                   and f is not None and not f.is_symlink() and f.suffix == ".mp4" and f.is_file()
                   and f.resolve().parent == videos_dir and f.name == f"{slug}.mp4")
             if ok and f"{date}-{hour}-{slug}" in old_rel:

@@ -109,3 +109,11 @@ def test_finish_step_guards():
 def test_producer_marks_checked_and_manager_resumes_unfinished_runs():
     assert '"checked": true' in (REPO / ".claude/agents/producer.md").read_text()
     assert "last 24 hours" in (REPO / ".claude/prompts/production.md").read_text()
+
+
+def test_one_weak_video_does_not_fail_the_run():
+    prompt = " ".join((REPO / ".claude/prompts/production.md").read_text().split())
+    assert "at least one video passed" in prompt
+    producer = (REPO / ".claude/agents/producer.md").read_text()
+    assert '"weak_frames": []' in producer
+    assert "you accept its remaining" not in producer

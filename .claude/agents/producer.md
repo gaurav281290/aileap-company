@@ -28,8 +28,13 @@ For each failed frame: add its `clip` id to that scene's `"avoid": [...]`, impro
 `queries`, set the video's `status` to `""`. Leave good scenes untouched: their clips are kept,
 and a clip you avoid in one scene is avoided in the whole video. Then rerun once with `--only <slug>` and
 check again. At most 1 re-render round per video; after that, report remaining weak
-frames instead of rendering again. Confirm each MP4 is under 9.5 MB. When a video passes the check (or you accept its remaining
-weak frames), set `"checked": true` on it in plan.json. Only checked videos are ever published.
+frames instead of rendering again. Confirm each MP4 is under 9.5 MB. After the final check,
+record the result on each video in plan.json:
+- every frame fits: `"checked": true` and `"weak_frames": []`
+- any frame still weak: `"checked": false` and `"weak_frames": [<scene numbers>]`
+
+Never mark a video checked while any frame is weak. Only checked videos with an empty list are
+ever published, and each video is judged on its own: a weak one does not hold back the other.
 
 ## Rules
 

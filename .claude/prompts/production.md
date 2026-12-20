@@ -31,8 +31,10 @@ Pick the kind that today's earlier posts haven't used (trend, format, quote, vis
 educational).
 
 ## 4. Producer → videos
-Delegate to the `producer` agent: render and check the plan. Accept only when both
-videos are `rendered`, under 9.5 MB, the contact-sheet check is done, and each has `"checked": true`.
+Delegate to the `producer` agent: render and check the plan. Judge each
+video on its own. It passes when it is `rendered`, under 9.5 MB, the contact-sheet check is done,
+and it has `"checked": true` and `"weak_frames": []`. The workflow holds a video that does not
+pass and still publishes the other one.
 If rendering fails twice, log it and continue with what exists.
 
 ## 5. Growth → run check
@@ -52,3 +54,6 @@ suggestions in the report; act on Level 1/2 ones by putting them into the next j
 - Add evidence-backed lessons to `company/playbooks/manager.md`.
 
 Finish with one line: `RUN RESULT: complete` or `RUN RESULT: incomplete — <reason>`.
+The run is complete when every step above is done and at least one video passed; name any held
+video and its weak frames in the first lines of the report. It is incomplete when no video passed
+or a step could not be finished.

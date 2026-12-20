@@ -20,7 +20,8 @@ def root(tmp_path):
     vids = []
     for slug, checked in [("short-08-a", True), ("long-08-b", False)]:
         (d / f"{slug}.mp4").write_bytes(b"x")
-        vids.append({"slug": slug, "status": "rendered", "file": f"daily/{DATE}/{HOUR}/videos/{slug}.mp4", "checked": checked})
+        vids.append({"slug": slug, "status": "rendered", "file": f"daily/{DATE}/{HOUR}/videos/{slug}.mp4", "checked": checked,
+                     "weak_frames": [] if checked else [3]})
     (tmp_path / f"daily/{DATE}/{HOUR}/plan.json").write_text(json.dumps({"date": DATE, "videos": vids}))
     (tmp_path / f"company/xposts/{DATE}-{HOUR}.json").write_text(json.dumps({"text": "hi", "status": "ready"}))
     return tmp_path
@@ -129,3 +130,19 @@ def test_already_released_video_is_not_uploaded_again(root):
     ups = []
     run(root, dry=False, ok=True, uploads=ups)
     assert ups == [] or all(files == [] for _, files in ups)
+
+
+@pytest.mark.parametrize("weak", [[7], None, "none", "missing"])
+def test_checked_video_is_held_unless_its_weak_frame_list_is_empty(root, weak):
+    """Run 2026-12-20-06: the Producer marked videos checked while listing weak frames."""
+    p = root / f"daily/{DATE}/{HOUR}/plan.json"
+    d = json.loads(p.read_text())
+    d["videos"][0]["weak_frames"] = weak
+    if weak == "missing":
+        del d["videos"][0]["weak_frames"]
+    p.write_text(json.dumps(d))
+    ups = []
+    run(root, dry=False, ok=True, uploads=ups)
+    assert all(files == [] for _, files in ups)
+    assert plan(root)["videos"][0]["hold"] is True
+    assert f"{DATE}-{HOUR}-short-08-a" not in state(root)["released"]
