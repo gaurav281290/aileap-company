@@ -44,3 +44,9 @@ Append-only. One row per job. Newest at the bottom.
 | 06:30 | 2026-12-20 06 production | native X post | manager | skipped: hour 06 not an X-post hour | - |
 | 06:30 | 2026-12-20 06 production | render | producer | failed gate: both rendered (8.89/8.82 MB); after 1 re-render round short has 4 weak frames (1,2,5,7; voice 50.4 s), long 6 (3,7,8,10,11,12); producer set checked=true anyway, Manager could not revert (plan.json edit denied) | daily/2026-12-20/06/videos/ |
 | 06:30 | 2026-12-20 06 production | run check | growth | done: no metrics, no double-down; P1 raised (YouTube verify block) | - |
+| 12:40 | 2026-12-20 12 production | trend check | research | done: Robinhood agent trade approvals (short), Pew survey on AI views (long) | daily/2026-12-20/12/research.md |
+| 12:40 | 2026-12-20 12 production | plan.json | writer | done: Manager gate checked (10/11 scenes, titles 59/50 chars, ~98/~113 words, numbers match research.md) | daily/2026-12-20/12/plan.json |
+| 12:40 | 2026-12-20 12 production | quote candidate | growth | done: none (X unreadable) | - |
+| 12:40 | 2026-12-20 12 production | native X post | writer | done: trend post on Pew survey | company/xposts/2026-12-20-12.json |
+| 12:40 | 2026-12-20 12 production | render | producer | partial: both rendered (8.8/8.9 MB); long checked (58.6 s, 0 weak); short NOT checked, 1 weak frame (scene 3, woman asleep) after 1 re-render round (45.0 s) | daily/2026-12-20/12/videos/ |
+| 12:40 | 2026-12-20 12 production | run check | growth | done: no metrics, no double-down | - |

@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-20",
+ "videos": [
+  {
+   "slug": "short-12-approvals",
+   "format": "short",
+   "title": "Robinhood's AI Agent Trade Approvals: How the Setting Works",
+   "hook": "An AI agent can trade without you",
+   "scenes": [
+    {
+     "text": "You can let an AI agent place trades without your approval.",
+     "queries": [
+      "person looking at phone at kitchen table",
+      "man using smartphone daylight",
+      "person using laptop at home daylight"
+     ],
+     "clip": "pixabay-47023"
+    },
+    {
+     "text": "Robinhood agents trade only in a separate account you fund yourself.",
+     "queries": [
+      "person holding cash and phone",
+      "woman counting cash at table daylight",
+      "hands holding dollar bills"
+     ],
+     "keyword": "SEPARATE ACCOUNT",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "Trade approvals are turned on by default.",
+     "queries": [
+      "woman using smartphone at home",
+      "person sitting on sofa with phone",
+      "man holding smartphone in living room"
+     ],
+     "keyword": "ON BY DEFAULT",
+     "avoid": [
+      "coverr-UX8RDtp185",
+      "pixabay-64594"
+     ],
+     "clip": "coverr-Rpv1QpABdN"
+    },
+    {
+     "text": "With them on, you review and place each order.",
+     "queries": [
+      "man reading on phone at desk daylight",
+      "person checking phone at kitchen table",
+      "person using smartphone daylight"
+     ],
+     "keyword": "YOU APPROVE",
+     "clip": "pixabay-140807"
+    },
+    {
+     "text": "You can switch approvals off at setup or later in settings.",
+     "queries": [
+      "man typing on laptop at desk",
+      "woman using laptop at home daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "SWITCH OFF",
+     "clip": "pixabay-215189"
+    },
+    {
+     "text": "Then the agent can place eligible trades without confirming each order.",
+     "queries": [
+      "person working on laptop at office daylight",
+      "man typing on laptop at desk",
+      "person at laptop daylight"
+     ],
+     "keyword": "NO CONFIRMATION",
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "Some trades may still need approval, depending on the model.",
+     "queries": [
+      "person signing document at desk",
+      "hand signing paper daylight",
+      "man reading papers at desk"
+     ],
+     "keyword": "STILL SOME APPROVALS",
+     "clip": "pixabay-198890"
+    },
+    {
+     "text": "Robinhood says you are responsible, and could lose the entire investment.",
+     "queries": [
+      "worried man looking at laptop daylight",
+      "woman reading documents at kitchen table",
+      "person thinking at desk daylight"
+     ],
+     "keyword": "YOUR RISK",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Agents can misread instructions or act on outdated information.",
+     "queries": [
+      "person reading text on laptop screen",
+      "woman frowning at laptop daylight",
+      "person using phone at office"
+     ],
+     "keyword": "CAN MISREAD",
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "Would you ever switch approvals off?",
+     "queries": [
+      "woman thinking at kitchen table daylight",
+      "man looking at phone and thinking",
+      "person at home daylight"
+     ],
+     "clip": "pixabay-130210"
+    }
+   ],
+   "description": "Robinhood lets you connect an AI agent to a separate Agentic account. Trade approvals are on by default, but you can switch them off, and Robinhood says you are responsible for the agent's trades. This explains how the setting works and is not investment advice. #Shorts #AI #Robinhood #Fintech",
+   "tags": [
+    "Robinhood agents",
+    "AI agent trading",
+    "Agentic account",
+    "trade approvals",
+    "AI and money",
+    "fintech",
+    "AI news",
+    "personal finance"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/12/videos/short-12-approvals-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/12/videos/short-12-approvals.mp4",
+   "status": "rendered",
+   "hold": true
+  },
+  {
+   "slug": "long-12-pewai",
+   "format": "long",
+   "title": "Pew: 72% of Americans Say AI Is Moving Too Quickly",
+   "hook": "Americans are turning on AI",
+   "scenes": [
+    {
+     "text": "Seventy-two percent of Americans say AI is advancing too quickly.",
+     "queries": [
+      "people using smartphones on city street daylight",
+      "woman using laptop at home daylight",
+      "people walking on street daylight"
+     ],
+     "clip": "pixabay-47023"
+    },
+    {
+     "text": "Pew surveyed five thousand two hundred seventy-three adults in October and published December ninth.",
+     "queries": [
+      "woman answering survey on phone",
+      "person typing on laptop at kitchen table",
+      "man using tablet at home daylight"
+     ],
+     "keyword": "PEW SURVEY",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "In February, that figure was sixty-three percent.",
+     "queries": [
+      "person reading on laptop at office daylight",
+      "man working at desk daylight",
+      "people working in office daylight"
+     ],
+     "keyword": "63% TO 72%",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Forty-five percent expect AI to hurt society over twenty years.",
+     "queries": [
+      "crowd walking on city street daylight",
+      "people crossing street daylight",
+      "commuters walking daylight"
+     ],
+     "keyword": "45% NEGATIVE",
+     "clip": "pixabay-44860"
+    },
+    {
+     "text": "That is up from forty percent in February.",
+     "queries": [
+      "woman reading news on phone outdoors",
+      "man reading phone on bench daylight",
+      "person using smartphone outdoors"
+     ],
+     "keyword": "UP FROM 40%",
+     "clip": "coverr-svUaDlXHSe"
+    },
+    {
+     "text": "Thirty-six percent expect a negative impact on themselves personally.",
+     "queries": [
+      "man looking worried at laptop daylight",
+      "woman using laptop at kitchen table",
+      "person thinking at desk daylight"
+     ],
+     "keyword": "36% PERSONALLY",
+     "clip": "pixabay-215189"
+    },
+    {
+     "text": "Sixty percent want more control over how AI is used.",
+     "queries": [
+      "woman typing on laptop at home",
+      "man using smartphone daylight",
+      "people talking in meeting room daylight"
+     ],
+     "keyword": "60% WANT CONTROL",
+     "avoid": [
+      "coverr-71TgHjtXAc",
+      "coverr-AHH7kixLxX"
+     ],
+     "clip": "coverr-UbjQv9d8RT"
+    },
+    {
+     "text": "Environment worries jumped from twenty-five to fifty-two percent since twenty twenty-four.",
+     "queries": [
+      "wind turbines in field daylight",
+      "green trees forest sunlight",
+      "family walking in park"
+     ],
+     "keyword": "25% TO 52%",
+     "clip": "pixabay-166822"
+    },
+    {
+     "text": "Among ages eighteen to twenty-nine, that went from twenty-seven to seventy-four percent.",
+     "queries": [
+      "college students walking on campus daylight",
+      "young people talking outdoors daylight",
+      "students studying with laptops"
+     ],
+     "keyword": "27% TO 74%",
+     "clip": "pixabay-57245"
+    },
+    {
+     "text": "For K-12 education, negative expectations rose from thirty-four to fifty-one percent.",
+     "queries": [
+      "teacher in classroom with students",
+      "children in classroom daylight",
+      "student writing at school desk"
+     ],
+     "keyword": "34% TO 51%",
+     "clip": "coverr-DTBkWTa0nO"
+    },
+    {
+     "text": "Do you think AI is moving too fast?",
+     "queries": [
+      "woman thinking at kitchen table daylight",
+      "man looking out window daylight",
+      "people on city street daylight"
+     ],
+     "clip": "pixabay-130210"
+    }
+   ],
+   "description": "Pew Research Center's October 12-18 survey of 5,273 U.S. adults, published December 9, finds 72% say AI is advancing too quickly, up from 63% in February. 45% expect a negative impact on society over 20 years, up from 40%. Do you think AI is moving too fast? #AI #Pew #Tech #FutureOfAI",
+   "tags": [
+    "Pew Research",
+    "AI survey",
+    "Americans and AI",
+    "AI opinion",
+    "AI too fast",
+    "AI and society",
+    "AI in education",
+    "AI news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/12/videos/long-12-pewai-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/12/videos/long-12-pewai.mp4",
+   "status": "rendered",
+   "checked": true,
+   "sha256": "8632bbd49ff93ad3006a3038cf01b94d3817301eead6259ddf954121651c1e19",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-20-12/long-12-pewai.mp4",
+   "hold": true
+  }
+ ]
+}

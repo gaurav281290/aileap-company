@@ -20,3 +20,10 @@
 - AMD Ryzen AI Max+ PRO 495 192GB runs DeepSeek V4.1 Flash at 32 tok/s | aiweekly.co/alerts Dec 18 | https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html | fit 3 | vendor claim, AMD page timed out, not opened
 - Amazon FAR-1 62B robot base model, ~500 Amazon robots | search Dec 4 | no URL opened | fit 2 | stale, unverified
 - Sharon AI $400M GPU-backed loan at 12.67% (from 9.95%) | aiweekly.co/alerts Dec 18 | https://thenextweb.com/news/sharon-ai-400m-brookfield-gpu-backed-loan-12-67 | fit 2 | abstract finance, not opened
+
+# Topics — 2026-12-20 12:00 (+07)
+- Pew: 45% of Americans expect AI to hurt society (up from 40%), 72% say too fast | aiweekly.co/alerts Dec 20 (Fortune Dec 19) | https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/ | fit 4 | primary opened, phones/people footage (CHOSEN, Long)
+- Robinhood AI agent trading, approvals on by default but can be turned off | aiweekly.co/alerts (TeslaNorth Dec 19) | https://robinhood.com/us/en/support/articles/setting-up-an-agent/ | fit 4 | Robinhood pages opened; Dec 17 Grok claim single-source (CHOSEN, Short)
+- CarMax AI handles all inbound calls, staff 3,000 to 900 | aiweekly.co/alerts | https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900 | fit 3 | one outlet, internal number conflict
+- Youth jobs in AI-exposed roles down 19% US / 28% France | aiweekly.co/alerts | https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ | fit 3 | Reuters blocked, unverified
+- Siri AI daily limits 320 to 20 | scout 12-18 | https://9to5mac.com/2026/11/18/ios-27-3-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit/ | fit 2 | third Siri topic, number still unverified
