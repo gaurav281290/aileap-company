@@ -50,3 +50,8 @@ Append-only. One row per job. Newest at the bottom.
 | 12:40 | 2026-12-20 12 production | native X post | writer | done: trend post on Pew survey | company/xposts/2026-12-20-12.json |
 | 12:40 | 2026-12-20 12 production | render | producer | partial: both rendered (8.8/8.9 MB); long checked (58.6 s, 0 weak); short NOT checked, 1 weak frame (scene 3, woman asleep) after 1 re-render round (45.0 s) | daily/2026-12-20/12/videos/ |
 | 12:40 | 2026-12-20 12 production | run check | growth | done: no metrics, no double-down | - |
+| 21:50 | 2026-12-20 21 production | trend check | research | done: China exam smart-glasses ban (short), AI chatbot gift-price test (long) | daily/2026-12-20/21/research.md |
+| 21:50 | 2026-12-20 21 production | plan.json | writer | done: Manager gate checked (10/11 scenes, titles 55/59 chars, ~99/~125 words, figures match research.md) | daily/2026-12-20/21/plan.json |
+| 21:50 | 2026-12-20 21 production | native X post | manager | skipped: hour 21 not an X-post hour | - |
+| 21:50 | 2026-12-20 21 production | render | producer | failed gate: both rendered (8.9/9.0 MB); after 1 re-render round short has 3 weak frames (7,8,9; voice 51.9 s), long 1 (4; 54.7 s); not marked checked | daily/2026-12-20/21/videos/ |
+| 21:50 | 2026-12-20 21 production | run check | growth | done: no metrics, no double-down | - |

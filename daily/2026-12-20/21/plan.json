@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-20",
+ "videos": [
+  {
+   "slug": "short-21-examglasses",
+   "format": "short",
+   "title": "China Treats Smart Glasses Like Phones at Its Grad Exam",
+   "hook": "Smart glasses banned from exam halls",
+   "scenes": [
+    {
+     "text": "China's grad school entrance exam now treats smart glasses like phones.",
+     "queries": [
+      "students wearing glasses at exam desks",
+      "students taking exam in classroom daylight",
+      "person wearing glasses daylight"
+     ],
+     "clip": "pixabay-215471"
+    },
+    {
+     "text": "The exam began December nineteenth and ran two days.",
+     "queries": [
+      "students writing exam paper in classroom",
+      "classroom students writing daylight",
+      "student writing at school desk"
+     ],
+     "keyword": "TWO-DAY EXAM",
+     "avoid": [
+      "pixabay-131993",
+      "pixabay-130210",
+      "pixabay-83868",
+      "coverr-Dew5gb6Ps7",
+      "pixabay-57916"
+     ],
+     "clip": "pixabay-159029"
+    },
+    {
+     "text": "Smartphones, smartwatches and smart glasses are not allowed in the exam venues.",
+     "queries": [
+      "student putting phone in bag",
+      "hand holding smartphone daylight",
+      "person using smartphone daylight"
+     ],
+     "keyword": "NOT ALLOWED",
+     "clip": "coverr-BWHi7HZZiW"
+    },
+    {
+     "text": "Hubei also added smart rings to its banned list.",
+     "queries": [
+      "woman wearing ring on hand",
+      "hands wearing rings daylight",
+      "person wearing smartwatch daylight"
+     ],
+     "keyword": "SMART RINGS",
+     "clip": "coverr-pgvNsUoRMJ"
+    },
+    {
+     "text": "In Beijing and Shanghai, glasses wearers remove them for a separate inspection.",
+     "queries": [
+      "man wearing glasses at desk daylight",
+      "close up of eyeglasses in hand",
+      "person holding glasses in hand"
+     ],
+     "keyword": "SEPARATE CHECK",
+     "avoid": [
+      "pixabay-131993",
+      "pixabay-130210",
+      "pixabay-83868",
+      "coverr-Dew5gb6Ps7",
+      "pixabay-57916"
+     ],
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Hebei tells smart glasses wearers to switch to ordinary glasses.",
+     "queries": [
+      "woman wearing glasses at laptop daylight",
+      "person putting on eyeglasses",
+      "glasses on table daylight"
+     ],
+     "keyword": "SWITCH GLASSES",
+     "avoid": [
+      "pixabay-131993",
+      "pixabay-130210",
+      "pixabay-83868",
+      "coverr-Dew5gb6Ps7",
+      "pixabay-57916"
+     ],
+     "clip": "pixabay-63239"
+    },
+    {
+     "text": "Jilin adds metal detectors and facial recognition at checkpoints.",
+     "queries": [
+      "security guard at entrance gate",
+      "people walking through building entrance daylight",
+      "people queueing at security check"
+     ],
+     "keyword": "METAL DETECTORS",
+     "avoid": [
+      "pixabay-131993",
+      "pixabay-130210",
+      "pixabay-83868",
+      "coverr-Dew5gb6Ps7",
+      "pixabay-57916"
+     ],
+     "clip": "pixabay-132069"
+    },
+    {
+     "text": "That comes from a Seoul Economic Daily report, so details may vary by province.",
+     "queries": [
+      "person reading document at desk daylight",
+      "man reading on laptop at desk daylight",
+      "woman typing on laptop at home"
+     ],
+     "keyword": "REPORTED",
+     "avoid": [
+      "pixabay-131993",
+      "pixabay-130210",
+      "pixabay-83868",
+      "coverr-Dew5gb6Ps7",
+      "pixabay-57916"
+     ],
+     "clip": "pixabay-140807"
+    },
+    {
+     "text": "The report says enrolled students caught cheating could be expelled.",
+     "queries": [
+      "teacher watching students in exam hall",
+      "student writing at school desk",
+      "students taking exam in classroom daylight"
+     ],
+     "keyword": "COULD BE EXPELLED",
+     "clip": "pixabay-131989"
+    },
+    {
+     "text": "Should exam halls treat smart glasses like phones?",
+     "queries": [
+      "student thinking at desk daylight",
+      "woman thinking at kitchen table daylight",
+      "person wearing glasses daylight"
+     ],
+     "clip": "pixabay-215472"
+    }
+   ],
+   "description": "Seoul Economic Daily reports that China's 2027 national master's entrance exam, held December 19 and 20, bans smartphones, smartwatches and smart glasses from venues, with extra checks for glasses wearers in some provinces. Should exam halls treat smart glasses like phones? #Shorts #AI #SmartGlasses #China",
+   "tags": [
+    "smart glasses",
+    "China exam",
+    "graduate entrance exam",
+    "AI cheating",
+    "wearable tech",
+    "exam security",
+    "AI news",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/21/videos/short-21-examglasses-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/21/videos/short-21-examglasses.mp4",
+   "status": "rendered",
+   "hold": true
+  },
+  {
+   "slug": "long-21-giftprices",
+   "format": "long",
+   "title": "AI Chatbots Got Gift Prices Wrong in a Test, Always Too Low",
+   "hook": "Chatbots quote gift prices too low",
+   "scenes": [
+    {
+     "text": "Asking a chatbot for gift prices? Half the quotes in one test were wrong.",
+     "queries": [
+      "person typing on smartphone daylight",
+      "woman using phone at kitchen table",
+      "man using smartphone daylight"
+     ],
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "Cashback company Smarty tested ChatGPT, Gemini, Perplexity and Claude on prices.",
+     "queries": [
+      "woman using laptop at home daylight",
+      "person typing on laptop daylight",
+      "man typing on laptop at desk"
+     ],
+     "keyword": "FOUR CHATBOTS",
+     "clip": "pixabay-85465"
+    },
+    {
+     "text": "Smarty reports fifty percent of the quotes were wrong.",
+     "queries": [
+      "woman frowning at phone daylight",
+      "person reading text on laptop screen",
+      "person using smartphone daylight"
+     ],
+     "keyword": "50% WRONG",
+     "clip": "pixabay-63241"
+    },
+    {
+     "text": "Every wrong quote was lower than the real checkout price.",
+     "queries": [
+      "woman looking at receipt at table",
+      "shopper checking price tag",
+      "woman shopping in store daylight"
+     ],
+     "keyword": "ALWAYS LOWER",
+     "avoid": [
+      "pixabay-6407",
+      "pixabay-38084",
+      "pixabay-61698"
+     ],
+     "clip": "pixabay-83865"
+    },
+    {
+     "text": "AirPods were quoted at one hundred fifty-nine dollars, but cost two hundred forty-nine.",
+     "queries": [
+      "woman holding small gift box daylight",
+      "hands unwrapping gift box",
+      "person holding gift box"
+     ],
+     "keyword": "$159 VS $249",
+     "avoid": [
+      "pixabay-6407",
+      "pixabay-38084",
+      "pixabay-61698"
+     ],
+     "clip": "pixabay-186537"
+    },
+    {
+     "text": "It is one company's test, so treat it as a warning.",
+     "queries": [
+      "man reading on laptop at desk daylight",
+      "person reading on laptop at kitchen table",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "ONE COMPANY TEST",
+     "clip": "pixabay-273927"
+    },
+    {
+     "text": "Its CEO says AI is a helpful way to start a gift list.",
+     "queries": [
+      "woman writing gift list at table",
+      "person writing list on paper daylight",
+      "hands wrapping gift box"
+     ],
+     "keyword": "START A LIST",
+     "clip": "pixabay-4952"
+    },
+    {
+     "text": "But he calls it a risky way to price one.",
+     "queries": [
+      "hands counting cash at table",
+      "person using calculator at table",
+      "woman holding credit card at laptop"
+     ],
+     "keyword": "RISKY TO PRICE",
+     "avoid": [
+      "pixabay-6407",
+      "pixabay-38084",
+      "pixabay-61698"
+     ],
+     "clip": "coverr-dRLUa2H9Ug"
+    },
+    {
+     "text": "A September study found wrong prices missed by a median three hundred dollars.",
+     "queries": [
+      "woman using calculator at kitchen table",
+      "hands holding dollar bills",
+      "person holding cash and phone"
+     ],
+     "keyword": "$300 MEDIAN ERROR",
+     "clip": "pixabay-46922"
+    },
+    {
+     "text": "So build the list with a chatbot, then confirm prices on the store's page.",
+     "queries": [
+      "woman scrolling online store on laptop",
+      "person shopping online on laptop daylight",
+      "man using laptop at home daylight"
+     ],
+     "keyword": "CHECK THE STORE",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Have you ever caught an AI quoting the wrong price?",
+     "queries": [
+      "woman thinking at kitchen table daylight",
+      "woman carrying shopping bags daylight",
+      "people shopping in mall daylight"
+     ],
+     "clip": "pixabay-130210"
+    }
+   ],
+   "description": "In a test by cashback company Smarty, half of the price quotes from four AI chatbots were wrong, and every wrong one was lower than the checkout price. It is one company's test, so use chatbots for gift ideas and confirm prices on the store's own page. Have you caught an AI quoting the wrong price? #AI #HolidayShopping #ChatGPT #Tech",
+   "tags": [
+    "AI chatbots",
+    "holiday shopping",
+    "gift prices",
+    "ChatGPT",
+    "Gemini",
+    "Perplexity",
+    "Claude",
+    "AI and money",
+    "shopping tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/21/videos/long-21-giftprices-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-20/21/videos/long-21-giftprices.mp4",
+   "status": "rendered",
+   "hold": true
+  }
+ ]
+}

@@ -27,3 +27,10 @@
 - CarMax AI handles all inbound calls, staff 3,000 to 900 | aiweekly.co/alerts | https://aimmediahouse.com/retail/carmax-says-ai-handles-every-inbound-call-call-center-staff-is-down-to-900 | fit 3 | one outlet, internal number conflict
 - Youth jobs in AI-exposed roles down 19% US / 28% France | aiweekly.co/alerts | https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ | fit 3 | Reuters blocked, unverified
 - Siri AI daily limits 320 to 20 | scout 12-18 | https://9to5mac.com/2026/11/18/ios-27-3-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit/ | fit 2 | third Siri topic, number still unverified
+
+# Topics — 2026-12-20 21:00 (+07)
+- AI chatbots quote wrong holiday prices: 50% wrong, all too low (Smarty test; AirPods $159 vs $249) | aiweekly-adjacent search; Vision Monday Dec 18 | https://www.visionmonday.com/insights/article/shoppers-turn-to-ai-for-holiday-purchases-despite-price-discrepancies/ | fit 4 | money, gifts, phones; single outlet, vendor test (CHOSEN, Long)
+- China bans smart glasses/phones/watches at grad-school entrance exam (Dec 19-20) | aiweekly.co/alerts Dec 19 | https://en.sedaily.com/world/2026/12/19/china-tightens-grad-exam-security-to-block-ai-cheating | fit 3 | wearable, people footage; single source, AI-translated (CHOSEN, Short)
+- Hochul vetoes NY surveillance-pricing ban | aiweekly.co/alerts Dec 19 | https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/ | fit 2 | political, skipped
+- S&P 500 down $4.5T since October | aiweekly.co/alerts Dec 19 | https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market | fit 3 | Bloomberg 403, no second source, unverified
+- Astribot drink-making robot at CES 2027 | aiweekly.co/alerts Dec 19 | https://roboticsandautomationnews.com/2026/12/19/astribot-to-demonstrate-cable-driven-humanoid-robots-at-ces-2027/109070/ | fit 2 | robot, not opened
