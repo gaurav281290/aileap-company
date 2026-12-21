@@ -38,6 +38,9 @@ def ensure_chrome(profile: str, port: int, platform: str = sys.platform) -> None
         "google-chrome", f"--user-data-dir={profiles / profile}", f"--remote-debugging-port={port}",
         "--remote-debugging-address=127.0.0.1", "--no-first-run", "--no-default-browser-check",
         "--disable-dev-shm-usage", "--window-size=1280,900",
+        # less memory, so an upload stays inside the service's limit
+        "--disable-extensions", "--disable-component-extensions-with-background-pages",
+        "--disable-background-networking", "about:blank",
     ], env)
     for _ in range(30):
         if is_listening(port):
