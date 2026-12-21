@@ -62,3 +62,8 @@ Append-only. One row per job. Newest at the bottom.
 | 20:55 | 2026-12-21 03 production | native X post | manager | skipped: hour 03 not an X-post hour | - |
 | 20:55 | 2026-12-21 03 production | render | producer | failed gate: both rendered (8.8/8.9 MB; voice 42.9/57.9 s); after 1 re-render round short has 2 weak frames (4,5), long 2 (1,4); not marked checked | daily/2026-12-21/03/videos/ |
 | 20:55 | 2026-12-21 03 production | run check | growth | done: no metrics, no double-down | - |
+| 07:30 | 2026-12-21 06 production | trend check | research | done: RAM retail vs chip spot prices (short), Waymo 339M-mile safety data (long) | daily/2026-12-21/06/research.md |
+| 07:30 | 2026-12-21 06 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles 46/54 chars, ~87/~120 words, figures match research.md) | daily/2026-12-21/06/plan.json |
+| 07:30 | 2026-12-21 06 production | native X post | manager | skipped: hour 06 not an X-post hour | - |
+| 07:30 | 2026-12-21 06 production | render | producer | failed gate: both rendered (8.8/8.9 MB; voice 44.6/62.3 s); after 1 re-render round short has 1 weak frame (8), long 1 (5); not marked checked | daily/2026-12-21/06/videos/ |
+| 07:30 | 2026-12-21 06 production | run check | growth | done: no metrics, no double-down | - |

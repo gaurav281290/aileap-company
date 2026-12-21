@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-21",
+ "videos": [
+  {
+   "slug": "short-06-ram",
+   "format": "short",
+   "title": "Chip Prices Fall, But RAM Prices Keep Climbing",
+   "hook": "Chips got cheaper. RAM did not.",
+   "scenes": [
+    {
+     "text": "Memory chips are getting cheaper, yet shop RAM keeps getting pricier.",
+     "queries": [
+      "shelves in electronics store daylight",
+      "woman shopping in store daylight",
+      "person shopping daylight"
+     ],
+     "avoid": [
+      "pixabay-130652",
+      "pixabay-83865",
+      "pixabay-1058"
+     ],
+     "clip": "pixabay-1735"
+    },
+    {
+     "text": "Wccftech says a DDR5 chip fell from sixty-one dollars to fifty-five.",
+     "queries": [
+      "hands installing memory stick in computer",
+      "person building a computer at desk",
+      "man using laptop at desk daylight"
+     ],
+     "keyword": "$61 TO $55",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "That is about ten percent lower since late October.",
+     "queries": [
+      "man looking at laptop screen daylight",
+      "woman typing on laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "ABOUT 10% DOWN",
+     "clip": "pixabay-209854"
+    },
+    {
+     "text": "Shop prices have not followed that drop.",
+     "queries": [
+      "man frowning at laptop screen at desk daylight",
+      "woman looking at price on laptop daylight",
+      "customer paying at checkout counter"
+     ],
+     "keyword": "NOT FOLLOWING",
+     "avoid": [
+      "pixabay-130652",
+      "pixabay-83865",
+      "pixabay-1058"
+     ],
+     "clip": "pixabay-159164"
+    },
+    {
+     "text": "Japan's cheapest thirty-two gigabyte kit rose from sixty-five to seventy thousand yen.",
+     "queries": [
+      "woman shopping on smartphone at home",
+      "man holding smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "JAPAN: 70,000 YEN",
+     "clip": "pixabay-130650"
+    },
+    {
+     "text": "In Europe, kits cost four hundred seventy to six hundred eighty euros.",
+     "queries": [
+      "man browsing online shop on laptop",
+      "woman typing on laptop at kitchen table",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "EUROPE: 470-680 EUROS",
+     "clip": "pixabay-39892"
+    },
+    {
+     "text": "PC Games Hardware says prices more than doubled in a year.",
+     "queries": [
+      "woman comparing prices on laptop at kitchen table",
+      "man reading laptop screen at desk daylight",
+      "person at desk with laptop daylight"
+     ],
+     "keyword": "MORE THAN DOUBLED",
+     "clip": "pixabay-42305"
+    },
+    {
+     "text": "TrendForce expects increases to narrow through twenty twenty-seven.",
+     "queries": [
+      "man in office looking at laptop daylight",
+      "woman typing on laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "NARROWING IN 2027",
+     "avoid": [
+      "pixabay-130652",
+      "pixabay-83865",
+      "pixabay-1058"
+     ],
+     "clip": "pixabay-170068"
+    },
+    {
+     "text": "Would you buy RAM now or wait?",
+     "queries": [
+      "woman thinking at kitchen table daylight",
+      "man looking at laptop at home daylight",
+      "person at home daylight"
+     ],
+     "clip": "pixabay-130210"
+    }
+   ],
+   "description": "Wccftech reports the spot price of a DDR5 chip fell about 10% since late October, from $61.33 to $54.83, while shop prices for RAM kits keep rising in Japan and Europe. PC Games Hardware says European prices more than doubled in a year, and TrendForce expects increases to narrow through 2027. Would you buy RAM now or wait? #Shorts #AI #RAM #Tech",
+   "tags": [
+    "RAM prices",
+    "DDR5",
+    "memory chips",
+    "DRAM prices",
+    "PC building",
+    "tech prices",
+    "TrendForce",
+    "AI news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/short-06-ram-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/short-06-ram.mp4",
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    8
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-06-waymo",
+   "format": "long",
+   "title": "Waymo Says Its Driverless Cars Cut Serious Crashes 95%",
+   "hook": "Waymo claims 95% fewer serious crashes",
+   "scenes": [
+    {
+     "text": "Waymo says its robotaxis have ninety-five percent fewer serious-injury crashes than human drivers.",
+     "queries": [
+      "cars driving on city street daylight",
+      "traffic at city intersection daylight",
+      "city street traffic"
+     ],
+     "avoid": [
+      "pixabay-6456",
+      "pixabay-63241",
+      "coverr-uyK9ODHVH0",
+      "coverr-qABaEuomBs"
+     ],
+     "clip": "pixabay-52943"
+    },
+    {
+     "text": "The company released new safety data on December sixteenth.",
+     "queries": [
+      "woman reading on laptop at desk daylight",
+      "man typing on laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "NEW DATA",
+     "clip": "pixabay-27095"
+    },
+    {
+     "text": "Waymo says it covers three hundred thirty-nine million driverless miles through September.",
+     "queries": [
+      "car driving on road daylight",
+      "cars driving on highway daylight",
+      "highway traffic"
+     ],
+     "keyword": "339 MILLION MILES",
+     "clip": "coverr-AHH7kixLxX"
+    },
+    {
+     "text": "That data spans eleven US regions, according to Waymo.",
+     "queries": [
+      "city skyline daylight",
+      "cars driving downtown street daylight",
+      "city street daylight"
+     ],
+     "keyword": "11 US REGIONS",
+     "clip": "coverr-WIulV9rKbz"
+    },
+    {
+     "text": "Waymo says crashes with any reported injury were eighty-four percent lower.",
+     "queries": [
+      "woman sitting in car passenger seat daylight",
+      "man driving car daylight",
+      "person in car daylight"
+     ],
+     "keyword": "84% FEWER INJURY CRASHES",
+     "avoid": [
+      "pixabay-6456",
+      "pixabay-63241",
+      "coverr-uyK9ODHVH0",
+      "coverr-qABaEuomBs"
+     ],
+     "clip": "pixabay-1136"
+    },
+    {
+     "text": "Waymo also reports eighty-three percent fewer crashes where airbags deployed.",
+     "queries": [
+      "hands on steering wheel dashboard daylight",
+      "car dashboard while driving daylight",
+      "driving a car daylight"
+     ],
+     "keyword": "83% FEWER AIRBAG CRASHES",
+     "clip": "pixabay-133696"
+    },
+    {
+     "text": "Waymo estimates about one fewer serious crash every week in five mature markets.",
+     "queries": [
+      "people crossing street at crosswalk daylight",
+      "pedestrians walking on city sidewalk daylight",
+      "city street people walking"
+     ],
+     "keyword": "1 FEWER A WEEK",
+     "clip": "pixabay-181114"
+    },
+    {
+     "text": "Waymo says that means more than two fewer injury crashes every day.",
+     "queries": [
+      "cars driving at city intersection daylight",
+      "traffic light at busy intersection",
+      "city traffic daylight"
+     ],
+     "keyword": "2+ FEWER A DAY",
+     "clip": "pixabay-135909"
+    },
+    {
+     "text": "Waymo added six more cities to its data, including Dallas, Houston and Miami.",
+     "queries": [
+      "taxi car on city street daylight",
+      "woman using smartphone sitting on bench daylight",
+      "cars driving downtown street daylight"
+     ],
+     "keyword": "SIX NEW CITIES",
+     "avoid": [
+      "pixabay-6456",
+      "pixabay-63241",
+      "coverr-uyK9ODHVH0",
+      "coverr-qABaEuomBs"
+     ],
+     "clip": "pixabay-31967"
+    },
+    {
+     "text": "Waymo's own post says the data is self-reported and uses human benchmarks.",
+     "queries": [
+      "man reading report at desk daylight",
+      "woman reading papers at table daylight",
+      "person typing on laptop at desk daylight"
+     ],
+     "keyword": "SELF-REPORTED",
+     "clip": "pixabay-140804"
+    },
+    {
+     "text": "Would you ride in a driverless car?",
+     "queries": [
+      "passenger relaxing in back seat of car",
+      "woman looking out car window daylight",
+      "hands on steering wheel dashboard daylight"
+     ],
+     "avoid": [
+      "pixabay-6456",
+      "pixabay-63241",
+      "coverr-uyK9ODHVH0",
+      "coverr-qABaEuomBs"
+     ],
+     "clip": "pixabay-133698"
+    }
+   ],
+   "description": "Waymo says its driverless cars, across 339 million rider-only miles through September 2026, had 95% fewer serious-injury-or-worse crashes, 84% fewer injury crashes and 83% fewer airbag crashes than human drivers in the same areas. The data is self-reported by Waymo and uses its own human benchmarks. Would you ride in a driverless car? #AI #Waymo #SelfDriving #Tech",
+   "tags": [
+    "Waymo",
+    "driverless cars",
+    "robotaxi",
+    "self-driving safety",
+    "autonomous vehicles",
+    "Waymo safety data",
+    "AI news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/long-06-waymo-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/long-06-waymo.mp4",
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    5
+   ],
+   "hold": true
+  }
+ ]
+}

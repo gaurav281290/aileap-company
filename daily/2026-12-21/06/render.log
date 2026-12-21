@@ -1,0 +1,48 @@
+[00:06:14] short-06-ram: voice 44.6s, 9 scenes
+[00:06:22] short-06-ram: scene 1: "shelves in electronics store daylight" -> pixabay-130652
+[00:06:23] short-06-ram: scene 2: "hands installing memory stick in computer" -> pixabay-215188
+[00:06:23] short-06-ram: scene 3: "man looking at laptop screen daylight" -> pixabay-209854
+[00:06:24] short-06-ram: scene 4: "shopper looking at price tag in store" -> pixabay-83865
+[00:06:24] short-06-ram: scene 5: "woman shopping on smartphone at home" -> pixabay-130650
+[00:06:24] short-06-ram: scene 6: "man browsing online shop on laptop" -> pixabay-39892
+[00:06:25] short-06-ram: scene 7: "woman comparing prices on laptop at kitchen table" -> pixabay-42305
+[00:06:26] short-06-ram: scene 8: "man typing on laptop at desk daylight" -> pixabay-1058
+[00:06:26] short-06-ram: scene 9: "woman thinking at kitchen table daylight" -> pixabay-130210
+[00:09:34] short-06-ram: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/short-06-ram.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/short-06-ram-sheet.jpg
+[00:10:04] long-06-waymo: voice 62.3s, 11 scenes
+[00:10:15] long-06-waymo: scene 1: "cars driving on city street daylight" -> pixabay-6456
+[00:10:15] long-06-waymo: scene 2: "woman reading on laptop at desk daylight" -> pixabay-27095
+[00:10:16] long-06-waymo: scene 3: "car driving on road daylight" -> coverr-AHH7kixLxX
+[00:10:16] long-06-waymo: scene 4: "city skyline daylight" -> coverr-WIulV9rKbz
+[00:10:17] long-06-waymo: scene 5: "passenger sitting in back seat of car" -> pixabay-63241
+[00:10:17] long-06-waymo: scene 6: "hands on steering wheel dashboard daylight" -> pixabay-133696
+[00:10:18] long-06-waymo: scene 7: "people crossing street at crosswalk daylight" -> pixabay-181114
+[00:10:18] long-06-waymo: scene 8: "cars driving at city intersection daylight" -> pixabay-135909
+[00:10:19] long-06-waymo: scene 9: "woman hailing ride on smartphone outdoors" -> coverr-uyK9ODHVH0
+[00:10:19] long-06-waymo: scene 10: "man reading report at desk daylight" -> pixabay-140804
+[00:10:20] long-06-waymo: scene 11: "passenger relaxing in back seat of car" -> coverr-qABaEuomBs
+[00:14:44] long-06-waymo: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/long-06-waymo.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/long-06-waymo-sheet.jpg
+[00:15:38] short-06-ram: voice 44.6s, 9 scenes
+[00:15:45] short-06-ram: scene 1: "shelves in electronics store daylight" -> pixabay-1735
+[00:15:45] short-06-ram: scene 2: "hands installing memory stick in computer" -> pixabay-215188 (kept)
+[00:15:45] short-06-ram: scene 3: "man looking at laptop screen daylight" -> pixabay-209854 (kept)
+[00:15:46] short-06-ram: scene 4: "man frowning at laptop screen at desk daylight" -> pixabay-159164
+[00:15:46] short-06-ram: scene 5: "woman shopping on smartphone at home" -> pixabay-130650 (kept)
+[00:15:46] short-06-ram: scene 6: "man browsing online shop on laptop" -> pixabay-39892 (kept)
+[00:15:46] short-06-ram: scene 7: "woman comparing prices on laptop at kitchen table" -> pixabay-42305 (kept)
+[00:15:46] short-06-ram: scene 8: "man in office looking at laptop daylight" -> pixabay-170068
+[00:15:46] short-06-ram: scene 9: "woman thinking at kitchen table daylight" -> pixabay-130210 (kept)
+[00:18:39] short-06-ram: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/short-06-ram.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/short-06-ram-sheet.jpg
+[00:19:10] long-06-waymo: voice 62.3s, 11 scenes
+[00:19:21] long-06-waymo: scene 1: "cars driving on city street daylight" -> pixabay-52943
+[00:19:21] long-06-waymo: scene 2: "woman reading on laptop at desk daylight" -> pixabay-27095 (kept)
+[00:19:21] long-06-waymo: scene 3: "car driving on road daylight" -> coverr-AHH7kixLxX (kept)
+[00:19:21] long-06-waymo: scene 4: "city skyline daylight" -> coverr-WIulV9rKbz (kept)
+[00:19:22] long-06-waymo: scene 5: "woman sitting in car passenger seat daylight" -> pixabay-1136
+[00:19:22] long-06-waymo: scene 6: "hands on steering wheel dashboard daylight" -> pixabay-133696 (kept)
+[00:19:22] long-06-waymo: scene 7: "people crossing street at crosswalk daylight" -> pixabay-181114 (kept)
+[00:19:22] long-06-waymo: scene 8: "cars driving at city intersection daylight" -> pixabay-135909 (kept)
+[00:19:22] long-06-waymo: scene 9: "taxi car on city street daylight" -> pixabay-31967
+[00:19:22] long-06-waymo: scene 10: "man reading report at desk daylight" -> pixabay-140804 (kept)
+[00:19:23] long-06-waymo: scene 11: "passenger relaxing in back seat of car" -> pixabay-133698
+[00:23:37] long-06-waymo: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/long-06-waymo.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-21/06/videos/long-06-waymo-sheet.jpg
