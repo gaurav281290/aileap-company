@@ -14,7 +14,7 @@ directly: they return results to the Manager, who passes them on.
 | Manager | Plans each run, assigns jobs, checks results, Level 2 decisions, `company/LOG.md`, `company/PROPOSALS.md`, run reports | Every job ends `done` or `failed (reason)`; nothing silently left half-done |
 | Research | Trend check each run; morning scouts; audience research (Sundays); sources for every fact | Every topic has at least one dated source; no topic covered in the last 3 days |
 | Writer | Video scripts, titles, descriptions, tags; native X posts | Word and scene counts in range; every number traceable to a Research source; title at most 70 characters |
-| Producer | Renders (`studio/scripts/make_videos.mjs`), contact-sheet check, at most 1 re-render round | Every frame fits its sentence; file under 9.5 MB |
+| Producer | Renders (`studio/scripts/make_videos.mjs`), contact-sheet check, at most 2 re-render rounds | Every frame fits its sentence; file under 9.5 MB |
 | Publisher | YouTube uploads and X posts (runs on the publisher machine, not in these runs) | Never twice; right account; links recorded |
 | Growth | Quote-post candidates, double-down on winners, Sunday numbers, later monetization proposals | Every recommendation cites the numbers behind it |
 

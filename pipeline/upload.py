@@ -17,6 +17,7 @@ import csv
 import datetime as dt
 import json
 import subprocess
+import urllib.request
 from pathlib import Path
 
 from playwright.async_api import async_playwright, Page
@@ -70,12 +71,24 @@ async def _confirmation(page: Page, seconds: int = 30) -> bool:
     return False
 
 
+def is_live(url: str) -> bool:
+    """True if anyone can open the video (YouTube's public oEmbed answers only for those)."""
+    watch = f"https://www.youtube.com/watch?v={video_id(url)}"
+    try:
+        with urllib.request.urlopen(f"https://www.youtube.com/oembed?format=json&url={watch}", timeout=20) as r:
+            return r.status == 200
+    except OSError:
+        return False
+
+
 async def finish_draft(page: Page, url: str, public: bool = True) -> bool:
     """Open a draft's upload dialog, go to Visibility, publish, and confirm."""
     await page.goto(f"https://studio.youtube.com/video/{video_id(url)}/edit")
     await page.wait_for_timeout(8000)
     draft = page.get_by_role("button", name="Edit draft")
     if not await draft.count():
+        if public:  # no draft button: published already, or the page did not load
+            return is_live(url)
         return "draft state" not in (await page.locator("body").inner_text()).lower()
     await draft.first.click()
     await page.wait_for_timeout(5000)

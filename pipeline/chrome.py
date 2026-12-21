@@ -49,4 +49,12 @@ def ensure_chrome(profile: str, port: int, platform: str = sys.platform) -> None
 def stop_chrome(port: int, platform: str = sys.platform) -> None:
     if platform == "darwin":
         return
-    subprocess.run(["pkill", "-f", "--", f"--remote-debugging-port={port}"], check=False)
+    pattern = f"--remote-debugging-port={port}"
+    subprocess.run(["pkill", "-f", "--", pattern], check=False)
+    # Wait until it is really gone: a new Chrome on a profile still in use exits at once.
+    for _ in range(20):
+        if subprocess.run(["pgrep", "-f", "--", pattern], check=False, stdout=subprocess.DEVNULL).returncode:
+            return
+        time.sleep(1)
+    subprocess.run(["pkill", "-9", "-f", "--", pattern], check=False)
+    time.sleep(1)

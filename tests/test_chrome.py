@@ -34,6 +34,21 @@ def test_mac_uses_yt_chrome_script(monkeypatch):
 
 def test_stop_uses_end_of_options_before_the_pattern(monkeypatch):
     ran = []
-    monkeypatch.setattr(chrome.subprocess, "run", lambda cmd, check: ran.append(cmd))
+    monkeypatch.setattr(chrome.subprocess, "run", lambda cmd, **k: ran.append(cmd) or _Done(1))
     chrome.stop_chrome(9333, platform="linux")
     assert ran[0][:3] == ["pkill", "-f", "--"] and ran[0][3] == "--remote-debugging-port=9333"
+
+
+class _Done:
+    def __init__(self, returncode):
+        self.returncode = returncode
+
+
+def test_stop_waits_until_chrome_is_gone(monkeypatch):
+    alive = [0, 0, 1]  # pgrep: found, found, gone
+    ran = []
+    monkeypatch.setattr(chrome.time, "sleep", lambda s: None)
+    monkeypatch.setattr(chrome.subprocess, "run",
+                        lambda cmd, **k: ran.append(cmd) or _Done(alive.pop(0) if cmd[0] == "pgrep" else 0))
+    chrome.stop_chrome(9333, platform="linux")
+    assert alive == [] and not any("-9" in c for c in ran)

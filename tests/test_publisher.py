@@ -427,3 +427,70 @@ def test_video_without_checksum_is_not_pending(root):
     v.pop("sha256", None)
     plan(root, [v])
     assert records.pending(root, today=TODAY) == []
+
+
+# --- one fresh browser per upload ---
+class _Page:
+    async def close(self):
+        pass
+
+
+def _fake_browser(monkeypatch, log):
+    from publisher import publish
+
+    async def page_for(p, port):
+        log.append("open")
+        return _Page()
+
+    async def yes(page):
+        return True
+
+    async def no_wait(s):
+        pass
+
+    monkeypatch.setattr(publish.chrome, "ensure_chrome", lambda *a: None)
+    monkeypatch.setattr(publish.chrome, "stop_chrome", lambda port: log.append("stop"))
+    monkeypatch.setattr(publish, "page_for", page_for)
+    monkeypatch.setattr(publish, "youtube_signed_in", yes)
+    monkeypatch.setattr(publish.asyncio, "sleep", no_wait)
+    return publish
+
+
+def test_every_youtube_upload_gets_a_fresh_browser(monkeypatch):
+    import asyncio
+    log = []
+    publish = _fake_browser(monkeypatch, log)
+
+    async def run_one(session, platform, job):
+        log.append(job)
+
+    monkeypatch.setattr(publish, "run_one", run_one)
+    asyncio.run(publish.run_platform(None, "youtube", ["a", "b"]))
+    assert log == ["open", "stop", "open", "a", "stop", "open", "b", "stop"]
+
+
+@pytest.mark.parametrize("draft_ok, state", [(True, "done"), (False, "needs_check")])
+def test_stuck_draft_is_published_from_a_fresh_browser(root, monkeypatch, draft_ok, state):
+    import asyncio
+    log = []
+    publish = _fake_browser(monkeypatch, log)
+    url = "https://youtu.be/abcdefghijk"
+
+    async def upload_one(page, v):
+        v["_handed_off"] = True
+        raise RuntimeError(f"NOT_PUBLISHED: {url} stayed a draft")
+
+    async def finish_draft(page, u, public=True):
+        log.append(u)
+        return draft_ok
+
+    monkeypatch.setattr(publish, "ROOT", root)
+    monkeypatch.setattr(publish, "alert", lambda t: None)
+    monkeypatch.setattr(publish, "download", lambda *a: "x.mp4")
+    monkeypatch.setattr(publish.upload, "upload_one", upload_one)
+    monkeypatch.setattr(publish.upload, "finish_draft", finish_draft)
+    job = {"key": "2026-12-21-13-short-a", "kind": "youtube", "date": "2026-12-21",
+           "video": {"asset_url": "u", "sha256": "s", "title": "t"}}
+    asyncio.run(publish.run_platform(None, "youtube", [job]))
+    assert url in log
+    assert records.load(root, job["key"])["youtube"]["state"] == state

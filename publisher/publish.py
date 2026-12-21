@@ -13,6 +13,7 @@ import asyncio
 import datetime as dt
 import fcntl
 import os
+import re
 import sys
 import urllib.request
 from pathlib import Path
@@ -147,14 +148,59 @@ def stop_platform(platform: str, reason: str) -> None:
         alert(f"{platform} stopped: {reason}. Fix it, then reply 'resume {platform}'.")
 
 
-async def run_one(page, platform: str, job: dict) -> None:
+class Session:
+    """One platform's Chrome. restart() gives the next upload a fresh browser: YouTube Studio's
+    memory builds up across uploads and would hit the service's memory limit."""
+
+    def __init__(self, p, platform: str, port: int):
+        self.p, self.platform, self.port, self.page = p, platform, port, None
+
+    async def open(self):
+        chrome.ensure_chrome(self.platform, self.port)
+        self.page = await page_for(self.p, self.port)
+        return self.page
+
+    async def close(self) -> None:
+        try:
+            if self.page:
+                await asyncio.wait_for(self.page.close(), 15)
+        except Exception:  # the tab or Chrome may have crashed already
+            pass
+        finally:
+            self.page = None
+            chrome.stop_chrome(self.port)
+
+    async def restart(self):
+        await self.close()
+        return await self.open()
+
+
+async def publish_draft(session: Session, error_text: str) -> str:
+    """The video uploaded but stayed a draft: publish it from a fresh browser. Its URL, or ''."""
+    m = re.match(r"NOT_PUBLISHED: (https://\S+)", error_text)
+    if not m:
+        return ""
+    try:
+        return m[1] if await upload.finish_draft(await session.restart(), m[1]) else ""
+    except Exception as e:
+        print(f"draft retry failed: {e!s:.200}", file=sys.stderr)
+        return ""
+
+
+async def run_one(session: Session, platform: str, job: dict) -> None:
+    page = session.page
     key = job["key"]
     v: dict = {}
     records.start(ROOT, key, platform)
     try:
         if job["kind"] == "youtube":
             v = {**job["video"], "file": download(job["video"]["asset_url"], job["video"]["sha256"])}
-            url = await upload.upload_one(page, v)  # sets v["_handed_off"] once the file is given to YouTube
+            try:
+                url = await upload.upload_one(page, v)  # sets v["_handed_off"] once the file is given to YouTube
+            except RuntimeError as e:
+                url = await publish_draft(session, str(e))
+                if not url:
+                    raise
             records.finish(ROOT, key, platform, "done", url=url)
             records.log_csv(ROOT, key, v, job["date"], url)
             if v.get("warning"):
@@ -181,9 +227,9 @@ async def run_one(page, platform: str, job: dict) -> None:
 
 async def run_platform(p, platform: str, jobs: list[dict]) -> None:
     port = YT_PORT if platform == "youtube" else X_PORT
-    chrome.ensure_chrome(platform, port)
-    page = await page_for(p, port)
+    session = Session(p, platform, port)
     try:
+        page = await session.open()
         if platform == "youtube" and not await youtube_signed_in(page):
             stop_platform(platform, "YouTube shows a Google sign-in page or the wrong channel")
             return
@@ -193,14 +239,15 @@ async def run_platform(p, platform: str, jobs: list[dict]) -> None:
                 stop_platform(platform, f"X is not signed in as @{HANDLE}")
                 return
         for job in jobs:
+            if platform == "youtube":
+                await session.restart()
             try:
-                await run_one(page, platform, job)
+                await run_one(session, platform, job)
             except PlatformBlocked:
                 return
-            await page.wait_for_timeout(5000)
+            await asyncio.sleep(5)
     finally:
-        await page.close()
-        chrome.stop_chrome(port)
+        await session.close()
 
 
 async def tick(check_only: bool) -> None:
