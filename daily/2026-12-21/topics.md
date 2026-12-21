@@ -11,3 +11,13 @@
 - (13:00 run) Stanford: 1,538 ToS documents may restrict AI testing | The Decoder Dec 20 | https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/ | fit 2 | dull visuals
 - (13:00 run) OpenAI lenders shorten terms | Fortune Dec 20 | https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/ | fit 3 | dropped, funding stall covered Dec 18
 - MSI 750 Hz monitor | scout Dec 18 | https://www.notebookcheck.net/CES-2027-in-Las-Vegas-Dates-News-and-Product-Launches.1194081.0.html | fit 2 | hub page only
+
+# Topics — 2026-12-21 22:00 (+07)
+
+- India AI astrology apps passed dating apps in downloads (190M vs 171M), dating still earns more ($40M vs $0.5M) | TechCrunch Dec 20, aiweekly Dec 21 | https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/ https://sensortower.com/blog/india-astrology-app-market-2026 | fit 4 | phone footage, downloads-vs-money twist; CHOSEN as long
+- Perplexity Computer "$105M of work in a month" (Slack story) vs "$1.6M" (Perplexity blog Apr 1) | aiweekly Dec 21 | https://slack.com/customer-stories/perplexity-story https://www.perplexity.ai/hub/blog/computer-in-slack-from-shared-context-to-finished-work | fit 3 | laptop/office footage, undated Slack page, method unstated; CHOSEN as Short
+- Nvidia-Hugging Face $12.93B deal moves to EU review | unite.ai Dec 21 | https://www.unite.ai/nvidias-proposed-hugging-face-buyout-moves-to-eu-review/ | fit 3 | single AI-written source
+- EU AI Act transparency enforcement from Dec 20 | myclassnews.com | https://www.myclassnews.com/tech/european-union-begins-enforcing-ai-act-transparency-rules-for-chatbots-and-deepfakes-december-2026/ | fit 2 | content-farm page, unverified, overlaps ad-label law
+- AI firms bid for energy traders, Anthropic up to $485K | Bloomberg via aiweekly Dec 21 | https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom | fit 3 | 403, no second source
+- Holiday shipping scams boosted by AI (AARP 85% targeted) | 6abc Dec 4 | https://6abc.com/post/experts-warn-surge-holiday-shopping-shipping-scams-action-ai/20117387/ | fit 3 | security-themed, AARP primary 403
+- Z.ai and MiniMax shares about 80% off peaks | FT via aiweekly Dec 21 | https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd | fit 3 | 403, unverified

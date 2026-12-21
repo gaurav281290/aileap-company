@@ -72,3 +72,8 @@ Append-only. One row per job. Newest at the bottom.
 | 14:10 | 2026-12-21 13 production | native X post | manager | skipped: hour 13 not an X-post hour | - |
 | 14:10 | 2026-12-21 13 production | render | producer | done: both rendered (8.8/8.9 MB), checked=true, weak_frames empty after 1 re-render round | daily/2026-12-21/13/videos/ |
 | 14:10 | 2026-12-21 13 production | run check | growth | done: no metrics, no double-down | - |
+| 22:10 | 2026-12-21 22 production | trend check | research | done: Perplexity $105M vs $1.6M work claims (short), India AI astrology apps passed dating apps (long) | daily/2026-12-21/22/research.md |
+| 22:10 | 2026-12-21 22 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles 47/57 chars, ~91/~116 words, figures match research.md; one unsourced line fixed) | daily/2026-12-21/22/plan.json |
+| 22:10 | 2026-12-21 22 production | native X post | manager | skipped: hour 22 not an X-post hour | - |
+| 22:10 | 2026-12-21 22 production | render | producer | partial: both rendered (8.9/8.8 MB); long checked (59.0 s, 0 weak); short NOT checked, 2 weak frames (4,7) after 2 re-render rounds (43.1 s) | daily/2026-12-21/22/videos/ |
+| 22:10 | 2026-12-21 22 production | run check | growth | done: no metrics, no double-down | - |

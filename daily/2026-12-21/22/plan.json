@@ -1,0 +1,281 @@
+{
+ "date": "2026-12-21",
+ "videos": [
+  {
+   "slug": "short-22-agentmath",
+   "format": "short",
+   "title": "One AI Agent, Two Very Different Dollar Claims",
+   "hook": "$105M or $1.6M of AI work?",
+   "scenes": [
+    {
+     "text": "One AI agent, two very different price tags for its work.",
+     "queries": [
+      "woman looking at laptop screen at desk daylight",
+      "man looking at laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "clip": "pixabay-136256"
+    },
+    {
+     "text": "Slack's story says Perplexity's Computer agent did one hundred five million dollars of work.",
+     "queries": [
+      "man reading on laptop at desk daylight",
+      "woman reading on laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "$105 MILLION",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "That is an internal estimate for its first month.",
+     "queries": [
+      "woman typing on laptop at desk daylight",
+      "man typing on laptop at desk daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "INTERNAL ESTIMATE",
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "It covers engineering, marketing, communications and sales.",
+     "queries": [
+      "person at desk with laptop in office daylight",
+      "man working at laptop in office daylight",
+      "woman typing on laptop at desk daylight"
+     ],
+     "keyword": "FOUR TEAMS",
+     "avoid": [
+      "pixabay-87592",
+      "pixabay-43238",
+      "pixabay-131058",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-47140"
+     ],
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Perplexity's own blog says Computer did one point six million dollars of work.",
+     "queries": [
+      "woman using calculator at desk daylight",
+      "person using calculator at desk",
+      "hands counting cash at table"
+     ],
+     "keyword": "$1.6 MILLION",
+     "avoid": [
+      "pixabay-87592",
+      "pixabay-43238",
+      "pixabay-131058",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-47140"
+     ],
+     "clip": "coverr-pYiqw5nXmG"
+    },
+    {
+     "text": "That one was for three hundred employees over four weeks.",
+     "queries": [
+      "colleagues talking at desks with laptops daylight",
+      "woman working at laptop in office daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "300 EMPLOYEES",
+     "clip": "pixabay-137254"
+    },
+    {
+     "text": "Neither source explains how the work was valued.",
+     "queries": [
+      "man wearing black t-shirt at laptop daylight",
+      "woman working at laptop at home daylight",
+      "person reading on laptop at desk daylight"
+     ],
+     "keyword": "NO METHOD SHOWN",
+     "avoid": [
+      "pixabay-87592",
+      "pixabay-43238",
+      "pixabay-131058",
+      "pixabay-8252",
+      "pixabay-170068",
+      "pixabay-47140"
+     ],
+     "clip": "pixabay-1028"
+    },
+    {
+     "text": "The scopes may differ, so this does not prove either number wrong.",
+     "queries": [
+      "woman comparing notes at laptop at desk daylight",
+      "man writing notes at desk with laptop daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "SCOPES MAY DIFFER",
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "Which AI productivity number would you trust, and why?",
+     "queries": [
+      "woman thinking at laptop at home daylight",
+      "man looking at laptop at home daylight",
+      "person at home daylight"
+     ],
+     "clip": "pixabay-141481"
+    }
+   ],
+   "description": "Slack's customer story says Perplexity's Computer agent did about $105 million of work in its first month, an internal estimate. Perplexity's own April blog post says Computer did $1.6 million of work for 300 employees in four weeks, and neither explains the method. Which AI productivity number would you trust? #Shorts #AI #Perplexity #Productivity",
+   "tags": [
+    "Perplexity Computer",
+    "AI agents",
+    "AI productivity",
+    "Slack",
+    "AI claims",
+    "enterprise AI",
+    "AI news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/22/videos/short-22-agentmath-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/22/videos/short-22-agentmath.mp4",
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    4,
+    7
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-22-astroindia",
+   "format": "long",
+   "title": "In India, Astrology Apps Passed Dating Apps in Downloads",
+   "hook": "Astrology apps passed dating apps in India",
+   "scenes": [
+    {
+     "text": "In India, astrology apps now beat dating apps for downloads.",
+     "queries": [
+      "woman using smartphone on city street daylight",
+      "man holding smartphone outdoors daylight",
+      "person using phone daylight"
+     ],
+     "clip": "pixabay-133743"
+    },
+    {
+     "text": "Per Sensor Tower data reported by TechCrunch, it first happened in June.",
+     "queries": [
+      "man reading smartphone screen daylight",
+      "woman reading smartphone screen daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "FIRST IN JUNE",
+     "clip": "pixabay-61298"
+    },
+    {
+     "text": "From January to November, astrology apps topped one hundred ninety million downloads.",
+     "queries": [
+      "woman downloading app on smartphone daylight",
+      "man tapping smartphone screen daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "190 MILLION DOWNLOADS",
+     "clip": "pixabay-174003"
+    },
+    {
+     "text": "Dating app downloads fell fifteen percent to one hundred seventy-one million.",
+     "queries": [
+      "woman sitting on sofa using smartphone daylight",
+      "man swiping on smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "DATING DOWN 15%",
+     "avoid": [
+      "pixabay-186535"
+     ],
+     "clip": "pixabay-183448"
+    },
+    {
+     "text": "Newer apps like Reva offer an AI astrologer that answers questions in conversation.",
+     "queries": [
+      "woman chatting on smartphone at kitchen table daylight",
+      "man typing message on smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "AI ASTROLOGER",
+     "clip": "pixabay-204526"
+    },
+    {
+     "text": "Few of their users also used the older apps.",
+     "queries": [
+      "man looking at several apps on smartphone daylight",
+      "woman looking at smartphone screen daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "MOSTLY NEW USERS",
+     "clip": "pixabay-154833"
+    },
+    {
+     "text": "But dating apps still earn far more money.",
+     "queries": [
+      "couple looking at smartphone together daylight",
+      "woman smiling at smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "DATING EARNS MORE",
+     "clip": "pixabay-172681"
+    },
+    {
+     "text": "Their net in-app revenue rose fifteen percent to forty million dollars.",
+     "queries": [
+      "man paying with smartphone daylight",
+      "woman reading phone screen at cafe daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "$40 MILLION",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "Astrology apps' revenue fell to about five hundred forty-four thousand dollars.",
+     "queries": [
+      "woman looking at laptop screen at desk daylight",
+      "man looking at laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "$544,000",
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "Downloads are not users, and these figures exclude payments outside app stores.",
+     "queries": [
+      "man reading on laptop at desk daylight",
+      "woman reading on laptop at kitchen table daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "DOWNLOADS NOT USERS",
+     "clip": "pixabay-273927"
+    },
+    {
+     "text": "Do you think downloads or revenue says more about an app?",
+     "queries": [
+      "woman thinking while holding smartphone daylight",
+      "man looking at smartphone at home daylight",
+      "person at home daylight"
+     ],
+     "clip": "pixabay-63239"
+    }
+   ],
+   "description": "Per Sensor Tower data reported by TechCrunch, astrology apps passed dating apps in India downloads for the first time in June 2026, with more than 190 million downloads from January to November. Dating apps still earn more, with net in-app revenue of $40 million versus about $544,000 for astrology apps, excluding payments outside app stores. Do you think downloads or revenue says more about an app? #AI #India #Apps #Tech",
+   "tags": [
+    "India astrology apps",
+    "AI astrologer",
+    "dating apps",
+    "Sensor Tower",
+    "app downloads",
+    "India tech",
+    "mobile apps",
+    "AI news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/22/videos/long-22-astroindia-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/22/videos/long-22-astroindia.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "39c7b52ac826a41b132e0de0f999129392924c07c69c94363693f44a42a88ad8",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-21-22/long-22-astroindia.mp4"
+  }
+ ]
+}
