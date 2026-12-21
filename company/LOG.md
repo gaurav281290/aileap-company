@@ -77,3 +77,6 @@ Append-only. One row per job. Newest at the bottom.
 | 22:10 | 2026-12-21 22 production | native X post | manager | skipped: hour 22 not an X-post hour | - |
 | 22:10 | 2026-12-21 22 production | render | producer | partial: both rendered (8.9/8.8 MB); long checked (59.0 s, 0 weak); short NOT checked, 2 weak frames (4,7) after 2 re-render rounds (43.1 s) | daily/2026-12-21/22/videos/ |
 | 22:10 | 2026-12-21 22 production | run check | growth | done: no metrics, no double-down | - |
+| 03:55 | 2026-12-22 scouts | three morning scouts | research | done: sent back once (no idea passed all six); revised file has 1 passing idea (Muse chats and Meta ads; supply check low confidence) | company/scouts/2026-12-22.md |
+| 03:55 | 2026-12-22 scouts | growth notes | growth | done: no metrics, no double-down; Muse idea worth a test | company/scouts/2026-12-22.md |
+| 03:55 | 2026-12-22 scouts | publish records check | manager | flagged: 4 videos (12-18 micron, inkling; 12-21 padlaw, agents) have YouTube error notes saying not published, but are listed in uploads.csv; Publisher to check | company/reports/2026-12-22-scouts.md |

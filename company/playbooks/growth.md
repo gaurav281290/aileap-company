@@ -4,3 +4,4 @@ Living notes. Add `- YYYY-MM-DD: lesson (evidence: result or link)`. Newest at t
 
 ## Lessons
 - 2026-12-18: No numbers collected yet; the first Sunday review sets the baseline. (evidence: Mac pipeline runs 2026-12-06..18)
+- 2026-12-22: Before calling a video published, read the `error` field in company/published/*.json; `state: done` can sit beside "not on YouTube" or "stayed a draft". (evidence: company/published/2026-12-21-13-long-13-padlaw.json, 2026-12-21-13-short-13-agents.json)
