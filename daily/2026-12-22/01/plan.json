@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-22",
+ "videos": [
+  {
+   "slug": "short-01-alexa",
+   "format": "short",
+   "title": "Amazon Shopping Tips Now Show Up in an AI Text Chat",
+   "hook": "Amazon is now inside your AI texts",
+   "scenes": [
+    {
+     "text": "Amazon shopping suggestions now appear inside an AI text chat.",
+     "queries": [
+      "woman texting on phone on couch daylight",
+      "man texting on smartphone daylight",
+      "person using phone daylight"
+     ],
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "Amazon says it partnered with Instinct, a personal AI assistant.",
+     "queries": [
+      "man typing message on smartphone at kitchen counter daylight",
+      "woman holding smartphone at home daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "AMAZON + INSTINCT",
+     "clip": "pixabay-83871"
+    },
+    {
+     "text": "You message Instinct through iMessage or RCS.",
+     "queries": [
+      "woman texting on phone on couch daylight",
+      "hands typing text message on smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "IMESSAGE OR RCS",
+     "clip": "pixabay-208770"
+    },
+    {
+     "text": "Amazon says there is no setup and no account link needed.",
+     "queries": [
+      "man relaxing on couch with smartphone daylight",
+      "woman smiling at smartphone at home daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "NO SETUP",
+     "clip": "pixabay-130650"
+    },
+    {
+     "text": "Instinct remembers where you like to shop.",
+     "queries": [
+      "woman shopping with bags on street daylight",
+      "man carrying shopping bags daylight",
+      "people shopping daylight"
+     ],
+     "keyword": "REMEMBERS YOUR STORES",
+     "clip": "pixabay-39837"
+    },
+    {
+     "text": "When a chat turns to shopping, it may suggest Amazon products.",
+     "queries": [
+      "woman browsing products on smartphone on couch daylight",
+      "man shopping online on smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "PRODUCT SUGGESTIONS",
+     "clip": "pixabay-130652"
+    },
+    {
+     "text": "You can follow a link to the Amazon app or website.",
+     "queries": [
+      "woman tapping smartphone screen at kitchen counter daylight",
+      "man scrolling on smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "LINK TO CHECKOUT",
+     "clip": "pixabay-88686"
+    },
+    {
+     "text": "Amazon says it works for all US Instinct users, even without an account.",
+     "queries": [
+      "friends looking at smartphone together daylight",
+      "woman using smartphone at home daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "ALL US USERS",
+     "clip": "pixabay-212632"
+    },
+    {
+     "text": "Would you let a chatbot suggest what you buy?",
+     "queries": [
+      "woman thinking while holding smartphone daylight",
+      "man looking at smartphone and thinking daylight",
+      "person at home daylight"
+     ],
+     "clip": "pixabay-38084"
+    }
+   ],
+   "description": "Amazon says it has partnered with Instinct, a personal AI assistant, so Alexa for Shopping product suggestions can appear in your texts. Users message Instinct through iMessage or RCS, and Amazon says no setup or Amazon account link is needed. Would you let a chatbot suggest what you buy? #Shorts #AI #Amazon #Shopping",
+   "tags": [
+    "Amazon",
+    "Alexa for Shopping",
+    "Instinct AI",
+    "AI assistant",
+    "AI shopping",
+    "iMessage",
+    "RCS",
+    "AI news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-22/01/videos/short-01-alexa-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-22/01/videos/short-01-alexa.mp4",
+   "status": "rendered",
+   "hold": true
+  },
+  {
+   "slug": "long-01-desert",
+   "format": "long",
+   "title": "A Startup Raised $23M to Run AI on Your Phone, Not the Cloud",
+   "hook": "AI that never leaves your phone",
+   "scenes": [
+    {
+     "text": "A small startup wants AI to run on your phone, not the cloud.",
+     "queries": [
+      "woman using smartphone at kitchen counter daylight",
+      "man holding smartphone daylight",
+      "person using phone daylight"
+     ]
+    },
+    {
+     "text": "Desert Ant Labs, based in Amsterdam, just raised twenty-one million euros.",
+     "queries": [
+      "colleagues at table with laptops daylight",
+      "man typing on laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "21 MILLION EUROS"
+    },
+    {
+     "text": "That is about twenty-three million dollars, according to Fortune.",
+     "queries": [
+      "woman reading on laptop at desk daylight",
+      "man reading news on laptop daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "ABOUT $23M"
+    },
+    {
+     "text": "Its small models for audio, text and vision run on phones and laptops.",
+     "queries": [
+      "man working on laptop at desk daylight",
+      "woman typing on laptop at kitchen table daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "PHONES AND LAPTOPS"
+    },
+    {
+     "text": "The company says it has eighteen models and thirty employees.",
+     "queries": [
+      "team working at laptops in office daylight",
+      "colleagues talking at desk daylight",
+      "people working in office daylight"
+     ],
+     "keyword": "18 MODELS"
+    },
+    {
+     "text": "The company claims ten minutes of audio takes about one second on an iPhone.",
+     "queries": [
+      "woman dictating into smartphone daylight",
+      "man wearing headphones talking to smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "COMPANY CLAIM"
+    },
+    {
+     "text": "It is free until an app reaches one hundred thousand monthly active devices.",
+     "queries": [
+      "man tapping smartphone at kitchen counter daylight",
+      "woman scrolling apps on smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "FREE UNTIL 100,000"
+    },
+    {
+     "text": "After that, the company charges a flat fee per device.",
+     "queries": [
+      "woman counting coins at table daylight",
+      "man using calculator at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "FLAT PER-DEVICE FEE"
+    },
+    {
+     "text": "The CEO told Fortune it has no paying customers yet.",
+     "queries": [
+      "man thinking at laptop at desk daylight",
+      "woman looking at laptop screen at home daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "NO PAYING CUSTOMERS YET"
+    },
+    {
+     "text": "Would you trust AI that never leaves your phone?",
+     "queries": [
+      "woman holding smartphone on couch daylight",
+      "man looking at smartphone and smiling daylight",
+      "person at home daylight"
+     ]
+    }
+   ],
+   "description": "Amsterdam startup Desert Ant Labs raised 21 million euros, about $23 million, to build small AI models that run on phones and laptops instead of cloud data centers, according to Fortune. The speed numbers are the company's own claims, and its CEO says it has no paying customers yet. Would you trust AI that never leaves your phone? #AI #OnDeviceAI #Startups #Tech",
+   "tags": [
+    "Desert Ant Labs",
+    "on-device AI",
+    "edge AI",
+    "AI startup",
+    "seed funding",
+    "AI on phones",
+    "Fortune",
+    "AI news"
+   ],
+   "hold": true
+  }
+ ]
+}
