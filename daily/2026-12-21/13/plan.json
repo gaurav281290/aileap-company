@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-21",
+ "videos": [
+  {
+   "slug": "short-13-agents",
+   "format": "short",
+   "title": "Google's Cloud Coding Agents Are Now Free to Try",
+   "hook": "AI coding while your laptop is off",
+   "scenes": [
+    {
+     "text": "Google's AI coding agent can keep working after you close your laptop.",
+     "queries": [
+      "woman closing laptop at desk daylight",
+      "man closing laptop daylight",
+      "person using laptop daylight"
+     ],
+     "clip": "pixabay-27095"
+    },
+    {
+     "text": "Antigravity Remote Agents are now open to free accounts.",
+     "queries": [
+      "man typing on laptop at desk daylight",
+      "woman typing on laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "NOW FREE",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "They began in November for paid AI Pro and AI Ultra subscribers.",
+     "queries": [
+      "woman reading on laptop at kitchen table daylight",
+      "man looking at laptop screen daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "PAID ONLY BEFORE",
+     "clip": "pixabay-42305"
+    },
+    {
+     "text": "Now free, Plus and Pro trial users get them too.",
+     "queries": [
+      "woman wearing glasses at laptop daylight",
+      "man wearing black t-shirt at desk with laptop daylight",
+      "colleagues at table with laptops daylight"
+     ],
+     "keyword": "FREE AND TRIAL USERS",
+     "avoid": [
+      "pixabay-170068"
+     ],
+     "clip": "pixabay-63239"
+    },
+    {
+     "text": "You link a cloud project to a Drive folder or GitHub repo.",
+     "queries": [
+      "programmer typing code on laptop daylight",
+      "man coding on laptop at desk daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "DRIVE OR GITHUB",
+     "clip": "pixabay-215189"
+    },
+    {
+     "text": "The cloud environment keeps running while your computer is off.",
+     "queries": [
+      "woman closing laptop and leaving desk daylight",
+      "man closing laptop at desk daylight",
+      "person closing laptop daylight"
+     ],
+     "keyword": "RUNS WITH LAPTOP OFF",
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "You can steer it from your phone.",
+     "queries": [
+      "man holding smartphone outdoors daylight",
+      "woman using smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "CONTROL FROM PHONE",
+     "clip": "pixabay-174003"
+    },
+    {
+     "text": "Scheduled cloud Automations are not included for free users.",
+     "queries": [
+      "woman reading laptop screen at desk daylight",
+      "man looking at laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "NO AUTOMATIONS",
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "Would you let an AI agent code while you sleep?",
+     "queries": [
+      "woman thinking at laptop at home daylight",
+      "man looking at laptop at home daylight",
+      "person at home daylight"
+     ],
+     "clip": "pixabay-141481"
+    }
+   ],
+   "description": "Google's Antigravity Remote Agents, introduced in November for paid AI Pro and AI Ultra subscribers, are now available to free, Plus and Pro trial users, per 9to5Google. The cloud environment keeps running when your computer is off and can be controlled from a phone. Would you let an AI agent code while you sleep? #Shorts #AI #Google #Coding",
+   "tags": [
+    "Google Antigravity",
+    "Remote Agents",
+    "AI coding agent",
+    "cloud agents",
+    "free AI tools",
+    "Google AI",
+    "developer tools",
+    "AI news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/13/videos/short-13-agents-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/13/videos/short-13-agents.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "01be462cef75c8252b3710734d1fcd13eaee3fa33d81f5d525616d08943f352e",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-21-13/short-13-agents.mp4"
+  },
+  {
+   "slug": "long-13-padlaw",
+   "format": "long",
+   "title": "Pennsylvania Now Requires Some AI-Made Ads to Say So",
+   "hook": "Pennsylvania's AI ad label law starts today",
+   "scenes": [
+    {
+     "text": "From today, Pennsylvania requires some AI-made ads to say they are AI.",
+     "queries": [
+      "woman scrolling ads on smartphone daylight",
+      "man holding smartphone daylight",
+      "person using phone daylight"
+     ],
+     "clip": "pixabay-3180"
+    },
+    {
+     "text": "The law is the Artificial Intelligence Deceptive Advertising Act.",
+     "queries": [
+      "man reading on laptop at desk daylight",
+      "woman reading on laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "AI DECEPTIVE ADVERTISING ACT",
+     "clip": "pixabay-273927"
+    },
+    {
+     "text": "Governor Shapiro signed it in October.",
+     "queries": [
+      "woman typing on laptop at desk daylight",
+      "man typing on laptop at kitchen table daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "SIGNED IN OCTOBER",
+     "clip": "pixabay-203260"
+    },
+    {
+     "text": "It covers images, video or audio significantly modified or generated by AI.",
+     "queries": [
+      "woman looking at product photos on phone daylight",
+      "man looking at product photos on laptop daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "AI IMAGES, VIDEO, AUDIO",
+     "clip": "pixabay-63241"
+    },
+    {
+     "text": "But only when they create a false consumer perception about what you are buying.",
+     "queries": [
+      "woman shopping online on laptop at home daylight",
+      "man shopping online on laptop daylight",
+      "person shopping online daylight"
+     ],
+     "keyword": "FALSE IMPRESSION",
+     "clip": "pixabay-158961"
+    },
+    {
+     "text": "Those ads need a clear and conspicuous disclosure.",
+     "queries": [
+      "man reading smartphone screen daylight",
+      "woman reading smartphone screen daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "CLEAR DISCLOSURE",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "It must appear when the content first shows, in the same medium.",
+     "queries": [
+      "woman watching video on smartphone daylight",
+      "man watching video on laptop daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "SAME MEDIUM",
+     "clip": "pixabay-129288"
+    },
+    {
+     "text": "Courts can impose fines up to three thousand dollars per violation.",
+     "queries": [
+      "man reading on laptop at desk daylight",
+      "woman reading on laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "UP TO $3,000",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "Enforcement is by the attorney general and district attorneys; shoppers cannot sue.",
+     "queries": [
+      "woman typing on laptop at desk daylight",
+      "man looking at laptop screen daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "NO PRIVATE LAWSUITS",
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "Parody, satire, evidently fictional content and text-only ads are exempt.",
+     "queries": [
+      "man laughing at phone daylight",
+      "woman scrolling on smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "EXEMPTIONS",
+     "clip": "pixabay-204420"
+    },
+    {
+     "text": "Have you ever bought something that looked nothing like its ad?",
+     "queries": [
+      "woman holding small gift box daylight",
+      "woman looking at laptop screen sitting at desk daylight",
+      "person using laptop at desk daylight"
+     ],
+     "avoid": [
+      "pixabay-293085"
+     ],
+     "clip": "pixabay-130645"
+    }
+   ],
+   "description": "Pennsylvania's Artificial Intelligence Deceptive Advertising Act (Senate Bill 806) takes effect December 21, 2026. Ads using AI-made or AI-modified images, video or audio that create a false consumer perception need a clear disclosure, with fines of up to $3,000 per violation and no private right of action, according to Reed Smith and Covington. Have you ever bought something that looked nothing like its ad? #AI #Advertising #Pennsylvania #Tech",
+   "tags": [
+    "Pennsylvania AI law",
+    "AI advertising",
+    "AI disclosure",
+    "Senate Bill 806",
+    "deceptive advertising",
+    "synthetic content",
+    "consumer protection",
+    "AI news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/13/videos/long-13-padlaw-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-21/13/videos/long-13-padlaw.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "1786c53fd03e6ab903b381e5878adf927bfa914fe6e1005bb94e6088992776cd",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-21-13/long-13-padlaw.mp4"
+  }
+ ]
+}

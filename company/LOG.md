@@ -67,3 +67,8 @@ Append-only. One row per job. Newest at the bottom.
 | 07:30 | 2026-12-21 06 production | native X post | manager | skipped: hour 06 not an X-post hour | - |
 | 07:30 | 2026-12-21 06 production | render | producer | failed gate: both rendered (8.8/8.9 MB; voice 44.6/62.3 s); after 1 re-render round short has 1 weak frame (8), long 1 (5); not marked checked | daily/2026-12-21/06/videos/ |
 | 07:30 | 2026-12-21 06 production | run check | growth | done: no metrics, no double-down | - |
+| 14:10 | 2026-12-21 13 production | trend check | research | done: Google Antigravity Remote Agents free (short), Pennsylvania AI ad-label law (long) | daily/2026-12-21/13/research.md |
+| 14:10 | 2026-12-21 13 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles 48/52 chars, ~90/~118 words, figures match research.md) | daily/2026-12-21/13/plan.json |
+| 14:10 | 2026-12-21 13 production | native X post | manager | skipped: hour 13 not an X-post hour | - |
+| 14:10 | 2026-12-21 13 production | render | producer | done: both rendered (8.8/8.9 MB), checked=true, weak_frames empty after 1 re-render round | daily/2026-12-21/13/videos/ |
+| 14:10 | 2026-12-21 13 production | run check | growth | done: no metrics, no double-down | - |
