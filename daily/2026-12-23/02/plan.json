@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-23",
+ "videos": [
+  {
+   "slug": "short-02-ios",
+   "format": "short",
+   "title": "iOS 27.3.1: Three iPhone Security Fixes to Install",
+   "hook": "Check your iPhone for this update",
+   "scenes": [
+    {
+     "text": "This small iPhone update fixes three security flaws.",
+     "queries": [
+      "woman using smartphone at desk daylight",
+      "man using smartphone at home daylight",
+      "person using phone daylight"
+     ],
+     "clip": "pixabay-233390",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-212632",
+      "pixabay-154833",
+      "pixabay-174003",
+      "pixabay-137257",
+      "pixabay-83866",
+      "pixabay-170068",
+      "pixabay-209420",
+      "pixabay-130645",
+      "pixabay-86866"
+     ]
+    },
+    {
+     "text": "Apple released iOS twenty-seven point three point one on December twenty-first.",
+     "queries": [
+      "man looking at smartphone at kitchen table daylight",
+      "woman looking at phone at home daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "IOS 27.3.1",
+     "clip": "coverr-iEDbLLTduc"
+    },
+    {
+     "text": "It is for iPhone eleven and later.",
+     "queries": [
+      "young woman holding smartphone at home daylight",
+      "young man holding smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "IPHONE 11+",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "With one flaw, a malicious database may let attackers run code.",
+     "queries": [
+      "man frowning at smartphone at desk daylight",
+      "woman worried looking at phone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "CODE RISK",
+     "clip": "pixabay-154830"
+    },
+    {
+     "text": "Apple cites a report that flaw may have been exploited against targeted people.",
+     "queries": [
+      "woman reading on smartphone at desk daylight",
+      "man reading on phone at table daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "TARGETED",
+     "clip": "pixabay-103"
+    },
+    {
+     "text": "Another fixes a Private Relay flaw that could expose your IP address.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone daylight"
+     ],
+     "keyword": "PRIVATE RELAY",
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "Open Settings, General, Software Update, then tap Download and Install.",
+     "queries": [
+      "woman using smartphone at cafe daylight",
+      "man using smartphone at cafe daylight"
+     ],
+     "keyword": "SOFTWARE UPDATE",
+     "avoid": [
+      "pixabay-64595",
+      "coverr-IT5jwmorIr",
+      "pixabay-63239"
+     ],
+     "clip": "pixabay-214734"
+    },
+    {
+     "text": "Apple advises backing up first, with power and Wi-Fi.",
+     "queries": [
+      "man plugging in smartphone at desk daylight",
+      "woman using phone next to laptop at desk daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "BACK UP",
+     "clip": "pixabay-202987"
+    },
+    {
+     "text": "Have you installed it on your iPhone yet?",
+     "queries": [
+      "young man holding smartphone daylight",
+      "woman looking at phone on city street daylight"
+     ],
+     "keyword": "UPDATED YET?",
+     "clip": "pixabay-83870"
+    }
+   ],
+   "description": "Apple's iOS 27.3.1, for iPhone 11 and later, has three security fixes; Apple says it is aware of a report that the MobileBackup flaw may have been exploited in an extremely sophisticated attack against specific targeted individuals. Install it from Settings, General, Software Update. #Shorts #iPhone #iOS #Security",
+   "tags": [
+    "iOS 27.3.1",
+    "iPhone update",
+    "Apple",
+    "iPhone security",
+    "Private Relay",
+    "software update",
+    "tech news"
+   ],
+   "status": "rendered",
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/02/videos/short-02-ios-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/02/videos/short-02-ios.mp4",
+   "checked": false,
+   "weak_frames": [
+    9
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-02-googlepost",
+   "format": "long",
+   "title": "Google Deleted Its \"Far Fewer People Click\" Post",
+   "hook": "Google deleted its own click warning",
+   "scenes": [
+    {
+     "text": "Google published a warning about clicks, then deleted the post.",
+     "queries": [
+      "businessman working on laptop in office",
+      "man working on laptop in office"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-212632",
+      "pixabay-154833",
+      "pixabay-174003",
+      "pixabay-137257",
+      "pixabay-83866",
+      "pixabay-170068",
+      "pixabay-209420",
+      "pixabay-130645",
+      "pixabay-86866",
+      "pixabay-63239"
+     ],
+     "clip": "coverr-aTeyvBvTIE"
+    },
+    {
+     "text": "The Google Cloud post said, \"Far fewer people click through to see the source.\"",
+     "queries": [
+      "woman searching on smartphone at desk daylight",
+      "man reading on phone at table daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "FEWER CLICKS",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "It said of websites' deal with crawlers, \"That contract is breaking.\"",
+     "queries": [
+      "colleagues looking at laptop in office daylight",
+      "businessman typing on laptop in office"
+     ],
+     "keyword": "BREAKING",
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "It advised giving AI crawlers plain text versions of pages.",
+     "queries": [
+      "hands typing on laptop keyboard",
+      "person typing on laptop"
+     ],
+     "keyword": "PLAIN TEXT",
+     "clip": "coverr-RyFDXcC46i"
+    },
+    {
+     "text": "Then Google removed it on December twentieth.",
+     "queries": [
+      "man closing laptop at desk daylight",
+      "woman looking at laptop at desk daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "REMOVED",
+     "clip": "pixabay-42305"
+    },
+    {
+     "text": "Google says it was framed too broadly and didn't reflect Search guidance.",
+     "queries": [
+      "businesswoman reading on laptop at desk daylight",
+      "businessman reading on laptop at desk daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "GOOGLE SAYS",
+     "clip": "pixabay-27095"
+    },
+    {
+     "text": "In August twenty twenty-five, Google claimed clicks were relatively stable.",
+     "queries": [
+      "man reading on tablet at desk daylight",
+      "woman reading on laptop at table daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "EARLIER CLAIM",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "In Pew's twenty twenty-five study, eight percent of AI-summary visits clicked a regular result.",
+     "queries": [
+      "woman scrolling smartphone on sofa daylight",
+      "man scrolling phone at cafe daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "PEW: 8%",
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "Without summaries it was fifteen percent, though that isn't proof of cause.",
+     "queries": [
+      "man using laptop at cafe table daylight",
+      "woman using laptop at cafe daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "VS 15%",
+     "clip": "pixabay-34203"
+    },
+    {
+     "text": "Only one percent of summary visits clicked a link inside it.",
+     "queries": [
+      "young man looking at smartphone at desk daylight",
+      "young woman looking at phone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "ONLY 1%",
+     "clip": "coverr-iEDbLLTduc"
+    },
+    {
+     "text": "Do you still click through to sources?",
+     "queries": [
+      "woman wearing glasses at laptop daylight",
+      "woman working on laptop in office"
+     ],
+     "keyword": "DO YOU?",
+     "clip": "coverr-5P7sUtabK8"
+    }
+   ],
+   "description": "A Google Cloud post saying far fewer people click through to the source was removed, and a Google spokesperson said it was framed too broadly and didn't reflect Google Search's guidance. Google's 2025 claim of relatively stable clicks came without figures; Pew's 2025 study of 900 US adults' March browsing shows an association, not cause. #AI #Google #SEO #Publishing",
+   "tags": [
+    "Google",
+    "Google Cloud",
+    "AI search",
+    "AI summaries",
+    "website traffic",
+    "SEO",
+    "Pew Research",
+    "tech news"
+   ],
+   "status": "rendered",
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/02/videos/long-02-googlepost-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/02/videos/long-02-googlepost.mp4",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "7259ca93a6bc38c6260a0479cb0ebec58260163634adba69bf22b2fc852e287f",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-23-02/long-02-googlepost.mp4"
+  }
+ ]
+}

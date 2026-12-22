@@ -94,3 +94,9 @@ Append-only. One row per job. Newest at the bottom.
 | 19:52 | 2026-12-22 19 production | cut-short run check | manager | flagged: 2026-12-22 01 still unchecked with no asset_url; not re-rendered | daily/2026-12-22/01/ |
 | 01:52 | 2026-12-23 scouts | three morning scouts | research | done: sent back once; no idea passes all six, none listed | company/scouts/2026-12-23.md |
 | 01:52 | 2026-12-23 scouts | growth notes | growth | done: no metrics, no double-down | company/scouts/2026-12-23.md |
+| 03:17 | 2026-12-23 02 production | trend check | research | done: iOS 27.3.1 security update (short), Google deleted its click-warning post (long) | daily/2026-12-23/02/research.md |
+| 03:17 | 2026-12-23 02 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles under 70 chars, ~88/~118 words, figures match research.md; Manager reworded one short line about the exploit report) | daily/2026-12-23/02/plan.json |
+| 03:17 | 2026-12-23 02 production | native X post | manager | skipped: hour 02 not an X-post hour | - |
+| 03:17 | 2026-12-23 02 production | render | producer | partial: both rendered (8.8/8.9 MB; voice 43.2/54.0 s); long checked, 0 weak; short NOT checked, weak frame 9 after 2 re-render rounds; Manager viewed both sheets | daily/2026-12-23/02/videos/ |
+| 03:17 | 2026-12-23 02 production | run check | growth | done: no metrics, no double-down | - |
+| 03:17 | 2026-12-23 02 production | cut-short run check | manager | flagged: 2026-12-22 01 (now just over 24 h old) still unchecked with no asset_url; not re-rendered | daily/2026-12-22/01/ |
