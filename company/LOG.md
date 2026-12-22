@@ -92,3 +92,5 @@ Append-only. One row per job. Newest at the bottom.
 | 19:52 | 2026-12-22 19 production | render | producer | partial: both rendered (8.8/8.8 MB; voice 41.7/58.9 s); long checked, 0 weak; short NOT checked, weak frame 2 after 2 re-render rounds; Manager viewed both sheets | daily/2026-12-22/19/videos/ |
 | 19:52 | 2026-12-22 19 production | run check | growth | done: no metrics, no double-down | - |
 | 19:52 | 2026-12-22 19 production | cut-short run check | manager | flagged: 2026-12-22 01 still unchecked with no asset_url; not re-rendered | daily/2026-12-22/01/ |
+| 01:52 | 2026-12-23 scouts | three morning scouts | research | done: sent back once; no idea passes all six, none listed | company/scouts/2026-12-23.md |
+| 01:52 | 2026-12-23 scouts | growth notes | growth | done: no metrics, no double-down | company/scouts/2026-12-23.md |
