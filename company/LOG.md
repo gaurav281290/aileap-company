@@ -80,3 +80,9 @@ Append-only. One row per job. Newest at the bottom.
 | 03:55 | 2026-12-22 scouts | three morning scouts | research | done: sent back once (no idea passed all six); revised file has 1 passing idea (Muse chats and Meta ads; supply check low confidence) | company/scouts/2026-12-22.md |
 | 03:55 | 2026-12-22 scouts | growth notes | growth | done: no metrics, no double-down; Muse idea worth a test | company/scouts/2026-12-22.md |
 | 03:55 | 2026-12-22 scouts | publish records check | manager | flagged: 4 videos (12-18 micron, inkling; 12-21 padlaw, agents) have YouTube error notes saying not published, but are listed in uploads.csv; Publisher to check | company/reports/2026-12-22-scouts.md |
+| 10:05 | 2026-12-22 09 production | trend check | research | done: holiday gift returns (short), Meta Muse Interests switch (long) | daily/2026-12-22/09/research.md |
+| 10:05 | 2026-12-22 09 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles 42/55 chars, ~86/~112 words, figures match research.md) | daily/2026-12-22/09/plan.json |
+| 10:05 | 2026-12-22 09 production | native X post | manager | skipped: hour 09 not an X-post hour | - |
+| 10:05 | 2026-12-22 09 production | render | producer | done: both rendered (8.75/8.83 MB; voice 43.7/51.2 s), checked=true, weak_frames empty (short 2 re-render rounds, long 1); Manager viewed both sheets | daily/2026-12-22/09/videos/ |
+| 10:05 | 2026-12-22 09 production | run check | growth | done: no metrics, no double-down | - |
+| 10:05 | 2026-12-22 09 production | cut-short run check | manager | flagged: 2026-12-22 01 short rendered but not checked, long not rendered, no asset_url; not re-rendered | daily/2026-12-22/01/ |

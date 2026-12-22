@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-22",
+ "videos": [
+  {
+   "slug": "short-09-returns",
+   "format": "short",
+   "title": "Check This Before Returning a Holiday Gift",
+   "hook": "Check this before returning a gift",
+   "scenes": [
+    {
+     "text": "Stores expect more holiday gifts to come back this year.",
+     "queries": [
+      "cashier serving customer at shop counter daylight",
+      "customer paying at store counter daylight",
+      "people shopping daylight"
+     ],
+     "avoid": [
+      "pixabay-3626",
+      "pixabay-110272",
+      "pixabay-47023",
+      "pixabay-39837",
+      "coverr-iR9wTrORoi",
+      "pixabay-212632"
+     ],
+     "clip": "pixabay-159164"
+    },
+    {
+     "text": "US retailers forecast eighteen point six percent of holiday sales returning.",
+     "queries": [
+      "shoppers with bags walking daylight",
+      "man carrying shopping bags daylight",
+      "people shopping daylight"
+     ],
+     "keyword": "18.6% FORECAST",
+     "clip": "pixabay-29458"
+    },
+    {
+     "text": "Before returning a gift, keep its tags and receipt.",
+     "queries": [
+      "older couple at kitchen table with papers",
+      "woman reading paper document at kitchen table daylight",
+      "person holding paper at table daylight"
+     ],
+     "keyword": "KEEP TAGS",
+     "clip": "pixabay-377601"
+    },
+    {
+     "text": "Check the store's policy, since some sale items are final.",
+     "queries": [
+      "woman shopping for clothes in store daylight",
+      "man shopping in store daylight",
+      "people shopping daylight"
+     ],
+     "keyword": "FINAL SALE?",
+     "clip": "pixabay-140595"
+    },
+    {
+     "text": "Amazon US lets you return most holiday buys until January thirty-first.",
+     "queries": [
+      "woman shopping online on laptop at kitchen table daylight",
+      "man using laptop at home daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "JANUARY 31",
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "Apple-branded products have until January fifteenth instead.",
+     "queries": [
+      "person opening parcel box at home daylight",
+      "man using laptop at kitchen table daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "JANUARY 15",
+     "clip": "pixabay-129288"
+    },
+    {
+     "text": "For an Amazon gift, the slip's order number can start your return.",
+     "queries": [
+      "woman opening parcel box and using phone daylight",
+      "person opening cardboard box at home daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "ORDER NUMBER",
+     "clip": "pixabay-202987"
+    },
+    {
+     "text": "Photograph valuable items, and keep proof until your refund arrives.",
+     "queries": [
+      "woman using smartphone at desk daylight",
+      "woman sitting on sofa using smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "SAVE PROOF",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "Which gift might you send back?",
+     "queries": [
+      "woman holding wrapped gift at home daylight",
+      "person wrapping gifts at table daylight",
+      "person holding gift box daylight"
+     ],
+     "keyword": "YOUR PICK?",
+     "clip": "pixabay-143884"
+    }
+   ],
+   "description": "US retailers surveyed forecast that 18.6% of 2026 holiday sales will be returned, up from 16.8% last year. Amazon's US policy allows returns on most items bought November 1 to December 31 until January 31, 2027, but Apple-branded products have until January 15. Keep tags, gift receipts and proof of your return. #Shorts #HolidayReturns #MoneyTips #Shopping",
+   "tags": [
+    "holiday returns",
+    "gift returns",
+    "return policy",
+    "Amazon returns",
+    "holiday shopping",
+    "money tips",
+    "gift receipt",
+    "smart money"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-22/09/videos/short-09-returns-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-22/09/videos/short-09-returns.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "0a121488691f59bbddc2c1fc5c8fe50926417de98d4afb6d0a57a0d7a9730ca2",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-22-09/short-09-returns.mp4"
+  },
+  {
+   "slug": "long-09-muse",
+   "format": "long",
+   "title": "Meta's Muse Interests Switch: Who Has It On by Default?",
+   "hook": "Your AI chats could shape your ads",
+   "scenes": [
+    {
+     "text": "Your chats with Meta's Muse could soon shape your ads.",
+     "queries": [
+      "woman typing on smartphone at kitchen table daylight",
+      "man texting on smartphone daylight",
+      "person using phone daylight"
+     ],
+     "clip": "pixabay-183448"
+    },
+    {
+     "text": "Meta announced an optional Muse connector called Interests.",
+     "queries": [
+      "man using smartphone on couch daylight",
+      "woman holding smartphone at home daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "INTERESTS",
+     "clip": "pixabay-47023"
+    },
+    {
+     "text": "When connected, it sends Facebook and Instagram a summary of your interests.",
+     "queries": [
+      "woman scrolling on smartphone at home daylight",
+      "man scrolling on smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "INTEREST SUMMARY",
+     "clip": "pixabay-212632"
+    },
+    {
+     "text": "Meta's example: chat about hiking, and you might see hiking gear ads.",
+     "queries": [
+      "hiker with backpack walking on trail daylight",
+      "person hiking daylight",
+      "person walking outdoors daylight"
+     ],
+     "keyword": "HIKING ADS",
+     "clip": "pixabay-223578"
+    },
+    {
+     "text": "Meta says highly personal information is left out.",
+     "queries": [
+      "woman holding smartphone close at home daylight",
+      "man looking at smartphone at home daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "META SAYS",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "New users with other profiles in the same Meta account start opted in.",
+     "queries": [
+      "woman using new smartphone at kitchen table daylight",
+      "man using smartphone at desk daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "NEW USERS",
+     "clip": "pixabay-129288"
+    },
+    {
+     "text": "Existing users have to opt in themselves.",
+     "queries": [
+      "woman sitting on sofa using smartphone daylight",
+      "man using smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "OPT IN",
+     "avoid": [
+      "pixabay-88686"
+     ],
+     "clip": "coverr-IT5jwmorIr"
+    },
+    {
+     "text": "Meta says ad personalization from it won't start before March thirty-first.",
+     "queries": [
+      "woman browsing on laptop at kitchen table daylight",
+      "man using laptop at home daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "MARCH 31",
+     "clip": "pixabay-86866"
+    },
+    {
+     "text": "To stop it, open Muse settings and disconnect the Interests connector.",
+     "queries": [
+      "man tapping smartphone on couch daylight",
+      "woman using smartphone at desk daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "DISCONNECT",
+     "clip": "pixabay-202987"
+    },
+    {
+     "text": "That stops new sharing, but Meta may keep using what it received.",
+     "queries": [
+      "woman thinking while holding smartphone daylight",
+      "man looking at smartphone and thinking daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "OLD DATA",
+     "clip": "pixabay-154833"
+    },
+    {
+     "text": "Would you let AI chats shape your ads?",
+     "queries": [
+      "friends looking at smartphone together daylight",
+      "woman smiling at smartphone daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "YOUR CALL",
+     "clip": "pixabay-130650"
+    }
+   ],
+   "description": "Meta says its optional Interests connector can share a summary of your interests from Muse chats with Facebook and Instagram, including for ads, no earlier than March 31. It is on by default for new users with other profiles in the same Meta account, while existing users must opt in. To stop new sharing, disconnect it in Muse settings; it may still be rolling out. #AI #Meta #Privacy #Tech",
+   "tags": [
+    "Meta",
+    "Muse",
+    "Muse Interests",
+    "Facebook ads",
+    "Instagram ads",
+    "AI privacy",
+    "personalized ads",
+    "AI news"
+   ],
+   "checked": true,
+   "weak_frames": [],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-22/09/videos/long-09-muse-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-22/09/videos/long-09-muse.mp4",
+   "status": "rendered",
+   "sha256": "c6b19546c95372f93787b8ab40999e0cd230a53b1d4f458d07e2828d4c2177e1",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-22-09/long-09-muse.mp4"
+  }
+ ]
+}
