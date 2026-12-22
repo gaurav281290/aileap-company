@@ -86,3 +86,9 @@ Append-only. One row per job. Newest at the bottom.
 | 10:05 | 2026-12-22 09 production | render | producer | done: both rendered (8.75/8.83 MB; voice 43.7/51.2 s), checked=true, weak_frames empty (short 2 re-render rounds, long 1); Manager viewed both sheets | daily/2026-12-22/09/videos/ |
 | 10:05 | 2026-12-22 09 production | run check | growth | done: no metrics, no double-down | - |
 | 10:05 | 2026-12-22 09 production | cut-short run check | manager | flagged: 2026-12-22 01 short rendered but not checked, long not rendered, no asset_url; not re-rendered | daily/2026-12-22/01/ |
+| 19:52 | 2026-12-22 19 production | trend check | research | done: Claude Sonnet 5.6 free-plan default (short), junior hiring after Copilot adoption (long) | daily/2026-12-22/19/research.md |
+| 19:52 | 2026-12-22 19 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles 48/50 chars, 88/115 words, figures match research.md; Manager reworded one long line to include "over two years") | daily/2026-12-22/19/plan.json |
+| 19:52 | 2026-12-22 19 production | native X post | manager | skipped: hour 19 not an X-post hour | - |
+| 19:52 | 2026-12-22 19 production | render | producer | partial: both rendered (8.8/8.8 MB; voice 41.7/58.9 s); long checked, 0 weak; short NOT checked, weak frame 2 after 2 re-render rounds; Manager viewed both sheets | daily/2026-12-22/19/videos/ |
+| 19:52 | 2026-12-22 19 production | run check | growth | done: no metrics, no double-down | - |
+| 19:52 | 2026-12-22 19 production | cut-short run check | manager | flagged: 2026-12-22 01 still unchecked with no asset_url; not re-rendered | daily/2026-12-22/01/ |

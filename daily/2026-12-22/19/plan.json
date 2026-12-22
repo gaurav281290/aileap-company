@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-22",
+ "videos": [
+  {
+   "slug": "short-19-sonnet",
+   "format": "short",
+   "title": "Claude's Free Plan Has a New Default: Sonnet 5.6",
+   "hook": "Using free Claude? Your model changed",
+   "scenes": [
+    {
+     "text": "If you use Claude free, your default model just changed.",
+     "queries": [
+      "woman typing on laptop at kitchen table daylight",
+      "man typing on laptop at home daylight",
+      "person typing on laptop daylight"
+     ],
+     "clip": "pixabay-27092",
+     "avoid": [
+      "pixabay-130645",
+      "pixabay-63241",
+      "pixabay-34203",
+      "pixabay-10822",
+      "pixabay-130650"
+     ]
+    },
+    {
+     "text": "Anthropic made Sonnet five point six the new free default.",
+     "queries": [
+      "woman sitting on sofa using smartphone daylight",
+      "man using smartphone at desk daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "NEW DEFAULT",
+     "avoid": [
+      "pixabay-212632"
+     ],
+     "clip": "pixabay-47023"
+    },
+    {
+     "text": "Free users don't get Opus, only Sonnet and Haiku.",
+     "queries": [
+      "young woman typing on laptop at desk daylight",
+      "young man typing on laptop daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "NO OPUS",
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "Usage is still capped every five hours and every week.",
+     "queries": [
+      "man waiting with laptop at cafe table daylight",
+      "woman using laptop at cafe daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "USAGE LIMITS",
+     "clip": "pixabay-136259"
+    },
+    {
+     "text": "Anthropic says early testers found everyday answers clearer than before.",
+     "queries": [
+      "woman reading and smiling at laptop at home daylight",
+      "man reading on laptop at desk daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "ANTHROPIC SAYS",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "One catch: some biology, cybersecurity and cryptography requests use an older model.",
+     "queries": [
+      "student typing on laptop with books at desk daylight",
+      "young man typing on laptop at table daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "THE CATCH",
+     "clip": "pixabay-139804"
+    },
+    {
+     "text": "Anthropic says those blocks will include some seemingly unrelated work.",
+     "queries": [
+      "man frowning while typing on laptop daylight",
+      "woman thinking at laptop in office daylight",
+      "people working at desks in office daylight"
+     ],
+     "keyword": "FALSE POSITIVES",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "Try it on a document you know, then check it.",
+     "queries": [
+      "woman reading paper document beside laptop at desk daylight",
+      "man checking papers at desk with laptop daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "CHECK IT",
+     "clip": "pixabay-27095"
+    },
+    {
+     "text": "What will you test it on first?",
+     "queries": [
+      "young woman using phone at kitchen table smiling daylight",
+      "man smiling while using phone at home daylight",
+      "person using phone daylight"
+     ],
+     "keyword": "YOUR TEST",
+     "clip": "pixabay-202987"
+    }
+   ],
+   "description": "Claude Sonnet 5.6 is now the default model on the claude.ai Free plan; Opus is not included, usage is limited, and the quality claims here are Anthropic's own. AiLeap uses Claude, made by Anthropic, to help make its videos; this video is not sponsored. #Shorts #Claude #AI #AITools",
+   "tags": [
+    "Claude",
+    "Claude Sonnet 5.6",
+    "Anthropic",
+    "free AI",
+    "AI tools",
+    "AI news",
+    "productivity"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-22/19/videos/short-19-sonnet-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-22/19/videos/short-19-sonnet.mp4",
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    2
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-19-copilot",
+   "format": "long",
+   "title": "Junior Hiring at Firms That Adopted GitHub Copilot",
+   "hook": "What happened to junior hiring?",
+   "scenes": [
+    {
+     "text": "At firms that adopted GitHub Copilot, junior engineer hiring fell.",
+     "queries": [
+      "young person at a job interview in office daylight",
+      "job interview across office table daylight",
+      "people working at desks in office daylight"
+     ],
+     "clip": "pixabay-273921"
+    },
+    {
+     "text": "A preprint, with no peer review seen, covers over five thousand firms.",
+     "queries": [
+      "man reading printed report at office desk daylight",
+      "woman reading documents at desk daylight",
+      "people working at desks in office daylight"
+     ],
+     "keyword": "PREPRINT",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "They compared adopters with firms not yet up for review.",
+     "queries": [
+      "two colleagues comparing papers at office desk daylight",
+      "coworkers discussing documents in office daylight",
+      "people working at desks in office daylight"
+     ],
+     "keyword": "COMPARISON",
+     "avoid": [
+      "pixabay-202135",
+      "pixabay-10822",
+      "coverr-dlo70s8RYl",
+      "pixabay-156"
+     ],
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "A year later, junior engineer hiring was roughly forty percent lower.",
+     "queries": [
+      "young man waiting with resume for job interview daylight",
+      "young woman at a job interview daylight",
+      "young person at a job interview daylight"
+     ],
+     "keyword": "ROUGHLY 40%",
+     "clip": "coverr-iR9wTrORoi"
+    },
+    {
+     "text": "Experienced engineers saw no similar drop, nor did departures detectably change.",
+     "queries": [
+      "older man typing on laptop in office daylight",
+      "experienced woman working on computer in office daylight",
+      "people working at desks in office daylight"
+     ],
+     "keyword": "SENIORS DIFFERED",
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "Among junior technical hires, the code-heavy share fell from seventy-two to fifty-two percent.",
+     "queries": [
+      "young programmer typing on laptop at office desk daylight",
+      "young woman typing on laptop in office daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "72% TO 52%",
+     "clip": "pixabay-136259"
+    },
+    {
+     "text": "The data ends mid twenty twenty-five, and estimates are imprecise.",
+     "queries": [
+      "woman checking papers beside laptop at desk daylight",
+      "man reviewing documents at office desk daylight",
+      "people working at desks in office daylight"
+     ],
+     "keyword": "NOT PROOF",
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "Interest rates also cut tech hiring from early twenty twenty-two.",
+     "queries": [
+      "businessman reading newspaper at office desk daylight",
+      "businesswoman reading documents in office daylight",
+      "people working at desks in office daylight"
+     ],
+     "keyword": "OTHER CAUSES",
+     "clip": "pixabay-27095"
+    },
+    {
+     "text": "Separately, heavy AI spenders' entry-level headcount rose twelve percent over two years.",
+     "queries": [
+      "new employee shaking hands in office daylight",
+      "young team working together at office desks daylight",
+      "people working at desks in office daylight"
+     ],
+     "keyword": "ANOTHER VIEW",
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "Starting out? Build design skills too, and show your work.",
+     "queries": [
+      "young designer sketching beside laptop at desk daylight",
+      "young woman showing laptop to colleague daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "SHOW WORK",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "What are you learning besides code?",
+     "queries": [
+      "student writing in notebook beside laptop daylight",
+      "young man studying with laptop at table daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "YOUR SKILL",
+     "clip": "pixabay-139804"
+    }
+   ],
+   "description": "A preprint by researchers at MIT and Microsoft Research links GitHub Copilot adoption to lower junior software engineer hiring, compared with firms not yet up for contract review; we saw no peer review, the estimates are imprecise, and it does not show AI is eliminating junior jobs. A separate Ramp and Revelio Labs study found entry-level headcount up 12% over two years at heavy AI spenders, which were already growing faster. #AI #GitHubCopilot #TechCareers #SoftwareEngineering",
+   "tags": [
+    "GitHub Copilot",
+    "junior developers",
+    "software engineering",
+    "tech hiring",
+    "AI and jobs",
+    "coding careers",
+    "AI research"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-22/19/videos/long-19-copilot-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-22/19/videos/long-19-copilot.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "f1d84088c0d53f79dc838c46ef8634206e9b4ceac5859948032799e4531ddd54",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-22-19/long-19-copilot.mp4"
+  }
+ ]
+}
