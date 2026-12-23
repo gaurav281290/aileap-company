@@ -19,3 +19,14 @@ X trends: trends24 returned 403. Google Trends rendered no trends. Ranking rests
 - Gemini Live voice speed slider | 9to5Google (Dec 17, search summary only) | https://9to5google.com/2026/12/17/gemini-live-voice-speed/ | 2 | too thin for a video
 - YouTube TV plan to $89.99 | search summary only, not opened | https://www.thestreet.com/entertainment/youtube-tv-raises-prices-first-time-in-two-years-subscribers-face-new-decision | 2 | weeks old
 - Friend AI pendant bundle $999 a month | aiweekly Dec 22, headline only | https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/ | 2 | hard to film, niche product
+
+# Topics — 2026-12-23 13:00 (+07)
+
+X trends: trends24 returned 403. Google Trends rendered no trends. Ranking rests on sources and seasonal timing, not measured social trends.
+
+- Check a gift card before you buy it, record reported losses | Fortune (Dec 22) | https://fortune.com/2026/12/22/gift-card-scams-record-losses-ftc-2026/ https://consumer.ftc.gov/consumer-alerts/2024/12/check-out-gift-cards-you-buy-them | 5 | fresh, seasonal, filmable, viewer can check; CHOSEN (short)
+- Holiday card debt, what $1,223 costs and the statement box | Fed (Dec 7), Stacker (Dec 9), LendingTree (Dec 2025) | https://www.federalreserve.gov/releases/g19/20261207/ https://www.lendingtree.com/credit-cards/study/holiday-debt-tariffs/ | 5 | money, calculator and desk footage, useful; CHOSEN (long)
+- Unused gift cards worth $23B | GCN per search summary (Dec 20), not opened | https://gcn.com/plastic-card-worth-244-average-sits/24136 | 2 | survey is from 2024 per search summary; overlaps the short
+- Wipe your old phone before passing it on | how-to sites, search summary only | https://phones.news/sell-old-phone-safely-data-wipe-trade-in-value-scam-checks | 3 | filmable, but no dated primary source
+- Samsung December security patch to Galaxy phones | Droid Life (Dec 22), search summary only | https://droid-life.com/2026/12/22/samsung-ships-out-december-patch-to-15-galaxy-phones | 2 | brand-specific, routine
+- Cognition brings Devin to iPhone | aiweekly Dec 22, headline only | https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/ | 2 | developer audience

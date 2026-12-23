@@ -1,5 +1,5 @@
 {
- "next": 3,
+ "next": 4,
  "items": {
   "1": {
    "title": "Clear YouTube 'Verify it's you' block on uploads",
@@ -15,6 +15,14 @@
    "change": "Grant Write/Edit permission on company/metrics/, company/research/, company/playbooks/, company/reports/ and company/LOG.md in the Sunday weekly-review workflow, then re-run the review.",
    "status": "open",
    "raised": "2026-12-20",
+   "notified": true
+  },
+  "3": {
+   "title": "Allow one extra single-scene re-render round for a held video",
+   "why": "The Short was held in 4 production runs in a row (12-22 19, 12-23 02, 07, 13), each on one weak frame after the 2-round limit in the charter quality gate.",
+   "change": "In company/CHARTER.md, Producer gate: change 'at most 2 re-render rounds' to 'at most 2 re-render rounds, plus 1 more when a video has exactly one weak frame, re-picking only that scene with all other clips pinned'.",
+   "status": "open",
+   "raised": "2026-12-23",
    "notified": true
   }
  }

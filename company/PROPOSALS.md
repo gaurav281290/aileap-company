@@ -14,3 +14,9 @@ The owner answers on Telegram: `approve N` / `reject N`.
 - Raised: 2026-12-20
 - Why: The 2026-12-20 Sunday review could not save metrics, audience research, playbooks, LOG rows or the weekly report: Write/Edit on company/metrics, company/research, company/playbooks and company/reports were denied for the Manager, Growth and Research. Analysis exists only in the run transcript.
 - Change: Grant Write/Edit permission on company/metrics/, company/research/, company/playbooks/, company/reports/ and company/LOG.md in the Sunday weekly-review workflow, then re-run the review.
+
+## P3 — Allow one extra single-scene re-render round for a held video (open)
+
+- Raised: 2026-12-23
+- Why: The Short was held in 4 production runs in a row (12-22 19, 12-23 02, 07, 13), each on one weak frame after the 2-round limit in the charter quality gate.
+- Change: In company/CHARTER.md, Producer gate: change 'at most 2 re-render rounds' to 'at most 2 re-render rounds, plus 1 more when a video has exactly one weak frame, re-picking only that scene with all other clips pinned'.

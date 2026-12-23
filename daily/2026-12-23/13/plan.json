@@ -1,0 +1,431 @@
+{
+ "date": "2026-12-23",
+ "videos": [
+  {
+   "slug": "short-13-giftcard",
+   "format": "short",
+   "title": "Check That Gift Card Before You Buy It",
+   "hook": "Check the gift card first",
+   "scenes": [
+    {
+     "text": "That gift card on the rack could be drained.",
+     "queries": [
+      "woman choosing gift card in store",
+      "shopper picking card from store display",
+      "woman shopping in store daylight"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-38916",
+      "pixabay-159164",
+      "pixabay-1735",
+      "pixabay-139804"
+     ],
+     "clip": "pixabay-140595"
+    },
+    {
+     "text": "Reported gift card scam losses hit a record last year.",
+     "queries": [
+      "woman with calculator and receipts at kitchen table",
+      "man using calculator at kitchen table daylight",
+      "person using calculator at table"
+     ],
+     "keyword": "$233.4M REPORTED",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-38916",
+      "pixabay-159164",
+      "pixabay-1735",
+      "pixabay-139804"
+     ],
+     "clip": "coverr-dRLUa2H9Ug"
+    },
+    {
+     "text": "Thieves can copy the number and PIN, then reseal it.",
+     "queries": [
+      "hands holding small card package close up",
+      "person opening small package with hands",
+      "hands holding card close up"
+     ],
+     "keyword": "NUMBER AND PIN",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-38916",
+      "pixabay-159164",
+      "pixabay-1735",
+      "pixabay-139804"
+     ],
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "Flip it over and look for scratches or missing stickers.",
+     "queries": [
+      "hands holding credit card close up",
+      "woman looking at credit card in hands",
+      "person holding gift box close up"
+     ],
+     "keyword": "FLIP IT",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-38916",
+      "pixabay-159164",
+      "pixabay-1735",
+      "pixabay-139804",
+      "pixabay-186703",
+      "pixabay-47600"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "If it looks tampered with, tell a cashier or manager.",
+     "queries": [
+      "barista serving customer at counter",
+      "waiter talking with customer",
+      "two colleagues talking at table"
+     ],
+     "keyword": "TELL STAFF",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-38916",
+      "pixabay-159164",
+      "pixabay-1735",
+      "pixabay-139804",
+      "pixabay-186703",
+      "pixabay-47600"
+     ],
+     "clip": "pixabay-122504"
+    },
+    {
+     "text": "Pay by credit card if you can, for more protection.",
+     "queries": [
+      "hand holding credit card at payment terminal",
+      "contactless card payment at counter",
+      "woman paying by card in shop"
+     ],
+     "keyword": "CREDIT CARD",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-38916",
+      "pixabay-159164",
+      "pixabay-1735",
+      "pixabay-139804"
+     ],
+     "clip": "pixabay-269529"
+    },
+    {
+     "text": "Keep your card and store receipt together at home.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "older couple at kitchen table with papers",
+      "person at kitchen table with papers"
+     ],
+     "keyword": "KEEP RECEIPT",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-38916",
+      "pixabay-159164",
+      "pixabay-1735",
+      "pixabay-139804"
+     ],
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "If it's empty, tell the card company and request a refund.",
+     "queries": [
+      "woman talking on phone holding card",
+      "man calling on phone at kitchen table",
+      "person talking on smartphone daylight"
+     ],
+     "keyword": "REPORT IT",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-38916",
+      "pixabay-159164",
+      "pixabay-1735",
+      "pixabay-139804"
+     ],
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "Do you check gift cards before buying?",
+     "queries": [
+      "young woman using smartphone at home daylight",
+      "young man using smartphone at home",
+      "person using smartphone daylight"
+     ],
+     "keyword": "DO YOU?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-38916",
+      "pixabay-159164",
+      "pixabay-1735",
+      "pixabay-139804"
+     ],
+     "clip": "pixabay-130213"
+    }
+   ],
+   "description": "Before you buy a gift card, check for tampering, pay by credit card if you can and keep the receipt. Reported gift card scam losses of all kinds hit a record $233.4 million in 2025 (FTC, via Fortune); if a card is empty, contact the card company and report it at ReportFraud.ftc.gov. #Shorts #GiftCards #ScamAlert #HolidayShopping",
+   "tags": [
+    "gift cards",
+    "gift card scams",
+    "holiday shopping",
+    "scam alert",
+    "consumer tips",
+    "FTC",
+    "money safety"
+   ],
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    5
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/13/videos/short-13-giftcard-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/13/videos/short-13-giftcard.mp4",
+   "hold": true
+  },
+  {
+   "slug": "long-13-statement",
+   "format": "long",
+   "title": "What $1,223 in Holiday Debt Costs at $50 a Month",
+   "hook": "What will holiday debt cost?",
+   "scenes": [
+    {
+     "text": "What could last year's holiday debt cost you in interest?",
+     "queries": [
+      "older couple at kitchen table with papers",
+      "woman reading paper document at kitchen table daylight",
+      "person at kitchen table with papers"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "pixabay-377601"
+    },
+    {
+     "text": "After last year's holidays, thirty-seven percent of surveyed Americans took on debt.",
+     "queries": [
+      "woman holding shopping bags smiling",
+      "couple with shopping bags in mall",
+      "people shopping daylight"
+     ],
+     "keyword": "37% SURVEYED",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "pixabay-39837"
+    },
+    {
+     "text": "Those borrowers averaged one thousand two hundred twenty-three dollars each.",
+     "queries": [
+      "hands counting cash at table",
+      "person using calculator at desk",
+      "man counting money at table"
+     ],
+     "keyword": "$1,223 AVERAGE",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "pixabay-50628"
+    },
+    {
+     "text": "In August, the average rate on cards charging interest was about twenty-two percent.",
+     "queries": [
+      "man holding credit card reading statement",
+      "woman holding credit card and paper bill",
+      "hands holding credit card"
+     ],
+     "keyword": "22.36% AVERAGE",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "At that rate, paying fifty dollars monthly takes about thirty-three months.",
+     "queries": [
+      "woman using calculator at kitchen table daylight",
+      "man using calculator at desk",
+      "hands using calculator close up"
+     ],
+     "keyword": "33 MONTHS",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "coverr-dRLUa2H9Ug"
+    },
+    {
+     "text": "That adds about four hundred twenty-five dollars in interest.",
+     "queries": [
+      "man frowning at laptop screen at desk",
+      "woman worried looking at laptop at desk",
+      "person using calculator at desk"
+     ],
+     "keyword": "ABOUT $425",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "Pay one hundred a month, and it takes about fourteen months.",
+     "queries": [
+      "woman writing in notebook with calculator",
+      "man writing budget in notebook",
+      "person writing at table daylight"
+     ],
+     "keyword": "$100: 14 MONTHS",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "Pay two hundred, and total interest falls to about eighty-eight dollars.",
+     "queries": [
+      "woman wearing glasses at laptop daylight",
+      "man smiling using laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "$200: $88",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "pixabay-63239"
+    },
+    {
+     "text": "Now look for the payoff box on your own card statement.",
+     "queries": [
+      "woman reading paper statement at table",
+      "finger pointing at paper document close up",
+      "person reading documents at table"
+     ],
+     "keyword": "PAYOFF BOX",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "pixabay-137257"
+    },
+    {
+     "text": "It can show a three-year payoff amount, assuming no new purchases.",
+     "queries": [
+      "woman reading paper document at desk daylight",
+      "hands holding paper bill close up",
+      "person using laptop at home"
+     ],
+     "keyword": "NO NEW PURCHASES",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "pixabay-83874"
+    },
+    {
+     "text": "How much could you put toward your card each month?",
+     "queries": [
+      "woman using smartphone at cafe daylight",
+      "hands holding smartphone close up",
+      "person using smartphone daylight"
+     ],
+     "keyword": "YOUR NUMBER?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-71127",
+      "pixabay-3626",
+      "pixabay-209420",
+      "pixabay-140807",
+      "pixabay-129288",
+      "pixabay-110272",
+      "pixabay-42305"
+     ],
+     "clip": "pixabay-130213"
+    }
+   ],
+   "description": "A $1,223 balance (the average holiday debt in a LendingTree survey about the 2025 holidays) at 22.36% APR costs about $425 in interest at $50 a month, $178 at $100 and $88 at $200. These estimates assume no new charges or fees, and your own rate may differ, so check the payoff box on your statement. #CreditCards #HolidayDebt #PersonalFinance #MoneyTips",
+   "tags": [
+    "holiday debt",
+    "credit card interest",
+    "credit card statement",
+    "debt payoff",
+    "personal finance",
+    "money tips",
+    "budgeting"
+   ],
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/13/videos/long-13-statement-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/13/videos/long-13-statement.mp4",
+   "sha256": "37fde0cd5608ba1a1d85a845f0a06e38e111307d52b12ff6aaa34e1c4f9b5fb2",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-23-13/long-13-statement.mp4"
+  }
+ ]
+}
