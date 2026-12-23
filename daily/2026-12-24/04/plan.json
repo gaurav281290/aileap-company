@@ -1,0 +1,349 @@
+{
+ "date": "2026-12-24",
+ "videos": [
+  {
+   "slug": "short-04-donation",
+   "format": "short",
+   "title": "That Bag of Clothes Doesn't Count for This Tax Deduction",
+   "hook": "This donation doesn't count",
+   "scenes": [
+    {
+     "text": "That bag of clothes won't count toward this tax deduction.",
+     "queries": [
+      "woman using laptop at kitchen table daylight",
+      "person using laptop at desk daylight"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-1108",
+      "pixabay-3160",
+      "pixabay-152798",
+      "pixabay-177254",
+      "pixabay-113206",
+      "pixabay-101795",
+      "pixabay-27178"
+     ],
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "It's for US taxpayers who don't itemize, from twenty twenty-six.",
+     "queries": [
+      "hands typing on laptop with receipts on table",
+      "hands typing on laptop keyboard",
+      "hands using laptop daylight"
+     ],
+     "keyword": "US ONLY",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-78640"
+    },
+    {
+     "text": "The limit is one thousand dollars, two thousand for joint filers.",
+     "queries": [
+      "hands counting cash at table",
+      "counting dollar bills",
+      "hands holding credit card close up",
+      "hands holding card daylight"
+     ],
+     "keyword": "CASH GIFTS",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-50628"
+    },
+    {
+     "text": "That lowers taxable income; it isn't cash back.",
+     "queries": [
+      "person using calculator at desk daylight",
+      "hands using calculator",
+      "hands holding receipt close up",
+      "hands with receipts on table"
+     ],
+     "keyword": "NOT CASHBACK",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "coverr-1XR9FPo67A"
+    },
+    {
+     "text": "Cards and checks count, if the charity qualifies.",
+     "queries": [
+      "hands holding credit card typing on laptop",
+      "online payment credit card laptop",
+      "hands paying online with card and laptop",
+      "hands holding card daylight"
+     ],
+     "keyword": "QUALIFIED ONLY",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "Money to individuals, even personal fundraisers, does not count.",
+     "queries": [
+      "thumb tapping smartphone in hand close up",
+      "hands typing on smartphone at table daylight",
+      "hands using smartphone daylight"
+     ],
+     "keyword": "DOESN'T COUNT",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "Get something back? Only what you paid above its value counts.",
+     "queries": [
+      "hand holding credit card at payment terminal",
+      "card payment terminal",
+      "hands opening cardboard box on table",
+      "cardboard box daylight"
+     ],
+     "keyword": "EXTRA ONLY",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-269529"
+    },
+    {
+     "text": "Keep bank or charity proof showing charity, date and amount.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "older couple at kitchen table with papers",
+      "hands holding receipt close up",
+      "receipts on table daylight"
+     ],
+     "keyword": "KEEP PROOF",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-377601"
+    },
+    {
+     "text": "Can you find that proof on your phone right now?",
+     "queries": [
+      "hands scrolling smartphone at kitchen table daylight",
+      "hands typing on smartphone close up daylight",
+      "hands using smartphone daylight"
+     ],
+     "keyword": "FOUND IT?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-204527"
+    }
+   ],
+   "description": "US only: from tax year 2026, people who don't itemize may deduct up to $1,000 in qualifying cash gifts ($2,000 married filing jointly). Noncash gifts, donor-advised funds and supporting organizations don't count here, though itemizers may claim some noncash gifts; confirm a charity with the IRS Tax Exempt Organization Search. Not tax advice. #Shorts #Taxes #MoneyTips #CharitableGiving",
+   "tags": [
+    "charity deduction",
+    "tax deduction",
+    "IRS",
+    "non-itemizers",
+    "donations",
+    "taxes 2026",
+    "money tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/04/videos/short-04-donation-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/04/videos/short-04-donation.mp4",
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    1
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-04-dishes",
+   "format": "long",
+   "title": "Figure's 400 Dishwashing Robots: No Success Rate Published",
+   "hook": "400 robots, no success rate",
+   "scenes": [
+    {
+     "text": "Figure says four hundred of its robots are practicing dishwashing.",
+     "queries": [
+      "hands washing dirty dishes in kitchen sink",
+      "washing plates in sink daylight",
+      "washing dishes"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-4E2vdW7BEf",
+      "coverr-dPO1fJS8i5",
+      "pixabay-144317",
+      "pixabay-111835",
+      "pixabay-141581"
+     ],
+     "clip": "pixabay-38116"
+    },
+    {
+     "text": "They wash and load dishes around the clock, the company says.",
+     "queries": [
+      "hands washing plate with sponge in sink",
+      "washing dishes in kitchen sink"
+     ],
+     "keyword": "AROUND THE CLOCK",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "coverr-ajFxuXbryE"
+    },
+    {
+     "text": "Figure calls this system The Loop, announced on December twenty-second.",
+     "queries": [
+      "man reading on laptop at desk daylight",
+      "woman using laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "THE LOOP",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-273927"
+    },
+    {
+     "text": "Every five minutes, it says, robots upload their successes and failures.",
+     "queries": [
+      "industrial robot arm moving close up",
+      "robot arm working",
+      "robot arm"
+     ],
+     "keyword": "EVERY 5 MINUTES",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-88223"
+    },
+    {
+     "text": "That data fine-tunes Figure's largest models, the company says.",
+     "queries": [
+      "hands typing on laptop keyboard",
+      "hands typing on laptop keyboard",
+      "person using laptop daylight"
+     ],
+     "keyword": "FINE-TUNING",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "coverr-moHzuZITXj"
+    },
+    {
+     "text": "Then, Figure says, updated software goes back to the robots wirelessly.",
+     "queries": [
+      "woman typing on laptop at desk daylight",
+      "person using laptop at desk daylight"
+     ],
+     "keyword": "UPDATES",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "One day, Figure says, successful recipes may transfer to homes.",
+     "queries": [
+      "woman loading dishwasher in home kitchen",
+      "family washing dishes at home kitchen",
+      "home kitchen daylight"
+     ],
+     "keyword": "HOMES NEXT?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-143161"
+    },
+    {
+     "text": "But the announcement gives no success rate, baseline or measured improvement.",
+     "queries": [
+      "woman reading closely on laptop at table daylight",
+      "man reading on laptop at home daylight",
+      "person reading laptop"
+     ],
+     "keyword": "NO SUCCESS RATE",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-85465"
+    },
+    {
+     "text": "Reporters reading it also found no explanation of how success is scored.",
+     "queries": [
+      "man scrolling on laptop at cafe table daylight",
+      "woman reading on laptop at cafe daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "HOW SCORED?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-34203"
+    },
+    {
+     "text": "In a different September test, Figure reported fifty-six percent success in homes.",
+     "queries": [
+      "woman looking at laptop in home kitchen",
+      "person using laptop at kitchen table",
+      "person using laptop daylight"
+     ],
+     "keyword": "EARLIER TEST: 56%",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "How often must a robot succeed before touching your plates?",
+     "queries": [
+      "hands stacking clean plates in kitchen",
+      "stack of clean plates",
+      "plates kitchen"
+     ],
+     "keyword": "YOUR NUMBER?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-4905"
+    }
+   ],
+   "description": "Figure says 400 robots are practicing dishwashing in a system it calls The Loop, but its announcement publishes no success rate, baseline or measured improvement. The claims are Figure's own and not independently verified; the 56% figure comes from an earlier, different test, and the footage is illustrative stock, not Figure's robots. #Figure #Robotics #AI #HumanoidRobots",
+   "tags": [
+    "Figure",
+    "humanoid robots",
+    "The Loop",
+    "robotics",
+    "AI",
+    "dishwashing robot",
+    "reinforcement learning",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/04/videos/long-04-dishes-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/04/videos/long-04-dishes.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "48bb216dd4cee8c9f945e99ad2af871ab7c436a4ed7401c00a46b6512fc732fe",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-24-04/long-04-dishes.mp4"
+  }
+ ]
+}

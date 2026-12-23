@@ -123,3 +123,9 @@ Append-only. One row per job. Newest at the bottom.
 | 01:46 | 2026-12-24 scouts | three morning scouts | research | done: 1 idea passes all six questions (charity deduction, Q4-Q6 low), 4 labelled fallbacks after 1 send-back | company/scouts/2026-12-24.md |
 | 01:46 | 2026-12-24 scouts | growth notes | growth | done: no metrics, no double-down; charity deduction first, robots as AI/tech fallback; flagged drafts and failed X upload | company/scouts/2026-12-24.md |
 | 01:46 | 2026-12-24 scouts | report | manager | done: no new Level 3 proposal | company/reports/2026-12-24-scouts.md |
+| 05:15 | 2026-12-24 04 production | trend check | research | done: charity deduction for non-itemizers (short), Figure's dishwashing robots (long) | daily/2026-12-24/04/research.md |
+| 05:15 | 2026-12-24 04 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles 56/58 chars, ~87/~117 words, figures match research.md; Manager reworded one short line) | daily/2026-12-24/04/plan.json |
+| 05:15 | 2026-12-24 04 production | native X post | writer | done: educational post ready; growth found no quote candidate | company/xposts/2026-12-24-04.json |
+| 05:15 | 2026-12-24 04 production | render | producer | partial: both rendered (8.86/8.81 MB; voice 40.2/58.0 s); long checked, 0 weak; short NOT checked, weak frame 1 after 2 re-render rounds; Manager viewed both sheets | daily/2026-12-24/04/videos/ |
+| 05:15 | 2026-12-24 04 production | run check | growth | done: no metrics, no double-down; open drafts and failed X upload unchanged | company/published/ |
+| 05:15 | 2026-12-24 04 production | cut-short run check | manager | done: no run cut short before rendering in last 24 h; held shorts 12-23 07, 13, 23 are unchecked with no asset_url; not re-rendered | daily/2026-12-23/ |
