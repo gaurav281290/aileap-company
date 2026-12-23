@@ -120,3 +120,6 @@ Append-only. One row per job. Newest at the bottom.
 | 23:25 | 2026-12-23 23 production | run check | growth | done: no metrics, no double-down; flagged failed X upload for 12-23 07 long | company/published/2026-12-23-07-long-07-timesaved.x.json |
 | 23:25 | 2026-12-23 23 production | cut-short run check | manager | done: no run cut short before rendering in last 24 h; held shorts 12-23 02, 07, 13 are unchecked with no asset_url; not re-rendered | daily/2026-12-23/ |
 | 23:25 | 2026-12-23 23 production | proposal | manager | done: P4 raised (publisher X upload permission) | company/PROPOSALS.md |
+| 01:46 | 2026-12-24 scouts | three morning scouts | research | done: 1 idea passes all six questions (charity deduction, Q4-Q6 low), 4 labelled fallbacks after 1 send-back | company/scouts/2026-12-24.md |
+| 01:46 | 2026-12-24 scouts | growth notes | growth | done: no metrics, no double-down; charity deduction first, robots as AI/tech fallback; flagged drafts and failed X upload | company/scouts/2026-12-24.md |
+| 01:46 | 2026-12-24 scouts | report | manager | done: no new Level 3 proposal | company/reports/2026-12-24-scouts.md |
