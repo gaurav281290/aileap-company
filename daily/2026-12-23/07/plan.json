@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-23",
+ "videos": [
+  {
+   "slug": "short-07-fakeshops",
+   "format": "short",
+   "title": "Check the Shop Before You Buy a Last-Minute Gift",
+   "hook": "Check this shop before you pay",
+   "scenes": [
+    {
+     "text": "A polished shop page doesn't prove the shop is real.",
+     "queries": [
+      "woman shopping online on laptop at kitchen table daylight",
+      "man shopping online on laptop at home",
+      "person typing on laptop daylight"
+     ],
+     "clip": "pixabay-107425",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-130650",
+      "pixabay-4731",
+      "pixabay-85465",
+      "pixabay-170068"
+     ]
+    },
+    {
+     "text": "Scamwise reviewed over two hundred fifty thousand user-submitted shopping sites.",
+     "queries": [
+      "hands holding smartphone close up"
+     ],
+     "keyword": "SCAMWISE DATA",
+     "clip": "coverr-kCIhHM7RX9"
+    },
+    {
+     "text": "Of the stores it flagged, seventy-four percent used AI-generated content.",
+     "queries": [
+      "woman frowning at laptop at desk daylight",
+      "man looking closely at laptop in office",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "74% AI",
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "So search the store's name with reviews or scam.",
+     "queries": [
+      "hands typing on laptop keyboard at table",
+      "woman typing on laptop at kitchen table",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "SEARCH FIRST",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "Compare its price with a retailer you already trust.",
+     "queries": [
+      "couple using laptop together on sofa",
+      "two people looking at laptop together",
+      "man and woman using laptop at home"
+     ],
+     "keyword": "COMPARE PRICES",
+     "clip": "pixabay-42305",
+     "avoid": [
+      "pixabay-47140"
+     ]
+    },
+    {
+     "text": "Don't let a countdown timer rush you into paying.",
+     "queries": [
+      "woman holding credit card looking at laptop",
+      "man holding credit card at laptop",
+      "hands holding credit card"
+     ],
+     "keyword": "NO RUSH",
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "A lock icon doesn't mean the store is legitimate.",
+     "queries": [
+      "man reading on laptop at desk daylight",
+      "woman reading on laptop at desk daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "LOCK ICON",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "The FTC says credit cards offer the most fraud protection.",
+     "queries": [
+      "hand holding credit card next to laptop",
+      "woman paying online with credit card at laptop",
+      "hands holding credit card"
+     ],
+     "keyword": "CREDIT CARD",
+     "clip": "pixabay-269529"
+    },
+    {
+     "text": "Which online store will you check on your phone today?",
+     "queries": [
+      "young woman holding smartphone at home daylight",
+      "young man holding smartphone at home daylight",
+      "hands holding smartphone close up"
+     ],
+     "keyword": "WHICH STORE?",
+     "clip": "coverr-tPMKH7tziS"
+    }
+   ],
+   "description": "Before a last-minute order, search the store's name, compare prices and don't let a timer rush you. Scamwise, a website-checking tool, says 74% of the scam stores it flagged among user-submitted sites (March to October 2026) used AI-generated content. #Shorts #OnlineShopping #ScamAlert #AI",
+   "tags": [
+    "online shopping",
+    "fake shops",
+    "shopping scams",
+    "AI scams",
+    "holiday shopping",
+    "last minute gifts",
+    "consumer tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/07/videos/short-07-fakeshops-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/07/videos/short-07-fakeshops.mp4",
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    5
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-07-timesaved",
+   "format": "long",
+   "title": "Who Gets AI's Time Savings? 9% of Workers Report About Half",
+   "hook": "Who gets the time AI saves?",
+   "scenes": [
+    {
+     "text": "Who actually gets the time AI saves at work?",
+     "queries": [
+      "woman working on laptop in office",
+      "man working on laptop in office"
+     ],
+     "clip": "coverr-5P7sUtabK8",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-130650",
+      "pixabay-4731",
+      "pixabay-85465",
+      "pixabay-170068"
+     ]
+    },
+    {
+     "text": "Northeastern University surveyed over twenty thousand US workers.",
+     "queries": [
+      "busy office people working at desks",
+      "coworkers working on laptops in office",
+      "woman working on laptop in office"
+     ],
+     "keyword": "SURVEY",
+     "clip": "coverr-LzeclFTWXc"
+    },
+    {
+     "text": "More than half didn't use AI regularly at work.",
+     "queries": [
+      "man doing paperwork at office desk",
+      "woman writing documents at desk daylight",
+      "person working at desk"
+     ],
+     "keyword": "55%",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "About nine percent say they save eight or more hours weekly.",
+     "queries": [
+      "man closing laptop at office desk",
+      "woman relaxing at desk with laptop",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "9% OF WORKERS",
+     "clip": "pixabay-42305"
+    },
+    {
+     "text": "They account for about half of all reported time saved.",
+     "queries": [
+      "woman leaving office desk while coworkers work",
+      "businessman stretching at desk with laptop",
+      "coworkers working on laptops in office"
+     ],
+     "keyword": "ABOUT HALF",
+     "clip": "pixabay-137186"
+    },
+    {
+     "text": "Among trained AI users, eighty-three percent say they save at least an hour weekly.",
+     "queries": [
+      "office training class with laptops",
+      "colleagues learning on laptop together",
+      "coworkers working on laptops in office"
+     ],
+     "keyword": "TRAINED: 83%",
+     "clip": "pixabay-273922"
+    },
+    {
+     "text": "Without training, it was sixty-seven percent, though that doesn't prove cause.",
+     "queries": [
+      "man working alone on laptop at desk",
+      "woman working on laptop at table daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "UNTRAINED: 67%",
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "In tech and information roles, seventy-four percent report savings, but in health care, twenty-six.",
+     "queries": [
+      "software developer working at computer screens",
+      "programmer typing at desk",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "74% VS 26%",
+     "clip": "pixabay-4733"
+    },
+    {
+     "text": "Where nearly all coworkers use AI, sixty-six percent say bosses expect more output.",
+     "queries": [
+      "manager pointing at laptop beside employee",
+      "two colleagues looking at laptop in office",
+      "coworkers working on laptops in office"
+     ],
+     "keyword": "MORE OUTPUT",
+     "clip": "coverr-H4S5h5wPEw"
+    },
+    {
+     "text": "Where AI is rare, about one in four say that.",
+     "queries": [
+      "man reading on laptop at office desk",
+      "woman reading on laptop at desk daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "ABOUT 25%",
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "Is AI saving you time, or just raising expectations?",
+     "queries": [
+      "woman typing on laptop with coffee",
+      "man typing on laptop at desk daylight",
+      "person typing on laptop daylight"
+     ],
+     "keyword": "YOUR TAKE?",
+     "clip": "coverr-kCIhHM7RX9"
+    }
+   ],
+   "description": "In a Northeastern University survey of 20,275 US workers, about 9% reported saving 8 or more hours a week with AI, about half of all reported time saved. These are self-reported figures from a non-random online sample, and the training gap is a correlation, not proof of cause. #AI #Productivity #Work #FutureOfWork",
+   "tags": [
+    "AI at work",
+    "AI productivity",
+    "time savings",
+    "Northeastern University",
+    "AI training",
+    "future of work",
+    "workplace AI"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/07/videos/long-07-timesaved-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/07/videos/long-07-timesaved.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "d35b8dc0825ac76043b84def9563930b05c5e59d6a15526d13469b39749d12d4",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-23-07/long-07-timesaved.mp4"
+  }
+ ]
+}

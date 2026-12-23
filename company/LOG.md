@@ -100,3 +100,9 @@ Append-only. One row per job. Newest at the bottom.
 | 03:17 | 2026-12-23 02 production | render | producer | partial: both rendered (8.8/8.9 MB; voice 43.2/54.0 s); long checked, 0 weak; short NOT checked, weak frame 9 after 2 re-render rounds; Manager viewed both sheets | daily/2026-12-23/02/videos/ |
 | 03:17 | 2026-12-23 02 production | run check | growth | done: no metrics, no double-down | - |
 | 03:17 | 2026-12-23 02 production | cut-short run check | manager | flagged: 2026-12-22 01 (now just over 24 h old) still unchecked with no asset_url; not re-rendered | daily/2026-12-22/01/ |
+| 08:25 | 2026-12-23 07 production | trend check | research | done: AI-filled fake shops (short), who gets the time AI saves (long) | daily/2026-12-23/07/research.md |
+| 08:25 | 2026-12-23 07 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles 48/59 chars, 86/118 words, figures match research.md) | daily/2026-12-23/07/plan.json |
+| 08:25 | 2026-12-23 07 production | native X post | manager | skipped: hour 07 not an X-post hour | - |
+| 08:25 | 2026-12-23 07 production | render | producer | partial: both rendered (8.8/8.8 MB; voice 40.0/56.9 s); long checked, 0 weak; short NOT checked, weak frame 5 after 2 re-render rounds (first attempt blocked: plan.json edits refused after Manager changed directory; resumed from repo root); Manager viewed both sheets | daily/2026-12-23/07/videos/ |
+| 08:25 | 2026-12-23 07 production | run check | growth | done: no metrics, no double-down; flagged 12-23 02 long stayed a YouTube draft | company/published/2026-12-23-02-long-02-googlepost.json |
+| 08:25 | 2026-12-23 07 production | cut-short run check | manager | done: no new cut-short run in last 24 h; 2026-12-22 01 (older) still unchecked with no asset_url; not re-rendered | daily/2026-12-22/01/ |
