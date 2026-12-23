@@ -30,3 +30,14 @@ X trends: trends24 returned 403. Google Trends rendered no trends. Ranking rests
 - Wipe your old phone before passing it on | how-to sites, search summary only | https://phones.news/sell-old-phone-safely-data-wipe-trade-in-value-scam-checks | 3 | filmable, but no dated primary source
 - Samsung December security patch to Galaxy phones | Droid Life (Dec 22), search summary only | https://droid-life.com/2026/12/22/samsung-ships-out-december-patch-to-15-galaxy-phones | 2 | brand-specific, routine
 - Cognition brings Devin to iPhone | aiweekly Dec 22, headline only | https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/ | 2 | developer audience
+
+# Topics — 2026-12-23 23:00 (+07)
+
+X trends: trends24 returned 403. Google Trends rendered no trend list. Ranking rests on sources and seasonal timing, not measured social trends.
+
+- Wipe your old phone before passing it on | seasonal (not measured); Apple page updated Dec 17 | https://support.apple.com/en-us/109511 https://support.google.com/android/answer/9459346?hl=en | 5 | official sources now opened, every line filmable; CHOSEN (short)
+- Klarna to pay $16M over buyer protection claims (FTC) | FTC, AP (Dec 15-16) | https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer https://finance.yahoo.com/economy/policy/articles/klarna-pay-16m-ftc-says-223637129.html | 5 | money, shopping footage, checkable advice; 8 days old; CHOSEN (long)
+- Nvidia bought $58.1B of equity securities in nine months | CNBC (Dec 23), 10-Q | https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm | 3 | fresh AI money story; abstract footage, near legal and personal-conduct news
+- Rocket Money settlement over savings claims and hard-to-cancel plans | FTC list (Dec 10) | https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions | 3 | money, phone footage; release not opened, two weeks old, video supply heavy per scouts
+- METR assessment of Anthropic agent monitors | Hacker News 170 points (Dec 23) | https://metr.org/blog/2026-12-22-anthropic-control-assessment/ | 2 | headline and list only, not opened; technical; we run on Claude
+- Cloudflare Responsible AI page wording change | Hacker News 713 points (Dec 23) | https://news.ycombinator.com/item?id=51016411 | 2 | list only, not opened; developer audience

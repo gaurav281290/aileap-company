@@ -1,5 +1,5 @@
 {
- "next": 4,
+ "next": 5,
  "items": {
   "1": {
    "title": "Clear YouTube 'Verify it's you' block on uploads",
@@ -21,6 +21,14 @@
    "title": "Allow one extra single-scene re-render round for a held video",
    "why": "The Short was held in 4 production runs in a row (12-22 19, 12-23 02, 07, 13), each on one weak frame after the 2-round limit in the charter quality gate.",
    "change": "In company/CHARTER.md, Producer gate: change 'at most 2 re-render rounds' to 'at most 2 re-render rounds, plus 1 more when a video has exactly one weak frame, re-picking only that scene with all other clips pinned'.",
+   "status": "open",
+   "raised": "2026-12-23",
+   "notified": true
+  },
+  "4": {
+   "title": "Let the publisher session upload MP4s to X",
+   "why": "The X cross-post of the 2026-12-23 07 long failed at 15:05: 'Chrome file_upload not permitted for this MP4 (session read permission / auto-mode block); nothing posted' (company/published/2026-12-23-07-long-07-timesaved.x.json).",
+   "change": "Owner checks the publisher machine and, if they agree, allows its session to read and upload rendered MP4s for X posts. Publisher confirms nothing went out on @AiLeapPro before any retry.",
    "status": "open",
    "raised": "2026-12-23",
    "notified": true

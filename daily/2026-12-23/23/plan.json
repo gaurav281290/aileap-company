@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-23",
+ "videos": [
+  {
+   "slug": "short-23-oldphone",
+   "format": "short",
+   "title": "Before You Hand Your Old Phone to Someone Else",
+   "hook": "Wipe your old phone properly",
+   "scenes": [
+    {
+     "text": "Your old phone may still be signed in as you.",
+     "queries": [
+      "young woman using smartphone at home daylight",
+      "man looking at smartphone at home daylight",
+      "person using smartphone daylight"
+     ],
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "pixabay-130213"
+    },
+    {
+     "text": "Before you sell or give it away, back it up.",
+     "queries": [
+      "hands typing on laptop keyboard",
+      "man using laptop and phone at home daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "BACK UP",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-212632"
+     ],
+     "clip": "coverr-moHzuZITXj"
+    },
+    {
+     "text": "On an iPhone, sign out of iCloud and the App Store.",
+     "queries": [
+      "hands holding smartphone close up",
+      "woman using smartphone at desk daylight",
+      "hands using smartphone daylight"
+     ],
+     "keyword": "SIGN OUT",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-88686"
+     ],
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "Signed into iCloud, deleting photos removes them from your other devices.",
+     "queries": [
+      "woman scrolling photos on smartphone daylight",
+      "man looking at phone and laptop at desk",
+      "person scrolling smartphone daylight"
+     ],
+     "keyword": "DON'T DELETE",
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "Then choose Erase All Content and Settings to wipe it.",
+     "queries": [
+      "woman using smartphone at desk daylight",
+      "woman reading on smartphone at desk daylight",
+      "hands holding smartphone close up"
+     ],
+     "keyword": "ERASE ALL",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-736"
+     ],
+     "clip": "pixabay-103"
+    },
+    {
+     "text": "On Android, remove your Google Account before you hand it over.",
+     "queries": [
+      "man using smartphone at cafe daylight",
+      "woman using smartphone at cafe daylight",
+      "person holding smartphone daylight"
+     ],
+     "keyword": "REMOVE ACCOUNT",
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "pixabay-214734"
+    },
+    {
+     "text": "Skip that, and the next person could be locked out.",
+     "queries": [
+      "hands holding smartphone close up",
+      "man using smartphone at cafe daylight",
+      "person looking at smartphone daylight"
+     ],
+     "keyword": "LOCKED OUT",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-186535",
+      "coverr-TgdecI1zik"
+     ],
+     "clip": "pixabay-173479"
+    },
+    {
+     "text": "Then factory reset it to erase your data.",
+     "queries": [
+      "hands holding smartphone close up",
+      "hands holding smartphone daylight",
+      "person holding smartphone daylight"
+     ],
+     "keyword": "FACTORY RESET",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-170068",
+      "coverr-71TgHjtXAc"
+     ],
+     "clip": "coverr-GbPUXbLrqX"
+    },
+    {
+     "text": "Which of these steps would you have forgotten?",
+     "queries": [
+      "hands holding smartphone close up",
+      "woman sitting on sofa using smartphone daylight",
+      "person using smartphone daylight"
+     ],
+     "keyword": "WHICH STEP?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-83866"
+     ],
+     "clip": "pixabay-168343"
+    }
+   ],
+   "description": "Selling or giving away your old phone? Back it up, sign out or remove your account, then erase it, using Apple's and Google's own instructions. Android menus vary by phone maker, so look in Settings and check Google's reset steps first. #Shorts #iPhone #Android #TechTips",
+   "tags": [
+    "old phone",
+    "factory reset",
+    "erase iPhone",
+    "Android tips",
+    "iCloud",
+    "Google Account",
+    "tech tips"
+   ],
+   "status": "rendered",
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/23/videos/short-23-oldphone-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/23/videos/short-23-oldphone.mp4",
+   "checked": false,
+   "weak_frames": [
+    7
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-23-klarna",
+   "format": "long",
+   "title": "Klarna's 'Always Included' Protection: What the FTC Says",
+   "hook": "Protected at checkout? Check again",
+   "scenes": [
+    {
+     "text": "The FTC says Klarna promised protection on every purchase, then excluded some.",
+     "queries": [
+      "hands holding credit card typing on laptop",
+      "woman paying online with laptop and credit card",
+      "person shopping online daylight"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-3626"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "Klarna will pay sixteen million dollars to settle the FTC's allegations.",
+     "queries": [
+      "man reading on laptop at desk daylight",
+      "woman reading news on smartphone daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "$16 MILLION",
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "The FTC says concert tickets, flights and places to stay were excluded.",
+     "queries": [
+      "woman booking travel on laptop with card daylight",
+      "couple using laptop and credit card at home",
+      "person using laptop at home daylight"
+     ],
+     "keyword": "NOT COVERED",
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "pixabay-129288"
+    },
+    {
+     "text": "It says purchases with Klarna's single-use One-Time Card were excluded too.",
+     "queries": [
+      "hands holding credit card and smartphone daylight",
+      "woman paying online with phone and card",
+      "person holding payment card daylight"
+     ],
+     "keyword": "ONE-TIME CARD",
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "coverr-iR9wTrORoi"
+    },
+    {
+     "text": "The limits were buried behind links and nested menus, it says.",
+     "queries": [
+      "woman scrolling smartphone closely at home daylight",
+      "man squinting at laptop screen daylight",
+      "person scrolling smartphone daylight"
+     ],
+     "keyword": "BURIED",
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "pixabay-42305"
+    },
+    {
+     "text": "According to the FTC, thousands of shoppers couldn't get refunds through Klarna.",
+     "queries": [
+      "woman worried looking at laptop holding card daylight",
+      "man frustrated looking at smartphone at home daylight",
+      "person looking at laptop daylight"
+     ],
+     "keyword": "NO REFUNDS",
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Klarna says it has resolved the matter and improved its explanations.",
+     "queries": [
+      "woman reading smartphone at cafe daylight",
+      "man reading laptop at cafe daylight",
+      "person using smartphone daylight"
+     ],
+     "keyword": "KLARNA'S RESPONSE",
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "pixabay-34203"
+    },
+    {
+     "text": "Before paying later, read the exclusions and save your receipts.",
+     "queries": [
+      "woman reading receipt at kitchen table with laptop",
+      "man checking receipts and smartphone at table daylight",
+      "person at table with laptop daylight"
+     ],
+     "keyword": "READ FIRST",
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "pixabay-39892"
+    },
+    {
+     "text": "If something goes wrong, contact the seller first.",
+     "queries": [
+      "woman typing on laptop at desk daylight",
+      "hands typing on laptop keyboard",
+      "person using laptop daylight"
+     ],
+     "keyword": "CONTACT SELLER",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-47140"
+     ],
+     "clip": "pixabay-203260"
+    },
+    {
+     "text": "For credit card billing errors, send notice within sixty days of the statement.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "older couple at kitchen table with papers",
+      "person holding credit card daylight"
+     ],
+     "keyword": "60 DAYS",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-110272"
+     ],
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "Do you read the exclusions before you pay later?",
+     "queries": [
+      "young woman using smartphone at home daylight",
+      "young man holding smartphone daylight",
+      "person using smartphone daylight"
+     ],
+     "keyword": "DO YOU?",
+     "avoid": [
+      "pixabay-47023"
+     ],
+     "clip": "pixabay-130213"
+    }
+   ],
+   "description": "The FTC alleges Klarna misled shoppers about buyer protection and refunds; Klarna will pay $16 million to settle, and the proposed order still needs a judge's approval. The 60-day rule is for credit card billing errors, counted from when the charge appears on your statement; pay later services not offered by your card have different rules. #Klarna #BuyNowPayLater #FTC #MoneyTips",
+   "tags": [
+    "Klarna",
+    "FTC",
+    "buy now pay later",
+    "buyer protection",
+    "refunds",
+    "online shopping",
+    "consumer tips",
+    "money tips"
+   ],
+   "status": "rendered",
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/23/videos/long-23-klarna-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-23/23/videos/long-23-klarna.mp4",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "1ef73ceb21857ae83a7325b66a8292a04946e9c37e98cae636c9a23aa8f65936",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-23-23/long-23-klarna.mp4"
+  }
+ ]
+}

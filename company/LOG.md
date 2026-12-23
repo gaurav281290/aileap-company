@@ -113,3 +113,10 @@ Append-only. One row per job. Newest at the bottom.
 | 14:09 | 2026-12-23 13 production | run check | growth | done: no metrics, no double-down; flagged 12-23 02 long still a YouTube draft, no X record for 12-22 19 and 12-23 07 longs | company/published/ |
 | 14:09 | 2026-12-23 13 production | cut-short run check | manager | done: no run cut short before rendering in last 24 h; held shorts 12-22 19, 12-23 02 and 07 are unchecked with no asset_url; not re-rendered | daily/2026-12-23/07/ |
 | 14:09 | 2026-12-23 13 production | proposal | manager | done: P3 raised (one extra single-scene re-render round) | company/PROPOSALS.md |
+| 23:25 | 2026-12-23 23 production | trend check | research | done: wipe your old phone before passing it on (short), FTC and Klarna buyer protection (long) | daily/2026-12-23/23/research.md |
+| 23:25 | 2026-12-23 23 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles under 70 chars, ~89/~119 words, figures match research.md; Manager reworded the long's first line) | daily/2026-12-23/23/plan.json |
+| 23:25 | 2026-12-23 23 production | native X post | manager | skipped: hour 23 not an X-post hour | - |
+| 23:25 | 2026-12-23 23 production | render | producer | partial: both rendered (8.8/8.8 MB; voice 35.8/57.0 s); long checked, 0 weak; short NOT checked, weak frame 7 after 2 re-render rounds; Manager viewed both sheets | daily/2026-12-23/23/videos/ |
+| 23:25 | 2026-12-23 23 production | run check | growth | done: no metrics, no double-down; flagged failed X upload for 12-23 07 long | company/published/2026-12-23-07-long-07-timesaved.x.json |
+| 23:25 | 2026-12-23 23 production | cut-short run check | manager | done: no run cut short before rendering in last 24 h; held shorts 12-23 02, 07, 13 are unchecked with no asset_url; not re-rendered | daily/2026-12-23/ |
+| 23:25 | 2026-12-23 23 production | proposal | manager | done: P4 raised (publisher X upload permission) | company/PROPOSALS.md |

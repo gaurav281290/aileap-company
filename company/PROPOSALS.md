@@ -20,3 +20,9 @@ The owner answers on Telegram: `approve N` / `reject N`.
 - Raised: 2026-12-23
 - Why: The Short was held in 4 production runs in a row (12-22 19, 12-23 02, 07, 13), each on one weak frame after the 2-round limit in the charter quality gate.
 - Change: In company/CHARTER.md, Producer gate: change 'at most 2 re-render rounds' to 'at most 2 re-render rounds, plus 1 more when a video has exactly one weak frame, re-picking only that scene with all other clips pinned'.
+
+## P4 — Let the publisher session upload MP4s to X (open)
+
+- Raised: 2026-12-23
+- Why: The X cross-post of the 2026-12-23 07 long failed at 15:05: 'Chrome file_upload not permitted for this MP4 (session read permission / auto-mode block); nothing posted' (company/published/2026-12-23-07-long-07-timesaved.x.json).
+- Change: Owner checks the publisher machine and, if they agree, allows its session to read and upload rendered MP4s for X posts. Publisher confirms nothing went out on @AiLeapPro before any retry.
