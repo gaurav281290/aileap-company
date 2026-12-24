@@ -63,7 +63,10 @@ def _text(el) -> str:
 
 LINK_RE = re.compile(r"https?://[^\s<>\x00-\x1f\x7f]+")
 # anything that looks like a credential would make the commit's secret scan block the whole run
-SECRETISH = re.compile(r"(?i)(api[_-]?key|token|secret|passw(or)?d|auth)=|[A-Za-z0-9_]{32,}")
+SECRETISH = re.compile(
+    r"(?i)(api[_-]?key|token|secret|passw(or)?d|auth)\s*[=:]|[A-Za-z0-9_]{32,}"
+    r"|\b(AKIA|ASIA|ghp_|gho_|ghs_|github_pat_|sk-|xox[abpr]-|AIza|glpat-)")
+MD_CHARS = re.compile(r"[\[\]()<>!`*_\\|#~]")
 
 
 def clean_link(link: str) -> str | None:
@@ -72,18 +75,26 @@ def clean_link(link: str) -> str | None:
     if not LINK_RE.fullmatch(link):
         return None
     u = urllib.parse.urlsplit(link)
-    if u.scheme not in ("http", "https") or not u.hostname:
+    if u.scheme not in ("http", "https") or not u.hostname or u.username is not None or u.password is not None or "@" in u.netloc:
+        return None
+    try:
+        netloc = u.hostname + (f":{u.port}" if u.port else "")
+    except ValueError:
         return None
     query = ""
     if u.hostname == "news.ycombinator.com":
         ids = urllib.parse.parse_qs(u.query).get("id", [])
         query = f"id={ids[0]}" if ids and ids[0].isdigit() else ""
-    out = urllib.parse.urlunsplit((u.scheme, u.netloc, u.path, query, ""))
+    out = urllib.parse.urlunsplit((u.scheme, netloc, u.path, query, ""))
     return None if SECRETISH.search(out) else out
 
 
 def clean_title(title: str) -> str | None:
+    if SECRETISH.search(title):
+        return None
     title = re.sub(r"[\x00-\x1f\x7f]", " ", title)
+    title = re.sub(r"https?://\S+", "", title)  # no links inside headlines
+    title = MD_CHARS.sub(" ", title)  # no markdown or HTML formatting
     title = re.sub(r"\s+", " ", title).strip()[:200]
     return None if not title or SECRETISH.search(title) or "::" in title else title
 
@@ -120,7 +131,7 @@ def already_sent(root: Path, today: str = "") -> set[str]:
     for f in (root / "company/ideas").glob("*.md"):
         if f.stem == today:
             continue  # a re-run of the same day lists the same ideas again
-        links.update(re.findall(r"<(https?://[^>]+)>", f.read_text()))
+        links.update(re.findall(r"^\s+<(https?://[^>\s]+)>$", f.read_text(), flags=re.M))
     return links
 
 
@@ -200,6 +211,16 @@ def render_telegram(date: str, ideas: list[dict]) -> str:
     return "\n".join(lines)
 
 
+def secret_scan_ok(path: Path) -> bool:
+    """Run the same scanner as the commit step (gitleaks) on this file alone, if it is installed."""
+    import shutil
+    if not shutil.which("gitleaks"):
+        return True
+    r = subprocess.run(["gitleaks", "detect", "--no-git", "--source", str(path), "--redact", "--no-banner", "--exit-code", "1"],
+                       capture_output=True)
+    return r.returncode == 0
+
+
 def main(argv: list[str], fetcher=fetch, now: dt.datetime | None = None) -> int:
     args = [a for a in argv if not a.startswith("--")]
     if len(args) != 1 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args[0]):
@@ -213,6 +234,10 @@ def main(argv: list[str], fetcher=fetch, now: dt.datetime | None = None) -> int:
     out = root / "company/ideas" / f"{date}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(render_md(date, ideas[:SAVE_N], failed, len(cfg["feeds"])))
+    if not secret_scan_ok(out):
+        # never let feed text block the run's commit: drop the file, say so
+        out.write_text(f"# Fresh topic ideas — {date}\n\nToday's list was dropped: the secret scanner flagged feed text.\n")
+        ideas = []
     # feed text is untrusted: log only a count, never the headlines themselves
     print(f"topics: {len(ideas[:SAVE_N])} ideas saved to {out.relative_to(root)}; {len(failed)} feed(s) failed")
     if "--no-send" not in argv and os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID"):

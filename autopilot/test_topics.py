@@ -71,3 +71,25 @@ def test_hostile_feed_content_is_dropped_or_cleaned():
     assert topics.clean_title("AI scam\n::warning::boom") is None
     assert topics.clean_title("iPhone api_key=abc leak") is None
     assert topics.clean_title("New  iPhone\tscam") == "New iPhone scam"
+
+
+def test_userinfo_links_markdown_and_token_prefixes_are_rejected(tmp_path):
+    assert topics.clean_link("https://trusted.example@evil.example/a") is None
+    assert topics.clean_link("https://user:pw@x.example/a") is None
+    assert topics.clean_link("https://X.example:8443/a") == "https://x.example:8443/a"
+    assert topics.clean_title("Leak of ghp_abc123 token") is None
+    assert topics.clean_title("New key AKIAIOSFODNN7EXAMPLE found") is None
+    t = topics.clean_title("Click [here](https://evil.example) <b>now</b> `x`")
+    assert t and not any(c in t for c in "[]()<>`") and "evil" not in t
+    f = tmp_path / "company/ideas/2027-01-01.md"
+    f.parent.mkdir(parents=True)
+    f.write_text("1. **title <https://inline.example/x>** — A\n   <https://real.example/1>\n")
+    assert topics.already_sent(tmp_path, "2027-01-02") == {"https://real.example/1"}
+
+
+def test_secret_scan_drops_the_list_not_the_run(tmp_path, monkeypatch):
+    monkeypatch.setenv("AILEAP_ROOT", str(tmp_path))
+    monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)
+    monkeypatch.setattr(topics, "secret_scan_ok", lambda p: False)
+    assert topics.main(["2027-01-02"], fetcher=lambda u: RSS, now=NOW) == 0
+    assert "dropped" in (tmp_path / "company/ideas/2027-01-02.md").read_text()
