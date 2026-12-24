@@ -20,6 +20,7 @@ import os
 import re
 import subprocess
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -60,6 +61,33 @@ def _text(el) -> str:
     return re.sub(r"\s+", " ", "".join(el.itertext()) if el is not None else "").strip()
 
 
+LINK_RE = re.compile(r"https?://[^\s<>\x00-\x1f\x7f]+")
+# anything that looks like a credential would make the commit's secret scan block the whole run
+SECRETISH = re.compile(r"(?i)(api[_-]?key|token|secret|passw(or)?d|auth)=|[A-Za-z0-9_]{32,}")
+
+
+def clean_link(link: str) -> str | None:
+    """A safe http(s) link without query or fragment (Hacker News keeps its item id), or None."""
+    link = (link or "").strip()
+    if not LINK_RE.fullmatch(link):
+        return None
+    u = urllib.parse.urlsplit(link)
+    if u.scheme not in ("http", "https") or not u.hostname:
+        return None
+    query = ""
+    if u.hostname == "news.ycombinator.com":
+        ids = urllib.parse.parse_qs(u.query).get("id", [])
+        query = f"id={ids[0]}" if ids and ids[0].isdigit() else ""
+    out = urllib.parse.urlunsplit((u.scheme, u.netloc, u.path, query, ""))
+    return None if SECRETISH.search(out) else out
+
+
+def clean_title(title: str) -> str | None:
+    title = re.sub(r"[\x00-\x1f\x7f]", " ", title)
+    title = re.sub(r"\s+", " ", title).strip()[:200]
+    return None if not title or SECRETISH.search(title) or "::" in title else title
+
+
 def parse(xml: bytes, source: str) -> list[dict]:
     """RSS 2.0 or Atom -> [{title, link, date, source}]."""
     # stdlib expat: no external entities are fetched, and Python 3.12+ bundles an expat
@@ -75,7 +103,12 @@ def parse(xml: bytes, source: str) -> list[dict]:
         out.append({"title": _text(e.find(f"{ATOM}title")), "link": link or "",
                     "date": _date(_text(e.find(f"{ATOM}published")) or _text(e.find(f"{ATOM}updated"))),
                     "source": source})
-    return [s for s in out if s["title"] and s["link"].startswith("http")]
+    safe = []
+    for s in out:
+        title, link = clean_title(s["title"]), clean_link(s["link"])
+        if title and link:
+            safe.append({**s, "title": title, "link": link})
+    return safe
 
 
 def words(title: str) -> set[str]:
@@ -180,7 +213,8 @@ def main(argv: list[str], fetcher=fetch, now: dt.datetime | None = None) -> int:
     out = root / "company/ideas" / f"{date}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(render_md(date, ideas[:SAVE_N], failed, len(cfg["feeds"])))
-    print(out.read_text())
+    # feed text is untrusted: log only a count, never the headlines themselves
+    print(f"topics: {len(ideas[:SAVE_N])} ideas saved to {out.relative_to(root)}; {len(failed)} feed(s) failed")
     if "--no-send" not in argv and os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID"):
         subprocess.run([sys.executable, str(CODE / "company/tools/telegram.py"), "send",
                         render_telegram(date, ideas[:SEND_N])], check=False)

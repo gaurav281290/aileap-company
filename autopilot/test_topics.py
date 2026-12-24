@@ -60,3 +60,14 @@ def test_telegram_text_is_short_and_has_links():
     ranked = topics.rank(topics.parse(RSS, "A"), cfg(), NOW)
     msg = topics.render_telegram("2027-01-02", ranked)
     assert "https://a.example/1" in msg and len(msg) < 4000
+
+
+def test_hostile_feed_content_is_dropped_or_cleaned():
+    assert topics.clean_link("https://x.example/a?utm=1#f") == "https://x.example/a"
+    assert topics.clean_link("https://news.ycombinator.com/item?id=123&x=1") == "https://news.ycombinator.com/item?id=123"
+    assert topics.clean_link("https://x.example/a\n::set-env name=X::1") is None
+    assert topics.clean_link("javascript:alert(1)") is None
+    assert topics.clean_link("https://x.example/" + "A" * 40) is None
+    assert topics.clean_title("AI scam\n::warning::boom") is None
+    assert topics.clean_title("iPhone api_key=abc leak") is None
+    assert topics.clean_title("New  iPhone\tscam") == "New iPhone scam"
