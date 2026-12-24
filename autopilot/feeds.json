@@ -1,0 +1,23 @@
+{
+ "feeds": [
+  {"name": "TechCrunch", "url": "https://techcrunch.com/feed/"},
+  {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
+  {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"},
+  {"name": "9to5Google", "url": "https://9to5google.com/feed/"},
+  {"name": "9to5Mac", "url": "https://9to5mac.com/feed/"},
+  {"name": "MacRumors", "url": "https://feeds.macrumors.com/MacRumors-All"},
+  {"name": "Engadget", "url": "https://www.engadget.com/rss.xml"},
+  {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/"},
+  {"name": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/"},
+  {"name": "Hacker News", "url": "https://hnrss.org/frontpage"},
+  {"name": "CNBC Tech", "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html"},
+  {"name": "CNBC Personal Finance", "url": "https://www.cnbc.com/id/21324812/device/rss/rss.html"}
+ ],
+ "subjects": {
+  "AI": ["AI", "artificial intelligence", "ChatGPT", "OpenAI", "Gemini", "Claude", "Anthropic", "Copilot", "chatbot", "LLM", "deepfake", "robot", "robots", "humanoid"],
+  "phones": ["iPhone", "iOS", "Android", "Pixel", "Galaxy", "Samsung", "WhatsApp", "app", "apps", "smartphone"],
+  "scams & security": ["scam", "scams", "scammers", "phishing", "fraud", "hack", "hacked", "hackers", "breach", "malware", "ransomware", "password", "passwords", "passkey", "passkeys", "security", "privacy", "spyware"],
+  "money": ["money", "tax", "taxes", "IRS", "401", "IRA", "savings", "credit card", "credit score", "debt", "loan", "mortgage", "bank", "banks", "budget", "inflation", "price", "prices", "refund", "subscription", "subscriptions", "Social Security"]
+ },
+ "avoid": ["Trump", "Biden", "election", "Congress", "Senate", "Republican", "Republicans", "Democrat", "Democrats", "war", "killed", "dies", "dead", "shooting", "lawsuit", "sues", "earnings", "stock", "stocks", "shares", "IPO", "funding", "raises", "valuation", "acquire", "acquires", "acquisition", "investor", "investors", "crypto", "bitcoin", "deal", "deals", "sale", "discount", "% off"]
+}

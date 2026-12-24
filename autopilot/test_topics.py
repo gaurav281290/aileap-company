@@ -1,0 +1,62 @@
+"""Tests for the fresh-topic fetcher (python3 -m pytest autopilot -q)."""
+import datetime as dt
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import topics  # noqa: E402
+
+NOW = dt.datetime(2027, 1, 2, 12, tzinfo=dt.timezone.utc)
+RSS = b"""<?xml version="1.0"?><rss><channel>
+<item><title>New iPhone scam steals passwords from users</title><link>https://a.example/1</link><pubDate>Sat, 02 Jan 2027 08:00:00 GMT</pubDate></item>
+<item><title>Senate votes on AI bill</title><link>https://a.example/2</link><pubDate>Sat, 02 Jan 2027 09:00:00 GMT</pubDate></item>
+<item><title>Old AI story</title><link>https://a.example/3</link><pubDate>Mon, 28 Dec 2026 09:00:00 GMT</pubDate></item>
+<item><title>Gardening tips for winter</title><link>https://a.example/4</link><pubDate>Sat, 02 Jan 2027 10:00:00 GMT</pubDate></item>
+</channel></rss>"""
+ATOM = b"""<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom">
+<entry><title>iPhone scam steals passwords, warns Apple users</title><link rel="alternate" href="https://b.example/1"/><published>2027-01-02T10:00:00Z</published></entry>
+</feed>"""
+
+
+def cfg():
+    return topics.load_config()
+
+
+def test_parses_rss_and_atom():
+    assert [s["link"] for s in topics.parse(RSS, "A")] == [f"https://a.example/{i}" for i in range(1, 5)]
+    a = topics.parse(ATOM, "B")[0]
+    assert a["link"] == "https://b.example/1" and a["date"].year == 2027
+
+
+def test_rank_keeps_fresh_on_topic_and_merges_same_story():
+    stories = topics.parse(RSS, "A") + topics.parse(ATOM, "B")
+    ranked = topics.rank(stories, cfg(), NOW)
+    assert len(ranked) == 1  # politics, old and off-topic dropped; two sources merged
+    assert ranked[0]["also"] and set(ranked[0]["subjects"]) >= {"phones", "scams & security"}
+
+
+def test_already_sent_links_are_skipped(tmp_path):
+    (tmp_path / "company/ideas").mkdir(parents=True)
+    (tmp_path / "company/ideas/2027-01-01.md").write_text("1. x\n   <https://a.example/1>\n   <https://b.example/1>\n")
+    seen = topics.already_sent(tmp_path, "2027-01-02")
+    assert topics.rank(topics.parse(RSS, "A") + topics.parse(ATOM, "B"), cfg(), NOW, seen) == []
+    assert topics.already_sent(tmp_path, "2027-01-01") == set()  # same-day re-run lists again
+
+
+def test_broken_feed_does_not_stop_the_rest(tmp_path, monkeypatch):
+    monkeypatch.setenv("AILEAP_ROOT", str(tmp_path))
+    monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)
+    def fetcher(url):
+        if "techcrunch" in url:
+            return RSS
+        raise OSError("down")
+    assert topics.main(["2027-01-02"], fetcher=fetcher, now=NOW) == 0
+    md = (tmp_path / "company/ideas/2027-01-02.md").read_text()
+    assert "iPhone scam" in md and "Feeds that failed" in md
+
+
+def test_telegram_text_is_short_and_has_links():
+    ranked = topics.rank(topics.parse(RSS, "A"), cfg(), NOW)
+    msg = topics.render_telegram("2027-01-02", ranked)
+    assert "https://a.example/1" in msg and len(msg) < 4000

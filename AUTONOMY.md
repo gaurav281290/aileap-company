@@ -9,6 +9,7 @@ code. The autopilot replaces the AI "Manager" and its employees (Research, Write
 | When (Bangkok time) | Where | What |
 |---|---|---|
 | Every day at **08:00** | GitHub Actions, workflow `autopilot` | Takes the next Short and the next long video from the script queue, renders both, checks them, then attaches and releases (or holds) them, commits the records and sends a Telegram report |
+| Every day at **08:00**, same run | GitHub Actions, workflow `autopilot` | **Fresh topic ideas**: reads 12 tech and money news feeds, picks the freshest on-topic headlines and saves them to `company/ideas/<date>.md`. The top 6 go to Telegram |
 | Every 10 minutes | Publisher machine (unchanged, `publisher/`) | Uploads to YouTube/X **only** videos that were released |
 
 GitHub sometimes starts timetabled jobs late, so 08:00 can come up to an hour or two late.
@@ -57,8 +58,24 @@ and named in the run log. To check the queue:
 python3 autopilot/run.py --status
 ```
 
+## Fresh topic ideas (fetched daily, written by a person)
+`autopilot/topics.py` reads the news feeds in `autopilot/feeds.json` (TechCrunch, The Verge, Ars Technica,
+9to5Google, 9to5Mac, MacRumors, Engadget, BleepingComputer, Krebs on Security, Hacker News and two CNBC
+feeds). It keeps stories from the last 36 hours that are about AI, phones, scams and security, or money,
+and drops politics, deals and stock-market news. Stories that several sources cover rank higher. It never
+lists the same link twice, and a broken feed is skipped without stopping the run.
+
+It **only suggests**: code can't check facts or write a good script. To use an idea, open the link,
+confirm the facts, and write a queue script, the same way as above. Put a newer number at the front of
+the queue to make it go out sooner, for example `000-topic.json` comes before `001-...`. To change the
+sources or subjects, edit `autopilot/feeds.json`. To try it without sending anything:
+
+```bash
+python3 autopilot/topics.py 2026-12-25 --no-send
+```
+
 ## How to check on it
-- **Telegram**: one message after every run (what passed or was held, and how many days the queue has left).
+- **Telegram**: the topic ideas each morning, then one message after every run (what passed or was held, and how many days the queue has left).
 - **GitHub → Actions → autopilot**: a green tick means at least one video passed. A red cross means nothing passed or the queue is empty. Click the run for the log.
 - **Files**: `daily/<date>/<hour>/plan.json` (each video's `checked` and `check_problems`), `company/reports/`, `company/LOG.md`.
 

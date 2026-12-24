@@ -1,6 +1,6 @@
 name: autopilot
 # Makes and queues videos with no AI agent: next queued script -> render -> rule checks ->
-# release (or hold) -> publisher machine uploads. See AUTONOMY.md.
+# release (or hold) -> publisher machine uploads. Also sends fresh topic ideas. See AUTONOMY.md.
 on:
   schedule:
     - cron: "0 1 * * *" # 08:00 Bangkok time, once a day (1 Short + 1 long video)
@@ -38,6 +38,12 @@ jobs:
         run: |
           echo "RUN_DATE=$(TZ=Asia/Bangkok date +%F)" >> "$GITHUB_ENV"
           echo "RUN_HOUR=$(TZ=Asia/Bangkok date +%H)" >> "$GITHUB_ENV"
+      - name: Fresh topic ideas (news feeds -> company/ideas + Telegram)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 autopilot/topics.py "$RUN_DATE"
       - name: Autopilot (queue -> render -> checks)
         id: autopilot
         timeout-minutes: 45
