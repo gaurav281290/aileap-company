@@ -1,0 +1,87 @@
+{
+ "format": "short",
+ "title": "Your lock screen might be showing your codes",
+ "hook": "Your lock screen leaks codes",
+ "scenes": [
+  {
+   "text": "Login codes often pop up on your lock screen.",
+   "keyword": "CODES ON SCREEN",
+   "queries": [
+    "phone notification close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Anyone holding your phone can read them without unlocking it.",
+   "keyword": "NO UNLOCK NEEDED",
+   "queries": [
+    "phone on cafe table",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "You can hide message previews until you unlock.",
+   "keyword": "HIDE PREVIEWS",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "On iPhone: Settings, Notifications, Show Previews, When Unlocked.",
+   "keyword": "WHEN UNLOCKED",
+   "queries": [
+    "hands using smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "On Android: search Settings for lock screen notifications.",
+   "keyword": "LOCK SCREEN",
+   "queries": [
+    "hands holding smartphone close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Choose to hide sensitive content.",
+   "keyword": "HIDE SENSITIVE",
+   "queries": [
+    "finger tapping phone screen",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "You'll still see who messaged you, just not the code.",
+   "keyword": "STILL SEE WHO",
+   "queries": [
+    "person using smartphone close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Follow for one quick tech tip every day.",
+   "keyword": "FOLLOW",
+   "queries": [
+    "person smiling at smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  }
+ ],
+ "description": "Hide notification previews on your lock screen so login codes can't be read without unlocking your phone. Menu names vary by phone. #Shorts #PhoneSecurity #TechTips",
+ "tags": [
+  "lock screen",
+  "notification previews",
+  "phone security",
+  "privacy",
+  "tech tips"
+ ]
+}

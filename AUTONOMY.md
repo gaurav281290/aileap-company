@@ -1,0 +1,100 @@
+# AiLeap on autopilot (no AI agent)
+
+The **autopilot** makes AiLeap's videos with ordinary code, on a timetable, without calling any AI
+agent. Rendering, voice, captions, stock clips, release and the publisher machine already were plain
+code. The autopilot replaces the AI "Manager" and its employees (Research, Writer, Producer, Growth).
+
+## What runs, and when
+
+| When (Bangkok time) | Where | What |
+|---|---|---|
+| Every day at **08:00** | GitHub Actions, workflow `autopilot` | Takes the next Short and the next long video from the script queue, renders both, checks them, then attaches and releases (or holds) them, commits the records and sends a Telegram report |
+| Every 10 minutes | Publisher machine (unchanged, `publisher/`) | Uploads to YouTube/X **only** videos that were released |
+
+GitHub sometimes starts timetabled jobs late, so 08:00 can come up to an hour or two late.
+
+The old AI workflows (`production`, `scouts`, `weekly`) are still there but no longer on a timetable
+after the switch-over. They only run if someone starts them by hand.
+
+### One run, step by step (`autopilot/run.py`)
+1. **Pick scripts.** The next unused file, in alphabetical order, from `autopilot/queue/short/` and
+   from `autopilot/queue/long/`. A script counts as used once a `daily/<date>/<hour>/plan.json`
+   names it (`"queue_id"`), so each script is used once only.
+2. **Render.** This is the existing `studio/scripts/make_videos.mjs`: Kokoro voice, whisper timings,
+   Pexels/Pixabay/Coverr clips and Remotion.
+3. **Check by rules, not by eye.** A video passes when it rendered, is 0.5–9.5 MB, is the right
+   length (Short 15–59 s, long 30–600 s), has sound and picture, and found a stock clip for every
+   scene. A video that fails is **held** (never published). The other video still goes out.
+4. **Record.** It adds rows to `company/LOG.md`, writes the report `company/reports/<date>-<hour>.md`,
+   and prints how many runs the queue has left.
+5. **Finish.** This is the existing `scripts/ci_finish.sh` and `finish_run.py`: it releases or holds
+   the videos, commits, and sends the report to Telegram.
+
+## Nothing is published until you say so
+The workflow runs in **hold mode** by default, so videos are made and saved but the publisher skips
+them. To go live, open GitHub, then the repository, then **Settings → Secrets and variables → Actions →
+Variables**, and add `AUTOPILOT_LIVE` = `true`. To go back to hold mode, delete it or set it to `false`.
+
+## What you lose compared with the AI version
+- **No fresh news.** The scripts are timeless tips (phone safety, scams, money basics, AI explained).
+  Topical videos need a person or an AI to write them.
+- **No eye check.** Nothing looks at whether each clip matches the words. The rules catch broken,
+  silent, oversized or clip-less videos, but not a clip that is just a poor match.
+- **No native X posts** and no growth notes. The publisher still posts the long videos to X, as before.
+
+## The script queue: the one thing that needs topping up
+14 Shorts and 14 long videos are queued. That's **14 days** at one of each per day. The Telegram
+report warns when fewer than 5 days are left. When the queue is empty, the run makes nothing and
+sends a "queue empty" message.
+
+To add a script, copy any file in `autopilot/queue/short/` or `/long/`, give it the next number
+(for example `015-my-topic.json`), change the words, commit and push. Each scene has the spoken
+`text`, an on-screen `keyword` (1–3 words) and footage `queries` (simple stock-video searches,
+most specific first). A Short needs 5–12 scenes; a long video needs 7–20. Broken files are skipped
+and named in the run log. To check the queue:
+
+```bash
+python3 autopilot/run.py --status
+```
+
+## How to check on it
+- **Telegram**: one message after every run (what passed or was held, and how many days the queue has left).
+- **GitHub → Actions → autopilot**: a green tick means at least one video passed. A red cross means nothing passed or the queue is empty. Click the run for the log.
+- **Files**: `daily/<date>/<hour>/plan.json` (each video's `checked` and `check_problems`), `company/reports/`, `company/LOG.md`.
+
+## How to stop it
+- **Pause everything**: GitHub → Actions → **autopilot** → "…" → **Disable workflow** (turn it back on the same way).
+- **Stop publishing but keep making videos**: remove the `AUTOPILOT_LIVE` variable.
+- **Run once now**: GitHub → Actions → autopilot → **Run workflow**.
+
+## Switching over (one time, done by you)
+This session wasn't allowed to change the workflow folder itself. The autopilot is on the
+`autopilot` branch. To switch over, run these in the repo folder, one at a time:
+
+```bash
+git checkout main
+```
+
+```bash
+git merge autopilot
+```
+
+```bash
+bash autopilot/switch_over.sh
+```
+
+```bash
+git push
+```
+
+The script adds `.github/workflows/autopilot.yml`, removes the timetable from the three AI
+workflows and commits. Pushing is what makes GitHub use them. To try it straight away, go to GitHub →
+Actions → autopilot → **Run workflow**. It runs in hold mode, so nothing is published.
+
+(The shared setup step still installs Claude Code because `scripts/ci_setup.sh` does. The autopilot
+never runs it.)
+
+## Tests
+```bash
+python3 -m pytest autopilot -q
+```

@@ -1,0 +1,121 @@
+{
+ "format": "long",
+ "title": "How AI Image Generators Turn Words Into Pictures",
+ "hook": "Words into pictures",
+ "scenes": [
+  {
+   "text": "You type a sentence, and seconds later there's a picture. How does that work?",
+   "keyword": "WORDS INTO PICTURES",
+   "queries": [
+    "person typing on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Most AI image tools learned from huge numbers of images paired with descriptions.",
+   "keyword": "IMAGES + WORDS",
+   "queries": [
+    "photographs on table",
+    "person looking at photos"
+   ]
+  },
+  {
+   "text": "Many use a method called diffusion.",
+   "keyword": "DIFFUSION",
+   "queries": [
+    "laptop screen close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "In training, the model sees pictures slowly turned into random noise.",
+   "keyword": "TURNED INTO NOISE",
+   "queries": [
+    "tv static noise screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "And it learns to reverse that, step by step.",
+   "keyword": "STEP BY STEP",
+   "queries": [
+    "artist painting canvas",
+    "person drawing"
+   ]
+  },
+  {
+   "text": "When you type a prompt, it starts from noise and removes it, guided by your words.",
+   "keyword": "GUIDED BY WORDS",
+   "queries": [
+    "hands typing on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "That's why the same prompt can give different pictures each time.",
+   "keyword": "DIFFERENT EVERY TIME",
+   "queries": [
+    "woman looking at laptop screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "It's also why hands, text and small details sometimes come out wrong.",
+   "keyword": "HANDS AND TEXT",
+   "queries": [
+    "close up of hands",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "These tools raise real questions about artists' work and fake images.",
+   "keyword": "BIG QUESTIONS",
+   "queries": [
+    "artist painting canvas",
+    "person drawing"
+   ]
+  },
+  {
+   "text": "So label AI images when you share them, and don't use them to mislead.",
+   "keyword": "LABEL AI IMAGES",
+   "queries": [
+    "person scrolling phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Used honestly, they're a powerful tool for ideas and drafts.",
+   "keyword": "A TOOL FOR IDEAS",
+   "queries": [
+    "person writing notes at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Follow AiLeap for more AI, explained simply.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "A simple explanation of diffusion image generators: trained on images and captions, they learn to remove noise step by step, guided by your prompt. Why results vary, and why to label AI images. #AI #AIArt #TechExplained",
+ "tags": [
+  "AI image generator",
+  "diffusion model",
+  "how AI art works",
+  "AI explained",
+  "generative AI",
+  "tech explained"
+ ]
+}

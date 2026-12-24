@@ -1,0 +1,119 @@
+{
+ "format": "long",
+ "title": "5 Privacy Settings to Change on Your Smart Speaker and Cameras",
+ "hook": "Your smart home is listening",
+ "scenes": [
+  {
+   "text": "Smart speakers and home cameras are handy. But they collect a lot about your home.",
+   "keyword": "THEY COLLECT A LOT",
+   "queries": [
+    "smart speaker on table",
+    "home interior"
+   ]
+  },
+  {
+   "text": "Here are five settings worth checking today.",
+   "keyword": "FIVE SETTINGS",
+   "queries": [
+    "person using smartphone close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "One: open the app and review saved voice recordings. You can usually delete them.",
+   "keyword": "1. VOICE HISTORY",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Two: turn on automatic deletion of old recordings, if offered.",
+   "keyword": "2. AUTO DELETE",
+   "queries": [
+    "hands using smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Three: use the microphone mute button when you want privacy.",
+   "keyword": "3. MUTE BUTTON",
+   "queries": [
+    "smart speaker on table",
+    "home interior"
+   ]
+  },
+  {
+   "text": "Four: change default passwords and turn on two-step login for camera accounts.",
+   "keyword": "4. LOCK ACCOUNTS",
+   "queries": [
+    "security camera on wall",
+    "home interior"
+   ]
+  },
+  {
+   "text": "Five: point indoor cameras away from bedrooms and bathrooms, and check who has shared access.",
+   "keyword": "5. CAMERA ANGLES",
+   "queries": [
+    "living room interior",
+    "home interior"
+   ]
+  },
+  {
+   "text": "Also keep the devices and your router updated.",
+   "keyword": "KEEP UPDATED",
+   "queries": [
+    "wifi router on desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "And before you buy, check how long the maker promises security updates.",
+   "keyword": "UPDATE PROMISE",
+   "queries": [
+    "person shopping online on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "A smart home should work for you, not watch you.",
+   "keyword": "WORKS FOR YOU",
+   "queries": [
+    "family at home living room",
+    "family at home"
+   ]
+  },
+  {
+   "text": "Menu names differ by brand, so search the app's settings.",
+   "keyword": "SEARCH SETTINGS",
+   "queries": [
+    "hands holding smartphone close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Follow AiLeap for simple tech privacy tips.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "Five privacy settings for smart speakers and home cameras: review and auto-delete voice recordings, use the mute button, secure camera accounts, and point cameras away from private rooms. Menu names vary by brand. #Privacy #SmartHome #TechTips",
+ "tags": [
+  "smart home privacy",
+  "smart speaker privacy",
+  "home camera security",
+  "privacy settings",
+  "tech tips",
+  "cyber security"
+ ]
+}

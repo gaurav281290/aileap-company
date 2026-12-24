@@ -1,0 +1,122 @@
+{
+ "format": "long",
+ "title": "Debt Avalanche vs Debt Snowball: Which Pays Off Faster?",
+ "hook": "Avalanche or snowball?",
+ "scenes": [
+  {
+   "text": "If you have more than one debt, the order you pay them off matters.",
+   "keyword": "THE ORDER MATTERS",
+   "queries": [
+    "person using calculator at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "First, always pay at least the minimum on every debt.",
+   "keyword": "MINIMUMS FIRST",
+   "queries": [
+    "woman paying bills on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Then put any extra money toward one debt at a time.",
+   "keyword": "ONE AT A TIME",
+   "queries": [
+    "man using calculator beside laptop at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "The avalanche method: extra money goes to the highest interest rate first.",
+   "keyword": "AVALANCHE",
+   "queries": [
+    "snowy mountain landscape",
+    "winter snow"
+   ]
+  },
+  {
+   "text": "It usually saves the most money overall.",
+   "keyword": "SAVES THE MOST",
+   "queries": [
+    "coins in jar on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "The snowball method: extra money goes to the smallest balance first.",
+   "keyword": "SNOWBALL",
+   "queries": [
+    "snowball rolling in snow",
+    "winter snow"
+   ]
+  },
+  {
+   "text": "You clear a debt quickly, and that win can keep you motivated.",
+   "keyword": "QUICK WINS",
+   "queries": [
+    "person smiling at smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "When one is paid off, roll its payment into the next one.",
+   "keyword": "ROLL IT OVER",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Avalanche wins on maths. Snowball wins for many people on staying with it.",
+   "keyword": "MATHS VS MOTIVATION",
+   "queries": [
+    "person writing notes at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "The best method is the one you'll stick to.",
+   "keyword": "STICK WITH IT",
+   "queries": [
+    "person marking calendar at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "This is general information, not financial advice.",
+   "keyword": "NOT ADVICE",
+   "queries": [
+    "man reviewing documents beside laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Follow AiLeap for more money basics.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "Two ways to pay off several debts: avalanche (highest interest rate first, usually cheapest) and snowball (smallest balance first, quick wins). Always pay every minimum. General information, not financial advice. #DebtFree #MoneyTips #PersonalFinance",
+ "tags": [
+  "debt avalanche",
+  "debt snowball",
+  "pay off debt",
+  "debt free",
+  "personal finance",
+  "money tips"
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "format": "short",
+ "title": "Can't save money? Try the smallest possible start",
+ "hook": "Start saving small",
+ "scenes": [
+  {
+   "text": "Saving feels impossible when money is tight.",
+   "keyword": "MONEY IS TIGHT",
+   "queries": [
+    "person using calculator at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "So start smaller than feels useful.",
+   "keyword": "START SMALL",
+   "queries": [
+    "coins in jar on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Pick an amount you won't miss, even a few dollars a week.",
+   "keyword": "A FEW DOLLARS",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Set an automatic transfer for the day you get paid.",
+   "keyword": "ON PAYDAY",
+   "queries": [
+    "person marking calendar at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Put it in a separate account, so it's out of sight.",
+   "keyword": "OUT OF SIGHT",
+   "queries": [
+    "hands using smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "The habit matters more than the amount at first.",
+   "keyword": "THE HABIT",
+   "queries": [
+    "man smiling at phone at home",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Every few months, raise it a little.",
+   "keyword": "RAISE IT",
+   "queries": [
+    "person using calculator at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Not financial advice, just a habit that helps. Follow for more.",
+   "keyword": "FOLLOW",
+   "queries": [
+    "person smiling at smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  }
+ ],
+ "description": "Start an emergency fund with a small automatic transfer on payday into a separate account, then increase it over time. General information, not financial advice. #Shorts #MoneyTips #Saving",
+ "tags": [
+  "saving money",
+  "emergency fund",
+  "money habits",
+  "personal finance",
+  "budgeting"
+ ]
+}

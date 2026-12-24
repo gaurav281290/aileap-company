@@ -1,0 +1,87 @@
+{
+ "format": "short",
+ "title": "You're probably paying for something you forgot",
+ "hook": "Forgotten subscriptions?",
+ "scenes": [
+  {
+   "text": "Small subscriptions add up faster than you think.",
+   "keyword": "THEY ADD UP",
+   "queries": [
+    "person using calculator at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "On iPhone, tap your name in Settings, then Subscriptions.",
+   "keyword": "SETTINGS, SUBSCRIPTIONS",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "On Android, open the Play Store, tap your profile, then Payments and subscriptions.",
+   "keyword": "PLAY STORE",
+   "queries": [
+    "hands using smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Then scan your bank statement for repeating charges.",
+   "keyword": "SCAN YOUR STATEMENT",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Ask one question for each: did I use this last month?",
+   "keyword": "DID I USE IT?",
+   "queries": [
+    "man thinking looking at phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "If not, cancel it. You can always come back.",
+   "keyword": "CANCEL IT",
+   "queries": [
+    "finger tapping phone screen",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Set a monthly reminder to check again.",
+   "keyword": "MONTHLY REMINDER",
+   "queries": [
+    "person marking calendar at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "How many did you find? Tell us in the comments.",
+   "keyword": "HOW MANY?",
+   "queries": [
+    "person smiling at smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  }
+ ],
+ "description": "Find forgotten subscriptions in your phone's app store settings and on your bank statement, cancel what you didn't use last month, and set a monthly reminder. #Shorts #MoneyTips #Budgeting",
+ "tags": [
+  "subscriptions",
+  "save money",
+  "budgeting",
+  "money tips",
+  "personal finance"
+ ]
+}

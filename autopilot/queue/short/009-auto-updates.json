@@ -1,0 +1,87 @@
+{
+ "format": "short",
+ "title": "The easiest security setting most people skip",
+ "hook": "The setting people skip",
+ "scenes": [
+  {
+   "text": "Most hacked devices are running old software.",
+   "keyword": "OLD SOFTWARE",
+   "queries": [
+    "laptop screen warning dark room",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Updates fix security holes that criminals already know about.",
+   "keyword": "UPDATES FIX HOLES",
+   "queries": [
+    "person using laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "On iPhone, go to Settings, General, Software Update, Automatic Updates.",
+   "keyword": "AUTOMATIC UPDATES",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "On Android, open Settings and search for system update.",
+   "keyword": "SYSTEM UPDATE",
+   "queries": [
+    "hands using smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Turn on automatic app updates in your app store too.",
+   "keyword": "APP UPDATES",
+   "queries": [
+    "finger tapping phone screen",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Do the same on your laptop and your home router.",
+   "keyword": "LAPTOP AND ROUTER",
+   "queries": [
+    "wifi router on desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Updates usually install overnight while charging.",
+   "keyword": "OVERNIGHT",
+   "queries": [
+    "phone charging on table",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Follow for one quick tech tip every day.",
+   "keyword": "FOLLOW",
+   "queries": [
+    "person smiling at smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  }
+ ],
+ "description": "Turn on automatic updates for your phone, apps, laptop and router. Updates patch known security holes. Menu names vary by device. #Shorts #CyberSecurity #TechTips",
+ "tags": [
+  "software update",
+  "automatic updates",
+  "phone security",
+  "cyber security",
+  "tech tips"
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "format": "long",
+ "title": "6 Signs an Online Shop Is a Scam",
+ "hook": "Is this shop real?",
+ "scenes": [
+  {
+   "text": "Fake online shops are getting harder to spot, especially around big sales.",
+   "keyword": "FAKE SHOPS",
+   "queries": [
+    "person shopping online on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Sign one: prices that are far too good to be true.",
+   "keyword": "TOO GOOD TO BE TRUE",
+   "queries": [
+    "price tags in store",
+    "shopping"
+   ]
+  },
+  {
+   "text": "Sign two: a brand-new website with no real history or reviews elsewhere.",
+   "keyword": "NO HISTORY",
+   "queries": [
+    "person browsing internet on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Search the shop's name plus the word scam or reviews.",
+   "keyword": "SEARCH IT",
+   "queries": [
+    "hands typing on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Sign three: no real address, phone number or returns policy.",
+   "keyword": "NO CONTACT DETAILS",
+   "queries": [
+    "man reading laptop screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Sign four: it only accepts bank transfer, crypto or gift cards.",
+   "keyword": "ODD PAYMENTS",
+   "queries": [
+    "credit card and phone on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Sign five: countdown timers pushing you to buy right now.",
+   "keyword": "FAKE URGENCY",
+   "queries": [
+    "clock ticking close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Sign six: spelling mistakes and a web address that doesn't match the brand.",
+   "keyword": "WRONG ADDRESS",
+   "queries": [
+    "laptop browser close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Pay by credit card or a trusted payment service, which can offer extra protection.",
+   "keyword": "PAY SAFELY",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "If something feels off, close the tab. There's always another deal.",
+   "keyword": "CLOSE THE TAB",
+   "queries": [
+    "person closing laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Share this with someone who loves a bargain.",
+   "keyword": "SHARE IT",
+   "queries": [
+    "friends looking at phone together",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Follow AiLeap to stay safe online.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "Six warning signs of a fake online shop: unreal prices, no history, no contact details, odd payment methods, fake urgency and mismatched web addresses. Pay with protected methods. #Scams #OnlineShopping #OnlineSafety",
+ "tags": [
+  "fake online shop",
+  "online shopping scam",
+  "scam website",
+  "shopping safety",
+  "online safety",
+  "scam awareness"
+ ]
+}

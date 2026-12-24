@@ -1,0 +1,86 @@
+{
+ "format": "short",
+ "title": "AI chatbots make things up. Here's how to check",
+ "hook": "AI can be confidently wrong",
+ "scenes": [
+  {
+   "text": "AI chatbots can sound sure and still be completely wrong.",
+   "keyword": "CONFIDENTLY WRONG",
+   "queries": [
+    "person typing on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "They predict likely words. They don't look facts up by default.",
+   "keyword": "PREDICTING WORDS",
+   "queries": [
+    "laptop screen close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "So for anything important, ask for its sources.",
+   "keyword": "ASK FOR SOURCES",
+   "queries": [
+    "hands typing on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Then open those sources and check they say the same thing.",
+   "keyword": "OPEN THEM",
+   "queries": [
+    "woman reading on laptop at kitchen table",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Some sources may not exist at all.",
+   "keyword": "MAY NOT EXIST",
+   "queries": [
+    "man looking confused at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "For health, money or legal questions, check with a real expert.",
+   "keyword": "ASK AN EXPERT",
+   "queries": [
+    "doctor talking to patient",
+    "people in office"
+   ]
+  },
+  {
+   "text": "Use AI for a first draft, not the final word.",
+   "keyword": "FIRST DRAFT ONLY",
+   "queries": [
+    "person writing notes at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Follow for more simple AI tips.",
+   "keyword": "FOLLOW",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "AI chatbots can produce confident but wrong answers (sometimes called hallucinations). Ask for sources, open them, and check important answers with an expert. #Shorts #AI #FactCheck",
+ "tags": [
+  "AI hallucinations",
+  "fact check",
+  "AI chatbot",
+  "AI tips",
+  "ChatGPT"
+ ]
+}

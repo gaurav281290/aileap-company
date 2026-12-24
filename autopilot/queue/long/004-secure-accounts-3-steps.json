@@ -1,0 +1,124 @@
+{
+ "format": "long",
+ "title": "Secure Your Online Accounts in 3 Steps (15 Minutes)",
+ "hook": "3 steps, 15 minutes",
+ "scenes": [
+  {
+   "text": "Most account hacks use simple tricks. Here are three steps that block most of them.",
+   "keyword": "THREE STEPS",
+   "queries": [
+    "person using laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Step one: use a password manager.",
+   "keyword": "1. PASSWORD MANAGER",
+   "queries": [
+    "hands typing on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Your phone or browser has one built in, and it creates a unique password for every site.",
+   "keyword": "UNIQUE PASSWORDS",
+   "queries": [
+    "typing on laptop keyboard close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Start with your main email, because it can reset all your other accounts.",
+   "keyword": "EMAIL FIRST",
+   "queries": [
+    "woman reading email on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Step two: turn on two-step verification.",
+   "keyword": "2. TWO-STEP",
+   "queries": [
+    "person using smartphone close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "An authenticator app or a passkey is stronger than text message codes.",
+   "keyword": "APP OR PASSKEY",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Save your backup codes somewhere safe and offline.",
+   "keyword": "BACKUP CODES",
+   "queries": [
+    "writing in notebook at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Step three: turn on automatic updates on your phone and computer.",
+   "keyword": "3. AUTO UPDATES",
+   "queries": [
+    "laptop screen close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Updates close security holes that criminals already know about.",
+   "keyword": "CLOSE THE HOLES",
+   "queries": [
+    "person using laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Do email and banking today, and the rest over the next week.",
+   "keyword": "EMAIL AND BANK TODAY",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Fifteen minutes now can save you weeks of trouble later.",
+   "keyword": "15 MINUTES",
+   "queries": [
+    "clock ticking close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Follow AiLeap for more simple ways to stay safe online.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "Three steps that block most account takeovers: a password manager, two-step verification (authenticator app or passkey), and automatic updates. Start with email and banking. #CyberSecurity #Passwords #TechTips",
+ "tags": [
+  "account security",
+  "password manager",
+  "two factor authentication",
+  "passkeys",
+  "cyber security",
+  "tech tips"
+ ]
+}

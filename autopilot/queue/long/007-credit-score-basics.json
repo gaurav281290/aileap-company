@@ -1,0 +1,124 @@
+{
+ "format": "long",
+ "title": "What Actually Moves Your Credit Score",
+ "hook": "What moves your credit score",
+ "scenes": [
+  {
+   "text": "Your credit score affects loans, rent and sometimes even phone contracts.",
+   "keyword": "CREDIT SCORE",
+   "queries": [
+    "person using calculator at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Scoring systems differ by country, but a few habits matter almost everywhere.",
+   "keyword": "HABITS MATTER",
+   "queries": [
+    "man reviewing documents beside laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "The biggest one: paying on time, every time.",
+   "keyword": "PAY ON TIME",
+   "queries": [
+    "woman paying bills on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Set up automatic minimum payments so you never miss one.",
+   "keyword": "AUTOPAY MINIMUM",
+   "queries": [
+    "hands using smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Next: how much of your credit limit you use.",
+   "keyword": "HOW MUCH YOU USE",
+   "queries": [
+    "credit card and phone on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Using a small share of your limit usually looks better than maxing it out.",
+   "keyword": "KEEP IT LOW",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Older accounts help too, so think before closing your oldest card.",
+   "keyword": "KEEP OLD ACCOUNTS",
+   "queries": [
+    "wallet with cards on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Applying for lots of new credit at once can lower your score for a while.",
+   "keyword": "FEWER APPLICATIONS",
+   "queries": [
+    "person filling form on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Check your credit report for mistakes. Many countries let you see it free.",
+   "keyword": "CHECK FOR MISTAKES",
+   "queries": [
+    "man reading laptop screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "If something is wrong, you can dispute it with the credit bureau.",
+   "keyword": "DISPUTE ERRORS",
+   "queries": [
+    "man on phone call at home",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "This is general information, not financial advice.",
+   "keyword": "NOT ADVICE",
+   "queries": [
+    "person using laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Follow AiLeap for money basics, explained simply.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "The habits that matter most for credit scores in most systems: on-time payments, low credit use, account age, few new applications, and checking your report for errors. Rules vary by country. General information, not financial advice. #CreditScore #MoneyTips #PersonalFinance",
+ "tags": [
+  "credit score",
+  "credit report",
+  "improve credit score",
+  "personal finance",
+  "money tips",
+  "credit card tips"
+ ]
+}

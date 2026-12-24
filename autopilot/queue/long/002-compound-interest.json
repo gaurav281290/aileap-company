@@ -1,0 +1,123 @@
+{
+ "format": "long",
+ "title": "Compound Interest Explained in One Minute",
+ "hook": "Money that grows on itself",
+ "scenes": [
+  {
+   "text": "Compound interest is the idea that your money can earn money, and then that money earns money too.",
+   "keyword": "MONEY EARNS MONEY",
+   "queries": [
+    "coins in jar on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Say you save one hundred dollars and it grows five percent in a year.",
+   "keyword": "100 DOLLARS, 5%",
+   "queries": [
+    "person using calculator at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "You now have one hundred and five.",
+   "keyword": "NOW 105",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Next year, the five percent applies to one hundred and five, not one hundred.",
+   "keyword": "GROWTH ON GROWTH",
+   "queries": [
+    "man using calculator beside laptop at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "That small difference keeps getting bigger every year.",
+   "keyword": "IT SNOWBALLS",
+   "queries": [
+    "snowball rolling in snow",
+    "winter snow"
+   ]
+  },
+  {
+   "text": "A quick shortcut is the rule of 72: divide 72 by the yearly rate.",
+   "keyword": "RULE OF 72",
+   "queries": [
+    "person writing notes at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "At six percent, money roughly doubles in about twelve years.",
+   "keyword": "DOUBLES IN ~12",
+   "queries": [
+    "person using calculator at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "The same maths works against you on debt, like credit cards.",
+   "keyword": "WORKS ON DEBT TOO",
+   "queries": [
+    "credit card and phone on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "That's why paying off high interest debt early matters so much.",
+   "keyword": "PAY DEBT EARLY",
+   "queries": [
+    "woman paying bills on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Real returns go up and down, and nothing here is guaranteed.",
+   "keyword": "NOT GUARANTEED",
+   "queries": [
+    "stock market chart on screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "This is general information, not financial advice.",
+   "keyword": "NOT ADVICE",
+   "queries": [
+    "man reviewing documents beside laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Follow AiLeap for more money ideas explained simply.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "Compound interest in plain English, with a simple example and the rule of 72 (72 / rate = rough years to double). The same effect makes high-interest debt grow. General information, not financial advice. #MoneyTips #CompoundInterest #PersonalFinance",
+ "tags": [
+  "compound interest",
+  "rule of 72",
+  "saving money",
+  "personal finance",
+  "money explained",
+  "investing basics"
+ ]
+}

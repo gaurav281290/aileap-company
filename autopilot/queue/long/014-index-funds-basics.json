@@ -1,0 +1,123 @@
+{
+ "format": "long",
+ "title": "What Is an Index Fund? Explained Simply",
+ "hook": "What is an index fund?",
+ "scenes": [
+  {
+   "text": "You've probably heard people say just buy index funds. But what is an index fund?",
+   "keyword": "INDEX FUNDS?",
+   "queries": [
+    "person using laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "An index is a list of companies, like the biggest companies on a stock market.",
+   "keyword": "A LIST OF COMPANIES",
+   "queries": [
+    "stock market chart on screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "An index fund buys small pieces of every company on that list.",
+   "keyword": "SMALL PIECES OF ALL",
+   "queries": [
+    "man reviewing documents beside laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "So instead of betting on one company, you own a slice of hundreds.",
+   "keyword": "A SLICE OF HUNDREDS",
+   "queries": [
+    "city skyline office buildings",
+    "people walking city"
+   ]
+  },
+  {
+   "text": "That spreads out risk, though the whole market can still fall.",
+   "keyword": "SPREADS RISK",
+   "queries": [
+    "person thinking at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Index funds don't try to beat the market. They try to match it.",
+   "keyword": "MATCH THE MARKET",
+   "queries": [
+    "woman reading on laptop at kitchen table",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Because no one is picking stocks, fees are often low.",
+   "keyword": "LOW FEES",
+   "queries": [
+    "person using calculator at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Fees matter, because they come out every year.",
+   "keyword": "FEES ADD UP",
+   "queries": [
+    "coins in jar on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Prices go up and down, so most people think of them as long-term holdings.",
+   "keyword": "LONG TERM",
+   "queries": [
+    "person marking calendar at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Rules, taxes and products differ by country, so do your own research.",
+   "keyword": "DO YOUR RESEARCH",
+   "queries": [
+    "man reading laptop screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "This is general information, not financial advice.",
+   "keyword": "NOT ADVICE",
+   "queries": [
+    "man using calculator beside laptop at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Follow AiLeap for money basics, explained simply.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "Index funds in plain English: a fund that holds every company in an index, spreading risk and usually charging low fees. Values go up and down. General information, not financial advice. #Investing #IndexFunds #PersonalFinance",
+ "tags": [
+  "index fund",
+  "investing for beginners",
+  "stock market basics",
+  "ETF",
+  "personal finance",
+  "money explained"
+ ]
+}

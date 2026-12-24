@@ -1,0 +1,123 @@
+{
+ "format": "long",
+ "title": "How AI Chatbots Actually Work (and Why They Get Things Wrong)",
+ "hook": "How chatbots really work",
+ "scenes": [
+  {
+   "text": "AI chatbots can write emails, explain homework and plan trips. But how do they actually work?",
+   "keyword": "HOW DO THEY WORK?",
+   "queries": [
+    "person typing on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "At their core, they are prediction machines.",
+   "keyword": "PREDICTION MACHINES",
+   "queries": [
+    "laptop screen close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "They were trained on huge amounts of text to guess which word comes next.",
+   "keyword": "GUESS THE NEXT WORD",
+   "queries": [
+    "library books shelves",
+    "person reading book"
+   ]
+  },
+  {
+   "text": "Your question becomes the start of a passage, and the model keeps writing.",
+   "keyword": "KEEPS WRITING",
+   "queries": [
+    "hands typing on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Because it learned patterns from so much writing, the answers sound fluent and confident.",
+   "keyword": "FLUENT",
+   "queries": [
+    "woman reading on laptop at kitchen table",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "But sounding right and being right are different things.",
+   "keyword": "SOUNDING RIGHT",
+   "queries": [
+    "man looking confused at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "When a model doesn't know, it can still produce a likely-sounding answer. That's called a hallucination.",
+   "keyword": "HALLUCINATION",
+   "queries": [
+    "laptop screen warning dark room",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Many chatbots can now search the web, which helps, but they can still misread what they find.",
+   "keyword": "WEB SEARCH HELPS",
+   "queries": [
+    "person browsing internet on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "So use them for drafts, ideas and explanations.",
+   "keyword": "DRAFTS AND IDEAS",
+   "queries": [
+    "person writing notes at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "And check facts, numbers and quotes before you rely on them.",
+   "keyword": "CHECK FACTS",
+   "queries": [
+    "man reviewing documents beside laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Keep private details like passwords and ID numbers out of your chats.",
+   "keyword": "KEEP IT PRIVATE",
+   "queries": [
+    "typing on laptop keyboard close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Follow AiLeap for simple explanations of the tech changing everyday life.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "A plain-English look at how AI chatbots work: they predict likely next words from patterns in training text, which is why they can sound confident and still be wrong. Use them for drafts and check facts. #AI #ChatGPT #TechExplained",
+ "tags": [
+  "how AI works",
+  "AI chatbot",
+  "large language model",
+  "AI hallucination",
+  "ChatGPT explained",
+  "tech explained"
+ ]
+}

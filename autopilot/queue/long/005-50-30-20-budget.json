@@ -1,0 +1,122 @@
+{
+ "format": "long",
+ "title": "The 50/30/20 Budget: The Simplest Way to Start",
+ "hook": "The 50/30/20 rule",
+ "scenes": [
+  {
+   "text": "If budgeting feels overwhelming, start with one simple rule: fifty, thirty, twenty.",
+   "keyword": "50 / 30 / 20",
+   "queries": [
+    "person using calculator at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Take your monthly income after tax.",
+   "keyword": "AFTER-TAX INCOME",
+   "queries": [
+    "man reviewing documents beside laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "About fifty percent goes to needs: rent, bills, food and transport.",
+   "keyword": "50% NEEDS",
+   "queries": [
+    "woman paying bills on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "About thirty percent goes to wants: eating out, hobbies, streaming.",
+   "keyword": "30% WANTS",
+   "queries": [
+    "friends eating at restaurant",
+    "people in cafe"
+   ]
+  },
+  {
+   "text": "And about twenty percent goes to savings and paying down debt.",
+   "keyword": "20% SAVE",
+   "queries": [
+    "coins in jar on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Your numbers won't fit perfectly, and that's fine.",
+   "keyword": "IT WON'T BE PERFECT",
+   "queries": [
+    "person thinking at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "In expensive cities, needs may take more. Then trim the wants first.",
+   "keyword": "TRIM WANTS FIRST",
+   "queries": [
+    "city apartment window",
+    "people walking city"
+   ]
+  },
+  {
+   "text": "Look at last month's bank statement and sort each spend into the three groups.",
+   "keyword": "SORT LAST MONTH",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Then set an automatic transfer for your savings on payday.",
+   "keyword": "AUTOMATE SAVING",
+   "queries": [
+    "hands using smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Check in once a month and adjust.",
+   "keyword": "CHECK MONTHLY",
+   "queries": [
+    "person marking calendar at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "This is general information, not financial advice.",
+   "keyword": "NOT ADVICE",
+   "queries": [
+    "man using calculator beside laptop at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Follow AiLeap for more money basics, explained simply.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "The 50/30/20 budget: roughly 50% needs, 30% wants, 20% savings and debt payments, from after-tax income. Adjust to your situation. General information, not financial advice. #Budgeting #MoneyTips #PersonalFinance",
+ "tags": [
+  "50 30 20 rule",
+  "budgeting",
+  "budget for beginners",
+  "saving money",
+  "personal finance",
+  "money tips"
+ ]
+}

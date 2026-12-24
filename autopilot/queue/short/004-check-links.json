@@ -1,0 +1,87 @@
+{
+ "format": "short",
+ "title": "Before you tap that link, do this one thing",
+ "hook": "Check the link first",
+ "scenes": [
+  {
+   "text": "A message says your parcel is stuck. Tap the link to fix it.",
+   "keyword": "PARCEL STUCK?",
+   "queries": [
+    "woman reading text message on phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "That's one of the most common scams there is.",
+   "keyword": "COMMON SCAM",
+   "queries": [
+    "person looking worried at phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "On a computer, hover over the link and read the real address.",
+   "keyword": "HOVER FIRST",
+   "queries": [
+    "hand using computer mouse close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "On a phone, press and hold to preview it without opening.",
+   "keyword": "PRESS AND HOLD",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Look at the part just before .com. Does it match the company?",
+   "keyword": "CHECK THE NAME",
+   "queries": [
+    "man reading smartphone at home",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "When in doubt, don't tap. Open the company's app or website yourself.",
+   "keyword": "GO DIRECT",
+   "queries": [
+    "person using laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Real companies won't rush you with a countdown.",
+   "keyword": "NO RUSH",
+   "queries": [
+    "clock ticking close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Share this with someone who needs it.",
+   "keyword": "SHARE THIS",
+   "queries": [
+    "friends looking at phone together",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  }
+ ],
+ "description": "Scam texts and emails push you to tap fast. Preview the link first (hover on a computer, press and hold on a phone), or go to the company's app or site yourself. #Shorts #Scams #OnlineSafety",
+ "tags": [
+  "phishing",
+  "scam text",
+  "parcel scam",
+  "online safety",
+  "cyber security"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "format": "short",
+ "title": "AI can copy a voice. Your family needs a safe word",
+ "hook": "AI can copy your voice",
+ "scenes": [
+  {
+   "text": "A call comes in. It sounds exactly like your child, asking for money.",
+   "keyword": "SOUNDS LIKE FAMILY",
+   "queries": [
+    "woman answering phone worried",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Today, AI tools can copy a voice from a short clip online.",
+   "keyword": "VOICE CLONING",
+   "queries": [
+    "sound waves on computer screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "So agree on a family safe word now, before you ever need it.",
+   "keyword": "SAFE WORD",
+   "queries": [
+    "family talking at kitchen table",
+    "family at home"
+   ]
+  },
+  {
+   "text": "Pick something easy to remember but never posted online.",
+   "keyword": "NEVER POSTED",
+   "queries": [
+    "writing in notebook at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "If a caller asks for urgent money, ask for the word.",
+   "keyword": "ASK FOR IT",
+   "queries": [
+    "man on phone call at home",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "No word? Hang up and call them back on their usual number.",
+   "keyword": "HANG UP, CALL BACK",
+   "queries": [
+    "finger tapping phone screen",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "It takes one dinner conversation to set up.",
+   "keyword": "ONE CONVERSATION",
+   "queries": [
+    "family eating dinner together",
+    "family at home"
+   ]
+  },
+  {
+   "text": "Share this with your family group chat.",
+   "keyword": "SHARE IT",
+   "queries": [
+    "friends looking at phone together",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  }
+ ],
+ "description": "Voice-cloning scams use AI to imitate a relative asking for urgent money. Agree on a family safe word and always call back on a number you know. #Shorts #AI #Scams",
+ "tags": [
+  "AI voice scam",
+  "voice cloning",
+  "family safe word",
+  "scam awareness",
+  "AI safety"
+ ]
+}

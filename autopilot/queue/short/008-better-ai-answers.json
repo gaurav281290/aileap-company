@@ -1,0 +1,87 @@
+{
+ "format": "short",
+ "title": "Get better answers from AI with this 3-part trick",
+ "hook": "Better AI answers",
+ "scenes": [
+  {
+   "text": "Short questions get short, generic answers from AI chatbots.",
+   "keyword": "GENERIC ANSWERS",
+   "queries": [
+    "person typing on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Try adding three things.",
+   "keyword": "THREE THINGS",
+   "queries": [
+    "hands typing on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "One: who you are. I'm a nurse planning a weekly budget.",
+   "keyword": "WHO YOU ARE",
+   "queries": [
+    "woman using laptop at kitchen table",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Two: what you want. A simple plan for food and transport.",
+   "keyword": "WHAT YOU WANT",
+   "queries": [
+    "woman writing notes at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Three: the format. A short table with five rows.",
+   "keyword": "THE FORMAT",
+   "queries": [
+    "laptop screen close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Then ask it to check its work and list anything it's unsure about.",
+   "keyword": "CHECK ITS WORK",
+   "queries": [
+    "man reading laptop screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "And never paste passwords or private details into a chatbot.",
+   "keyword": "NO PRIVATE DETAILS",
+   "queries": [
+    "typing on laptop keyboard close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Follow for more simple AI tips.",
+   "keyword": "FOLLOW",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "A simple prompt pattern for AI chatbots: say who you are, what you want, and the format you need. Ask it to flag what it's unsure about, and keep private details out. #Shorts #AI #ChatGPT",
+ "tags": [
+  "AI tips",
+  "prompt tips",
+  "ChatGPT",
+  "AI chatbot",
+  "productivity"
+ ]
+}

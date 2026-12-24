@@ -1,0 +1,87 @@
+{
+ "format": "short",
+ "title": "Turn on this bank alert and catch fraud fast",
+ "hook": "Catch card fraud fast",
+ "scenes": [
+  {
+   "text": "Most people find card fraud weeks later, on their statement.",
+   "keyword": "WEEKS LATER",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "You can know within seconds instead.",
+   "keyword": "WITHIN SECONDS",
+   "queries": [
+    "phone notification close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Open your bank's app and find notifications or alerts.",
+   "keyword": "FIND ALERTS",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Turn on an alert for every card payment.",
+   "keyword": "EVERY PAYMENT",
+   "queries": [
+    "finger tapping phone screen",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Also turn on alerts for logins and new devices.",
+   "keyword": "LOGIN ALERTS",
+   "queries": [
+    "hands using smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "If you see a charge you don't know, freeze the card in the app.",
+   "keyword": "FREEZE THE CARD",
+   "queries": [
+    "credit card and phone on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Then call the number on the back of your card.",
+   "keyword": "CALL THE BANK",
+   "queries": [
+    "man on phone call at home",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Follow for more money tips that take one minute.",
+   "keyword": "FOLLOW",
+   "queries": [
+    "person smiling at smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  }
+ ],
+ "description": "Turn on instant payment and login alerts in your bank app so you spot fraud right away. Freeze the card in the app and call the number on the back of your card. #Shorts #MoneyTips #Fraud",
+ "tags": [
+  "bank alerts",
+  "card fraud",
+  "money tips",
+  "online banking",
+  "personal finance"
+ ]
+}

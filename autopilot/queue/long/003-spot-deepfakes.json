@@ -1,0 +1,124 @@
+{
+ "format": "long",
+ "title": "How to Spot a Deepfake Video",
+ "hook": "Is that video real?",
+ "scenes": [
+  {
+   "text": "AI can now make fake videos of real people saying things they never said.",
+   "keyword": "DEEPFAKES",
+   "queries": [
+    "person watching video on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "They're getting better, so looking for glitches alone isn't enough.",
+   "keyword": "GLITCHES AREN'T ENOUGH",
+   "queries": [
+    "man looking confused at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Still, watch for odd blinking, blurry edges around the face and mouths that don't match the words.",
+   "keyword": "WATCH THE FACE",
+   "queries": [
+    "close up of face on screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Listen for flat, robotic tone or strange pauses.",
+   "keyword": "LISTEN CLOSELY",
+   "queries": [
+    "person wearing headphones at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "But the best test is the source, not the pixels.",
+   "keyword": "CHECK THE SOURCE",
+   "queries": [
+    "woman reading on laptop at kitchen table",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Who posted it first? Is it on the person's official account?",
+   "keyword": "WHO POSTED IT?",
+   "queries": [
+    "hands using smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Search for the story on trusted news sites.",
+   "keyword": "SEARCH THE NEWS",
+   "queries": [
+    "person browsing internet on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "If only one viral account has it, be careful.",
+   "keyword": "ONLY ONE ACCOUNT?",
+   "queries": [
+    "person scrolling phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Be extra wary of videos asking for money or urgent action.",
+   "keyword": "MONEY OR URGENCY",
+   "queries": [
+    "credit card and phone on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Pause before you share. Sharing is how fakes spread.",
+   "keyword": "PAUSE BEFORE SHARING",
+   "queries": [
+    "finger tapping phone screen",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "When unsure, don't share it.",
+   "keyword": "UNSURE? DON'T SHARE",
+   "queries": [
+    "person putting phone down on table",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Follow AiLeap to stay a step ahead of AI tricks.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "How to judge whether a video might be an AI deepfake: watch the face and voice, but above all check where it came from and whether trusted outlets report it. Pause before sharing. #AI #Deepfake #OnlineSafety",
+ "tags": [
+  "deepfake",
+  "spot a deepfake",
+  "AI video",
+  "fake news",
+  "online safety",
+  "AI explained"
+ ]
+}

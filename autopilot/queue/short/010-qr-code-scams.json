@@ -1,0 +1,85 @@
+{
+ "format": "short",
+ "title": "That QR code on the parking meter might be a scam",
+ "hook": "Check before you scan",
+ "scenes": [
+  {
+   "text": "QR codes are everywhere now: menus, posters, parking meters.",
+   "keyword": "QR CODES",
+   "queries": [
+    "scanning qr code with phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Scammers stick fake codes on top of real ones.",
+   "keyword": "FAKE STICKERS",
+   "queries": [
+    "close up sticker on sign",
+    "city street sign"
+   ]
+  },
+  {
+   "text": "The fake code opens a payment page that looks official.",
+   "keyword": "LOOKS OFFICIAL",
+   "queries": [
+    "person using phone outdoors",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Before you tap, read the web address your camera shows.",
+   "keyword": "READ THE ADDRESS",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "If it looks odd or misspelled, stop.",
+   "keyword": "LOOKS ODD? STOP",
+   "queries": [
+    "man looking worried at phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "For parking, use the official app or the address printed on the meter.",
+   "keyword": "OFFICIAL APP",
+   "queries": [
+    "parking meter street",
+    "people walking city"
+   ]
+  },
+  {
+   "text": "And never type card details on a page you reached by a sticker.",
+   "keyword": "NO CARD DETAILS",
+   "queries": [
+    "credit card and phone on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Share this before your next road trip.",
+   "keyword": "SHARE THIS",
+   "queries": [
+    "friends looking at phone together",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  }
+ ],
+ "description": "Fake QR stickers can send you to scam payment pages. Read the address before you open it and pay through official apps or websites. #Shorts #Scams #QRCode",
+ "tags": [
+  "QR code scam",
+  "parking scam",
+  "online safety",
+  "scam awareness",
+  "tech tips"
+ ]
+}

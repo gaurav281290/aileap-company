@@ -1,0 +1,123 @@
+{
+ "format": "long",
+ "title": "Your Bank Will Never Ask You This on the Phone",
+ "hook": "Your bank won't ask this",
+ "scenes": [
+  {
+   "text": "A caller says they're from your bank's fraud team. Your account is at risk.",
+   "keyword": "FRAUD TEAM?",
+   "queries": [
+    "man on phone call at home",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "They know your name, and maybe your card's last digits.",
+   "keyword": "THEY KNOW YOUR NAME",
+   "queries": [
+    "credit card and phone on table",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Then they ask for the code just sent to your phone.",
+   "keyword": "THE CODE",
+   "queries": [
+    "phone notification close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "That code is the key to your account. Never share it.",
+   "keyword": "NEVER SHARE IT",
+   "queries": [
+    "hands holding smartphone close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Banks don't ask you to read out one-time codes, your PIN or your full password.",
+   "keyword": "NO CODES, NO PIN",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "They also won't ask you to move money to a safe account.",
+   "keyword": "NO SAFE ACCOUNT",
+   "queries": [
+    "person using calculator at desk",
+    "person using calculator at desk",
+    "woman checking banking app on smartphone"
+   ]
+  },
+  {
+   "text": "Caller ID can be faked, so a real-looking number proves nothing.",
+   "keyword": "CALLER ID CAN LIE",
+   "queries": [
+    "phone ringing on table",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Hang up, wait a minute, and call the number on the back of your card.",
+   "keyword": "HANG UP, CALL BACK",
+   "queries": [
+    "finger tapping phone screen",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "If you already shared something, call your bank right away and freeze your card in the app.",
+   "keyword": "ACT FAST",
+   "queries": [
+    "man looking worried at phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Scammers rely on panic. Slowing down is your best defence.",
+   "keyword": "SLOW DOWN",
+   "queries": [
+    "person sitting calmly with phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Share this with a parent or grandparent today.",
+   "keyword": "SHARE IT",
+   "queries": [
+    "family talking at kitchen table",
+    "family at home"
+   ]
+  },
+  {
+   "text": "Follow AiLeap to stay safe online.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "Bank impersonation scams: genuine banks don't ask for one-time codes, PINs or transfers to a 'safe account'. Hang up and call the number on your card. #Scams #FraudAwareness #MoneyTips",
+ "tags": [
+  "bank scam",
+  "phone scam",
+  "fraud awareness",
+  "safe account scam",
+  "scam calls",
+  "online safety"
+ ]
+}

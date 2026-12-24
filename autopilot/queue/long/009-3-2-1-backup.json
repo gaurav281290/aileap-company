@@ -1,0 +1,123 @@
+{
+ "format": "long",
+ "title": "The 3-2-1 Backup Rule: Never Lose Your Photos Again",
+ "hook": "Never lose your photos",
+ "scenes": [
+  {
+   "text": "Phones get lost, laptops break, and cloud accounts get locked. Your photos shouldn't depend on luck.",
+   "keyword": "DON'T RELY ON LUCK",
+   "queries": [
+    "family looking at photos on phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Experts use a simple rule called three, two, one.",
+   "keyword": "3 - 2 - 1",
+   "queries": [
+    "person using laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Three copies of anything important.",
+   "keyword": "3 COPIES",
+   "queries": [
+    "laptop and phone on desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "On two different kinds of storage, like your computer and an external drive.",
+   "keyword": "2 KINDS",
+   "queries": [
+    "external hard drive on desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "And one copy somewhere else, like a cloud service.",
+   "keyword": "1 OFFSITE",
+   "queries": [
+    "person browsing internet on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Start with what you can't replace: photos, documents, your work.",
+   "keyword": "WHAT MATTERS MOST",
+   "queries": [
+    "woman looking at photos on laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Turn on automatic phone backup to the cloud.",
+   "keyword": "AUTO BACKUP",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Once a month, copy your photos to an external drive.",
+   "keyword": "MONTHLY COPY",
+   "queries": [
+    "plugging cable into laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Keep that drive somewhere safe, away from your computer.",
+   "keyword": "KEEP IT APART",
+   "queries": [
+    "drawer at home",
+    "home interior"
+   ]
+  },
+  {
+   "text": "Then test it: open a few files from the backup.",
+   "keyword": "TEST IT",
+   "queries": [
+    "man reading laptop screen",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "A backup you've never tested is just a hope.",
+   "keyword": "TEST, DON'T HOPE",
+   "queries": [
+    "person using laptop at desk",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "Follow AiLeap for simple tech habits.",
+   "keyword": "FOLLOW AILEAP",
+   "queries": [
+    "person smiling at laptop",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  }
+ ],
+ "description": "The 3-2-1 backup rule: 3 copies, on 2 kinds of storage, 1 kept off-site (for example the cloud). Turn on automatic phone backup, copy to an external drive monthly, and test your backups. #Backup #TechTips #Photos",
+ "tags": [
+  "3-2-1 backup",
+  "backup photos",
+  "cloud backup",
+  "external hard drive",
+  "data backup",
+  "tech tips"
+ ]
+}

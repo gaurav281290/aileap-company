@@ -1,0 +1,87 @@
+{
+ "format": "short",
+ "title": "Is your phone backup actually on? Check in 10 seconds",
+ "hook": "Is your phone backed up?",
+ "scenes": [
+  {
+   "text": "If you lost your phone today, would your photos be gone?",
+   "keyword": "PHOTOS GONE?",
+   "queries": [
+    "woman looking worried at smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Open Settings and search for backup.",
+   "keyword": "SEARCH BACKUP",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "On iPhone it's iCloud Backup. On Android, look for Google backup.",
+   "keyword": "ICLOUD OR GOOGLE",
+   "queries": [
+    "hands holding smartphone close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Make sure it's switched on.",
+   "keyword": "SWITCH IT ON",
+   "queries": [
+    "finger tapping phone screen",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Then check the date of the last backup.",
+   "keyword": "LAST BACKUP DATE",
+   "queries": [
+    "man reading smartphone at home",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "If it says weeks ago, plug in, connect to Wi-Fi and back up now.",
+   "keyword": "BACK UP NOW",
+   "queries": [
+    "phone charging on table",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Ten seconds today can save years of memories.",
+   "keyword": "SAVE MEMORIES",
+   "queries": [
+    "family looking at photos on phone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Follow for one quick tech tip every day.",
+   "keyword": "FOLLOW",
+   "queries": [
+    "person smiling at smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  }
+ ],
+ "description": "Check that your phone backup is on and recent: Settings > search 'backup'. iPhone: iCloud Backup. Android: Google backup (menu names vary by phone). #Shorts #TechTips #Backup",
+ "tags": [
+  "phone backup",
+  "iCloud backup",
+  "Google backup",
+  "tech tips",
+  "smartphone tips"
+ ]
+}

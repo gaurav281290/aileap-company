@@ -1,0 +1,85 @@
+{
+ "format": "short",
+ "title": "Free Wi-Fi at the cafe? Read this before you log in",
+ "hook": "Free Wi-Fi? Wait.",
+ "scenes": [
+  {
+   "text": "Free Wi-Fi at a cafe or airport is handy.",
+   "keyword": "FREE WI-FI",
+   "queries": [
+    "man using laptop in cafe",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "But anyone can set up a network with a friendly name.",
+   "keyword": "FAKE NETWORKS",
+   "queries": [
+    "person using phone at cafe",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Check the exact network name with the staff.",
+   "keyword": "ASK THE STAFF",
+   "queries": [
+    "barista talking to customer cafe",
+    "people in cafe"
+   ]
+  },
+  {
+   "text": "Look for the padlock and https in the address bar.",
+   "keyword": "LOOK FOR HTTPS",
+   "queries": [
+    "laptop browser close up",
+    "person using laptop at desk",
+    "hands typing on laptop"
+   ]
+  },
+  {
+   "text": "For banking, switch to your phone's mobile data instead.",
+   "keyword": "USE MOBILE DATA",
+   "queries": [
+    "woman checking banking app on smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "Turn off auto-join, so your phone doesn't connect on its own.",
+   "keyword": "AUTO-JOIN OFF",
+   "queries": [
+    "thumb tapping smartphone screen close up",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  },
+  {
+   "text": "And forget the network when you leave.",
+   "keyword": "FORGET IT",
+   "queries": [
+    "person leaving cafe",
+    "people walking city"
+   ]
+  },
+  {
+   "text": "Follow for a new tech tip every day.",
+   "keyword": "FOLLOW",
+   "queries": [
+    "person smiling at smartphone",
+    "hands using smartphone",
+    "person using phone at home"
+   ]
+  }
+ ],
+ "description": "Simple public Wi-Fi habits: confirm the network name, look for https, use mobile data for banking, turn off auto-join and forget the network afterwards. #Shorts #WiFi #OnlineSafety",
+ "tags": [
+  "public wifi",
+  "wifi safety",
+  "travel tech",
+  "online safety",
+  "tech tips"
+ ]
+}
