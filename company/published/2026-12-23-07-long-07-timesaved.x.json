@@ -1,9 +1,10 @@
 {
  "x": {
-  "state": "failed",
-  "started": "2026-12-23T15:03:39+07:00",
-  "attempts": 1,
-  "finished": "2026-12-23T15:05:29+07:00",
-  "error": "Chrome file_upload not permitted for this MP4 (session read permission / auto-mode block); nothing posted"
+  "state": "done",
+  "started": "2026-12-25T00:47:47+07:00",
+  "attempts": 2,
+  "finished": "2026-12-25T00:49:06+07:00",
+  "error": null,
+  "url": "https://x.com/AiLeapPro/status/2136113485713183166"
  }
 }
