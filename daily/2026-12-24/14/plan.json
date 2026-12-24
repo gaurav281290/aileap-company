@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-24",
+ "videos": [
+  {
+   "slug": "short-14-iphone",
+   "format": "short",
+   "title": "New iPhone for Christmas? Check this one switch",
+   "hook": "New iPhone? Check this switch",
+   "scenes": [
+    {
+     "text": "Got an iPhone for Christmas? Check this one switch.",
+     "queries": [
+      "woman holding smartphone at home daylight",
+      "person using smartphone close up",
+      "hands using smartphone"
+     ],
+     "clip": "pixabay-130213"
+    },
+    {
+     "text": "It adds security if someone steals your iPhone and knows your passcode.",
+     "queries": [
+      "person typing passcode on smartphone at cafe",
+      "hands typing on smartphone",
+      "hands using smartphone"
+     ],
+     "keyword": "PASSCODE STOLEN?",
+     "clip": "coverr-3Q2MSuei4Q"
+    },
+    {
+     "text": "Open Settings, then tap Face ID and Passcode.",
+     "queries": [
+      "thumb tapping smartphone screen close up",
+      "hands using smartphone close up",
+      "hands using smartphone"
+     ],
+     "keyword": "OPEN SETTINGS",
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "Enter your passcode, open Stolen Device Protection, and check it's on.",
+     "queries": [
+      "hands typing on smartphone at table daylight",
+      "hands typing on smartphone",
+      "hands using smartphone"
+     ],
+     "keyword": "CHECK IT'S ON",
+     "clip": "pixabay-202987"
+    },
+    {
+     "text": "Away from familiar places, saved passwords require Face ID or Touch ID.",
+     "queries": [
+      "woman using smartphone on city street daylight",
+      "person using phone outdoors",
+      "hands using smartphone"
+     ],
+     "keyword": "FACE OR TOUCH",
+     "clip": "pixabay-133694"
+    },
+    {
+     "text": "Changing your Apple Account password there also takes a one-hour delay.",
+     "queries": [
+      "man scrolling smartphone at cafe table",
+      "person using phone at cafe",
+      "hands using smartphone"
+     ],
+     "keyword": "ONE-HOUR DELAY",
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "Want these protections at home too? Choose Always.",
+     "queries": [
+      "woman using smartphone on sofa at home",
+      "person using phone at home",
+      "hands using smartphone"
+     ],
+     "keyword": "CHOOSE ALWAYS",
+     "clip": "coverr-crGmQ4mJyY"
+    },
+    {
+     "text": "Was your switch already on? Tell us in the comments.",
+     "queries": [
+      "person typing message on smartphone close up",
+      "hands typing on smartphone",
+      "hands using smartphone"
+     ],
+     "keyword": "WAS IT ON?",
+     "clip": "coverr-m00wu00IWy"
+    }
+   ],
+   "description": "Check that Stolen Device Protection is on: Settings > Face ID & Passcode (Touch ID & Passcode on Touch ID models) > enter passcode > Stolen Device Protection. It adds security away from familiar places, but Apple Pay purchases can still use the passcode. Source: https://support.apple.com/en-us/120340 #Shorts #iPhone #PhoneSecurity #TechTips",
+   "tags": [
+    "iPhone",
+    "Stolen Device Protection",
+    "new iPhone",
+    "iPhone settings",
+    "phone security",
+    "Face ID",
+    "Christmas tech",
+    "tech tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/14/videos/short-14-iphone-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/14/videos/short-14-iphone.mp4",
+   "status": "rendered",
+   "hold": true
+  },
+  {
+   "slug": "long-14-401k",
+   "format": "long",
+   "title": "401(k) in 2027: About $981 a Paycheck to Max Out",
+   "hook": "About $981 per paycheck",
+   "scenes": [
+    {
+     "text": "Maxing a 401k in 2027 takes about $981 a paycheck.",
+     "queries": [
+      "person using laptop and calculator at desk",
+      "person using laptop at desk",
+      "person using laptop daylight"
+     ],
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "That assumes twenty-six equal paychecks, for US workers.",
+     "queries": [
+      "woman checking calendar and laptop at desk",
+      "person using laptop at desk",
+      "person using laptop daylight"
+     ],
+     "keyword": "26 PAYCHECKS",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "It's about $38 more per paycheck than the 2026 maximum.",
+     "queries": [
+      "man using calculator beside laptop at desk",
+      "person using laptop at desk",
+      "person using laptop daylight"
+     ],
+     "keyword": "$38 MORE",
+     "clip": "pixabay-129288"
+    },
+    {
+     "text": "The employee limit rises from $24,500 to $25,500 for 2027.",
+     "queries": [
+      "woman reading on laptop at kitchen table",
+      "person using laptop at desk",
+      "person using laptop daylight"
+     ],
+     "keyword": "$25,500",
+     "clip": "coverr-iR9wTrORoi"
+    },
+    {
+     "text": "Paid twenty-four times a year? It's about $1,062.50 per paycheck.",
+     "queries": [
+      "person typing on laptop with paperwork at desk",
+      "person using laptop at desk",
+      "person using laptop daylight"
+     ],
+     "keyword": "24 PAYCHECKS",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "Age fifty or older? Most plans allow $34,000 in total.",
+     "queries": [
+      "older man using laptop at kitchen table",
+      "mature woman using laptop",
+      "person using laptop daylight"
+     ],
+     "keyword": "AGE 50+",
+     "clip": "coverr-AkFsZzuUZK"
+    },
+    {
+     "text": "Ages sixty to sixty-three get a higher catch-up of $11,750.",
+     "queries": [
+      "older woman using laptop at desk",
+      "older couple using laptop at home",
+      "person using laptop daylight"
+     ],
+     "keyword": "AGES 60-63",
+     "clip": "pixabay-110272"
+    },
+    {
+     "text": "Your limit covers all your plans together, per calendar year.",
+     "queries": [
+      "man reviewing documents beside laptop at desk",
+      "person using laptop at desk",
+      "person using laptop daylight"
+     ],
+     "keyword": "ALL PLANS",
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "Employer match doesn't count toward that employee limit.",
+     "queries": [
+      "coworkers looking at laptop in office",
+      "person using laptop in office",
+      "person using laptop daylight"
+     ],
+     "keyword": "MATCH IS SEPARATE",
+     "clip": "pixabay-27091"
+    },
+    {
+     "text": "No need to max out. Do check your contribution percentage.",
+     "queries": [
+      "woman checking banking app on smartphone at desk",
+      "person using smartphone at desk",
+      "hands using smartphone"
+     ],
+     "keyword": "CHECK YOUR RATE",
+     "clip": "coverr-qABaEuomBs"
+    },
+    {
+     "text": "Is it high enough to get your full employer match?",
+     "queries": [
+      "man using calculator and phone at desk",
+      "hands using calculator",
+      "person at desk daylight"
+     ],
+     "keyword": "FULL MATCH?",
+     "clip": "coverr-d1TlvfGhEe"
+    },
+    {
+     "text": "Will you check it before your first paycheck of 2027?",
+     "queries": [
+      "person marking calendar at desk with laptop",
+      "person writing in planner at desk",
+      "person at desk daylight"
+     ],
+     "keyword": "BEFORE JANUARY",
+     "clip": "pixabay-4952"
+    }
+   ],
+   "description": "US only: the 401(k) employee limit is $25,500 for 2027, up from $24,500, or about $981 per paycheck over 26 equal paychecks (our math). Plans and match formulas vary, so check yours; this is not tax or financial advice. Source: https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500 #401k #Retirement #PersonalFinance #MoneyTips",
+   "tags": [
+    "401k",
+    "401k limit 2027",
+    "retirement savings",
+    "paycheck",
+    "employer match",
+    "catch-up contribution",
+    "personal finance",
+    "IRS"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/14/videos/long-14-401k-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/14/videos/long-14-401k.mp4",
+   "status": "rendered",
+   "hold": true
+  }
+ ]
+}
