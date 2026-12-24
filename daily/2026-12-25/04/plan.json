@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-25",
+ "videos": [
+  {
+   "slug": "short-04-glasses",
+   "format": "short",
+   "title": "New Meta Glasses? A Dutch Court Just Halted Their Sale",
+   "hook": "Netherlands court halts Meta glasses",
+   "scenes": [
+    {
+     "text": "A court just halted Meta glasses sales in the Netherlands.",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl",
+      "pixabay-736",
+      "pixabay-130645",
+      "pixabay-63239",
+      "coverr-BfEYeIMiL1",
+      "pixabay-47158"
+     ],
+     "queries": [
+      "woman holding smartphone at kitchen table daylight",
+      "hands scrolling smartphone at table daylight",
+      "hands holding smartphone daylight"
+     ],
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "The temporary ban covers Ray-Ban and Oakley models too.",
+     "queries": [
+      "man reading on laptop at desk daylight",
+      "woman using laptop at table daylight",
+      "person using laptop at desk daylight"
+     ],
+     "keyword": "TEMPORARY BAN",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "A consumer group and two foundations brought the case.",
+     "queries": [
+      "hands writing on paper at table daylight",
+      "woman writing notes at kitchen table",
+      "writing on paper daylight"
+     ],
+     "keyword": "WHO SUED",
+     "clip": "pixabay-87592"
+    },
+    {
+     "text": "The court found the recording light not reliable enough.",
+     "queries": [
+      "man wearing glasses outdoors daylight",
+      "man wearing eyeglasses looking at camera",
+      "person wearing glasses daylight"
+     ],
+     "keyword": "RECORDING LIGHT",
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "Meta will appeal, but the ban applies meanwhile.",
+     "queries": [
+      "two colleagues talking at table daylight",
+      "business people talking in meeting room",
+      "person using laptop at desk daylight"
+     ],
+     "keyword": "APPEAL COMING",
+     "clip": "pixabay-86866"
+    },
+    {
+     "text": "From January eighteenth, ignoring it costs one hundred thousand euros daily.",
+     "queries": [
+      "hands holding bank card and laptop at table",
+      "hands holding bank card daylight",
+      "hands holding credit card"
+     ],
+     "keyword": "DAILY FINES",
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "The court refused to order changes to pairs already sold.",
+     "queries": [
+      "woman wearing glasses at laptop daylight",
+      "woman wearing eyeglasses at desk",
+      "person wearing glasses daylight"
+     ],
+     "keyword": "ALREADY SOLD",
+     "clip": "pixabay-377601"
+    },
+    {
+     "text": "Own a pair? Check your Meta AI app's privacy settings.",
+     "queries": [
+      "woman tapping smartphone at kitchen table daylight",
+      "hands typing on smartphone at table daylight",
+      "hands holding smartphone daylight"
+     ],
+     "keyword": "CHECK SETTINGS",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "Would you wear a camera on your face daily?",
+     "queries": [
+      "young woman wearing glasses smiling daylight",
+      "woman putting on glasses",
+      "person wearing glasses daylight"
+     ],
+     "keyword": "WOULD YOU?",
+     "clip": "pixabay-132653"
+    }
+   ],
+   "description": "On December 24, an Amsterdam court ordered Meta to stop selling its camera glasses in the Netherlands. It is an interim ruling, Meta says it will appeal, and fines of EUR 100,000 a day, capped at EUR 10 million, apply from January 18 if Meta does not comply. #Shorts #Meta #SmartGlasses #Privacy",
+   "tags": [
+    "Meta glasses",
+    "Netherlands",
+    "smart glasses",
+    "Ray-Ban Meta",
+    "Oakley Meta",
+    "privacy",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/04/videos/short-04-glasses-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/04/videos/short-04-glasses.mp4",
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    4
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-04-paper",
+   "format": "long",
+   "title": "If Your Bank App Goes Down, What's on Paper? Canada's Checklist",
+   "hook": "Bank app down. What's on paper?",
+   "scenes": [
+    {
+     "text": "If your bank app went down tomorrow, what's on paper?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-34473",
+      "pixabay-8256"
+     ],
+     "queries": [
+      "woman holding smartphone at kitchen table daylight",
+      "hands holding smartphone at table daylight",
+      "hands holding smartphone daylight"
+     ],
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "Canada's cyber agency has a household checklist for disruptions like that.",
+     "queries": [
+      "woman reading on laptop at kitchen table daylight",
+      "man reading on laptop at home daylight",
+      "person using laptop at desk daylight"
+     ],
+     "keyword": "CANADA'S CHECKLIST",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Print your emergency contacts and your household's medical information.",
+     "queries": [
+      "hands writing list on paper at table daylight",
+      "woman writing on paper at kitchen table",
+      "writing on paper daylight"
+     ],
+     "keyword": "CONTACTS",
+     "clip": "pixabay-87592"
+    },
+    {
+     "text": "Add bank details, card phone numbers, insurance information and recent statements.",
+     "queries": [
+      "hands holding bank card and paper at table",
+      "hands holding bank card daylight",
+      "hands holding credit card"
+     ],
+     "keyword": "BANK INFO",
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "Include local maps, utility accounts and your service providers' contacts.",
+     "queries": [
+      "man writing on paper at kitchen table daylight",
+      "hands writing on paper at desk",
+      "writing on paper daylight"
+     ],
+     "keyword": "MAPS, UTILITIES",
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "Keep a small amount of emergency cash in small bills.",
+     "queries": [
+      "hands counting cash at table daylight",
+      "hands holding dollar bills",
+      "counting money"
+     ],
+     "keyword": "SMALL BILLS",
+     "clip": "pixabay-50628"
+    },
+    {
+     "text": "Pick an out-of-area contact and agree on a meeting place.",
+     "queries": [
+      "woman talking on phone at kitchen table daylight",
+      "man talking on phone at home daylight",
+      "hands holding smartphone daylight"
+     ],
+     "keyword": "MEETING PLACE",
+     "clip": "pixabay-86866"
+    },
+    {
+     "text": "Create a family safe word to verify urgent requests for money.",
+     "queries": [
+      "older woman answering phone call at kitchen table",
+      "woman talking on phone at home daylight",
+      "hands holding smartphone daylight"
+     ],
+     "keyword": "SAFE WORD",
+     "clip": "pixabay-130213"
+    },
+    {
+     "text": "On your phone, download offline maps and then test them.",
+     "queries": [
+      "hands tapping smartphone at kitchen table daylight",
+      "hands typing on smartphone close up daylight",
+      "hands holding smartphone daylight"
+     ],
+     "keyword": "OFFLINE MAPS",
+     "clip": "pixabay-736"
+    },
+    {
+     "text": "Store your papers somewhere safe and accessible, and review them regularly.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "older couple at kitchen table with papers",
+      "hands holding paper at table"
+     ],
+     "keyword": "REVIEW IT",
+     "clip": "pixabay-377601"
+    },
+    {
+     "text": "Which of these would you be missing tonight?",
+     "queries": [
+      "woman holding smartphone at kitchen table looking at screen",
+      "man holding smartphone at home",
+      "hands holding smartphone daylight"
+     ],
+     "keyword": "WHICH ONE?",
+     "clip": "pixabay-38084"
+    }
+   ],
+   "description": "A household backup checklist from the Canadian Centre for Cyber Security (updated December 15, 2026), for disruptions to banking, communications, utilities and other essential services. Print what you would need, keep it safe and review it regularly. #EmergencyPrep #CyberSecurity #MoneyTips #Productivity",
+   "tags": [
+    "paper backup",
+    "emergency checklist",
+    "cyber security",
+    "digital disruption",
+    "offline maps",
+    "family safe word",
+    "emergency cash",
+    "preparedness"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/04/videos/long-04-paper-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/04/videos/long-04-paper.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "6ddb1fec50cab0f81065ec736637e95a96d1a0c124a9ecf0518738cb2ad9bff1",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-25-04/long-04-paper.mp4"
+  }
+ ]
+}

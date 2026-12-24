@@ -138,3 +138,9 @@ Append-only. One row per job. Newest at the bottom.
 | 01:24 | 2026-12-25 scouts | three morning scouts | research | done: 1 idea passes all six questions (Dutch ban on Meta glasses sales; Q2, Q4, Q6 low), 4 labelled fallbacks after 1 send-back | company/scouts/2026-12-25.md |
 | 01:24 | 2026-12-25 scouts | growth notes | growth | done: no metrics, no double-down; Meta glasses first, paper backup as fallback second topic; flagged drafts still recorded | company/scouts/2026-12-25.md |
 | 01:24 | 2026-12-25 scouts | report | manager | done: no new Level 3 proposal | company/reports/2026-12-25-scouts.md |
+| 05:18 | 2026-12-25 04 production | trend check | research | done: Dutch court halts Meta glasses sales (short), paper backup checklist (long) | daily/2026-12-25/04/research.md |
+| 05:18 | 2026-12-25 04 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles under 70 chars, ~85/~111 words, figures match research.md; Manager reworded the short's title and first line) | daily/2026-12-25/04/plan.json |
+| 05:18 | 2026-12-25 04 production | native X post | writer | done: trend post ready; growth found no quote candidate | company/xposts/2026-12-25-04.json |
+| 05:18 | 2026-12-25 04 production | render | producer | partial: both rendered (8.79/8.85 MB; 40.0/54.5 s); long checked, 0 weak; short NOT checked, weak frame 4 after 2 re-render rounds; Manager viewed both sheets | daily/2026-12-25/04/videos/ |
+| 05:18 | 2026-12-25 04 production | run check | growth | done: no metrics, no double-down; 12-23 02 and 23 longs still YouTube drafts | company/published/ |
+| 05:18 | 2026-12-25 04 production | cut-short run check | manager | flagged: 2026-12-24 14 has both videos rendered, not checked, no asset_url; not re-rendered | daily/2026-12-24/14/ |
