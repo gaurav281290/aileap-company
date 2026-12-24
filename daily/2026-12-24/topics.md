@@ -18,3 +18,14 @@ X trends: trends24 returned 403. Google Trends rendered no trend list. Ranking r
 - Tesla delivers first private Cybercab, $29,990 plus $299 a month | TechCrunch (Dec 23) | https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/ | 3 | freshest AI story; no stock footage of the actual car
 - Cloudflare attack-response calls up 3,000% (company claim) | TechCrunch (Dec 23), aiweekly | https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/ | 2 | listed at 04:00, business audience
 - Altman proposes a federal AI agency | TechCrunch (Dec 23), aiweekly headline, not opened | https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/ | 1 | policy and politics adjacent, skipped
+
+# Topics — 2026-12-24 22:00 (+07)
+
+X trends: trends24 returned 403. Google Trends rendered no trend list. Ranking rests on sources and seasonal timing, not measured social trends.
+
+- New gadget free trials: find and cancel before they bill | seasonal; Apple page (Sept 29), Google Play Help, FTC | https://support.apple.com/en-us/118428 https://support.google.com/googleplay/answer/2476088?hl=en&co=GENIE.Platform%3DAndroid | 5 | money, every line filmable on a phone; evergreen facts; CHOSEN (short)
+- Gift phone for a kid: parental controls before Christmas | UK survey press (Dec 23), Apple page (Dec 14) | https://newsroom.ee.co.uk/ee-research-reveals-more-than-four-million-children-expected-to-face-serious-online-harms-or--privacy-risks-within-weeks-of-receiving-a-new-device-this-christmas https://support.apple.com/en-us/105121 | 5 | Christmas Eve timing, fresh data, phone settings; CHOSEN (long)
+- Android December Drop: Family Hub, tap to share, Photos video maker | Google blog (Dec 1), Android press | https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/ | 3 | filmable, but three weeks old and device limits vary
+- ChatGPT adds sound generation in Work and Codex (paid) | OpenAI release notes (Dec 23) | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | 2 | fresh, narrow paid audience
+- Brokers add AI trading bots, over 2M clients at four firms | aiweekly (Dec 24), Bloomberg headline only, not opened | https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom | 2 | unconfirmed here; close to the 12-20 Robinhood video
+- Microsoft reports an agentic attack on 25 banks | aiweekly (Dec 23) headline, not opened | https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/ | 2 | abstract, hard to film

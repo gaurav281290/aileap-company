@@ -1,0 +1,273 @@
+{
+ "date": "2026-12-24",
+ "videos": [
+  {
+   "slug": "short-22-trials",
+   "format": "short",
+   "title": "New phone free trials: find what will bill you",
+   "hook": "Free trials can bill you",
+   "scenes": [
+    {
+     "text": "A free trial on your new phone can bill you.",
+     "queries": [
+      "woman scrolling smartphone at home daylight",
+      "person using smartphone close up",
+      "hands using smartphone"
+     ],
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "On Google Play, you're charged automatically unless you cancel first.",
+     "queries": [
+      "hands holding credit card typing on laptop",
+      "hand holding credit card at payment terminal",
+      "hands using smartphone"
+     ],
+     "avoid": [
+      "pixabay-43238",
+      "pixabay-88686",
+      "coverr-UX8RDtp185",
+      "coverr-GbPUXbLrqX",
+      "pixabay-92480",
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "keyword": "AUTO CHARGE",
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "On Android, deleting the app doesn't cancel the subscription.",
+     "queries": [
+      "thumb swiping smartphone screen close up daylight",
+      "hands using smartphone close up",
+      "hands using smartphone"
+     ],
+     "keyword": "STILL BILLING",
+     "clip": "coverr-ZLQ7BlNLhU"
+    },
+    {
+     "text": "Open Google Play subscriptions, select it, and tap Cancel subscription.",
+     "queries": [
+      "thumb tapping smartphone screen close up",
+      "hands typing on smartphone",
+      "hands using smartphone"
+     ],
+     "keyword": "ON ANDROID",
+     "clip": "pixabay-214736"
+    },
+    {
+     "text": "On iPhone, open Settings, tap your name, then Subscriptions.",
+     "queries": [
+      "woman tapping smartphone on sofa daylight",
+      "person using phone at home",
+      "hands using smartphone"
+     ],
+     "keyword": "ON IPHONE",
+     "clip": "pixabay-154830"
+    },
+    {
+     "text": "Choose the trial, then tap Cancel Subscription.",
+     "queries": [
+      "hands holding smartphone close up",
+      "hands using smartphone"
+     ],
+     "keyword": "TAP CANCEL",
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "Apple says cancel at least twenty-four hours before trials end.",
+     "queries": [
+      "woman using smartphone at cafe daylight",
+      "hands holding smartphone close up",
+      "hands using smartphone"
+     ],
+     "keyword": "24 HOURS EARLY",
+     "clip": "coverr-71TgHjtXAc"
+    },
+    {
+     "text": "Not listed on iPhone? Search email for receipt from Apple.",
+     "queries": [
+      "hands typing on laptop keyboard",
+      "woman typing on laptop at home",
+      "hands using smartphone"
+     ],
+     "keyword": "CHECK EMAIL",
+     "clip": "coverr-moHzuZITXj"
+    },
+    {
+     "text": "Which trial will you check today, before it bills you?",
+     "queries": [
+      "woman holding smartphone in hand looking at screen daylight",
+      "person holding phone close up",
+      "hands using smartphone"
+     ],
+     "keyword": "WHICH TRIAL?",
+     "clip": "pixabay-38084"
+    }
+   ],
+   "description": "Check your subscriptions before a free trial ends: in Google Play on Android, or Settings > your name > Subscriptions on iPhone. Apple says to cancel at least 24 hours before a trial ends; subscriptions billed elsewhere may not appear in either list. Sources: https://support.google.com/googleplay/answer/7018481 https://support.apple.com/en-us/118428 #Shorts #FreeTrial #Subscriptions #TechTips",
+   "tags": [
+    "free trial",
+    "cancel subscription",
+    "Google Play subscriptions",
+    "iPhone subscriptions",
+    "new phone",
+    "Android tips",
+    "iPhone tips",
+    "save money"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/22/videos/short-22-trials-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/22/videos/short-22-trials.mp4",
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    7
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-22-kidphone",
+   "format": "long",
+   "title": "Gift phone for a kid? Set these parental controls",
+   "hook": "Kid's new phone? Set controls",
+   "scenes": [
+    {
+     "text": "UK survey: 72% of tech-gifting parents won't set controls before wrapping.",
+     "queries": [
+      "parent using smartphone at home daylight",
+      "person using smartphone close up",
+      "hands using smartphone"
+     ],
+     "clip": "coverr-uyN8uzbBmj"
+    },
+    {
+     "text": "Unwrapped an Android? Use the Family Link app on your phone.",
+     "queries": [
+      "hands holding smartphone close up",
+      "hands using smartphone"
+     ],
+     "avoid": [
+      "coverr-crGmQ4mJyY",
+      "pixabay-2294",
+      "coverr-3fJfi4ShuV",
+      "pixabay-11317",
+      "coverr-GbPUXbLrqX",
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "keyword": "FAMILY LINK",
+     "clip": "coverr-tPMKH7tziS"
+    },
+    {
+     "text": "Your child needs Android six or newer and a Google Account.",
+     "queries": [
+      "man typing on smartphone at kitchen table daylight",
+      "hands typing on smartphone",
+      "hands using smartphone"
+     ],
+     "keyword": "ANDROID 6+",
+     "clip": "coverr-3Q2MSuei4Q"
+    },
+    {
+     "text": "Pick your child, open Screen time, Time limits, then Daily limit.",
+     "queries": [
+      "adult thumb tapping smartphone screen close up",
+      "hands using smartphone close up",
+      "hands using smartphone"
+     ],
+     "keyword": "DAILY LIMIT",
+     "clip": "coverr-ZLQ7BlNLhU"
+    },
+    {
+     "text": "App limits lets you block apps, though some can't be blocked.",
+     "queries": [
+      "woman using smartphone at cafe daylight",
+      "hands holding smartphone close up",
+      "hands using smartphone"
+     ],
+     "keyword": "APP LIMITS",
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "Purchase approvals there only cover buys through Google Play billing.",
+     "queries": [
+      "man using smartphone at home daylight",
+      "person using phone at home",
+      "hands using smartphone"
+     ],
+     "keyword": "PLAY PURCHASES",
+     "clip": "pixabay-130650"
+    },
+    {
+     "text": "Family Link can't supervise iPhones, so use Apple's Screen Time.",
+     "queries": [
+      "woman holding smartphone at home looking at screen",
+      "person holding phone close up",
+      "hands using smartphone"
+     ],
+     "keyword": "GIFTING IPHONE?",
+     "clip": "pixabay-154830"
+    },
+    {
+     "text": "With your child in your Family group, open Settings, then Family.",
+     "queries": [
+      "man using smartphone at desk daylight",
+      "person using smartphone at table",
+      "hands using smartphone"
+     ],
+     "keyword": "OPEN SETTINGS",
+     "clip": "pixabay-212632"
+    },
+    {
+     "text": "Select your child, then turn on Screen Time Schedule.",
+     "queries": [
+      "close up finger tapping phone screen",
+      "hands typing on smartphone",
+      "hands using smartphone"
+     ],
+     "keyword": "SET SCHEDULE",
+     "clip": "pixabay-214736"
+    },
+    {
+     "text": "Then Apps and Websites, Restrictions, Ask to Buy, Require Purchase Approval.",
+     "queries": [
+      "man scrolling smartphone on sofa daylight",
+      "person using phone at home",
+      "hands using smartphone"
+     ],
+     "keyword": "ASK TO BUY",
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "Which control will you set up first on Christmas morning?",
+     "queries": [
+      "woman holding smartphone in hand near window daylight",
+      "person holding phone close up",
+      "hands using smartphone"
+     ],
+     "keyword": "WHICH FIRST?",
+     "clip": "pixabay-38084"
+    }
+   ],
+   "description": "Parental control setup steps for a gift Android phone or iPhone. Family Link needs parent and child in the same country; menus vary, and no control blocks everything. The 72% figure is from a Censuswide survey of 1,002 UK parents for EE. Sources: https://support.google.com/families/answer/7101025 https://support.apple.com/en-us/105121 https://newsroom.ee.co.uk/ee-research-reveals-more-than-four-million-children-expected-to-face-serious-online-harms-or--privacy-risks-within-weeks-of-receiving-a-new-device-this-christmas #ParentalControls #Android #iPhone #Parenting",
+   "tags": [
+    "parental controls",
+    "Family Link",
+    "iPhone Screen Time",
+    "Ask to Buy",
+    "kids first phone",
+    "Android setup",
+    "Christmas tech",
+    "parenting tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/22/videos/long-22-kidphone-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-24/22/videos/long-22-kidphone.mp4",
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    8
+   ],
+   "hold": true
+  }
+ ]
+}

@@ -129,3 +129,9 @@ Append-only. One row per job. Newest at the bottom.
 | 05:15 | 2026-12-24 04 production | render | producer | partial: both rendered (8.86/8.81 MB; voice 40.2/58.0 s); long checked, 0 weak; short NOT checked, weak frame 1 after 2 re-render rounds; Manager viewed both sheets | daily/2026-12-24/04/videos/ |
 | 05:15 | 2026-12-24 04 production | run check | growth | done: no metrics, no double-down; open drafts and failed X upload unchanged | company/published/ |
 | 05:15 | 2026-12-24 04 production | cut-short run check | manager | done: no run cut short before rendering in last 24 h; held shorts 12-23 07, 13, 23 are unchecked with no asset_url; not re-rendered | daily/2026-12-23/ |
+| 23:40 | 2026-12-24 22 production | trend check | research | done: find free trials before they bill (short), parental controls on a kid's gift phone (long) | daily/2026-12-24/22/research.md |
+| 23:40 | 2026-12-24 22 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles under 70 chars, ~85/~117 words, figures match research.md; Manager reworded one line in each video) | daily/2026-12-24/22/plan.json |
+| 23:40 | 2026-12-24 22 production | native X post | manager | skipped: hour 22 not an X-post hour | - |
+| 23:40 | 2026-12-24 22 production | render | producer | failed: both rendered (8.85/8.83 MB; voice 41.1/54.5 s) but neither passed; short weak frame 7, long weak frame 8, re-render rounds used up; Manager viewed both sheets | daily/2026-12-24/22/videos/ |
+| 23:40 | 2026-12-24 22 production | run check | growth | done: no metrics, no double-down; 12-24 04 long on YouTube, no X record yet; older drafts and failed X upload unchanged | company/published/ |
+| 23:40 | 2026-12-24 22 production | cut-short run check | manager | flagged: 2026-12-24 14 (cancelled) has both videos rendered, not checked, no asset_url; not re-rendered | daily/2026-12-24/14/ |
