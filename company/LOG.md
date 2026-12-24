@@ -135,3 +135,6 @@ Append-only. One row per job. Newest at the bottom.
 | 23:40 | 2026-12-24 22 production | render | producer | failed: both rendered (8.85/8.83 MB; voice 41.1/54.5 s) but neither passed; short weak frame 7, long weak frame 8, re-render rounds used up; Manager viewed both sheets | daily/2026-12-24/22/videos/ |
 | 23:40 | 2026-12-24 22 production | run check | growth | done: no metrics, no double-down; 12-24 04 long on YouTube, no X record yet; older drafts and failed X upload unchanged | company/published/ |
 | 23:40 | 2026-12-24 22 production | cut-short run check | manager | flagged: 2026-12-24 14 (cancelled) has both videos rendered, not checked, no asset_url; not re-rendered | daily/2026-12-24/14/ |
+| 01:24 | 2026-12-25 scouts | three morning scouts | research | done: 1 idea passes all six questions (Dutch ban on Meta glasses sales; Q2, Q4, Q6 low), 4 labelled fallbacks after 1 send-back | company/scouts/2026-12-25.md |
+| 01:24 | 2026-12-25 scouts | growth notes | growth | done: no metrics, no double-down; Meta glasses first, paper backup as fallback second topic; flagged drafts still recorded | company/scouts/2026-12-25.md |
+| 01:24 | 2026-12-25 scouts | report | manager | done: no new Level 3 proposal | company/reports/2026-12-25-scouts.md |
