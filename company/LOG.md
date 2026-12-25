@@ -156,3 +156,7 @@ Append-only. One row per job. Newest at the bottom.
 | 23:39 | 2026-12-25 23 production | render | producer | done: both rendered and checked (8.9/8.8 MB; voice 43.4/52.3 s), 0 weak frames; re-render rounds short 2, long 1; Manager viewed both sheets | daily/2026-12-25/23/videos/ |
 | 23:39 | 2026-12-25 23 production | run check | growth | done: no metrics, no double-down; 14:00 videos now on YouTube; 12-23 02 and 23 longs still drafts | company/published/ |
 | 23:39 | 2026-12-25 23 production | cut-short run check | manager | done: no run in last 24 h cut short before its frame check; held videos not re-rendered; older 12-24 14 run still unchecked with no asset_url | daily/2026-12-24/14/ |
+| 01:27 | 2026-12-26 scouts | three morning scouts | research | done: 1 idea passes all six questions (AirDrop flaw; Q2, Q4, Q6 low), 4 labelled fallbacks after 1 send-back | company/scouts/2026-12-26.md |
+| 01:27 | 2026-12-26 scouts | Level 2: topic rulings | manager | decided: AirDrop allowed (12-23 iOS 27.3.1 Short unpublished, did not cover AirDrop, research new Dec 24); Safari privacy switch may be the long, labelled fallback | company/reports/2026-12-26-scouts.md |
+| 01:27 | 2026-12-26 scouts | growth notes | growth | done: no metrics, no double-down; AirDrop first as Short; flagged drafts and missing X records | company/scouts/2026-12-26.md |
+| 01:27 | 2026-12-26 scouts | report | manager | done: no new Level 3 proposal | company/reports/2026-12-26-scouts.md |
