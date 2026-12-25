@@ -1,0 +1,48 @@
+[07:13:04] short-14-jobtext: voice 35.1s, 9 scenes
+[07:13:10] short-14-jobtext: scene 1: "woman reading text message on smartphone daylight" -> pixabay-204526
+[07:13:10] short-14-jobtext: scene 2: "man reading on laptop at kitchen table daylight" -> pixabay-203260
+[07:13:11] short-14-jobtext: scene 3: "woman typing on laptop at home daylight" -> pixabay-47140
+[07:13:12] short-14-jobtext: scene 4: "hands holding paper check at table daylight" -> pixabay-47551
+[07:13:13] short-14-jobtext: scene 5: "worried woman holding bank card and smartphone daylight" -> coverr-lUU3bmV8Uh
+[07:13:13] short-14-jobtext: scene 6: "man searching on laptop at desk daylight" -> pixabay-215751
+[07:13:14] short-14-jobtext: scene 7: "woman talking on phone at kitchen table daylight" -> pixabay-227112
+[07:13:15] short-14-jobtext: scene 8: "woman holding bank card while using laptop daylight" -> pixabay-269529
+[07:13:15] short-14-jobtext: scene 9: "young woman looking at smartphone outdoors daylight" -> coverr-iEDbLLTduc
+[07:15:57] short-14-jobtext: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/short-14-jobtext.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/short-14-jobtext-sheet.jpg
+[07:16:17] long-14-fsa: voice 50.8s, 11 scenes
+[07:16:24] long-14-fsa: scene 1: "woman holding bank card and smartphone at kitchen table daylight" -> coverr-lUU3bmV8Uh
+[07:16:24] long-14-fsa: scene 2: "man checking account on smartphone at kitchen table daylight" -> pixabay-103
+[07:16:25] long-14-fsa: scene 3: "woman reading paper document at kitchen table daylight" -> pixabay-349094
+[07:16:25] long-14-fsa: scene 4: "woman reading on laptop at kitchen table daylight" -> pixabay-42305
+[07:16:26] long-14-fsa: scene 5: "couple reading paper documents at table daylight" -> pixabay-159029
+[07:16:27] long-14-fsa: scene 6: "man reading paperwork at kitchen table daylight" -> pixabay-44571
+[07:16:28] long-14-fsa: scene 7: "woman using calculator and paper at table daylight" -> pixabay-80
+[07:16:28] long-14-fsa: scene 8: "concerned man reading paper at kitchen table daylight" -> pixabay-209420
+[07:16:29] long-14-fsa: scene 9: "hands holding paper receipt at table daylight" -> pixabay-38084
+[07:16:29] long-14-fsa: scene 10: "woman typing on laptop with papers at desk daylight" -> pixabay-130645
+[07:16:30] long-14-fsa: scene 11: "woman looking at smartphone at kitchen table daylight" -> pixabay-186535
+[07:19:41] long-14-fsa: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/long-14-fsa.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/long-14-fsa-sheet.jpg
+[07:23:30] short-14-jobtext: voice 35.1s, 9 scenes
+[07:23:35] short-14-jobtext: scene 1: "woman reading text message on smartphone daylight" -> pixabay-204526 (kept)
+[07:23:35] short-14-jobtext: scene 2: "man reading on laptop at kitchen table daylight" -> pixabay-203260 (kept)
+[07:23:36] short-14-jobtext: scene 3: "hands typing on laptop keyboard daylight" -> pixabay-43559
+[07:23:36] short-14-jobtext: scene 4: "hands counting cash at table" -> coverr-dRLUa2H9Ug
+[07:23:36] short-14-jobtext: scene 5: "worried woman holding bank card and smartphone daylight" -> coverr-lUU3bmV8Uh (kept)
+[07:23:36] short-14-jobtext: scene 6: "man searching on laptop at desk daylight" -> pixabay-215751 (kept)
+[07:23:36] short-14-jobtext: scene 7: "woman talking on phone at kitchen table daylight" -> pixabay-227112 (kept)
+[07:23:36] short-14-jobtext: scene 8: "woman holding bank card while using laptop daylight" -> pixabay-269529 (kept)
+[07:23:36] short-14-jobtext: scene 9: "young woman looking at smartphone outdoors daylight" -> coverr-iEDbLLTduc (kept)
+[07:26:12] short-14-jobtext: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/short-14-jobtext.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/short-14-jobtext-sheet.jpg
+[07:26:32] long-14-fsa: voice 50.8s, 11 scenes
+[07:26:39] long-14-fsa: scene 1: "woman holding bank card and smartphone at kitchen table daylight" -> coverr-lUU3bmV8Uh (kept)
+[07:26:39] long-14-fsa: scene 2: "man checking account on smartphone at kitchen table daylight" -> pixabay-103 (kept)
+[07:26:39] long-14-fsa: scene 3: "woman reading paper document at kitchen table daylight" -> pixabay-349094 (kept)
+[07:26:39] long-14-fsa: scene 4: "woman reading on laptop at kitchen table daylight" -> pixabay-42305 (kept)
+[07:26:39] long-14-fsa: scene 5: "couple reading paper documents at table daylight" -> pixabay-159029 (kept)
+[07:26:39] long-14-fsa: scene 6: "man reading paperwork at kitchen table daylight" -> pixabay-44571 (kept)
+[07:26:39] long-14-fsa: scene 7: "person using calculator at desk daylight" -> pixabay-50628
+[07:26:40] long-14-fsa: scene 8: "hands counting cash at table" -> coverr-dRLUa2H9Ug
+[07:26:40] long-14-fsa: scene 9: "woman reading paper document at kitchen table daylight" -> pixabay-377601
+[07:26:40] long-14-fsa: scene 10: "woman typing on laptop with papers at desk daylight" -> pixabay-130645 (kept)
+[07:26:40] long-14-fsa: scene 11: "woman looking at smartphone at kitchen table daylight" -> pixabay-186535 (kept)
+[07:29:39] long-14-fsa: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/long-14-fsa.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/long-14-fsa-sheet.jpg

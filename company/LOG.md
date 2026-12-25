@@ -144,3 +144,9 @@ Append-only. One row per job. Newest at the bottom.
 | 05:18 | 2026-12-25 04 production | render | producer | partial: both rendered (8.79/8.85 MB; 40.0/54.5 s); long checked, 0 weak; short NOT checked, weak frame 4 after 2 re-render rounds; Manager viewed both sheets | daily/2026-12-25/04/videos/ |
 | 05:18 | 2026-12-25 04 production | run check | growth | done: no metrics, no double-down; 12-23 02 and 23 longs still YouTube drafts | company/published/ |
 | 05:18 | 2026-12-25 04 production | cut-short run check | manager | flagged: 2026-12-24 14 has both videos rendered, not checked, no asset_url; not re-rendered | daily/2026-12-24/14/ |
+| 14:35 | 2026-12-25 14 production | trend check | research | done: easy-job text scam (short), health FSA year-end (long) | daily/2026-12-25/14/research.md |
+| 14:35 | 2026-12-25 14 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles under 70 chars, ~81/~117 words, figures match research.md) | daily/2026-12-25/14/plan.json |
+| 14:35 | 2026-12-25 14 production | native X post | manager | skipped: hour 14 not an X-post hour | - |
+| 14:35 | 2026-12-25 14 production | render | producer | done: both rendered and checked (8.8/8.9 MB; voice 35.1/50.8 s), 0 weak frames after 1 re-render round; Manager viewed both sheets | daily/2026-12-25/14/videos/ |
+| 14:35 | 2026-12-25 14 production | run check | growth | done: no metrics, no double-down; 12-23 02 and 23 longs still drafts; 12-25 04 long on YouTube, no X record yet | company/published/ |
+| 14:35 | 2026-12-25 14 production | cut-short run check | manager | flagged: 2026-12-24 14 has both videos rendered, not checked, no asset_url; not re-rendered | daily/2026-12-24/14/ |

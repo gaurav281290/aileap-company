@@ -1,0 +1,360 @@
+{
+ "date": "2026-12-25",
+ "videos": [
+  {
+   "slug": "short-14-jobtext",
+   "format": "short",
+   "title": "Surprise \"Easy Job\" Text? Read This Before You Reply",
+   "hook": "Easy job text? Don't reply",
+   "scenes": [
+    {
+     "text": "Surprise text offering an easy job? Ignore it.",
+     "queries": [
+      "woman reading text message on smartphone daylight",
+      "hands typing on smartphone at table daylight",
+      "hands holding smartphone daylight"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-204526"
+    },
+    {
+     "text": "The FTC says real employers won't contact you that way.",
+     "queries": [
+      "man reading on laptop at kitchen table daylight",
+      "woman using laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "FTC WARNING",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-203260"
+    },
+    {
+     "text": "It might promise remote data entry and high pay.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "woman using laptop at desk daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "HIGH PAY?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl",
+      "pixabay-47140"
+     ],
+     "clip": "pixabay-43559"
+    },
+    {
+     "text": "Some send a check and ask you to forward money.",
+     "queries": [
+      "hands counting cash at table",
+      "woman reading paper document at kitchen table daylight",
+      "hands holding paper daylight"
+     ],
+     "keyword": "FAKE CHECK",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl",
+      "pixabay-47551"
+     ],
+     "clip": "coverr-dRLUa2H9Ug"
+    },
+    {
+     "text": "It bounces, you repay the bank, they keep what you sent.",
+     "queries": [
+      "worried woman holding bank card and smartphone daylight",
+      "hands holding bank card and smartphone",
+      "hands holding credit card"
+     ],
+     "keyword": "YOU REPAY",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "First, search the company's name plus scam.",
+     "queries": [
+      "man searching on laptop at desk daylight",
+      "hands typing on laptop close up daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "SEARCH IT",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "Second, contact them using details you know are real.",
+     "queries": [
+      "woman talking on phone at kitchen table daylight",
+      "man making phone call at home daylight",
+      "person talking on phone daylight"
+     ],
+     "keyword": "VERIFY FIRST",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-227112"
+    },
+    {
+     "text": "Third, be wary of bank number requests before any offer.",
+     "queries": [
+      "woman holding bank card while using laptop daylight",
+      "hands holding bank card over laptop keyboard",
+      "hands holding credit card"
+     ],
+     "keyword": "BANK NUMBER",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-269529"
+    },
+    {
+     "text": "Has a text like this reached you?",
+     "queries": [
+      "young woman looking at smartphone outdoors daylight",
+      "man checking smartphone at home daylight",
+      "hands holding smartphone daylight"
+     ],
+     "keyword": "YOUR PHONE?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "coverr-iEDbLLTduc"
+    }
+   ],
+   "description": "The FTC says to ignore generic and unexpected job messages, and to never bank on a \"cleared\" check. Check the URL and company before you apply, and report job scams at ReportFraud.ftc.gov. #Shorts #JobScam #RemoteWork #ScamAlert",
+   "tags": [
+    "job scam",
+    "remote job",
+    "text scam",
+    "work from home scam",
+    "fake check scam",
+    "FTC",
+    "seasonal jobs",
+    "money safety"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/short-14-jobtext-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/short-14-jobtext.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "30d1d212b16c7049c3882e38361111f2bc47fadbaf67a20147b6ebd29bba0a8b",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-25-14/short-14-jobtext.mp4"
+  },
+  {
+   "slug": "long-14-fsa",
+   "format": "long",
+   "title": "Health FSA Money Left? Check Before Your Plan Year Ends",
+   "hook": "Unused FSA money? Check now",
+   "scenes": [
+    {
+     "text": "Unused health FSA money can vanish after your plan year.",
+     "queries": [
+      "woman holding bank card and smartphone at kitchen table daylight",
+      "hands holding bank card and smartphone daylight",
+      "hands holding credit card"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "If your plan year ends December thirty-first, check your balance.",
+     "queries": [
+      "man checking account on smartphone at kitchen table daylight",
+      "hands scrolling smartphone at table daylight",
+      "hands holding smartphone daylight"
+     ],
+     "keyword": "CHECK BALANCE",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-103"
+    },
+    {
+     "text": "You generally must use it within the plan year.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "man reading papers at desk daylight",
+      "hands holding paper daylight"
+     ],
+     "keyword": "USE IT",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "Some employers allow up to two and a half extra months to spend.",
+     "queries": [
+      "woman reading on laptop at kitchen table daylight",
+      "man using laptop at home daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "GRACE PERIOD",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-42305"
+    },
+    {
+     "text": "Others allow a carryover, but a plan can't offer both.",
+     "queries": [
+      "couple reading paper documents at table daylight",
+      "woman reading paper at desk daylight",
+      "hands holding paper daylight"
+     ],
+     "keyword": "NOT BOTH",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-159029"
+    },
+    {
+     "text": "Some offer neither, so read your plan papers.",
+     "queries": [
+      "man reading paperwork at kitchen table daylight",
+      "hands turning pages of documents at table",
+      "hands holding paper daylight"
+     ],
+     "keyword": "READ YOURS",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-44571"
+    },
+    {
+     "text": "For twenty twenty-six, plans may carry over at most six hundred eighty dollars.",
+     "queries": [
+      "person using calculator at desk daylight",
+      "hands using calculator with papers daylight",
+      "hands counting cash at table"
+     ],
+     "keyword": "$680 MAX",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl",
+      "pixabay-80"
+     ],
+     "clip": "pixabay-50628"
+    },
+    {
+     "text": "Your plan's limit may be lower, and anything above it is forfeited.",
+     "queries": [
+      "hands counting cash at table",
+      "woman looking at paper documents at home daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "LOWER LIMIT?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl",
+      "pixabay-209420"
+     ],
+     "clip": "coverr-dRLUa2H9Ug"
+    },
+    {
+     "text": "Claims need independent proof of the expense, so keep receipts.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "older couple at kitchen table with papers",
+      "hands holding paper daylight"
+     ],
+     "keyword": "KEEP RECEIPTS",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl",
+      "pixabay-38084"
+     ],
+     "clip": "pixabay-377601"
+    },
+    {
+     "text": "The claim deadline may be later than the spending deadline.",
+     "queries": [
+      "woman typing on laptop with papers at desk daylight",
+      "man filling out form on laptop daylight",
+      "person using laptop daylight"
+     ],
+     "keyword": "CLAIM DEADLINE",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "Does your plan offer a grace period, a carryover, or neither?",
+     "queries": [
+      "woman looking at smartphone at kitchen table daylight",
+      "man holding smartphone at home daylight",
+      "hands holding smartphone daylight"
+     ],
+     "keyword": "WHICH ONE?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-186535"
+    }
+   ],
+   "description": "Health FSA leftovers may carry over, get a grace period, or be forfeited, depending on your plan. For 2026, a plan may let you carry over at most $680, so check your own plan's rules and deadlines. #FSA #MoneyTips #PersonalFinance #Benefits",
+   "tags": [
+    "health FSA",
+    "FSA deadline",
+    "FSA carryover",
+    "grace period",
+    "December 31",
+    "employee benefits",
+    "personal finance",
+    "money tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/long-14-fsa-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/14/videos/long-14-fsa.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "deb9f596bed2489ba113f73360ac53c4af988bd1ceb2f71ce3737507d6c4f13d",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-25-14/long-14-fsa.mp4"
+  }
+ ]
+}
