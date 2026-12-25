@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-25",
+ "videos": [
+  {
+   "slug": "short-23-tvsetting",
+   "format": "short",
+   "title": "New TV for Christmas? Check This Privacy Setting",
+   "hook": "New TV? Check this setting",
+   "scenes": [
+    {
+     "text": "Got a new TV? It may recognize what you watch.",
+     "queries": [
+      "person holding TV remote on sofa",
+      "hand pointing remote at television",
+      "person watching television at home"
+     ],
+     "clip": "pixabay-61702",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-AsmHWxKwpc",
+      "pixabay-3145",
+      "pixabay-110272",
+      "pixabay-92480",
+      "coverr-iR9wTrORoi",
+      "pixabay-47140",
+      "pixabay-61698",
+      "coverr-raRGPY6ocM"
+     ]
+    },
+    {
+     "text": "It's called ACR, short for automatic content recognition.",
+     "queries": [
+      "woman watching television on sofa with remote",
+      "couple watching television in living room",
+      "person watching television at home"
+     ],
+     "keyword": "WHAT'S ACR?",
+     "clip": "pixabay-61699"
+    },
+    {
+     "text": "It can match samples of picture or sound to shows and ads.",
+     "queries": [
+      "woman watching television on sofa with remote",
+      "man watching television on couch",
+      "person watching television at home"
+     ],
+     "keyword": "IT MATCHES",
+     "clip": "pixabay-124253"
+    },
+    {
+     "text": "That data can help target ads at you.",
+     "queries": [
+      "man sitting on sofa watching television",
+      "woman on couch watching television",
+      "person watching television at home"
+     ],
+     "keyword": "TARGETED ADS",
+     "clip": "coverr-9DfRNk1Al8"
+    },
+    {
+     "text": "On Samsung, find Privacy Choices and turn off Viewing Information Services.",
+     "queries": [
+      "woman watching television on sofa with remote",
+      "person watching television at night",
+      "person holding TV remote"
+     ],
+     "keyword": "SAMSUNG",
+     "clip": "coverr-Yn3KX5q8Qb"
+    },
+    {
+     "text": "On LG, go through General and System, then switch off Live Plus.",
+     "queries": [
+      "man sitting on sofa watching television",
+      "older man relaxing on sofa at home",
+      "person sitting on sofa at home"
+     ],
+     "keyword": "LG",
+     "clip": "pixabay-124252"
+    },
+    {
+     "text": "On Roku, open Privacy, then Smart TV Experience, and uncheck ACR.",
+     "queries": [
+      "couple watching television in living room",
+      "woman watching television on sofa with remote",
+      "person holding TV remote"
+     ],
+     "keyword": "ROKU",
+     "clip": "coverr-GILyJwszFN"
+    },
+    {
+     "text": "Menus differ by model and year, so check your privacy settings.",
+     "queries": [
+      "couple on sofa using TV remote",
+      "man holding remote looking at television",
+      "person holding TV remote"
+     ],
+     "keyword": "MENUS VARY",
+     "clip": "pixabay-129288"
+    },
+    {
+     "text": "Would you switch it off on your new TV?",
+     "queries": [
+      "woman sitting on sofa at home",
+      "couple sitting on sofa at home",
+      "person relaxing on sofa"
+     ],
+     "keyword": "YOUR CALL?",
+     "clip": "pixabay-86867"
+    }
+   ],
+   "description": "Automatic content recognition (ACR) can identify some of what plays on a smart TV; a 2024 university study of Samsung and LG sets found it captured HDMI and regular TV in the US, but not streaming apps or screen mirroring. Menu names vary by model and year, and Roku says data collected while ACR was on stays with Roku after you turn it off. #Shorts #SmartTV #Privacy #TechTips",
+   "tags": [
+    "smart TV privacy",
+    "ACR",
+    "automatic content recognition",
+    "new TV setup",
+    "Samsung TV",
+    "LG TV",
+    "Roku",
+    "tech tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/23/videos/short-23-tvsetting-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/23/videos/short-23-tvsetting.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "7ee889ad6533d342dbcdb9eba313e237b2490dcf2e1de73c35334200977d3c07",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-25-23/short-23-tvsetting.mp4"
+  },
+  {
+   "slug": "long-23-giftsale",
+   "format": "long",
+   "title": "Selling an Unwanted Gift Online? Watch for These Scams",
+   "hook": "Selling a gift? Watch out",
+   "scenes": [
+    {
+     "text": "Selling an unwanted gift? Some buyers are after your money.",
+     "queries": [
+      "woman photographing item with smartphone at table",
+      "hands taking photo of box with phone",
+      "person unwrapping gift box"
+     ],
+     "clip": "pixabay-186537",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-pgvNsUoRMJ",
+      "coverr-71TgHjtXAc",
+      "pixabay-135150",
+      "pixabay-8686",
+      "coverr-wfhcuZSkDe",
+      "pixabay-47140",
+      "pixabay-47551"
+     ]
+    },
+    {
+     "text": "The FTC warns that scammers send fake payment notices to sellers.",
+     "queries": [
+      "woman reading message on smartphone at table",
+      "man looking at smartphone at home",
+      "hands using smartphone"
+     ],
+     "keyword": "FAKE PAYMENT",
+     "clip": "coverr-D7ASxhULMu"
+    },
+    {
+     "text": "PayPal says to log in and confirm the money arrived before shipping.",
+     "queries": [
+      "person typing on laptop at kitchen table",
+      "woman using laptop at desk",
+      "person using laptop"
+     ],
+     "keyword": "LOG IN FIRST",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Another trick: they claim they paid twice and want a refund.",
+     "queries": [
+      "worried man reading smartphone on sofa",
+      "woman frowning at smartphone",
+      "person using smartphone"
+     ],
+     "keyword": "PAID TWICE?",
+     "clip": "coverr-S8jIcJcYdI"
+    },
+    {
+     "text": "An oversized fake check can show in your balance, then get pulled.",
+     "queries": [
+      "woman checking banking app on smartphone at desk",
+      "hands holding credit card typing on laptop",
+      "hands holding paper"
+     ],
+     "keyword": "FAKE CHECK",
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "So never deposit a check for more than your selling price.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "older couple at kitchen table with papers",
+      "hands holding paper"
+     ],
+     "keyword": "DON'T DEPOSIT",
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "A buyer may ask for a six digit code texted to you.",
+     "queries": [
+      "hands typing on smartphone at table",
+      "woman checking text message on phone",
+      "hands holding smartphone"
+     ],
+     "keyword": "CODE REQUEST",
+     "clip": "pixabay-202987"
+    },
+    {
+     "text": "Don't share it. They could create a Google Voice number linked to yours.",
+     "queries": [
+      "hands holding smartphone close up",
+      "man scrolling smartphone on sofa daylight",
+      "hands holding smartphone"
+     ],
+     "keyword": "NEVER SHARE",
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "For local buyers, many sites recommend cash, in person.",
+     "queries": [
+      "hands exchanging cash for package",
+      "person handing money to another person",
+      "hands counting cash"
+     ],
+     "keyword": "CASH LOCAL",
+     "clip": "coverr-nJ7oRLa7jT"
+    },
+    {
+     "text": "Keep the deal on the marketplace, and report scams at ReportFraud.ftc.gov.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "hands typing on laptop keyboard",
+      "person using laptop"
+     ],
+     "keyword": "REPORT IT",
+     "clip": "coverr-dlo70s8RYl"
+    },
+    {
+     "text": "Which of these tricks have you seen while selling?",
+     "queries": [
+      "woman holding smartphone in hand looking at screen daylight",
+      "woman scrolling smartphone on sofa daylight",
+      "hands taping a box"
+     ],
+     "keyword": "SEEN THESE?",
+     "clip": "pixabay-38084"
+    }
+   ],
+   "description": "Selling a duplicate gift? Older but still useful FTC and BBB guidance covers fake payment notices, overpayments and verification code requests, and PayPal advises checking your account before you ship. Report scams at ReportFraud.ftc.gov. #OnlineSelling #ScamAlert #MoneyTips #Christmas",
+   "tags": [
+    "online selling scams",
+    "unwanted gifts",
+    "fake payment",
+    "overpayment scam",
+    "verification code scam",
+    "FTC",
+    "marketplace safety",
+    "money tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/23/videos/long-23-giftsale-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-25/23/videos/long-23-giftsale.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "16a165302e49c4bf70597b5876edbcf8c49aa404e7e9955180cc61fd53280019",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-25-23/long-23-giftsale.mp4"
+  }
+ ]
+}

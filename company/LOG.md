@@ -150,3 +150,9 @@ Append-only. One row per job. Newest at the bottom.
 | 14:35 | 2026-12-25 14 production | render | producer | done: both rendered and checked (8.8/8.9 MB; voice 35.1/50.8 s), 0 weak frames after 1 re-render round; Manager viewed both sheets | daily/2026-12-25/14/videos/ |
 | 14:35 | 2026-12-25 14 production | run check | growth | done: no metrics, no double-down; 12-23 02 and 23 longs still drafts; 12-25 04 long on YouTube, no X record yet | company/published/ |
 | 14:35 | 2026-12-25 14 production | cut-short run check | manager | flagged: 2026-12-24 14 has both videos rendered, not checked, no asset_url; not re-rendered | daily/2026-12-24/14/ |
+| 23:39 | 2026-12-25 23 production | trend check | research | done: TV content-recognition setting (short), scams aimed at gift resellers (long) | daily/2026-12-25/23/research.md |
+| 23:39 | 2026-12-25 23 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles under 70 chars, ~92/~121 words, facts match research.md; Manager reworded one line in each video) | daily/2026-12-25/23/plan.json |
+| 23:39 | 2026-12-25 23 production | native X post | manager | skipped: hour 23 not an X-post hour | - |
+| 23:39 | 2026-12-25 23 production | render | producer | done: both rendered and checked (8.9/8.8 MB; voice 43.4/52.3 s), 0 weak frames; re-render rounds short 2, long 1; Manager viewed both sheets | daily/2026-12-25/23/videos/ |
+| 23:39 | 2026-12-25 23 production | run check | growth | done: no metrics, no double-down; 14:00 videos now on YouTube; 12-23 02 and 23 longs still drafts | company/published/ |
+| 23:39 | 2026-12-25 23 production | cut-short run check | manager | done: no run in last 24 h cut short before its frame check; held videos not re-rendered; older 12-24 14 run still unchecked with no asset_url | daily/2026-12-24/14/ |
