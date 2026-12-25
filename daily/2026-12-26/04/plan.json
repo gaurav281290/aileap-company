@@ -1,0 +1,264 @@
+{
+ "date": "2026-12-26",
+ "videos": [
+  {
+   "slug": "short-04-airdrop",
+   "format": "short",
+   "title": "AirDrop Bug: Contacts Only Was Not Enough, Researchers Say",
+   "hook": "AirDrop on Contacts Only?",
+   "scenes": [
+    {
+     "text": "Calif says Contacts Only did not stop this AirDrop bug.",
+     "queries": [
+      "person tapping smartphone screen at table",
+      "woman using smartphone at home",
+      "person using phone"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-47140",
+      "pixabay-63239",
+      "coverr-GbPUXbLrqX"
+     ]
+    },
+    {
+     "text": "A nearby attacker could open a PDF with no tap.",
+     "queries": [
+      "woman holding smartphone in cafe looking at screen",
+      "person looking at smartphone in cafe",
+      "person using phone"
+     ],
+     "keyword": "NO TAP"
+    },
+    {
+     "text": "They first need two records tied to your Apple Account.",
+     "queries": [
+      "man typing on laptop at desk",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "THE CATCH"
+    },
+    {
+     "text": "Update every device to block it: Settings, General, Software Update.",
+     "queries": [
+      "hands scrolling on smartphone at table",
+      "person tapping smartphone screen",
+      "person using phone"
+     ],
+     "keyword": "UPDATE NOW"
+    },
+    {
+     "text": "Apple's note for this update doesn't mention AirDrop.",
+     "queries": [
+      "woman reading smartphone on sofa",
+      "person reading on smartphone",
+      "person using phone"
+     ],
+     "keyword": "APPLE'S NOTE"
+    },
+    {
+     "text": "And Calif says the update does not close everything.",
+     "queries": [
+      "man frowning at smartphone at home",
+      "person looking at smartphone",
+      "person using phone"
+     ],
+     "keyword": "NOT EVERYTHING"
+    },
+    {
+     "text": "It reports a second bug that is still open.",
+     "queries": [
+      "woman reading laptop screen at desk",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "STILL OPEN"
+    },
+    {
+     "text": "If a device can't update, turn AirDrop Receiving Off.",
+     "queries": [
+      "finger swiping smartphone screen close up",
+      "person tapping smartphone screen",
+      "person using phone"
+     ],
+     "keyword": "RECEIVING OFF"
+    },
+    {
+     "text": "Never accept an AirDrop you did not expect.",
+     "queries": [
+      "person looking at phone notification on street",
+      "woman checking smartphone outdoors",
+      "person using phone"
+     ],
+     "keyword": "DON'T ACCEPT"
+    },
+    {
+     "text": "What is your AirDrop set to right now?",
+     "queries": [
+      "woman holding smartphone looking at screen daylight",
+      "person scrolling smartphone on sofa",
+      "person using phone"
+     ],
+     "keyword": "YOUR SETTING?"
+    }
+   ],
+   "description": "Researchers at Calif say AirDrop set to Contacts Only did not protect against a bug they found. Calif says iOS 27.3.1 blocks that bug, so update your devices. But Calif also says the update does not close everything, and Apple's security note does not mention AirDrop. #Shorts #AirDrop #iPhone #TechTips",
+   "tags": [
+    "AirDrop",
+    "iPhone security",
+    "Contacts Only",
+    "iOS update",
+    "Calif",
+    "Apple",
+    "privacy settings",
+    "tech tips"
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-04-agentcost",
+   "format": "long",
+   "title": "Microsoft: An AI Agent Hacking Run Cost About $30 in Model Fees",
+   "hook": "AI hacking run: about $30",
+   "scenes": [
+    {
+     "text": "An AI hacking run cost about thirty dollars, Microsoft says.",
+     "queries": [
+      "man typing on laptop in dim room",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-47140",
+      "pixabay-47551",
+      "pixabay-80",
+      "pixabay-209420"
+     ]
+    },
+    {
+     "text": "Microsoft studied open servers where attackers ran their own AI agents.",
+     "queries": [
+      "woman reading laptop screen at desk",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "INSIDE VIEW"
+    },
+    {
+     "text": "One CyberStrikeAI setup made over seventeen thousand model calls.",
+     "queries": [
+      "hands typing fast on laptop keyboard",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "17,000+ CALLS"
+    },
+    {
+     "text": "It did that in just under five days of work.",
+     "queries": [
+      "man working on laptop at night desk",
+      "person working on laptop at night",
+      "person using laptop"
+     ],
+     "keyword": "UNDER 5 DAYS"
+    },
+    {
+     "text": "The targets were twenty-five hostnames belonging to financial institutions.",
+     "queries": [
+      "hands holding bank card while typing on laptop",
+      "hands holding bank card",
+      "person paying with card"
+     ],
+     "keyword": "FINANCE TARGETS"
+    },
+    {
+     "text": "That thirty dollars is an estimate of model fees only.",
+     "queries": [
+      "person using calculator with papers at desk",
+      "hands using calculator",
+      "person reading papers"
+     ],
+     "keyword": "FEES ONLY"
+    },
+    {
+     "text": "Microsoft reports no break-in from that particular run.",
+     "queries": [
+      "woman reading printed report at desk",
+      "person reading papers",
+      "person reading documents"
+     ],
+     "keyword": "NONE REPORTED"
+    },
+    {
+     "text": "Asked about some balances it produced, one agent said, it's all example data I made up.",
+     "queries": [
+      "man looking puzzled at laptop screen",
+      "person looking at laptop screen",
+      "person using laptop"
+     ],
+     "keyword": "MADE UP"
+    },
+    {
+     "text": "In a different session, one coordinator agent directed fourteen worker agents.",
+     "queries": [
+      "woman typing on laptop in office",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "14 WORKERS"
+    },
+    {
+     "text": "Microsoft says attackers can grow operations without matching growth in human effort.",
+     "queries": [
+      "man sitting back relaxing while looking at laptop",
+      "person watching laptop screen at desk",
+      "person using laptop"
+     ],
+     "keyword": "LESS EFFORT"
+    },
+    {
+     "text": "It tells organizations to limit excess permissions on internet-facing apps.",
+     "queries": [
+      "woman clicking on laptop at office desk",
+      "person using laptop in office",
+      "person using laptop"
+     ],
+     "keyword": "LIMIT ACCESS"
+    },
+    {
+     "text": "And to watch for apps suddenly pulling millions of customer records.",
+     "queries": [
+      "man checking laptop screen closely at desk",
+      "person looking at laptop screen",
+      "person using laptop"
+     ],
+     "keyword": "WATCH SPIKES"
+    },
+    {
+     "text": "Would your workplace notice something like that?",
+     "queries": [
+      "woman at office desk looking at laptop thinking",
+      "person thinking at laptop",
+      "person using laptop"
+     ],
+     "keyword": "WOULD YOU?"
+    }
+   ],
+   "description": "Microsoft published research on AI agent frameworks found on attacker-controlled servers, and estimates one run of just under five days cost about $30 in AI model fees. That figure is not the full cost of an attack, and Microsoft reports no compromise for that run. #AI #CyberSecurity #Microsoft #TechNews",
+   "tags": [
+    "AI agents",
+    "cybersecurity",
+    "Microsoft Security",
+    "CyberStrikeAI",
+    "AI hacking",
+    "tech news",
+    "AI risk"
+   ],
+   "hold": true
+  }
+ ]
+}
