@@ -1,0 +1,290 @@
+{
+ "date": "2026-12-26",
+ "videos": [
+  {
+   "slug": "short-22-logins",
+   "format": "short",
+   "title": "Claude Can Save Your Logins: Check This Setting",
+   "hook": "Check this Claude login setting",
+   "scenes": [
+    {
+     "text": "Claude can now save your website login and sign in.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-47140",
+      "coverr-71TgHjtXAc",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "coverr-dlo70s8RYl"
+    },
+    {
+     "text": "It is a beta, rolling out to paid US plans.",
+     "queries": [
+      "woman using laptop at kitchen table",
+      "person using laptop"
+     ],
+     "keyword": "US BETA",
+     "clip": "pixabay-110272"
+    },
+    {
+     "text": "By default, you approve every sign-in with your passkey.",
+     "queries": [
+      "thumb unlocking smartphone close up",
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "YOU APPROVE",
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "Always allow lets Claude sign in without asking you first.",
+     "queries": [
+      "man looking thoughtfully at laptop screen",
+      "person looking at laptop screen",
+      "person using laptop"
+     ],
+     "keyword": "ALWAYS ALLOW",
+     "clip": "coverr-CYHC5y7drM"
+    },
+    {
+     "text": "With Always allow, Anthropic holds the key that encrypts that login.",
+     "queries": [
+      "woman reading laptop screen at desk",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "WHO HOLDS",
+     "clip": "pixabay-47158"
+    },
+    {
+     "text": "So leave your setting on Ask every time.",
+     "queries": [
+      "person tapping smartphone screen at table",
+      "person tapping smartphone screen",
+      "person using phone"
+     ],
+     "keyword": "ASK FIRST",
+     "clip": "pixabay-736"
+    },
+    {
+     "text": "Find saved logins under Settings, then Capabilities.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "woman typing on laptop at desk daylight",
+      "person using laptop"
+     ],
+     "keyword": "SETTINGS",
+     "avoid": [
+      "pixabay-92480"
+     ],
+     "clip": "pixabay-43559"
+    },
+    {
+     "text": "Removing a login will not itself sign Claude out, so sign out too.",
+     "queries": [
+      "person closing laptop on table",
+      "hands closing laptop",
+      "person using laptop"
+     ],
+     "keyword": "SIGN OUT",
+     "clip": "pixabay-34727"
+    },
+    {
+     "text": "Which website would you never let an AI open?",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "YOUR PICK?",
+     "avoid": [
+      "pixabay-154833"
+     ],
+     "clip": "coverr-tPMKH7tziS"
+    }
+   ],
+   "description": "Claude can now save website logins and sign in for you, in a beta rolling out to Pro, Max and Ultra plans in the US. We suggest keeping the setting on Ask every time and signing out when a task is done. #Shorts #Claude #AI #Privacy",
+   "tags": [
+    "Claude",
+    "Anthropic",
+    "saved logins",
+    "AI agents",
+    "passkey",
+    "password safety",
+    "privacy settings",
+    "tech tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-26/22/videos/short-22-logins-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-26/22/videos/short-22-logins.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "aa997f237f4e5de369ce69301cdfab962b2449927f8bf283bec173fc1c4bcc68",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-26-22/short-22-logins.mp4"
+  },
+  {
+   "slug": "long-22-giftcard",
+   "format": "long",
+   "title": "Got a Gift Card for Christmas? Do This First",
+   "hook": "Check that gift card today",
+   "scenes": [
+    {
+     "text": "Your Christmas gift card could be empty before you use it.",
+     "queries": [
+      "hands holding gift card at kitchen table",
+      "hand holding card at table",
+      "person holding credit card"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-47140",
+      "coverr-71TgHjtXAc",
+      "coverr-GbPUXbLrqX",
+      "pixabay-47551",
+      "pixabay-80",
+      "pixabay-209420"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "The FBI warns scammers can tamper with cards on store shelves.",
+     "queries": [
+      "hands holding credit card",
+      "person holding credit card"
+     ],
+     "keyword": "TAMPERING",
+     "avoid": [
+      "pixabay-152798"
+     ],
+     "clip": "coverr-vuvTKhvob9"
+    },
+    {
+     "text": "So check that the stickers are intact and the PIN is covered.",
+     "queries": [
+      "woman holding credit card",
+      "man holding credit card",
+      "credit card in hand"
+     ],
+     "keyword": "INSPECT IT",
+     "avoid": [
+      "pixabay-269529",
+      "pixabay-3145"
+     ],
+     "clip": "coverr-sogNK0ScGg"
+    },
+    {
+     "text": "Photograph your card and its store receipt for your own records.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "TAKE PHOTOS",
+     "avoid": [
+      "coverr-gWxyHd7ofn"
+     ],
+     "clip": "coverr-tPMKH7tziS"
+    },
+    {
+     "text": "Then write down the card number, security code and service number.",
+     "queries": [
+      "hands writing on paper at kitchen table",
+      "person writing on paper"
+     ],
+     "keyword": "WRITE DOWN",
+     "clip": "pixabay-87592"
+    },
+    {
+     "text": "Register the card if you can, and never send photos to anyone who asks.",
+     "queries": [
+      "woman typing on laptop at kitchen table holding card",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "REGISTER",
+     "clip": "coverr-2YB75xfXv9"
+    },
+    {
+     "text": "Under federal rules, gift card money generally lasts at least five years.",
+     "queries": [
+      "hands counting cash at table",
+      "person counting money at table"
+     ],
+     "keyword": "FIVE YEARS",
+     "avoid": [
+      "pixabay-39888"
+     ],
+     "clip": "pixabay-50628"
+    },
+    {
+     "text": "Inactivity fees need one year unused and must be stated on the card.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "person reading paper at table",
+      "person reading documents"
+     ],
+     "keyword": "FEE RULES",
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "If your card was drained, call the card company right away.",
+     "queries": [
+      "worried woman talking on phone holding card",
+      "man on phone call at home looking concerned",
+      "person talking on phone"
+     ],
+     "keyword": "CALL NOW",
+     "clip": "pixabay-227112"
+    },
+    {
+     "text": "Ask for your money back and report it; refunds are not guaranteed.",
+     "queries": [
+      "man typing on laptop at kitchen table",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "REPORT IT",
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "Have you checked the gift card you got this Christmas?",
+     "queries": [
+      "woman holding small gift box daylight",
+      "hands holding gift box",
+      "person holding gift"
+     ],
+     "keyword": "CHECKED YET?",
+     "avoid": [
+      "pixabay-129291",
+      "pixabay-173480"
+     ],
+     "clip": "pixabay-186703"
+    }
+   ],
+   "description": "Got a gift card this Christmas? Check the stickers, keep a record, and know the US federal rules on expiry and fees; some cards, such as promotional ones, are not covered. If a card was drained, tell the card company and report it at ReportFraud.ftc.gov. #GiftCards #MoneyTips #ScamAlert #ConsumerTips",
+   "tags": [
+    "gift cards",
+    "Christmas gift card",
+    "gift card scam",
+    "gift card expiration",
+    "gift card fees",
+    "consumer rights",
+    "money tips",
+    "FTC"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-26/22/videos/long-22-giftcard-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-26/22/videos/long-22-giftcard.mp4",
+   "status": "rendered",
+   "checked": false,
+   "weak_frames": [
+    11
+   ],
+   "hold": true
+  }
+ ]
+}

@@ -166,3 +166,9 @@ Append-only. One row per job. Newest at the bottom.
 | 14:38 | 2026-12-26 13 production | render | producer | done: both rendered and checked (8.9/8.8 MB; voice 44.1/67.3 s, long over ~60 s), 0 weak frames; re-render rounds short 2, long 1; Manager viewed both sheets | daily/2026-12-26/13/videos/ |
 | 14:38 | 2026-12-26 13 production | run check | growth | done: no metrics, no double-down; 12-23 02 and 23 longs still drafts; five 12-25 videos have no X record | company/published/ |
 | 14:38 | 2026-12-26 13 production | cut-short run check | manager | flagged: 2026-12-26 04 wrote plan.json (2 videos) but rendered neither; not re-rendered | daily/2026-12-26/04/ |
+| 22:55 | 2026-12-26 22 production | trend check | research | done: Claude saved logins setting (short), Christmas gift card checklist (long) | daily/2026-12-26/22/research.md |
+| 22:55 | 2026-12-26 22 production | plan.json | writer | done: Manager gate checked (9/11 scenes, titles under 70 chars, ~88/~129 words, facts match research.md) | daily/2026-12-26/22/plan.json |
+| 22:55 | 2026-12-26 22 production | native X post | manager | skipped: hour 22 not an X-post hour | - |
+| 22:55 | 2026-12-26 22 production | render | producer | partial: both rendered (8.8/8.9 MB; voice 38.5/54.3 s); short checked, 0 weak, 1 re-render round; long NOT checked, weak frame 11 after 2 rounds; Manager viewed both sheets | daily/2026-12-26/22/videos/ |
+| 22:55 | 2026-12-26 22 production | run check | growth | done: no metrics, no double-down; seven videos with no X record; 12-23 02 and 23 longs still drafts | company/published/ |
+| 22:55 | 2026-12-26 22 production | cut-short run check | manager | flagged: 2026-12-26 04 has plan.json only, neither video rendered, no asset_url; not re-rendered | daily/2026-12-26/04/ |
