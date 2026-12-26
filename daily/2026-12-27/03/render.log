@@ -1,0 +1,78 @@
+[20:36:19] short-03-laptop: voice 42.5s, 9 scenes
+[20:36:27] short-03-laptop: scene 1: "hands typing on laptop keyboard daylight" -> coverr-dlo70s8RYl
+[20:36:27] short-03-laptop: scene 2: "woman reading laptop screen at desk" -> pixabay-1058
+[20:36:27] short-03-laptop: scene 3: "person opening laptop on desk daylight" -> pixabay-92480
+[20:36:28] short-03-laptop: scene 4: "man looking thoughtfully at laptop screen" -> pixabay-110272
+[20:36:29] short-03-laptop: scene 5: "person reading paper at desk" -> pixabay-140807
+[20:36:30] short-03-laptop: scene 6: "person flipping through notebook at desk" -> pixabay-215188
+[20:36:30] short-03-laptop: scene 7: "programmer typing on laptop daylight" -> pixabay-215189
+[20:36:31] short-03-laptop: scene 8: "person writing in notebook beside laptop" -> coverr-2YB75xfXv9
+[20:36:31] short-03-laptop: scene 9: "person using laptop at kitchen table" -> coverr-iR9wTrORoi
+[20:40:06] short-03-laptop: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/short-03-laptop.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/short-03-laptop-sheet.jpg
+[20:40:53] long-03-timestamps: voice 62.5s, 13 scenes
+[20:41:03] long-03-timestamps: scene 1: "person typing on laptop daylight" -> pixabay-92480
+[20:41:03] long-03-timestamps: scene 2: "person reading paper at desk" -> pixabay-215188
+[20:41:03] long-03-timestamps: scene 3: "programmer typing on laptop daylight" -> pixabay-6378
+[20:41:04] long-03-timestamps: scene 4: "hand writing in notebook at desk" -> pixabay-1046
+[20:41:04] long-03-timestamps: scene 5: "hands typing on laptop keyboard daylight" -> pixabay-10822
+[20:41:04] long-03-timestamps: scene 6: "woman writing in notebook beside laptop" -> pixabay-130645
+[20:41:04] long-03-timestamps: scene 7: "man reading laptop screen at desk" -> pixabay-47158
+[20:41:05] long-03-timestamps: scene 8: "woman looking at laptop screen daylight" -> pixabay-154833
+[20:41:05] long-03-timestamps: scene 9: "man typing on laptop at desk daylight" -> pixabay-203260
+[20:41:06] long-03-timestamps: scene 10: "person typing on laptop at kitchen table" -> coverr-2YB75xfXv9
+[20:41:06] long-03-timestamps: scene 11: "person reading printed report at desk" -> pixabay-140807
+[20:41:06] long-03-timestamps: scene 12: "woman working on laptop in office daylight" -> coverr-dlo70s8RYl
+[20:41:07] long-03-timestamps: scene 13: "person using phone at table daylight" -> pixabay-202987
+[20:46:23] long-03-timestamps: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/long-03-timestamps.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/long-03-timestamps-sheet.jpg
+[20:47:49] short-03-laptop: voice 42.5s, 9 scenes
+[20:47:55] short-03-laptop: scene 1: "hands typing on laptop keyboard daylight" -> pixabay-10822 (kept)
+[20:47:55] short-03-laptop: scene 2: "woman reading laptop screen at desk" -> pixabay-1046 (kept)
+[20:47:55] short-03-laptop: scene 3: "person opening laptop on desk daylight" -> pixabay-92480 (kept)
+[20:47:56] short-03-laptop: scene 4: "person using calculator at desk daylight" -> pixabay-129288
+[20:47:56] short-03-laptop: scene 5: "person reading paper at desk" -> pixabay-130645 (kept)
+[20:47:56] short-03-laptop: scene 6: "person flipping through notebook at desk" -> pixabay-215188 (kept)
+[20:47:56] short-03-laptop: scene 7: "programmer typing on laptop daylight" -> pixabay-215189 (kept)
+[20:47:56] short-03-laptop: scene 8: "person writing in notebook beside laptop" -> coverr-2YB75xfXv9 (kept)
+[20:47:57] short-03-laptop: scene 9: "person using laptop at desk daylight" -> pixabay-3145
+[20:51:21] short-03-laptop: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/short-03-laptop.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/short-03-laptop-sheet.jpg
+[20:52:07] long-03-timestamps: voice 62.5s, 13 scenes
+[20:52:17] long-03-timestamps: scene 1: "person typing on laptop daylight" -> pixabay-92480 (kept)
+[20:52:17] long-03-timestamps: scene 2: "person reading paper at desk" -> pixabay-215188 (kept)
+[20:52:18] long-03-timestamps: scene 3: "person typing on laptop at office desk" -> pixabay-1058
+[20:52:18] long-03-timestamps: scene 4: "hand writing in notebook at desk" -> pixabay-1046 (kept)
+[20:52:18] long-03-timestamps: scene 5: "hands typing on laptop keyboard daylight" -> pixabay-10822 (kept)
+[20:52:18] long-03-timestamps: scene 6: "woman writing in notebook beside laptop" -> pixabay-130645 (kept)
+[20:52:18] long-03-timestamps: scene 7: "man reading laptop screen at desk" -> pixabay-47158 (kept)
+[20:52:19] long-03-timestamps: scene 8: "woman typing on laptop at home daylight" -> pixabay-158961
+[20:52:19] long-03-timestamps: scene 9: "man typing on laptop at desk daylight" -> pixabay-203260 (kept)
+[20:52:19] long-03-timestamps: scene 10: "person typing on laptop at kitchen table" -> coverr-2YB75xfXv9 (kept)
+[20:52:19] long-03-timestamps: scene 11: "woman reading paper document at kitchen table daylight" -> pixabay-349094
+[20:52:19] long-03-timestamps: scene 12: "woman working on laptop in office daylight" -> coverr-dlo70s8RYl (kept)
+[20:52:19] long-03-timestamps: scene 13: "person using phone at table daylight" -> pixabay-202987 (kept)
+[20:57:24] long-03-timestamps: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/long-03-timestamps.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/long-03-timestamps-sheet.jpg
+[20:58:23] short-03-laptop: voice 42.5s, 9 scenes
+[20:58:29] short-03-laptop: scene 1: "hands typing on laptop keyboard daylight" -> pixabay-10822 (kept)
+[20:58:29] short-03-laptop: scene 2: "woman reading laptop screen at desk" -> pixabay-1046 (kept)
+[20:58:29] short-03-laptop: scene 3: "person opening laptop on desk daylight" -> pixabay-92480 (kept)
+[20:58:29] short-03-laptop: scene 4: "person using calculator at desk daylight" -> pixabay-47158 (kept)
+[20:58:29] short-03-laptop: scene 5: "person reading paper at desk" -> pixabay-130645 (kept)
+[20:58:30] short-03-laptop: scene 6: "person flipping through notebook at desk" -> pixabay-215188 (kept)
+[20:58:30] short-03-laptop: scene 7: "programmer typing on laptop daylight" -> pixabay-215189 (kept)
+[20:58:30] short-03-laptop: scene 8: "person writing in notebook beside laptop" -> coverr-2YB75xfXv9 (kept)
+[20:58:30] short-03-laptop: scene 9: "person using laptop at desk daylight" -> pixabay-3145 (kept)
+[21:02:04] short-03-laptop: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/short-03-laptop.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/short-03-laptop-sheet.jpg
+[21:02:50] long-03-timestamps: voice 62.5s, 13 scenes
+[21:03:00] long-03-timestamps: scene 1: "person typing on laptop daylight" -> pixabay-92480 (kept)
+[21:03:00] long-03-timestamps: scene 2: "person reading paper at desk" -> pixabay-215188 (kept)
+[21:03:00] long-03-timestamps: scene 3: "person typing on laptop at office desk" -> pixabay-1058 (kept)
+[21:03:00] long-03-timestamps: scene 4: "hand writing in notebook at desk" -> pixabay-1046 (kept)
+[21:03:00] long-03-timestamps: scene 5: "hands typing on laptop keyboard daylight" -> pixabay-10822 (kept)
+[21:03:00] long-03-timestamps: scene 6: "woman writing in notebook beside laptop" -> pixabay-130645 (kept)
+[21:03:00] long-03-timestamps: scene 7: "man reading laptop screen at desk" -> pixabay-47158 (kept)
+[21:03:00] long-03-timestamps: scene 8: "woman typing on laptop at home daylight" -> pixabay-3145 (kept)
+[21:03:00] long-03-timestamps: scene 9: "man typing on laptop at desk daylight" -> pixabay-203260 (kept)
+[21:03:00] long-03-timestamps: scene 10: "person typing on laptop at kitchen table" -> coverr-2YB75xfXv9 (kept)
+[21:03:00] long-03-timestamps: scene 11: "woman reading paper document at kitchen table daylight" -> pixabay-349094 (kept)
+[21:03:00] long-03-timestamps: scene 12: "woman working on laptop in office daylight" -> coverr-dlo70s8RYl (kept)
+[21:03:00] long-03-timestamps: scene 13: "person using phone at table daylight" -> pixabay-202987 (kept)
+[21:07:54] long-03-timestamps: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/long-03-timestamps.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/long-03-timestamps-sheet.jpg

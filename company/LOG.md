@@ -176,3 +176,9 @@ Append-only. One row per job. Newest at the bottom.
 | 00:30 | 2026-12-27 scouts | Level 2: topic rulings | manager | decided: OpenAI agents timeline allowed as long (different company and event from the 12-26 Anthropic long); laptop AI gap may be the Short as a labelled fallback (fails Q5), headline reworded to an average gap | company/reports/2026-12-27-scouts.md |
 | 00:30 | 2026-12-27 scouts | growth notes | growth | done: no metrics, no double-down; flagged X posts for 12-25 runs that drop out of the publisher window after 12-27 | company/scouts/2026-12-27.md |
 | 00:30 | 2026-12-27 scouts | report | manager | done: no new Level 3 proposal | company/reports/2026-12-27-scouts.md |
+| 04:08 | 2026-12-27 03 production | trend check | research | done: laptop AI gap (short, labelled fallback), OpenAI agents timeline (long) | daily/2026-12-27/03/research.md |
+| 04:08 | 2026-12-27 03 production | plan.json | writer | done: Manager gate checked (9/13 scenes, titles under 70 chars, ~87/~124 words, figures match research.md) | daily/2026-12-27/03/plan.json |
+| 04:08 | 2026-12-27 03 production | native X post | manager | skipped: hour 03 not an X-post hour | - |
+| 04:08 | 2026-12-27 03 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 42.5/62.5 s), 0 weak frames after 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-27/03/videos/ |
+| 04:08 | 2026-12-27 03 production | run check | growth | done: no metrics, no double-down; nine released items with no X record, six due Dec 27; 12-23 02 and 23 longs still drafts | company/published/ |
+| 04:08 | 2026-12-27 03 production | cut-short run check | manager | flagged: 2026-12-26 04 has plan.json only, neither video rendered, no asset_url; not re-rendered | daily/2026-12-26/04/ |

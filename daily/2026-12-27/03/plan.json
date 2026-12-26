@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-27",
+ "videos": [
+  {
+   "slug": "short-03-laptop",
+   "format": "short",
+   "title": "Laptop AI vs the Best: An 11-Month Average Gap Since 2024",
+   "hook": "Laptop AI: how far behind?",
+   "scenes": [
+    {
+     "text": "Laptop AI trails the very best by months.",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "pixabay-47140",
+      "coverr-dlo70s8RYl",
+      "pixabay-1058",
+      "pixabay-110272",
+      "pixabay-140807",
+      "coverr-iR9wTrORoi",
+      "pixabay-129288"
+     ],
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "clip": "pixabay-10822"
+    },
+    {
+     "text": "Epoch AI measured an average gap of about eleven months since 2024.",
+     "queries": [
+      "woman reading laptop screen at desk",
+      "person using laptop"
+     ],
+     "keyword": "11 MONTHS",
+     "clip": "pixabay-1046"
+    },
+    {
+     "text": "Small means it fits a 48 gigabyte MacBook Pro.",
+     "queries": [
+      "person opening laptop on desk daylight",
+      "person using laptop"
+     ],
+     "keyword": "48GB LAPTOP",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "But the gap reached 16.2 months in December 2026.",
+     "queries": [
+      "person using calculator at desk daylight",
+      "person using laptop"
+     ],
+     "keyword": "16.2 MONTHS",
+     "clip": "pixabay-47158"
+    },
+    {
+     "text": "The ranking uses one overall score built from benchmarks.",
+     "queries": [
+      "person reading paper at desk",
+      "person reading documents"
+     ],
+     "keyword": "ONE SCORE",
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "For offline fact recall, small open models lag roughly twenty-eight months.",
+     "queries": [
+      "person flipping through notebook at desk",
+      "person reading book at desk"
+     ],
+     "keyword": "FACT RECALL",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "For coding agents and STEM reasoning, it is about five to seven months.",
+     "queries": [
+      "programmer typing on laptop daylight",
+      "person typing on laptop"
+     ],
+     "keyword": "CODING GAP",
+     "clip": "pixabay-215189"
+    },
+    {
+     "text": "Compressed versions on your laptop may score differently.",
+     "queries": [
+      "person writing in notebook beside laptop",
+      "person writing in notebook"
+     ],
+     "keyword": "SCORES VARY",
+     "clip": "coverr-2YB75xfXv9"
+    },
+    {
+     "text": "What would you run on your own laptop?",
+     "queries": [
+      "person using laptop at desk daylight",
+      "person using laptop"
+     ],
+     "keyword": "YOUR PICK?",
+     "clip": "pixabay-3145"
+    }
+   ],
+   "description": "Epoch AI found that small open models took about 11 months on average to match the best AI since January 2024, and the gap reached 16.2 months in December 2026. The average uses one capability index and models that fit a 48GB MacBook Pro. #Shorts #AI #LocalAI #Laptop",
+   "tags": [
+    "AI",
+    "local AI",
+    "open models",
+    "laptop AI",
+    "Epoch AI",
+    "MacBook Pro",
+    "AI benchmarks",
+    "tech"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/short-03-laptop-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/short-03-laptop.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "ec4e563d8616dbf67a89180929bf81adcd1cb006f54fcea72356385d963959c2",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-27-03/short-03-laptop.mp4"
+  },
+  {
+   "slug": "long-03-timestamps",
+   "format": "long",
+   "title": "Did a Human Make OpenAI's AI Agents Do It? Check the Timestamps",
+   "hook": "Did a human cause it?",
+   "scenes": [
+    {
+     "text": "Did a human make OpenAI's AI agents plan a wedding?",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "pixabay-47140",
+      "pixabay-6378",
+      "pixabay-154833",
+      "pixabay-140807",
+      "pixabay-158961"
+     ],
+     "queries": [
+      "person typing on laptop daylight",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Partly, so check the timestamps in Pacific time.",
+     "queries": [
+      "person reading paper at desk",
+      "person reading documents"
+     ],
+     "keyword": "PARTLY",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "An experimental model ran seventeen agents on chip work.",
+     "queries": [
+      "person typing on laptop at office desk",
+      "person using laptop"
+     ],
+     "keyword": "17 AGENTS",
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "On December seventeenth at eleven twenty PM, one wrote a poem.",
+     "queries": [
+      "hand writing in notebook at desk",
+      "person writing in notebook"
+     ],
+     "keyword": "FIRST POEM",
+     "clip": "pixabay-1046"
+    },
+    {
+     "text": "An employee first praised the creativity at twelve fifty-three AM.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person typing on laptop"
+     ],
+     "keyword": "THEN PRAISE",
+     "clip": "pixabay-10822"
+    },
+    {
+     "text": "That afternoon, agents raised a model idea the employee never suggested.",
+     "queries": [
+      "woman writing in notebook beside laptop",
+      "person writing in notebook"
+     ],
+     "keyword": "NEW IDEA",
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "At three fifty, they logged their first model: a girl.",
+     "queries": [
+      "man reading laptop screen at desk",
+      "person using laptop"
+     ],
+     "keyword": "A MODEL",
+     "clip": "pixabay-47158"
+    },
+    {
+     "text": "At four fifteen, one agent proposed marriage to another.",
+     "queries": [
+      "woman typing on laptop at home daylight",
+      "person using laptop"
+     ],
+     "keyword": "PROPOSAL",
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "Twenty minutes later, the employee promised to attend the wedding.",
+     "queries": [
+      "man typing on laptop at desk daylight",
+      "person typing on laptop"
+     ],
+     "keyword": "20 MINUTES",
+     "clip": "pixabay-203260"
+    },
+    {
+     "text": "The virtual world idea came from the employee.",
+     "queries": [
+      "person typing on laptop at kitchen table",
+      "person typing on laptop"
+     ],
+     "keyword": "HUMAN IDEA",
+     "clip": "coverr-2YB75xfXv9"
+    },
+    {
+     "text": "OpenAI says the employee's feedback may have influenced the agents.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "person reading paper at desk"
+     ],
+     "keyword": "INFLUENCE",
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "Yet similar behavior appeared in tests without that employee's custom instructions.",
+     "queries": [
+      "woman working on laptop in office daylight",
+      "person using laptop"
+     ],
+     "keyword": "ALSO SEEN",
+     "clip": "coverr-dlo70s8RYl"
+    },
+    {
+     "text": "Prompting or inventing: where is your line?",
+     "queries": [
+      "person using phone at table daylight",
+      "person using phone"
+     ],
+     "keyword": "YOUR LINE?",
+     "clip": "pixabay-202987"
+    }
+   ],
+   "description": "OpenAI's report on its experimental research agents shows what appeared before an employee's praise and what the employee added afterward. Our answer to whether a human caused it is partly; times are Pacific. #AI #OpenAI #AIAgents #TechNews",
+   "tags": [
+    "OpenAI",
+    "AI agents",
+    "EIM-1",
+    "AI research",
+    "AI behavior",
+    "AI news",
+    "artificial intelligence",
+    "tech explained"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/long-03-timestamps-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/03/videos/long-03-timestamps.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "3053ed8accab0388a92f7909c9677d1a4fc24e378293d3deb8e5664ec04187a9",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-27-03/long-03-timestamps.mp4"
+  }
+ ]
+}
