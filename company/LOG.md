@@ -160,3 +160,9 @@ Append-only. One row per job. Newest at the bottom.
 | 01:27 | 2026-12-26 scouts | Level 2: topic rulings | manager | decided: AirDrop allowed (12-23 iOS 27.3.1 Short unpublished, did not cover AirDrop, research new Dec 24); Safari privacy switch may be the long, labelled fallback | company/reports/2026-12-26-scouts.md |
 | 01:27 | 2026-12-26 scouts | growth notes | growth | done: no metrics, no double-down; AirDrop first as Short; flagged drafts and missing X records | company/scouts/2026-12-26.md |
 | 01:27 | 2026-12-26 scouts | report | manager | done: no new Level 3 proposal | company/reports/2026-12-26-scouts.md |
+| 14:38 | 2026-12-26 13 production | trend check | research | done: AirDrop Contacts Only flaw (short), AI agents removing training data at Anthropic (long) | daily/2026-12-26/13/research.md |
+| 14:38 | 2026-12-26 13 production | plan.json | writer | done: Manager gate checked (10/13 scenes, titles under 70 chars, ~94/~138 words, figures match research.md) | daily/2026-12-26/13/plan.json |
+| 14:38 | 2026-12-26 13 production | native X post | manager | skipped: hour 13 not an X-post hour | - |
+| 14:38 | 2026-12-26 13 production | render | producer | done: both rendered and checked (8.9/8.8 MB; voice 44.1/67.3 s, long over ~60 s), 0 weak frames; re-render rounds short 2, long 1; Manager viewed both sheets | daily/2026-12-26/13/videos/ |
+| 14:38 | 2026-12-26 13 production | run check | growth | done: no metrics, no double-down; 12-23 02 and 23 longs still drafts; five 12-25 videos have no X record | company/published/ |
+| 14:38 | 2026-12-26 13 production | cut-short run check | manager | flagged: 2026-12-26 04 wrote plan.json (2 videos) but rendered neither; not re-rendered | daily/2026-12-26/04/ |

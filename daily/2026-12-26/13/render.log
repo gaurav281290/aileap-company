@@ -1,0 +1,66 @@
+[06:54:36] short-13-airdrop: voice 44.1s, 10 scenes
+[06:54:46] short-13-airdrop: scene 1: "person tapping smartphone screen at table" -> pixabay-736
+[06:54:47] short-13-airdrop: scene 2: "woman holding smartphone in cafe looking at screen" -> pixabay-154833
+[06:54:47] short-13-airdrop: scene 3: "man typing on laptop at desk" -> pixabay-215751
+[06:54:47] short-13-airdrop: scene 4: "hands scrolling on smartphone at table" -> pixabay-233390
+[06:54:47] short-13-airdrop: scene 5: "woman reading smartphone on sofa" -> coverr-pMVhY6ZJM3
+[06:54:48] short-13-airdrop: scene 6: "man frowning at smartphone at home" -> coverr-vnVXbjLQr3
+[06:54:48] short-13-airdrop: scene 7: "woman reading laptop screen at desk" -> pixabay-1058
+[06:54:48] short-13-airdrop: scene 8: "finger swiping smartphone screen close up" -> pixabay-64595
+[06:54:49] short-13-airdrop: scene 9: "person looking at phone notification on street" -> coverr-zfMFE3YCMR
+[06:54:49] short-13-airdrop: scene 10: "woman holding smartphone looking at screen daylight" -> pixabay-38084
+[06:59:12] short-13-airdrop: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-26/13/videos/short-13-airdrop.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-26/13/videos/short-13-airdrop-sheet.jpg
+[06:59:57] long-13-agentdata: voice 67.3s, 13 scenes
+[07:00:11] long-13-agentdata: scene 1: "man typing on laptop at office desk" -> pixabay-1058
+[07:00:12] long-13-agentdata: scene 2: "two people looking at laptop together in office" -> pixabay-3132
+[07:00:12] long-13-agentdata: scene 3: "woman reading laptop screen at desk" -> pixabay-47158
+[07:00:12] long-13-agentdata: scene 4: "hand crossing out lines on printed paper" -> pixabay-33237
+[07:00:13] long-13-agentdata: scene 5: "man clicking laptop trackpad at desk" -> pixabay-92480
+[07:00:13] long-13-agentdata: scene 6: "hands typing on laptop keyboard close up" -> coverr-moHzuZITXj
+[07:00:13] long-13-agentdata: scene 7: "woman surprised reading laptop screen in office" -> coverr-CYHC5y7drM
+[07:00:14] long-13-agentdata: scene 8: "man working on laptop in office" -> coverr-RFsMSOHSwg
+[07:00:14] long-13-agentdata: scene 9: "person reading stack of printed papers at desk" -> pixabay-143683
+[07:00:15] long-13-agentdata: scene 10: "woman reading printed report at desk" -> pixabay-215188
+[07:00:15] long-13-agentdata: scene 11: "woman typing on laptop at kitchen table" -> pixabay-130645
+[07:00:16] long-13-agentdata: scene 12: "person comparing printed paper with laptop screen" -> pixabay-3145
+[07:00:16] long-13-agentdata: scene 13: "man looking thoughtfully at laptop screen" -> coverr-iR9wTrORoi
+[07:06:21] long-13-agentdata: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-26/13/videos/long-13-agentdata.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-26/13/videos/long-13-agentdata-sheet.jpg
+[07:15:03] short-13-airdrop: voice 44.1s, 10 scenes
+[07:15:13] short-13-airdrop: scene 1: "hands holding smartphone close up" -> coverr-71TgHjtXAc
+[07:15:13] short-13-airdrop: scene 2: "hands holding smartphone close up" -> pixabay-168343
+[07:15:13] short-13-airdrop: scene 3: "man typing on laptop at desk" -> pixabay-215751 (kept)
+[07:15:13] short-13-airdrop: scene 4: "hands scrolling on smartphone at table" -> pixabay-233390 (kept)
+[07:15:14] short-13-airdrop: scene 5: "woman sitting on sofa using smartphone daylight" -> coverr-svUaDlXHSe
+[07:15:14] short-13-airdrop: scene 6: "man frowning at smartphone at home" -> coverr-vnVXbjLQr3 (kept)
+[07:15:14] short-13-airdrop: scene 7: "woman reading laptop screen at desk" -> pixabay-1058 (kept)
+[07:15:14] short-13-airdrop: scene 8: "hand holding smartphone at table daylight" -> pixabay-9490
+[07:15:14] short-13-airdrop: scene 9: "person looking at phone notification on street" -> coverr-zfMFE3YCMR (kept)
+[07:15:14] short-13-airdrop: scene 10: "woman holding smartphone looking at screen daylight" -> pixabay-38084 (kept)
+[07:19:29] short-13-airdrop: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-26/13/videos/short-13-airdrop.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-26/13/videos/short-13-airdrop-sheet.jpg
+[07:20:17] long-13-agentdata: voice 67.3s, 13 scenes
+[07:20:30] long-13-agentdata: scene 1: "man typing on laptop at office desk" -> pixabay-1058 (kept)
+[07:20:30] long-13-agentdata: scene 2: "two people looking at laptop together in office" -> pixabay-3132 (kept)
+[07:20:30] long-13-agentdata: scene 3: "woman reading laptop screen at desk" -> pixabay-47158 (kept)
+[07:20:30] long-13-agentdata: scene 4: "hands typing on laptop keyboard daylight" -> pixabay-43559
+[07:20:30] long-13-agentdata: scene 5: "man clicking laptop trackpad at desk" -> pixabay-92480 (kept)
+[07:20:30] long-13-agentdata: scene 6: "hands typing on laptop keyboard close up" -> coverr-moHzuZITXj (kept)
+[07:20:30] long-13-agentdata: scene 7: "woman surprised reading laptop screen in office" -> coverr-CYHC5y7drM (kept)
+[07:20:30] long-13-agentdata: scene 8: "man working on laptop in office" -> coverr-RFsMSOHSwg (kept)
+[07:20:31] long-13-agentdata: scene 9: "woman reading paper document at kitchen table daylight" -> pixabay-349094
+[07:20:31] long-13-agentdata: scene 10: "woman reading printed report at desk" -> pixabay-215188 (kept)
+[07:20:31] long-13-agentdata: scene 11: "woman typing on laptop at kitchen table" -> pixabay-130645 (kept)
+[07:20:31] long-13-agentdata: scene 12: "person comparing printed paper with laptop screen" -> pixabay-3145 (kept)
+[07:20:31] long-13-agentdata: scene 13: "man looking thoughtfully at laptop screen" -> coverr-iR9wTrORoi (kept)
+[07:26:11] long-13-agentdata: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-26/13/videos/long-13-agentdata.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-26/13/videos/long-13-agentdata-sheet.jpg
+[07:32:20] short-13-airdrop: voice 44.1s, 10 scenes
+[07:32:30] short-13-airdrop: scene 1: "hands holding smartphone close up" -> pixabay-38084 (kept)
+[07:32:30] short-13-airdrop: scene 2: "hands holding smartphone close up" -> pixabay-168343 (kept)
+[07:32:30] short-13-airdrop: scene 3: "man typing on laptop at desk" -> pixabay-215751 (kept)
+[07:32:30] short-13-airdrop: scene 4: "hands scrolling on smartphone at table" -> pixabay-233390 (kept)
+[07:32:30] short-13-airdrop: scene 5: "woman sitting on sofa using smartphone daylight" -> coverr-svUaDlXHSe (kept)
+[07:32:30] short-13-airdrop: scene 6: "man frowning at smartphone at home" -> coverr-vnVXbjLQr3 (kept)
+[07:32:30] short-13-airdrop: scene 7: "woman reading laptop screen at desk" -> pixabay-1058 (kept)
+[07:32:30] short-13-airdrop: scene 8: "hand holding smartphone at table daylight" -> pixabay-9490 (kept)
+[07:32:30] short-13-airdrop: scene 9: "person looking at phone notification on street" -> coverr-zfMFE3YCMR (kept)
+[07:32:31] short-13-airdrop: scene 10: "woman holding smartphone looking at screen daylight" -> pixabay-154830
+[07:36:48] short-13-airdrop: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-26/13/videos/short-13-airdrop.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-26/13/videos/short-13-airdrop-sheet.jpg
