@@ -172,3 +172,7 @@ Append-only. One row per job. Newest at the bottom.
 | 22:55 | 2026-12-26 22 production | render | producer | partial: both rendered (8.8/8.9 MB; voice 38.5/54.3 s); short checked, 0 weak, 1 re-render round; long NOT checked, weak frame 11 after 2 rounds; Manager viewed both sheets | daily/2026-12-26/22/videos/ |
 | 22:55 | 2026-12-26 22 production | run check | growth | done: no metrics, no double-down; seven videos with no X record; 12-23 02 and 23 longs still drafts | company/published/ |
 | 22:55 | 2026-12-26 22 production | cut-short run check | manager | flagged: 2026-12-26 04 has plan.json only, neither video rendered, no asset_url; not re-rendered | daily/2026-12-26/04/ |
+| 00:30 | 2026-12-27 scouts | three morning scouts | research | done: sent back once for a passing Short, none found; 1 idea passes all six (OpenAI agents timeline, long; Q4-Q6 low), 4 labelled fallbacks | company/scouts/2026-12-27.md |
+| 00:30 | 2026-12-27 scouts | Level 2: topic rulings | manager | decided: OpenAI agents timeline allowed as long (different company and event from the 12-26 Anthropic long); laptop AI gap may be the Short as a labelled fallback (fails Q5), headline reworded to an average gap | company/reports/2026-12-27-scouts.md |
+| 00:30 | 2026-12-27 scouts | growth notes | growth | done: no metrics, no double-down; flagged X posts for 12-25 runs that drop out of the publisher window after 12-27 | company/scouts/2026-12-27.md |
+| 00:30 | 2026-12-27 scouts | report | manager | done: no new Level 3 proposal | company/reports/2026-12-27-scouts.md |
