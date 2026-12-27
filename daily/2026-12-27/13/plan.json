@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-27",
+ "videos": [
+  {
+   "slug": "short-13-hellofresh",
+   "format": "short",
+   "title": "HelloFresh Breach: Watch for Follow-Up Messages",
+   "hook": "Use HelloFresh? Pause before tapping",
+   "scenes": [
+    {
+     "text": "If you use HelloFresh, pause before tapping that next message.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "clip": "coverr-tPMKH7tziS"
+    },
+    {
+     "text": "HelloFresh says intruders used AI powered methods to reach customer information.",
+     "queries": [
+      "man typing on laptop at office daylight",
+      "person on laptop"
+     ],
+     "keyword": "HELLOFRESH SAYS",
+     "avoid": [
+      "pixabay-92480",
+      "coverr-dlo70s8RYl",
+      "coverr-iTQgweUioQ",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-47140"
+     ],
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "It says names, addresses, emails, phone numbers and orders may be involved.",
+     "queries": [
+      "person filling out paper form",
+      "person reading paper document",
+      "person reading paper"
+     ],
+     "keyword": "YOUR DETAILS",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "It says passwords and full payment details were not exposed.",
+     "queries": [
+      "person holding credit card near laptop",
+      "person holding credit card"
+     ],
+     "keyword": "NOT EXPOSED",
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "Still, a scam message could use your real name or order.",
+     "queries": [
+      "person reading text message on phone",
+      "person using phone"
+     ],
+     "keyword": "STAY ALERT",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "The FTC says real companies won't email or text payment update links.",
+     "queries": [
+      "woman looking at smartphone at table",
+      "person holding phone"
+     ],
+     "keyword": "NO LINKS",
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "So open the app or type the web address yourself.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using laptop at desk daylight"
+     ],
+     "keyword": "GO DIRECT",
+     "avoid": [
+      "pixabay-4731",
+      "coverr-71TgHjtXAc",
+      "coverr-GbPUXbLrqX",
+      "pixabay-173480"
+     ],
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "Which message about your order would you double check first?",
+     "queries": [
+      "smartphone",
+      "phone"
+     ],
+     "keyword": "YOUR TURN",
+     "clip": "coverr-QSQk84ZESV"
+    }
+   ],
+   "description": "HelloFresh says unauthorized actors used AI powered methods to access some customer information, and that passwords and full payment details were not exposed. Be careful with follow-up messages and go to the app or website yourself. #Shorts #HelloFresh #DataBreach #OnlineSafety",
+   "tags": [
+    "HelloFresh",
+    "data breach",
+    "phishing",
+    "scam messages",
+    "online safety",
+    "cybersecurity",
+    "AI",
+    "FTC advice"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/13/videos/short-13-hellofresh-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/13/videos/short-13-hellofresh.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "7c6e063430ceed2a5ff174544f65c1f161b6753043dc9207593fc0de0c9ef7ca",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-27-13/short-13-hellofresh.mp4"
+  },
+  {
+   "slug": "long-13-banklogin",
+   "format": "long",
+   "title": "Check Bank Terms Before Giving an AI Agent Your Login",
+   "hook": "AI agent plus bank login?",
+   "scenes": [
+    {
+     "text": "Thinking of giving an AI agent your bank login?",
+     "queries": [
+      "person logging in on laptop with phone",
+      "person using laptop",
+      "person on laptop"
+     ],
+     "clip": "coverr-iR9wTrORoi"
+    },
+    {
+     "text": "Citi's online agreement cautions against using outside AI agents on accounts.",
+     "queries": [
+      "person reading document on laptop",
+      "person reading documents"
+     ],
+     "keyword": "CITI TERMS",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Give one your credentials, and Citi considers its actions authorized by you.",
+     "queries": [
+      "person typing password on laptop",
+      "person typing on laptop"
+     ],
+     "keyword": "ON YOU",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Bank of America says never share your password with AI tools.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "NEVER SHARE",
+     "clip": "coverr-tPMKH7tziS"
+    },
+    {
+     "text": "It offers a secure connection where you log in at the bank.",
+     "queries": [
+      "person using banking app on phone",
+      "person holding phone"
+     ],
+     "keyword": "SECURE CONNECTION",
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "You choose what to share, without handing over your password.",
+     "queries": [
+      "person tapping settings on smartphone",
+      "person using phone"
+     ],
+     "keyword": "YOU CHOOSE",
+     "clip": "coverr-IqsOFtJVPz"
+    },
+    {
+     "text": "Chase bars outside AI tools from using your login credentials.",
+     "queries": [
+      "person holding credit card near laptop",
+      "person holding credit card"
+     ],
+     "keyword": "CHASE RULE",
+     "clip": "coverr-vuvTKhvob9"
+    },
+    {
+     "text": "In Spain, BBVA is adding terms that make AI agent actions binding.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "older couple at kitchen table with papers"
+     ],
+     "keyword": "BBVA SPAIN",
+     "avoid": [
+      "pixabay-2241",
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "The new terms take effect February twenty-fourth, 2027.",
+     "queries": [
+      "person writing in paper calendar",
+      "person writing on paper"
+     ],
+     "keyword": "FEB 24, 2027",
+     "clip": "pixabay-4952"
+    },
+    {
+     "text": "Already shared your password? Change it and review recent transactions.",
+     "queries": [
+      "woman typing on laptop at desk daylight",
+      "person using laptop"
+     ],
+     "keyword": "CHANGE IT",
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "Check your bank's terms: which apps can reach your account?",
+     "queries": [
+      "smartphone",
+      "phone"
+     ],
+     "keyword": "CHECK TERMS",
+     "clip": "coverr-QOJF6k5Ba0"
+    }
+   ],
+   "description": "Citi, Bank of America and Chase have written terms or guidance about AI agents and bank logins, and BBVA in Spain has new terms effective February 24, 2027. Rules differ by bank, so check yours, and use an approved connection instead of sharing your password. #AIAgents #Banking #OnlineSecurity #PersonalFinance",
+   "tags": [
+    "AI agents",
+    "bank login",
+    "online banking",
+    "Citi",
+    "Bank of America",
+    "Chase",
+    "BBVA",
+    "account security",
+    "personal finance"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/13/videos/long-13-banklogin-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/13/videos/long-13-banklogin.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "e34a01139f81128c53628d37642b1e263a1bd0ba3a4c335172f0997a9a6cc8be",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-27-13/long-13-banklogin.mp4"
+  }
+ ]
+}

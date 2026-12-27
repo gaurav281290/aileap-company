@@ -188,3 +188,9 @@ Append-only. One row per job. Newest at the bottom.
 | 07:53 | 2026-12-27 07 production | render | producer | done: both rendered and checked (8.9/8.8 MB; voice 44.3/65.8 s, long over ~60 s), 0 weak frames; re-render rounds short 2, long 1; Manager viewed both sheets | daily/2026-12-27/07/videos/ |
 | 07:53 | 2026-12-27 07 production | run check | growth | done: no metrics, no double-down; X backlog, six items expire after Dec 27; 12-23 02 and 23 longs still drafts | company/published/ |
 | 07:53 | 2026-12-27 07 production | cut-short run check | manager | done: no unchecked run without asset_url in the last 24 h; older 12-26 04 still plan.json only, not re-rendered | daily/2026-12-26/04/ |
+| 14:12 | 2026-12-27 13 production | trend check | research | done: HelloFresh breach follow-up messages (short), bank terms on AI agents and logins (long) | daily/2026-12-27/13/research.md |
+| 14:12 | 2026-12-27 13 production | plan.json | writer | done: Manager gate checked (8/11 scenes, titles under 70 chars, 86/115 words, figures match research.md) | daily/2026-12-27/13/plan.json |
+| 14:12 | 2026-12-27 13 production | native X post | manager | skipped: hour 13 not an X-post hour | - |
+| 14:12 | 2026-12-27 13 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 40.7/55.8 s), 0 weak frames; re-render rounds short 2, long 1; Manager viewed both sheets | daily/2026-12-27/13/videos/ |
+| 14:12 | 2026-12-27 13 production | run check | growth | done: no metrics, no double-down; 12 released items with no X record, six expire at end of Dec 27; three longs still YouTube drafts | company/published/ |
+| 14:12 | 2026-12-27 13 production | cut-short run check | manager | done: no run in last 24 h cut short; 12-26 22 long stays held (frame 11); older 12-26 04 still plan.json only; nothing re-rendered | daily/2026-12-26/22/ |

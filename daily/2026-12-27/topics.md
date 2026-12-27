@@ -15,3 +15,12 @@
 - Notepad and Paint AI tools need paid credits | Windows press (search summary only) | https://www.windowslatest.com/2026/12/22/paint-and-notepad-have-been-account-free-since-windows-1-0-but-windows-11-now-wants-a-microsoft-account-before-you-can-use-their-ai-tools/ | fit 3 | needs verification
 - Tax-loss selling deadline Dec 31 | finance blogs (search summary only) | https://www.kiplinger.com/taxes/cut-your-taxes-with-tax-loss-harvesting | fit 3 | near investment advice
 - Laptop-sized open models gap | HN, 720 points | https://epoch.ai/data-insights/laptop-open-models-eci-gap | fit 4 | already used in 03 run, dropped
+
+# Topics — 2026-12-27 13 (+07)
+
+- HelloFresh says AI-powered methods reached customer data | aiweekly, NZ and AU press | https://hellofreshgroup.com/en/newsroom/press-releases/ https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/ | fit 4 | clear viewer action, filmable; picked (Short)
+- Bank rules on giving AI agents your login (BBVA Dec 24; Citi, BofA, Chase) | aiweekly, Spanish press | https://www.citi.com/tandc/view-printable-version https://web.bankofamerica.com/en/security/library/agentic-ai | fit 5 | money plus AI, action, filmable; picked (long)
+- Notepad and Paint AI tools behind Microsoft 365 | Windows press (search summary only) | https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free | fit 3 | reported in a preview build, unchecked
+- "Everyone is building something and no one is using anything" | HN, 1570 points | https://hn.algolia.com/api/v1/search?tags=story&query=Everyone%20is%20building%20something | fit 3 | opinion thread, abstract footage
+- Blank CD and DVD sales boom at Maxell | HN, 160 points | https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives | fit 3 | filmable, weak action, unchecked
+- Microsoft says AI agents help build Windows 11 code | aiweekly (article not opened) | https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/ | fit 3 | abstract, hard to film
