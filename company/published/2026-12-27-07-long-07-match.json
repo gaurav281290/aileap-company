@@ -1,0 +1,9 @@
+{
+ "youtube": {
+  "state": "needs_check",
+  "started": "2026-12-27T08:02:51+07:00",
+  "attempts": 1,
+  "finished": "2026-12-27T08:06:14+07:00",
+  "error": "NOT_PUBLISHED: https://youtu.be/qUIrlYTYxJ0 stayed a draft"
+ }
+}
