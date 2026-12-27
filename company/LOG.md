@@ -205,3 +205,9 @@ Append-only. One row per job. Newest at the bottom.
 | 15:20 | 2026-12-27 weekly | Level 2: publish counting and X expiry list | manager | decided: uploads.csv includes error-noted videos; X items expire after 3 days | company/playbooks/manager.md |
 | 15:20 | 2026-12-27 weekly | Level 2: audience tiebreaker for topics | manager | decided: use audience patterns only between equally sourced topics; untested | company/playbooks/manager.md |
 | 15:20 | 2026-12-27 weekly | proposals | manager | done: P5 (publisher check) and P6 (record views and followers) raised | company/PROPOSALS.md |
+| 23:25 | 2026-12-27 22 production | trend check | research | done: Claude holiday usage promotion (short), AI scribes and checkup bills (long) | daily/2026-12-27/22/research.md |
+| 23:25 | 2026-12-27 22 production | plan.json | writer | done: Manager gate checked (10/11 scenes, titles under 70 chars, 90/109 words, figures match research.md) | daily/2026-12-27/22/plan.json |
+| 23:25 | 2026-12-27 22 production | native X post | manager | skipped: hour 22 not an X-post hour | - |
+| 23:25 | 2026-12-27 22 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 42.5/48.6 s, long under ~60 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-27/22/videos/ |
+| 23:25 | 2026-12-27 22 production | run check | growth | done: no metrics, no double-down; X posting resumed; 6 videos still without X record (1 expires Dec 28, 5 Dec 29); drafts remain | company/published/ |
+| 23:25 | 2026-12-27 22 production | cut-short run check | manager | done: no run in last 24 h cut short; 12-26 22 long stays held (frame 11) | daily/2026-12-26/22/ |

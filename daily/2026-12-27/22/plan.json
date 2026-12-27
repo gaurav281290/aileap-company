@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-27",
+ "videos": [
+  {
+   "slug": "short-22-usage",
+   "format": "short",
+   "title": "Some Paid Claude Plans: Usage Counts Half Until Jan 3",
+   "hook": "Paid Claude usage goes twice as far",
+   "scenes": [
+    {
+     "text": "On some paid Claude plans, usage goes twice as far.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "avoid": [
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-61698",
+      "pixabay-47551",
+      "pixabay-80",
+      "pixabay-209420",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "pixabay-47023",
+      "pixabay-92480",
+      "coverr-clw0FCTW3s",
+      "pixabay-34591",
+      "pixabay-4731"
+     ],
+     "clip": "pixabay-10822"
+    },
+    {
+     "text": "Until January third, it counts half toward your limits.",
+     "queries": [
+      "woman using laptop at kitchen table",
+      "person using laptop at home",
+      "person using laptop"
+     ],
+     "keyword": "COUNTS HALF",
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "Pro, Max and Ultra accounts made before December twenty-first qualify.",
+     "queries": [
+      "man looking at laptop screen at home",
+      "person using laptop at home",
+      "person using laptop"
+     ],
+     "keyword": "PAID PLANS",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Free accounts get nothing extra from this offer.",
+     "queries": [
+      "woman looking at phone on sofa",
+      "person using phone at home",
+      "person using phone"
+     ],
+     "keyword": "NOT FREE",
+     "clip": "pixabay-154830"
+    },
+    {
+     "text": "Nothing to switch on, so just open your laptop.",
+     "queries": [
+      "hands opening laptop on table",
+      "person opening laptop",
+      "person using laptop"
+     ],
+     "keyword": "NO OPT-IN",
+     "clip": "pixabay-78640"
+    },
+    {
+     "text": "Save your bigger writing or coding jobs for this window.",
+     "queries": [
+      "programmer typing code on laptop at home",
+      "person writing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "BIG JOBS",
+     "clip": "pixabay-215189"
+    },
+    {
+     "text": "Put related tasks into one message to use less.",
+     "queries": [
+      "close up hands typing on laptop",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "BATCH TASKS",
+     "clip": "coverr-zQsVGKF4EZ"
+    },
+    {
+     "text": "Then check your usage bars under Settings, then Usage.",
+     "queries": [
+      "person scrolling on laptop at desk",
+      "person looking at laptop",
+      "person using laptop"
+     ],
+     "keyword": "CHECK USAGE",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "Anthropic can end it early, so start soon.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person working on laptop",
+      "person using laptop"
+     ],
+     "keyword": "START SOON",
+     "clip": "coverr-crGmQ4mJyY"
+    },
+    {
+     "text": "Which big job will you hand Claude first?",
+     "queries": [
+      "hands holding smartphone",
+      "person using phone",
+      "person at home"
+     ],
+     "keyword": "YOUR PICK",
+     "clip": "coverr-tPMKH7tziS"
+    }
+   ],
+   "description": "Claude's holiday promotion counts usage half toward five-hour and weekly limits until January 3, 2027, 4pm PT, for Pro, Max and Ultra accounts created before December 21, 10am PT, and some Team and Enterprise plans; Free, API, usage credits and some other plans are excluded. On Pro and standard seats, Fable runs on usage credits, which the offer does not cover, and Anthropic may change or end it early. Details: support.claude.com/en/articles/19096155-holiday-2026-usage-promotion #Shorts #Claude #AI #Productivity",
+   "tags": [
+    "Claude",
+    "Claude usage limits",
+    "Anthropic",
+    "Claude Pro",
+    "Claude Max",
+    "AI tools",
+    "productivity"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/short-22-usage-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/short-22-usage.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "3842bef106267c2efe0f30c5148c6ebfa2afa6a967d199d8a09b2c69ddced042",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-27-22/short-22-usage.mp4"
+  },
+  {
+   "slug": "long-22-billing",
+   "format": "long",
+   "title": "AI Note-Takers at Checkups: Why to Read Your Medical Bill",
+   "hook": "AI notes may affect your bill",
+   "scenes": [
+    {
+     "text": "The AI taking notes at your checkup may affect your bill.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "person reading document at kitchen table",
+      "person holding paper"
+     ],
+     "avoid": [
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-61698",
+      "pixabay-47551",
+      "pixabay-80",
+      "pixabay-209420",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "pixabay-47023",
+      "pixabay-2241",
+      "pixabay-84005",
+      "coverr-qABaEuomBs",
+      "pixabay-212632"
+     ],
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "About a third of US doctors use these AI scribes.",
+     "queries": [
+      "doctor typing on laptop alone",
+      "doctor using laptop",
+      "person using laptop"
+     ],
+     "keyword": "AI SCRIBES",
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "Studies have shown scribes lead to higher billing, KFF Health News reports.",
+     "queries": [
+      "woman reading news on phone at home",
+      "person reading on phone",
+      "person using phone"
+     ],
+     "keyword": "HIGHER BILLING",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "One small study estimated about three thousand dollars more billed per doctor yearly.",
+     "queries": [
+      "hands using calculator with paper bills",
+      "person using calculator",
+      "person with paper and pen"
+     ],
+     "keyword": "SMALL STUDY",
+     "clip": "coverr-d1TlvfGhEe"
+    },
+    {
+     "text": "Mass General Brigham calls it billing for care actually delivered.",
+     "queries": [
+      "man reading document at table at home",
+      "person reading document",
+      "person holding paper"
+     ],
+     "keyword": "OTHER VIEW",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "With or without AI, new problems may be billed separately.",
+     "queries": [
+      "hands counting cash at table",
+      "hands holding credit card typing on laptop",
+      "person using calculator at desk daylight"
+     ],
+     "keyword": "SEPARATE CHARGE",
+     "clip": "coverr-dRLUa2H9Ug"
+    },
+    {
+     "text": "You can ask about the scribe and decline it.",
+     "queries": [
+      "woman holding phone and thinking at home",
+      "person using phone at home",
+      "person using phone"
+     ],
+     "keyword": "YOU CHOOSE",
+     "clip": "coverr-crGmQ4mJyY"
+    },
+    {
+     "text": "Our tip: before your visit, ask what could cost extra.",
+     "queries": [
+      "man talking on phone at home",
+      "person making phone call",
+      "person using phone"
+     ],
+     "keyword": "ASK FIRST",
+     "clip": "coverr-Ug5uiZJcGo"
+    },
+    {
+     "text": "Later, compare your bill's codes with why you went.",
+     "queries": [
+      "person checking paper bill with pen",
+      "hands writing on paper document",
+      "person reading paper"
+     ],
+     "keyword": "CHECK CODES",
+     "clip": "pixabay-131993"
+    },
+    {
+     "text": "Then ask the billing office about unfamiliar codes.",
+     "queries": [
+      "woman talking on phone at desk daylight",
+      "woman using smartphone at cafe daylight",
+      "hands holding smartphone close up"
+     ],
+     "keyword": "CALL BILLING",
+     "clip": "pixabay-154830"
+    },
+    {
+     "text": "Will you check your next medical bill?",
+     "queries": [
+      "hands holding smartphone",
+      "person using phone",
+      "person at home"
+     ],
+     "keyword": "YOUR TURN",
+     "clip": "coverr-tPMKH7tziS"
+    }
+   ],
+   "description": "A US billing story: studies have shown AI scribes are linked to higher billing, KFF Health News reports, while Mass General Brigham says this is billing for care actually delivered, not overbilling. The checklist advice about asking first and comparing codes is our suggestion, not the article's. Source (The Washington Post copy on Yahoo): https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html #AI #MedicalBills #PersonalFinance #Tech",
+   "tags": [
+    "AI scribe",
+    "AI note taker",
+    "medical bills",
+    "medical billing codes",
+    "checkup bill",
+    "personal finance",
+    "AI in daily life"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/long-22-billing-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/long-22-billing.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "6b3a35611693e7b7402173bdb2d635587c56e36857396be6d07fbd08b3501d22",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-27-22/long-22-billing.mp4"
+  }
+ ]
+}

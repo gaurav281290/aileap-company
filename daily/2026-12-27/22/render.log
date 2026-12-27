@@ -1,0 +1,75 @@
+[15:51:04] short-22-usage: voice 42.5s, 10 scenes
+[15:51:14] short-22-usage: scene 1: "hands typing on laptop keyboard daylight" -> pixabay-10822
+[15:51:14] short-22-usage: scene 2: "woman using laptop at kitchen table" -> pixabay-92480
+[15:51:15] short-22-usage: scene 3: "man looking at laptop screen at home" -> coverr-clw0FCTW3s
+[15:51:15] short-22-usage: scene 4: "woman looking at phone on sofa" -> pixabay-154830
+[15:51:16] short-22-usage: scene 5: "hands opening laptop on table" -> pixabay-78640
+[15:51:16] short-22-usage: scene 6: "programmer typing code on laptop at home" -> pixabay-215189
+[15:51:16] short-22-usage: scene 7: "close up hands typing on laptop" -> coverr-zQsVGKF4EZ
+[15:51:17] short-22-usage: scene 8: "person scrolling on laptop at desk" -> pixabay-9490
+[15:51:18] short-22-usage: scene 9: "woman starting work on laptop at home" -> pixabay-34591
+[15:51:18] short-22-usage: scene 10: "hands holding smartphone" -> coverr-tPMKH7tziS
+[15:55:50] short-22-usage: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/short-22-usage.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/short-22-usage-sheet.jpg
+[15:56:46] long-22-billing: voice 48.6s, 11 scenes
+[15:56:56] long-22-billing: scene 1: "woman reading paper document at kitchen table daylight" -> pixabay-349094
+[15:56:57] long-22-billing: scene 2: "doctor typing on laptop alone" -> pixabay-3145
+[15:56:57] long-22-billing: scene 3: "woman reading news on phone at home" -> pixabay-9490
+[15:56:58] long-22-billing: scene 4: "hands using calculator with paper bills" -> coverr-d1TlvfGhEe
+[15:56:58] long-22-billing: scene 5: "man reading document at table at home" -> pixabay-215188
+[15:56:59] long-22-billing: scene 6: "woman looking at paper bill at kitchen table" -> pixabay-84005
+[15:57:00] long-22-billing: scene 7: "woman holding phone and thinking at home" -> coverr-crGmQ4mJyY
+[15:57:00] long-22-billing: scene 8: "man talking on phone at home" -> coverr-Ug5uiZJcGo
+[15:57:01] long-22-billing: scene 9: "person checking paper bill with pen" -> pixabay-131993
+[15:57:01] long-22-billing: scene 10: "woman phone call holding paper at home" -> coverr-qABaEuomBs
+[15:57:02] long-22-billing: scene 11: "hands holding smartphone" -> coverr-tPMKH7tziS
+[16:01:34] long-22-billing: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/long-22-billing.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/long-22-billing-sheet.jpg
+[16:02:56] short-22-usage: voice 42.5s, 10 scenes
+[16:03:04] short-22-usage: scene 1: "hands typing on laptop keyboard daylight" -> pixabay-10822 (kept)
+[16:03:04] short-22-usage: scene 2: "woman using laptop at kitchen table" -> pixabay-3145 (kept)
+[16:03:04] short-22-usage: scene 3: "man looking at laptop screen at home" -> pixabay-349094 (kept)
+[16:03:04] short-22-usage: scene 4: "woman looking at phone on sofa" -> pixabay-154830 (kept)
+[16:03:04] short-22-usage: scene 5: "hands opening laptop on table" -> pixabay-78640 (kept)
+[16:03:04] short-22-usage: scene 6: "programmer typing code on laptop at home" -> pixabay-215189 (kept)
+[16:03:04] short-22-usage: scene 7: "close up hands typing on laptop" -> coverr-zQsVGKF4EZ (kept)
+[16:03:04] short-22-usage: scene 8: "person scrolling on laptop at desk" -> pixabay-9490 (kept)
+[16:03:05] short-22-usage: scene 9: "hands typing on laptop keyboard daylight" -> pixabay-4731
+[16:03:05] short-22-usage: scene 10: "hands holding smartphone" -> coverr-tPMKH7tziS (kept)
+[16:07:12] short-22-usage: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/short-22-usage.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/short-22-usage-sheet.jpg
+[16:08:07] long-22-billing: voice 48.6s, 11 scenes
+[16:08:16] long-22-billing: scene 1: "woman reading paper document at kitchen table daylight" -> pixabay-349094 (kept)
+[16:08:16] long-22-billing: scene 2: "doctor typing on laptop alone" -> pixabay-3145 (kept)
+[16:08:16] long-22-billing: scene 3: "woman reading news on phone at home" -> pixabay-9490 (kept)
+[16:08:16] long-22-billing: scene 4: "hands using calculator with paper bills" -> coverr-d1TlvfGhEe (kept)
+[16:08:16] long-22-billing: scene 5: "man reading document at table at home" -> pixabay-215188 (kept)
+[16:08:17] long-22-billing: scene 6: "hands counting cash at table" -> coverr-dRLUa2H9Ug
+[16:08:17] long-22-billing: scene 7: "woman holding phone and thinking at home" -> coverr-crGmQ4mJyY (kept)
+[16:08:17] long-22-billing: scene 8: "man talking on phone at home" -> coverr-Ug5uiZJcGo (kept)
+[16:08:17] long-22-billing: scene 9: "person checking paper bill with pen" -> pixabay-131993 (kept)
+[16:08:17] long-22-billing: scene 10: "woman talking on phone at desk daylight" -> pixabay-212632
+[16:08:17] long-22-billing: scene 11: "hands holding smartphone" -> coverr-tPMKH7tziS (kept)
+[16:12:53] long-22-billing: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/long-22-billing.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/long-22-billing-sheet.jpg
+[16:13:59] short-22-usage: voice 42.5s, 10 scenes
+[16:14:07] short-22-usage: scene 1: "hands typing on laptop keyboard daylight" -> pixabay-10822 (kept)
+[16:14:07] short-22-usage: scene 2: "woman using laptop at kitchen table" -> pixabay-3145 (kept)
+[16:14:07] short-22-usage: scene 3: "man looking at laptop screen at home" -> pixabay-215188 (kept)
+[16:14:07] short-22-usage: scene 4: "woman looking at phone on sofa" -> pixabay-154830 (kept)
+[16:14:07] short-22-usage: scene 5: "hands opening laptop on table" -> pixabay-78640 (kept)
+[16:14:07] short-22-usage: scene 6: "programmer typing code on laptop at home" -> pixabay-215189 (kept)
+[16:14:07] short-22-usage: scene 7: "close up hands typing on laptop" -> coverr-zQsVGKF4EZ (kept)
+[16:14:07] short-22-usage: scene 8: "person scrolling on laptop at desk" -> pixabay-9490 (kept)
+[16:14:07] short-22-usage: scene 9: "hands typing on laptop keyboard daylight" -> coverr-crGmQ4mJyY (kept)
+[16:14:07] short-22-usage: scene 10: "hands holding smartphone" -> coverr-tPMKH7tziS (kept)
+[16:18:34] short-22-usage: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/short-22-usage.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/short-22-usage-sheet.jpg
+[16:19:29] long-22-billing: voice 48.6s, 11 scenes
+[16:19:38] long-22-billing: scene 1: "woman reading paper document at kitchen table daylight" -> pixabay-349094 (kept)
+[16:19:38] long-22-billing: scene 2: "doctor typing on laptop alone" -> pixabay-3145 (kept)
+[16:19:38] long-22-billing: scene 3: "woman reading news on phone at home" -> pixabay-9490 (kept)
+[16:19:38] long-22-billing: scene 4: "hands using calculator with paper bills" -> coverr-d1TlvfGhEe (kept)
+[16:19:38] long-22-billing: scene 5: "man reading document at table at home" -> pixabay-215188 (kept)
+[16:19:38] long-22-billing: scene 6: "hands counting cash at table" -> coverr-dRLUa2H9Ug (kept)
+[16:19:38] long-22-billing: scene 7: "woman holding phone and thinking at home" -> coverr-crGmQ4mJyY (kept)
+[16:19:38] long-22-billing: scene 8: "man talking on phone at home" -> coverr-Ug5uiZJcGo (kept)
+[16:19:38] long-22-billing: scene 9: "person checking paper bill with pen" -> pixabay-131993 (kept)
+[16:19:38] long-22-billing: scene 10: "woman talking on phone at desk daylight" -> pixabay-154830 (kept)
+[16:19:38] long-22-billing: scene 11: "hands holding smartphone" -> coverr-tPMKH7tziS (kept)
+[16:24:21] long-22-billing: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/long-22-billing.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-27/22/videos/long-22-billing-sheet.jpg

@@ -24,3 +24,12 @@
 - "Everyone is building something and no one is using anything" | HN, 1570 points | https://hn.algolia.com/api/v1/search?tags=story&query=Everyone%20is%20building%20something | fit 3 | opinion thread, abstract footage
 - Blank CD and DVD sales boom at Maxell | HN, 160 points | https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives | fit 3 | filmable, weak action, unchecked
 - Microsoft says AI agents help build Windows 11 code | aiweekly (article not opened) | https://www.windowslatest.com/2026/12/27/microsoft-says-ai-coded-software-is-already-on-hundreds-of-millions-of-windows-11-pcs-by-default-and-ai-agents-now-help-build-onedrive-and-sharepoint/ | fit 3 | abstract, hard to film
+
+# Topics — 2026-12-27 22 (+07)
+
+- Claude holiday 2x usage on paid plans until Jan 3 | help page, tech press, YouTube Shorts | https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion | fit 4 | paid-plan value with a deadline; supply already high; picked (Short)
+- Doctors' AI note-takers and surprise checkup bills | KFF/Washington Post Dec 26, aiweekly | https://www.yahoo.com/news/us/articles/doctors-ai-note-takers-generate-100000272.html | fit 4 | fresh, money plus AI, practical check; picked (long)
+- PlayStation privacy policy allows AI training, no AI opt-out listed | aiweekly, MakeUseOf | https://www.playstation.com/en-us/legal/privacy-policy/ | fit 3 | needs console footage, little to do; backup
+- Japan dictionary word "gyurareru", bested by AI | HN 292 points | https://www.nippon.com/en/articles/-/58275 | fit 2 | announced Dec 1, no practical step
+- Notepad and Paint AI tools need a paid plan | Tom's Hardware (body did not load) | https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free | fit 3 | builds and release status unchecked
+- Skydive free weekly hour for Plus users until Jan 2 | OpenAI help | https://help.openai.com/en/articles/20001753-skydive-holiday-promo | fit 2 | needs a Mac; Skydive covered Dec 15
