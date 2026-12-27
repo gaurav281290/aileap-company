@@ -214,3 +214,10 @@ Append-only. One row per job. Newest at the bottom.
 | 00:57 | 2026-12-28 scouts | three morning scouts | research | done: sent back once; 2 ideas pass all six (Japan AI word, long; Blackboard outage, Short, time-sensitive); no other idea passed | company/scouts/2026-12-28.md |
 | 00:57 | 2026-12-28 scouts | growth notes | growth | done: no metrics, no double-down; X posting resumed, 4 videos without X record (last day Dec 29); 3 YouTube drafts | company/scouts/2026-12-28.md |
 | 00:57 | 2026-12-28 scouts | report | manager | done: flagged P5 as partly out of date; no new Level 3 proposal | company/reports/2026-12-28-scouts.md |
+| 04:40 | 2026-12-28 04 production | trend check | research | done: Blackboard incident and password-link warnings (short), "gyurareru" plus task check (long) | daily/2026-12-28/04/research.md |
+| 04:40 | 2026-12-28 04 production | quote candidate | growth | done: none verifiable | - |
+| 04:40 | 2026-12-28 04 production | plan.json | writer | done: Manager gate checked (9/11 scenes, ~91/~110 words, titles under 70 chars, figures match research.md); Manager edited 3 short lines for attribution and clarity | daily/2026-12-28/04/plan.json |
+| 04:40 | 2026-12-28 04 production | native X post | writer | done: format post (4-line prompt template), status ready | company/xposts/2026-12-28-04.json |
+| 04:40 | 2026-12-28 04 production | render | producer | done: both rendered and checked (8.9/8.8 MB; voice 42.9/47.7 s, long under ~60 s), 0 weak frames after 2 re-render rounds each; Manager viewed both sheets; "Gyurareru" pronunciation not checked by ear | daily/2026-12-28/04/videos/ |
+| 04:40 | 2026-12-28 04 production | run check | growth | done: no metrics, no double-down; 4 videos with no X record (last day Dec 29); 3 YouTube drafts | company/published/ |
+| 04:40 | 2026-12-28 04 production | cut-short run check | manager | done: no run in last 24 h cut short; older 12-26 22 long stays held, 12-26 04 still plan.json only; nothing re-rendered | daily/2026-12-26/ |

@@ -1,0 +1,305 @@
+{
+ "date": "2026-12-28",
+ "videos": [
+  {
+   "slug": "short-04-blackboard",
+   "format": "short",
+   "title": "Blackboard Security Incident: Check Before Any Password Link",
+   "hook": "Think before that password link",
+   "scenes": [
+    {
+     "text": "After Blackboard went offline, two universities warned students about fake messages.",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "queries": [
+      "hands holding smartphone close up",
+      "thumb scrolling message on smartphone daylight",
+      "person reading message on phone",
+      "person using phone"
+     ],
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "On December twenty-sixth, Blackboard shut down its system over a security incident.",
+     "queries": [
+      "student looking at laptop screen daylight",
+      "person looking at laptop",
+      "person using laptop"
+     ],
+     "keyword": "SECURITY INCIDENT",
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "Blackboard says there was unauthorized access, but not who got in.",
+     "queries": [
+      "woman reading phone with concerned face daylight",
+      "person reading on phone",
+      "person using phone"
+     ],
+     "keyword": "UNAUTHORIZED ACCESS",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "It also has not said whether any data was taken.",
+     "queries": [
+      "man reading on laptop at desk daylight",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "STILL UNKNOWN",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "The Next Web reports what two Belgian universities told students.",
+     "queries": [
+      "student reading phone outdoors daylight",
+      "student using phone",
+      "person using phone"
+     ],
+     "keyword": "THEIR WARNING",
+     "clip": "coverr-pWpxw4G5a5"
+    },
+    {
+     "text": "They said neither they nor Blackboard will send password links.",
+     "avoid": [
+      "pixabay-88686"
+     ],
+     "queries": [
+      "hands holding smartphone close up",
+      "close up thumb over smartphone screen",
+      "hands holding smartphone",
+      "person using phone"
+     ],
+     "keyword": "NO LINKS",
+     "clip": "coverr-tPMKH7tziS"
+    },
+    {
+     "text": "So skip the link and type your school's address yourself.",
+     "avoid": [
+      "coverr-dlo70s8RYl",
+      "pixabay-4731"
+     ],
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "close up hands typing on laptop keyboard daylight",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "TYPE IT",
+     "clip": "pixabay-43559"
+    },
+    {
+     "text": "Then ask your instructor or help desk about your deadlines.",
+     "avoid": [
+      "pixabay-1028",
+      "pixabay-47140",
+      "pixabay-158961"
+     ],
+     "queries": [
+      "man typing on laptop at desk daylight",
+      "student typing email on laptop daylight",
+      "person writing email on laptop",
+      "person using laptop"
+     ],
+     "keyword": "ASK FIRST",
+     "clip": "pixabay-73530"
+    },
+    {
+     "text": "Do you check links before tapping them?",
+     "avoid": [
+      "coverr-6cTgF47jhe"
+     ],
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone",
+      "person at home"
+     ],
+     "keyword": "YOUR TURN",
+     "clip": "pixabay-9490"
+    }
+   ],
+   "description": "On December 26, 2026, Blackboard took its learning system offline over a security incident, and on December 27 referred to unauthorized access; check status.blackboard.com/incidents/c35ypdd8l8zq for the current state. The password-link warning comes from two Belgian universities, as reported by The Next Web: thenextweb.com/news/blackboard-outage-security-incident-universities-exams #Shorts #Blackboard #Phishing #Students",
+   "tags": [
+    "Blackboard",
+    "Blackboard LMS",
+    "security incident",
+    "phishing",
+    "password safety",
+    "students",
+    "online safety"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-28/04/videos/short-04-blackboard-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-28/04/videos/short-04-blackboard.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "4b294f0df134963e8023a5d218d5f30e7bb061954ed9f3ea36491e0e0263e02d",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-28-04/short-04-blackboard.mp4"
+  },
+  {
+   "slug": "long-04-gyurareru",
+   "format": "long",
+   "title": "Japan Has a Word for Being Outdone by AI. Check Your Tasks",
+   "hook": "A word for being outdone",
+   "scenes": [
+    {
+     "text": "Japan has a new word for being outdone by AI.",
+     "queries": [
+      "office worker looking at laptop thinking daylight",
+      "person looking at laptop",
+      "person using laptop"
+     ],
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Gyurareru is slang for being outpaced or replaced by it.",
+     "avoid": [
+      "pixabay-43459",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "pixabay-47140",
+      "pixabay-158961",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "queries": [
+      "man reading laptop screen at desk daylight",
+      "person watching text appear on laptop screen",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "GYURARERU",
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "Dictionary publisher Sanseido named it word of the year.",
+     "avoid": [
+      "pixabay-38916"
+     ],
+     "queries": [
+      "open dictionary pages close up",
+      "hands turning pages of thick book on desk daylight",
+      "person reading book at desk",
+      "person reading book"
+     ],
+     "keyword": "TOP WORD",
+     "clip": "pixabay-21941"
+    },
+    {
+     "text": "Indeed asked workers in eight countries if AI may take over their jobs.",
+     "queries": [
+      "office worker reading phone with worried look daylight",
+      "person reading on phone",
+      "person using phone"
+     ],
+     "keyword": "EIGHT COUNTRIES",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "In a year, concern rose from twenty-seven to thirty percent.",
+     "avoid": [
+      "pixabay-83869",
+      "pixabay-212632"
+     ],
+     "queries": [
+      "man using smartphone at desk daylight",
+      "commuter looking at phone on train daylight",
+      "person using phone on train",
+      "person using phone"
+     ],
+     "keyword": "MORE CONCERN",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "Claude users told Anthropic AI could do forty-four percent of their tasks alone.",
+     "queries": [
+      "woman typing on laptop at home daylight",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "CLAUDE USERS",
+     "clip": "pixabay-141481"
+    },
+    {
+     "text": "So write last week's tasks on paper, in two columns.",
+     "queries": [
+      "hand drawing line down paper with pen",
+      "hands writing on paper",
+      "person writing in notebook"
+     ],
+     "keyword": "TWO COLUMNS",
+     "clip": "coverr-JvAoZC3ciU"
+    },
+    {
+     "text": "First, list what AI can draft for you.",
+     "queries": [
+      "hand writing list in notebook beside laptop",
+      "person writing in notebook",
+      "person using laptop"
+     ],
+     "keyword": "AI DRAFTS",
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "Second, list what needs your judgment or a person.",
+     "queries": [
+      "two coworkers talking over paperwork daylight",
+      "coworkers discussing documents",
+      "people talking at table"
+     ],
+     "keyword": "YOUR JUDGMENT",
+     "clip": "pixabay-73530"
+    },
+    {
+     "text": "Then practise one from that second column this week.",
+     "queries": [
+      "person studying with notebook at desk daylight",
+      "person writing in notebook",
+      "person writing"
+     ],
+     "keyword": "PRACTISE ONE",
+     "clip": "pixabay-131990"
+    },
+    {
+     "text": "Which task would you keep for yourself?",
+     "avoid": [
+      "coverr-6cTgF47jhe"
+     ],
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone",
+      "person at home"
+     ],
+     "keyword": "YOUR PICK",
+     "clip": "coverr-tPMKH7tziS"
+    }
+   ],
+   "description": "Sanseido, a Japanese dictionary publisher, announced gyurareru as its 2026 word of the year on December 1 (nippon.com/en/articles/-/58275). Indeed Hiring Lab reports concern that AI may take over one's job (hiringlab.indeed.com, December 22), and Anthropic's 44% is self-reported by Claude users on personal plans, not job loss (anthropic.com/research/economic-index-december-2026-report); the two-column check is our suggestion. #AI #Work #Productivity #Careers",
+   "tags": [
+    "gyurareru",
+    "AI and jobs",
+    "AI at work",
+    "Sanseido",
+    "Claude",
+    "career skills",
+    "productivity"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-28/04/videos/long-04-gyurareru-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-28/04/videos/long-04-gyurareru.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "607ef38647dd60606b46b8765b4715da1974b22bf2ec441d699de26abc83bc7f",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-28-04/long-04-gyurareru.mp4"
+  }
+ ]
+}
