@@ -211,3 +211,6 @@ Append-only. One row per job. Newest at the bottom.
 | 23:25 | 2026-12-27 22 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 42.5/48.6 s, long under ~60 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-27/22/videos/ |
 | 23:25 | 2026-12-27 22 production | run check | growth | done: no metrics, no double-down; X posting resumed; 6 videos still without X record (1 expires Dec 28, 5 Dec 29); drafts remain | company/published/ |
 | 23:25 | 2026-12-27 22 production | cut-short run check | manager | done: no run in last 24 h cut short; 12-26 22 long stays held (frame 11) | daily/2026-12-26/22/ |
+| 00:57 | 2026-12-28 scouts | three morning scouts | research | done: sent back once; 2 ideas pass all six (Japan AI word, long; Blackboard outage, Short, time-sensitive); no other idea passed | company/scouts/2026-12-28.md |
+| 00:57 | 2026-12-28 scouts | growth notes | growth | done: no metrics, no double-down; X posting resumed, 4 videos without X record (last day Dec 29); 3 YouTube drafts | company/scouts/2026-12-28.md |
+| 00:57 | 2026-12-28 scouts | report | manager | done: flagged P5 as partly out of date; no new Level 3 proposal | company/reports/2026-12-28-scouts.md |
