@@ -26,3 +26,15 @@ The owner answers on Telegram: `approve N` / `reject N`.
 - Raised: 2026-12-23
 - Why: The X cross-post of the 2026-12-23 07 long failed at 15:05: 'Chrome file_upload not permitted for this MP4 (session read permission / auto-mode block); nothing posted' (company/published/2026-12-23-07-long-07-timesaved.x.json).
 - Change: Owner checks the publisher machine and, if they agree, allows its session to read and upload rendered MP4s for X posts. Publisher confirms nothing went out on @AiLeapPro before any retry.
+
+## P5 — Check the publisher: X posting stopped and three long videos are stuck as drafts (open)
+
+- Raised: 2026-12-27
+- Why: Newest X record is 2026-12-25 00:49. On 12-27, 13 videos and 1 native post had no X record; 6 expire after Dec 27, 3 after Dec 28, 5 after Dec 29. 12-23 02, 12-23 23 and 12-27 07 longs stayed YouTube drafts. The cause is not known from the repo (may relate to P1 or P4).
+- Change: Owner checks the publisher machine: why X posting stopped, and restarts it if appropriate (check @AiLeapPro first so nothing posts twice); publishes or discards the three drafts; confirms whether the two 12-21 13 videos with error notes are on YouTube.
+
+## P6 — Have the publisher record views and followers (open)
+
+- Raised: 2026-12-27
+- Why: No published record holds any views, likes or follower numbers, so the Sunday review cannot rank videos, double down or test formats. The 12-18 Level 2 decision to record metrics has produced no data.
+- Change: Allow the publisher session on the publisher machine to read YouTube Studio analytics for the AiLeap channel and X post metrics for @AiLeapPro (read only), and save them with date in company/published/*.json once a day.

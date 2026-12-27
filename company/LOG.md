@@ -194,3 +194,14 @@ Append-only. One row per job. Newest at the bottom.
 | 14:12 | 2026-12-27 13 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 40.7/55.8 s), 0 weak frames; re-render rounds short 2, long 1; Manager viewed both sheets | daily/2026-12-27/13/videos/ |
 | 14:12 | 2026-12-27 13 production | run check | growth | done: no metrics, no double-down; 12 released items with no X record, six expire at end of Dec 27; three longs still YouTube drafts | company/published/ |
 | 14:12 | 2026-12-27 13 production | cut-short run check | manager | done: no run in last 24 h cut short; 12-26 22 long stays held (frame 11); older 12-26 04 still plan.json only; nothing re-rendered | daily/2026-12-26/22/ |
+| 15:20 | 2026-12-27 weekly | Sunday numbers | growth | done: delivery numbers only, no performance data; 25 of 46 passed | company/metrics/2026-W52.md |
+| 15:20 | 2026-12-27 weekly | audience research and field search | research | done: audience.md filled (proxy audience, 145 items); Manager corrected one Pew line | company/research/audience.md |
+| 15:20 | 2026-12-27 weekly | playbook and field search | writer | done: 5 lessons; nothing confirmed new this week | company/playbooks/writer.md |
+| 15:20 | 2026-12-27 weekly | playbook and field search | producer | done: 4 lessons; field search run by Manager (no web search tool), nothing dated this week | company/playbooks/producer.md |
+| 15:20 | 2026-12-27 weekly | playbook and field search | growth | done: 4 lessons; nothing confirmed new this week | company/playbooks/growth.md |
+| 15:20 | 2026-12-27 weekly | playbook | research | done: 3 lessons | company/playbooks/research.md |
+| 15:20 | 2026-12-27 weekly | Level 2: word targets | manager | decided: Short 80-95, long 115-125 (105-115 figure-heavy); measured voice times overran the brief's ranges | company/playbooks/manager.md |
+| 15:20 | 2026-12-27 weekly | Level 2: pin proven clips before last round | manager | decided: 12 of 15 weak-frame holds were one frame | company/playbooks/manager.md |
+| 15:20 | 2026-12-27 weekly | Level 2: publish counting and X expiry list | manager | decided: uploads.csv includes error-noted videos; X items expire after 3 days | company/playbooks/manager.md |
+| 15:20 | 2026-12-27 weekly | Level 2: audience tiebreaker for topics | manager | decided: use audience patterns only between equally sourced topics; untested | company/playbooks/manager.md |
+| 15:20 | 2026-12-27 weekly | proposals | manager | done: P5 (publisher check) and P6 (record views and followers) raised | company/PROPOSALS.md |
