@@ -182,3 +182,9 @@ Append-only. One row per job. Newest at the bottom.
 | 04:08 | 2026-12-27 03 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 42.5/62.5 s), 0 weak frames after 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-27/03/videos/ |
 | 04:08 | 2026-12-27 03 production | run check | growth | done: no metrics, no double-down; nine released items with no X record, six due Dec 27; 12-23 02 and 23 longs still drafts | company/published/ |
 | 04:08 | 2026-12-27 03 production | cut-short run check | manager | flagged: 2026-12-26 04 has plan.json only, neither video rendered, no asset_url; not re-rendered | daily/2026-12-26/04/ |
+| 07:53 | 2026-12-27 07 production | trend check | research | done: card credits resetting Dec 31 (short), Saver's Match 2027 (long) | daily/2026-12-27/07/research.md |
+| 07:53 | 2026-12-27 07 production | plan.json | writer | done: Manager gate checked (8/11 scenes, titles under 70 chars, ~85/~115 words, figures match research.md) | daily/2026-12-27/07/plan.json |
+| 07:53 | 2026-12-27 07 production | native X post | manager | skipped: hour 07 not an X-post hour | - |
+| 07:53 | 2026-12-27 07 production | render | producer | done: both rendered and checked (8.9/8.8 MB; voice 44.3/65.8 s, long over ~60 s), 0 weak frames; re-render rounds short 2, long 1; Manager viewed both sheets | daily/2026-12-27/07/videos/ |
+| 07:53 | 2026-12-27 07 production | run check | growth | done: no metrics, no double-down; X backlog, six items expire after Dec 27; 12-23 02 and 23 longs still drafts | company/published/ |
+| 07:53 | 2026-12-27 07 production | cut-short run check | manager | done: no unchecked run without asset_url in the last 24 h; older 12-26 04 still plan.json only, not re-rendered | daily/2026-12-26/04/ |

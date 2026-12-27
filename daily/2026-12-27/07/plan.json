@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-27",
+ "videos": [
+  {
+   "slug": "short-07-credits",
+   "format": "short",
+   "title": "Some Card Credits Reset Dec. 31: Check Your Terms",
+   "hook": "Unused card credit? Check now",
+   "scenes": [
+    {
+     "text": "Your card may have credit that resets after December thirty-first.",
+     "queries": [
+      "person holding credit card and phone",
+      "person holding credit card",
+      "person using phone"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "Amex Platinum offers up to $300 in lodging credit each half-year.",
+     "queries": [
+      "person holding credit card near laptop",
+      "person holding credit card"
+     ],
+     "keyword": "UP TO $300",
+     "clip": "coverr-vuvTKhvob9"
+    },
+    {
+     "text": "For this half, bookings must process before December thirty-first, 11:59 Central.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person on laptop"
+     ],
+     "keyword": "11:59 CENTRAL",
+     "avoid": [
+      "pixabay-92480",
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-43559"
+    },
+    {
+     "text": "It covers only eligible prepaid stays booked through Amex Travel.",
+     "queries": [
+      "person using laptop with credit card",
+      "person on laptop"
+     ],
+     "keyword": "PREPAID ONLY",
+     "clip": "coverr-iR9wTrORoi"
+    },
+    {
+     "text": "Chase Sapphire Reserve has up to $150 in dining credit through December.",
+     "queries": [
+      "hand holding credit card at payment terminal",
+      "person holding credit card"
+     ],
+     "keyword": "UP TO $150",
+     "avoid": [
+      "pixabay-3145",
+      "pixabay-269529"
+     ],
+     "clip": "pixabay-50628"
+    },
+    {
+     "text": "Only eligible restaurants count, so leave days for the charge to post.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "POSTING TIME",
+     "avoid": [
+      "coverr-gWxyHd7ofn",
+      "coverr-GbPUXbLrqX",
+      "pixabay-173480"
+     ],
+     "clip": "pixabay-202987"
+    },
+    {
+     "text": "If you planned that purchase anyway, check your card's terms first.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "person reading documents"
+     ],
+     "keyword": "CHECK TERMS",
+     "avoid": [
+      "pixabay-2241",
+      "pixabay-377601"
+     ],
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Which card credit do you always forget about?",
+     "queries": [
+      "person holding credit card",
+      "person using phone"
+     ],
+     "keyword": "YOUR CARD?",
+     "clip": "coverr-svUaDlXHSe"
+    }
+   ],
+   "description": "Some card credits reset after December 31, including half-year credits on Amex Platinum (lodging, up to $300) and Chase Sapphire Reserve (dining, up to $150). Eligibility and timing rules apply, so check your own card's terms. #Shorts #CreditCards #MoneyTips #YearEnd",
+   "tags": [
+    "credit cards",
+    "card credits",
+    "Amex Platinum",
+    "Chase Sapphire Reserve",
+    "year end checklist",
+    "statement credits",
+    "personal finance",
+    "money tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/07/videos/short-07-credits-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/07/videos/short-07-credits.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "74e65eb83812a4b4178568068ea0af1e46027b4d577426276cda3280ab53846b",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-27-07/short-07-credits.mp4"
+  },
+  {
+   "slug": "long-07-match",
+   "format": "long",
+   "title": "Saver's Match 2027: Up to $1,000 if You Qualify",
+   "hook": "Up to $1,000? Check limits",
+   "scenes": [
+    {
+     "text": "US savers: you could get up to $1,000, if you qualify.",
+     "queries": [
+      "person using phone at table",
+      "person using phone"
+     ],
+     "clip": "pixabay-202987"
+    },
+    {
+     "text": "The Saver's Match adds up to half of your first $2,000 contributed.",
+     "queries": [
+      "person using calculator at desk",
+      "person on laptop"
+     ],
+     "keyword": "UP TO 50%",
+     "clip": "coverr-pYiqw5nXmG"
+    },
+    {
+     "text": "Single filers get the full rate up to $20,500 modified AGI.",
+     "queries": [
+      "person reading paper at desk",
+      "person reading paper"
+     ],
+     "keyword": "SINGLE $20,500",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "For joint filers it's $41,000, and heads of household $30,750.",
+     "queries": [
+      "older couple at kitchen table with papers",
+      "couple using laptop at kitchen table"
+     ],
+     "keyword": "JOINT $41,000",
+     "avoid": [
+      "pixabay-2241",
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "It shrinks to zero at $35,500 single, or $71,000 joint.",
+     "queries": [
+      "hands counting cash at table",
+      "person using calculator at desk daylight"
+     ],
+     "keyword": "PHASE OUT",
+     "avoid": [
+      "pixabay-84006"
+     ],
+     "clip": "pixabay-50628"
+    },
+    {
+     "text": "Be at least eighteen, a US resident, not a student or dependent.",
+     "queries": [
+      "woman typing on laptop at desk daylight",
+      "person using laptop at desk daylight"
+     ],
+     "keyword": "WHO QUALIFIES",
+     "avoid": [
+      "pixabay-84005",
+      "pixabay-47140",
+      "pixabay-158961"
+     ],
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "Only contributions for 2027 onward count, not your 2026 savings.",
+     "queries": [
+      "putting coins in piggy bank",
+      "saving money coins"
+     ],
+     "keyword": "STARTS 2027",
+     "avoid": [
+      "coverr-XUaO0pPTpU"
+     ],
+     "clip": "pixabay-93550"
+    },
+    {
+     "text": "A 401(k) or IRA contribution can count, even Roth.",
+     "queries": [
+      "person on laptop at office desk",
+      "person on laptop"
+     ],
+     "keyword": "401(K) OR IRA",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "But currently, the match itself cannot go into a Roth IRA.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "person reading documents"
+     ],
+     "keyword": "NOT ROTH",
+     "avoid": [
+      "pixabay-43459"
+     ],
+     "clip": "pixabay-377601"
+    },
+    {
+     "text": "You claim it in 2028 when you file your 2027 return.",
+     "queries": [
+      "person using calculator at desk daylight",
+      "hands typing on laptop keyboard daylight"
+     ],
+     "keyword": "CLAIM 2028",
+     "avoid": [
+      "coverr-rUaPMNSyX3"
+     ],
+     "clip": "pixabay-10822"
+    },
+    {
+     "text": "Does your income fit these limits?",
+     "queries": [
+      "person using phone",
+      "person holding phone"
+     ],
+     "keyword": "YOU QUALIFY?",
+     "clip": "coverr-crGmQ4mJyY"
+    }
+   ],
+   "description": "The US Saver's Match starts with 2027 contributions: up to 50% of the first $2,000, claimed with your 2027 return and paid into a retirement account. Full-rate modified AGI limits are $20,500 single, $30,750 head of household and $41,000 joint, falling to zero at $35,500, $53,250 and $71,000. #SaversMatch #Retirement #PersonalFinance",
+   "tags": [
+    "Saver's Match",
+    "retirement savings",
+    "IRA",
+    "401k",
+    "Roth IRA",
+    "2027 taxes",
+    "personal finance",
+    "IRS"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/07/videos/long-07-match-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-27/07/videos/long-07-match.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "5a77b0f2abfb75a0979710ed5f71b79600983d1ac296e999222757bfc33c4480",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-27-07/long-07-match.mp4"
+  }
+ ]
+}
