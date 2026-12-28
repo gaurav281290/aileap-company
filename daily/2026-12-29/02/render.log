@@ -1,0 +1,75 @@
+[19:36:34] short-02-switch: voice 42.9s, 9 scenes
+[19:36:42] short-02-switch: scene 1: "hands scrolling on smartphone" -> coverr-PM8A9c7egZ
+[19:36:42] short-02-switch: scene 2: "person typing on laptop" -> pixabay-92480
+[19:36:42] short-02-switch: scene 3: "person reading on phone" -> pixabay-9490
+[19:36:43] short-02-switch: scene 4: "person browsing on laptop" -> coverr-6vbTzmEx8v
+[19:36:43] short-02-switch: scene 5: "person looking at laptop" -> coverr-CYHC5y7drM
+[19:36:43] short-02-switch: scene 6: "person reading on laptop" -> pixabay-215188
+[19:36:44] short-02-switch: scene 7: "finger tapping smartphone screen" -> coverr-UX8RDtp185
+[19:36:44] short-02-switch: scene 8: "woman reading on laptop" -> coverr-TqhyfuyeSN
+[19:36:44] short-02-switch: scene 9: "hands holding smartphone" -> coverr-6cTgF47jhe
+[19:39:42] short-02-switch: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/short-02-switch.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/short-02-switch-sheet.jpg
+[19:40:12] long-02-trials: voice 61.6s, 12 scenes
+[19:40:24] long-02-trials: scene 1: "person holding credit card using phone" -> coverr-lUU3bmV8Uh
+[19:40:24] long-02-trials: scene 2: "person typing on laptop" -> coverr-XVfhpe0jAk
+[19:40:24] long-02-trials: scene 3: "person reading on phone" -> pixabay-9490
+[19:40:24] long-02-trials: scene 4: "hands holding smartphone" -> coverr-QSQk84ZESV
+[19:40:24] long-02-trials: scene 5: "person reading paper at table" -> pixabay-140807
+[19:40:24] long-02-trials: scene 6: "person holding credit card" -> coverr-vuvTKhvob9
+[19:40:25] long-02-trials: scene 7: "hands typing on laptop" -> coverr-zQsVGKF4EZ
+[19:40:25] long-02-trials: scene 8: "person reading on laptop" -> pixabay-215188
+[19:40:25] long-02-trials: scene 9: "finger tapping smartphone screen" -> coverr-UX8RDtp185
+[19:40:25] long-02-trials: scene 10: "person scrolling on smartphone" -> coverr-prMnnHapxD
+[19:40:26] long-02-trials: scene 11: "person writing on paper" -> pixabay-4952
+[19:40:26] long-02-trials: scene 12: "hands holding smartphone" -> coverr-GbPUXbLrqX
+[19:44:43] long-02-trials: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/long-02-trials.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/long-02-trials-sheet.jpg
+[19:46:28] short-02-switch: voice 42.9s, 9 scenes
+[19:46:35] short-02-switch: scene 1: "hands scrolling on smartphone" -> coverr-PM8A9c7egZ (kept)
+[19:46:35] short-02-switch: scene 2: "person typing on laptop" -> coverr-zQsVGKF4EZ (kept)
+[19:46:35] short-02-switch: scene 3: "person reading on phone" -> pixabay-9490 (kept)
+[19:46:36] short-02-switch: scene 4: "hands typing on laptop keyboard daylight" -> coverr-dlo70s8RYl
+[19:46:36] short-02-switch: scene 5: "person looking at laptop" -> coverr-CYHC5y7drM (kept)
+[19:46:36] short-02-switch: scene 6: "person reading on laptop" -> pixabay-215188 (kept)
+[19:46:36] short-02-switch: scene 7: "finger tapping smartphone screen" -> coverr-QSQk84ZESV (kept)
+[19:46:36] short-02-switch: scene 8: "man using laptop at desk daylight" -> pixabay-215751
+[19:46:36] short-02-switch: scene 9: "hands holding smartphone" -> coverr-prMnnHapxD (kept)
+[19:49:46] short-02-switch: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/short-02-switch.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/short-02-switch-sheet.jpg
+[19:50:20] long-02-trials: voice 61.6s, 12 scenes
+[19:50:30] long-02-trials: scene 1: "person holding credit card using phone" -> coverr-lUU3bmV8Uh (kept)
+[19:50:30] long-02-trials: scene 2: "person typing on laptop" -> coverr-XVfhpe0jAk (kept)
+[19:50:30] long-02-trials: scene 3: "person reading on phone" -> pixabay-9490 (kept)
+[19:50:30] long-02-trials: scene 4: "hands holding smartphone" -> coverr-QSQk84ZESV (kept)
+[19:50:31] long-02-trials: scene 5: "woman reading paper document at kitchen table daylight" -> pixabay-377601
+[19:50:31] long-02-trials: scene 6: "person holding credit card" -> coverr-vuvTKhvob9 (kept)
+[19:50:31] long-02-trials: scene 7: "hands typing on laptop" -> coverr-zQsVGKF4EZ (kept)
+[19:50:31] long-02-trials: scene 8: "person reading on laptop" -> pixabay-215188 (kept)
+[19:50:31] long-02-trials: scene 9: "hands holding smartphone close up" -> pixabay-16360
+[19:50:31] long-02-trials: scene 10: "person scrolling on smartphone" -> coverr-prMnnHapxD (kept)
+[19:50:31] long-02-trials: scene 11: "person writing on paper" -> pixabay-4952 (kept)
+[19:50:31] long-02-trials: scene 12: "hands holding smartphone" -> coverr-PM8A9c7egZ (kept)
+[19:54:33] long-02-trials: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/long-02-trials.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/long-02-trials-sheet.jpg
+[19:55:11] short-02-switch: voice 42.9s, 9 scenes
+[19:55:18] short-02-switch: scene 1: "hands scrolling on smartphone" -> coverr-PM8A9c7egZ (kept)
+[19:55:18] short-02-switch: scene 2: "person typing on laptop" -> coverr-zQsVGKF4EZ (kept)
+[19:55:18] short-02-switch: scene 3: "person reading on phone" -> pixabay-9490 (kept)
+[19:55:18] short-02-switch: scene 4: "hands typing on laptop keyboard daylight" -> coverr-lUU3bmV8Uh (kept)
+[19:55:18] short-02-switch: scene 5: "person looking at laptop" -> coverr-CYHC5y7drM (kept)
+[19:55:18] short-02-switch: scene 6: "person reading on laptop" -> pixabay-215188 (kept)
+[19:55:18] short-02-switch: scene 7: "finger tapping smartphone screen" -> coverr-QSQk84ZESV (kept)
+[19:55:18] short-02-switch: scene 8: "man using laptop at desk daylight" -> pixabay-215751 (kept)
+[19:55:18] short-02-switch: scene 9: "hands holding smartphone" -> coverr-prMnnHapxD (kept)
+[19:58:18] short-02-switch: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/short-02-switch.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/short-02-switch-sheet.jpg
+[19:58:50] long-02-trials: voice 61.6s, 12 scenes
+[19:59:00] long-02-trials: scene 1: "person holding credit card using phone" -> coverr-lUU3bmV8Uh (kept)
+[19:59:00] long-02-trials: scene 2: "person typing on laptop" -> coverr-XVfhpe0jAk (kept)
+[19:59:00] long-02-trials: scene 3: "person reading on phone" -> pixabay-9490 (kept)
+[19:59:00] long-02-trials: scene 4: "hands holding smartphone" -> pixabay-215751 (kept)
+[19:59:00] long-02-trials: scene 5: "woman reading paper document at kitchen table daylight" -> pixabay-377601 (kept)
+[19:59:00] long-02-trials: scene 6: "person holding credit card" -> coverr-vuvTKhvob9 (kept)
+[19:59:00] long-02-trials: scene 7: "hands typing on laptop" -> coverr-zQsVGKF4EZ (kept)
+[19:59:00] long-02-trials: scene 8: "person reading on laptop" -> pixabay-215188 (kept)
+[19:59:00] long-02-trials: scene 9: "hands holding smartphone close up" -> coverr-QSQk84ZESV (kept)
+[19:59:00] long-02-trials: scene 10: "person scrolling on smartphone" -> coverr-prMnnHapxD (kept)
+[19:59:00] long-02-trials: scene 11: "person writing on paper" -> pixabay-4952 (kept)
+[19:59:00] long-02-trials: scene 12: "hands holding smartphone" -> coverr-PM8A9c7egZ (kept)
+[20:03:04] long-02-trials: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/long-02-trials.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/long-02-trials-sheet.jpg

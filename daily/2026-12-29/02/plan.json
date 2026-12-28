@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-29",
+ "videos": [
+  {
+   "slug": "short-02-switch",
+   "format": "short",
+   "title": "From Jan 1, California Browsers Need a Do-Not-Sell Signal",
+   "hook": "A do-not-sell switch for your browser",
+   "scenes": [
+    {
+     "text": "Some browsers can already tell websites not to sell your data.",
+     "queries": [
+      "hands scrolling on smartphone",
+      "hands holding smartphone",
+      "person using phone"
+     ],
+     "clip": "coverr-PM8A9c7egZ"
+    },
+    {
+     "text": "From January first, California law requires browsers to include that signal.",
+     "queries": [
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "JANUARY FIRST",
+     "clip": "coverr-zQsVGKF4EZ",
+     "avoid": [
+      "pixabay-92480",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-6cTgF47jhe",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc"
+     ]
+    },
+    {
+     "text": "It tells websites not to sell or share your data.",
+     "queries": [
+      "person reading on phone",
+      "person using phone"
+     ],
+     "keyword": "DON'T SELL",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "Turn it on once, and websites you visit receive it.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person using laptop"
+     ],
+     "keyword": "TURN ON",
+     "avoid": [
+      "coverr-6vbTzmEx8v",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "It covers sale and sharing, not all tracking or ads.",
+     "queries": [
+      "person looking at laptop",
+      "person using laptop"
+     ],
+     "keyword": "NOT EVERYTHING",
+     "clip": "coverr-CYHC5y7drM"
+    },
+    {
+     "text": "In California and some other states, businesses must honor it.",
+     "queries": [
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "STATE LAW",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "To check, open browser settings and look under privacy or security.",
+     "queries": [
+      "finger tapping smartphone screen",
+      "hands holding smartphone",
+      "person using phone"
+     ],
+     "keyword": "CHECK SETTINGS",
+     "clip": "coverr-QSQk84ZESV",
+     "avoid": [
+      "coverr-UX8RDtp185"
+     ]
+    },
+    {
+     "text": "Not there? Check trusted reviews of Global Privacy Control extensions.",
+     "queries": [
+      "man using laptop at desk daylight",
+      "person using laptop"
+     ],
+     "keyword": "EXTENSIONS",
+     "avoid": [
+      "coverr-TqhyfuyeSN"
+     ],
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "Is that switch on in your browser right now?",
+     "queries": [
+      "hands holding smartphone",
+      "person using phone"
+     ],
+     "keyword": "YOUR TURN",
+     "clip": "coverr-prMnnHapxD"
+    }
+   ],
+   "description": "California's Opt Me Out Act takes effect January 1, 2027 and requires browsers to include a signal telling websites not to sell or share your data; it does not stop all tracking or ads, and legal force depends on your state. Sources: privacy.ca.gov/2026/12/new-year-new-protections-blog/, privacy.ca.gov/2026/01/californias-opt-me-out-act-your-privacy-just-got-easier/, privacy.ca.gov/tips/enable-oops/ #Shorts #Privacy #California #Tech",
+   "tags": [
+    "online privacy",
+    "Opt Me Out Act",
+    "California privacy law",
+    "Global Privacy Control",
+    "browser settings",
+    "data sharing",
+    "tech tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/short-02-switch-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/short-02-switch.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "62dbfc98a2e0eceedede3c797cd86fc3187b2c9a161d179c9d55140e86638675",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-29-02/short-02-switch.mp4"
+  },
+  {
+   "slug": "long-02-trials",
+   "format": "long",
+   "title": "UK Subscriptions: New Rules Skip Sign-Ups Before Jan 1",
+   "hook": "UK: older sign-ups miss new rules",
+   "scenes": [
+    {
+     "text": "A UK free trial started before January misses the new rules.",
+     "queries": [
+      "person holding credit card using phone",
+      "person holding credit card",
+      "person using phone"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "They apply to consumer subscriptions started from January first.",
+     "queries": [
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "NEW SIGN-UPS",
+     "clip": "coverr-XVfhpe0jAk"
+    },
+    {
+     "text": "Businesses must remind you before a free or discounted trial charges.",
+     "queries": [
+      "person reading on phone",
+      "person using phone"
+     ],
+     "keyword": "TRIAL REMINDER",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "Rolling weekly or monthly plans need a reminder every six months.",
+     "queries": [
+      "hands holding smartphone",
+      "person using phone"
+     ],
+     "keyword": "SIX MONTHS",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "After a trial or year-plus term renews, you get fourteen cooling-off days.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "person reading paper"
+     ],
+     "keyword": "FOURTEEN DAYS",
+     "avoid": [
+      "pixabay-140807",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-6cTgF47jhe"
+     ],
+     "clip": "pixabay-377601"
+    },
+    {
+     "text": "Money Saving Expert says cancelling then generally brings a full or partial refund.",
+     "queries": [
+      "person holding credit card",
+      "person using laptop"
+     ],
+     "keyword": "REFUNDS",
+     "clip": "coverr-vuvTKhvob9"
+    },
+    {
+     "text": "Firms offering online sign-up must let you leave online.",
+     "queries": [
+      "hands typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "LEAVE ONLINE",
+     "clip": "coverr-zQsVGKF4EZ"
+    },
+    {
+     "text": "Utilities, insurance, financial services and telecoms are among exclusions.",
+     "queries": [
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "EXCLUSIONS",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "On iPhone, open Settings, tap your name, then Subscriptions.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "IPHONE",
+     "avoid": [
+      "coverr-UX8RDtp185",
+      "pixabay-16360"
+     ],
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "On Android, check Play Store payments, then your bank app.",
+     "queries": [
+      "person scrolling on smartphone",
+      "person using phone"
+     ],
+     "keyword": "ANDROID",
+     "clip": "coverr-prMnnHapxD"
+    },
+    {
+     "text": "Note each renewal date, and set a reminder before the charge.",
+     "queries": [
+      "person writing on paper",
+      "hand writing on paper"
+     ],
+     "keyword": "SET REMINDERS",
+     "clip": "pixabay-4952"
+    },
+    {
+     "text": "Which subscription would you check first?",
+     "queries": [
+      "hands holding smartphone",
+      "person using phone"
+     ],
+     "keyword": "YOUR TURN",
+     "clip": "coverr-PM8A9c7egZ"
+    }
+   ],
+   "description": "New UK subscription rules come into force on 1 January 2027 and apply to consumer subscriptions entered into on or after that date, with exclusions; existing consumer law still applies to older ones. Sources: legislation.gov.uk/uksi/2026/1275/regulation/1/made, wardhadaway.com/insights/updates/subscription-contract-rules-from-january-2027-regulatory-changes-for-consumer-contracts/, moneysavingexpert.com/shopping/manage-online-subscriptions-tips-tricks/, gov.uk/government/news/pm-starts-roll-out-of-everyday-fixes-on-the-cost-of-living-ending-rip-off-discounts-and-subscription-traps #UK #Subscriptions #FreeTrial #Money",
+   "tags": [
+    "UK subscriptions",
+    "free trials",
+    "subscription rules 2027",
+    "cooling-off period",
+    "cancel subscription",
+    "consumer rights UK",
+    "personal finance"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/long-02-trials-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/02/videos/long-02-trials.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "8016b00f5a4548ceba0ccd53e357a9a4dea7cb405fd674b54771124335ef6996",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-29-02/long-02-trials.mp4"
+  }
+ ]
+}

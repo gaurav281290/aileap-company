@@ -227,3 +227,9 @@ Append-only. One row per job. Newest at the bottom.
 | 15:07 | 2026-12-28 14 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 41.9/58.5 s), 0 weak frames; re-render rounds short 2, long 0; Manager viewed both sheets | daily/2026-12-28/14/videos/ |
 | 15:07 | 2026-12-28 14 production | run check | growth | done: no metrics, no double-down; 12-28 04 videos on YouTube, no X record yet; 3 YouTube drafts | company/published/ |
 | 15:07 | 2026-12-28 14 production | cut-short run check | manager | done: no run in last 24 h cut short; 12-26 22 long stays held, 12-26 04 still plan.json only; nothing re-rendered | daily/2026-12-26/ |
+| 03:04 | 2026-12-29 02 production | trend check | research | done: California browser opt-out signal (short), UK subscription rules from Jan 1 (long) | daily/2026-12-29/02/research.md |
+| 03:04 | 2026-12-29 02 production | plan.json | writer | done: Manager gate checked (9/12 scenes, 92/~121 words, titles under 70 chars, figures match research.md); Manager reworded one long line ("year-plus term") | daily/2026-12-29/02/plan.json |
+| 03:04 | 2026-12-29 02 production | native X post | manager | skipped: hour 02 not an X-post hour | - |
+| 03:04 | 2026-12-29 02 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 42.9/61.6 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-29/02/videos/ |
+| 03:04 | 2026-12-29 02 production | run check | growth | done: no metrics, no double-down; 9 items with no X record, four expire Dec 29; 4 YouTube drafts noted | company/published/ |
+| 03:04 | 2026-12-29 02 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-28/ |
