@@ -1,0 +1,471 @@
+{
+ "date": "2026-12-28",
+ "videos": [
+  {
+   "slug": "short-14-receipt",
+   "format": "short",
+   "title": "California Only: Your Software Bill May Add Sales Tax in 2027",
+   "hook": "California software bills may change",
+   "scenes": [
+    {
+     "text": "Californians, your next software payment may include sales tax.",
+     "queries": [
+      "hands holding credit card typing on laptop",
+      "person holding credit card",
+      "person using laptop"
+     ],
+     "avoid": [
+      "pixabay-47140",
+      "pixabay-158961",
+      "pixabay-63239",
+      "pixabay-212632",
+      "coverr-6cTgF47jhe",
+      "coverr-rUaPMNSyX3",
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "From January first, California may tax software you access online.",
+     "queries": [
+      "person typing on laptop at home daylight",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "JANUARY FIRST",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "pixabay-92480",
+      "pixabay-61702",
+      "pixabay-377601",
+      "pixabay-140804",
+      "pixabay-174003",
+      "pixabay-349094",
+      "pixabay-16360"
+     ],
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "Claude will add that tax for California billing addresses, where it applies.",
+     "queries": [
+      "woman reading laptop screen at desk daylight",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "CLAUDE TOO",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-47158"
+    },
+    {
+     "text": "Your streaming shows, music, books and video games are not included.",
+     "queries": [
+      "woman watching television on sofa with remote",
+      "person watching television",
+      "person at home"
+     ],
+     "keyword": "NOT STREAMING",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "coverr-Yn3KX5q8Qb"
+    },
+    {
+     "text": "In the state's monthly example, tax starts at the January renewal.",
+     "queries": [
+      "person using calculator at desk daylight",
+      "woman reading paper document at kitchen table daylight",
+      "person reading paper"
+     ],
+     "keyword": "AT RENEWAL",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "So open your next renewal receipt on your phone.",
+     "queries": [
+      "hands holding smartphone close up",
+      "thumb scrolling on smartphone",
+      "person using phone"
+     ],
+     "keyword": "OPEN RECEIPT",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "coverr-tPMKH7tziS"
+    },
+    {
+     "text": "Check the billing address and compare the new total.",
+     "queries": [
+      "hands counting cash at table",
+      "person using calculator at desk",
+      "person using phone"
+     ],
+     "keyword": "CHECK TOTAL",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "coverr-dRLUa2H9Ug"
+    },
+    {
+     "text": "If an app store bills you for Claude, ask that store.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person typing on phone",
+      "person using phone"
+     ],
+     "keyword": "APP STORE",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "Which software subscription do you pay for every month?",
+     "queries": [
+      "person holding credit card",
+      "hands holding smartphone",
+      "person using phone"
+     ],
+     "keyword": "YOUR TURN",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "coverr-vuvTKhvob9"
+    }
+   ],
+   "description": "California only: the state says digital products, including software accessed online, may be subject to sales tax from January 1, 2027, so check your next renewal receipt. Sources: cdtfa.ca.gov/formspubs/L1049.pdf, calmatters.org/economy/2026/12/new-law-to-tax-software-in-california/, support.claude.com/en/articles/12997130-understanding-your-billing-address-and-tax-calculation, cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/retailers.htm #Shorts #California #SalesTax #Software",
+   "tags": [
+    "California sales tax",
+    "software subscriptions",
+    "SaaS tax",
+    "SB 122",
+    "Claude",
+    "AI subscriptions",
+    "personal finance"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-28/14/videos/short-14-receipt-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-28/14/videos/short-14-receipt.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "6b5ffd7266983864a2df1b295001b2a2b49bf0aeb1d8ee6f300432422bb7cbff",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-28-14/short-14-receipt.mp4"
+  },
+  {
+   "slug": "long-14-device",
+   "format": "long",
+   "title": "Claude Desktop Ran a Device Check: What Is Confirmed",
+   "hook": "Claude's app checked some computers",
+   "scenes": [
+    {
+     "text": "Claude's desktop app ran a device check on some accounts.",
+     "queries": [
+      "person looking at laptop at desk daylight",
+      "person looking at laptop",
+      "person using laptop"
+     ],
+     "avoid": [
+      "pixabay-47140",
+      "pixabay-158961",
+      "pixabay-63239",
+      "pixabay-212632",
+      "coverr-6cTgF47jhe",
+      "coverr-rUaPMNSyX3",
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Anthropic's Addy Osmani said it targeted account farms and resellers.",
+     "queries": [
+      "man reading laptop screen at desk daylight",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "STATED PURPOSE",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "He said it didn't read chats, and it's turned off.",
+     "queries": [
+      "woman reading on laptop at home daylight",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "TURNED OFF",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-85465"
+    },
+    {
+     "text": "Outside developers report the code could collect one hundred thirty-six details.",
+     "queries": [
+      "programmer typing on laptop at desk daylight",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "DEVELOPER REPORTS",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-136259"
+    },
+    {
+     "text": "But the one public server reply asked for twenty-six.",
+     "queries": [
+      "man comparing paper notes beside laptop",
+      "person reading paper at desk",
+      "person reading paper"
+     ],
+     "keyword": "ASKED FOR",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "Reports list hardware, device IDs, network settings and security software.",
+     "queries": [
+      "person checking laptop settings at desk daylight",
+      "person using laptop at desk",
+      "person using laptop"
+     ],
+     "keyword": "REPORTED CATEGORIES",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "They also report key and mouse counts inside Claude's own window.",
+     "queries": [
+      "hand using computer mouse beside keyboard",
+      "hands typing on laptop keyboard",
+      "person typing on laptop"
+     ],
+     "keyword": "COUNTS ONLY",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-1046"
+    },
+    {
+     "text": "Reports found no chat messages, and no personal off switch.",
+     "queries": [
+      "woman scrolling on laptop at desk daylight",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "NO SWITCH",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "How many accounts, and how long data is kept, remain unknown.",
+     "queries": [
+      "man thinking while looking at laptop daylight",
+      "person looking at laptop",
+      "person using laptop"
+     ],
+     "keyword": "STILL UNKNOWN",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-137250"
+    },
+    {
+     "text": "Our suggestion: on work computers, get approval before installing AI apps.",
+     "queries": [
+      "office worker reading on laptop at desk daylight",
+      "person working on laptop in office",
+      "person using laptop"
+     ],
+     "keyword": "OUR SUGGESTION",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-6395"
+    },
+    {
+     "text": "Ask what it may read, and keep it updated.",
+     "queries": [
+      "woman typing on laptop in office daylight",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "STAY UPDATED",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "Would you put an AI app on your work computer?",
+     "queries": [
+      "person using laptop",
+      "person typing on laptop",
+      "person at desk"
+     ],
+     "keyword": "YOUR CALL",
+     "avoid": [
+      "pixabay-3172",
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ"
+     ],
+     "clip": "pixabay-110272"
+    }
+   ],
+   "description": "Anthropic staffer Addy Osmani said on December 27 that a test on some Claude Desktop accounts targeted account farms and resellers, did not read chats and is now off; the field details come from outside developers, and the work-computer step is our suggestion. Sources: news.sulat.com/2026/12/28/claude-desktop-device-check/, casrai.org/news/claude-desktop-device-check-umber-finch-turned-off-2026, hn.algolia.com/api/v1/search?tags=comment&query=Osmani%20test&numericFilters=created_at_i%3E1798340000 #AI #Claude #Privacy #Tech",
+   "tags": [
+    "Claude Desktop",
+    "Anthropic",
+    "device check",
+    "AI privacy",
+    "desktop apps",
+    "work computer",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-28/14/videos/long-14-device-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-28/14/videos/long-14-device.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "d519c504665fa10c965567c430d8e5a01724bfcd6ef196d8b4c7529e5d30367e",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-28-14/long-14-device.mp4"
+  }
+ ]
+}

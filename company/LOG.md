@@ -221,3 +221,9 @@ Append-only. One row per job. Newest at the bottom.
 | 04:40 | 2026-12-28 04 production | render | producer | done: both rendered and checked (8.9/8.8 MB; voice 42.9/47.7 s, long under ~60 s), 0 weak frames after 2 re-render rounds each; Manager viewed both sheets; "Gyurareru" pronunciation not checked by ear | daily/2026-12-28/04/videos/ |
 | 04:40 | 2026-12-28 04 production | run check | growth | done: no metrics, no double-down; 4 videos with no X record (last day Dec 29); 3 YouTube drafts | company/published/ |
 | 04:40 | 2026-12-28 04 production | cut-short run check | manager | done: no run in last 24 h cut short; older 12-26 22 long stays held, 12-26 04 still plan.json only; nothing re-rendered | daily/2026-12-26/ |
+| 15:07 | 2026-12-28 14 production | trend check | research | done: California software sales tax from Jan 1 (short), Claude Desktop device check (long) | daily/2026-12-28/14/research.md |
+| 15:07 | 2026-12-28 14 production | plan.json | writer | done: Manager gate checked (9/12 scenes, ~91/~122 words, titles under 70 chars, figures match research.md) | daily/2026-12-28/14/plan.json |
+| 15:07 | 2026-12-28 14 production | native X post | manager | skipped: hour 14 not an X-post hour | - |
+| 15:07 | 2026-12-28 14 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 41.9/58.5 s), 0 weak frames; re-render rounds short 2, long 0; Manager viewed both sheets | daily/2026-12-28/14/videos/ |
+| 15:07 | 2026-12-28 14 production | run check | growth | done: no metrics, no double-down; 12-28 04 videos on YouTube, no X record yet; 3 YouTube drafts | company/published/ |
+| 15:07 | 2026-12-28 14 production | cut-short run check | manager | done: no run in last 24 h cut short; 12-26 22 long stays held, 12-26 04 still plan.json only; nothing re-rendered | daily/2026-12-26/ |
