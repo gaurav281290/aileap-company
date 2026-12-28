@@ -233,3 +233,7 @@ Append-only. One row per job. Newest at the bottom.
 | 03:04 | 2026-12-29 02 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 42.9/61.6 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-29/02/videos/ |
 | 03:04 | 2026-12-29 02 production | run check | growth | done: no metrics, no double-down; 9 items with no X record, four expire Dec 29; 4 YouTube drafts noted | company/published/ |
 | 03:04 | 2026-12-29 02 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-28/ |
+| 05:07 | 2026-12-29 scouts | three morning scouts | research | done: sent back once; no idea passes all six (SomebodyGPT downgraded on Q5), 5 labelled fallbacks | company/scouts/2026-12-29.md |
+| 05:07 | 2026-12-29 scouts | Level 2: fallback topics | manager | decided: if the next run finds nothing that passes, Dropbox may be the long and SomebodyGPT the Short, labelled as fallbacks (both fail only Q5) | company/reports/2026-12-29-scouts.md |
+| 05:07 | 2026-12-29 scouts | growth notes | growth | done: no metrics, no double-down; 11 items with no X record, four expire Dec 29; 3 YouTube drafts | company/scouts/2026-12-29.md |
+| 05:07 | 2026-12-29 scouts | report | manager | done: no new Level 3 proposal (P4, P5 cover publishing) | company/reports/2026-12-29-scouts.md |
