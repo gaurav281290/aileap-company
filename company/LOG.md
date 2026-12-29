@@ -250,3 +250,8 @@ Append-only. One row per job. Newest at the bottom.
 | 20:39 | 2026-12-29 20 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 40.4/60.2 s), 0 weak frames; 1 re-render round each; Manager viewed both sheets | daily/2026-12-29/20/videos/ |
 | 20:39 | 2026-12-29 20 production | run check | growth | done: no metrics, no double-down; 13 earlier items with no X record, four expire at the end of Dec 29; 3 YouTube drafts | company/published/ |
 | 20:39 | 2026-12-29 20 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-28/, daily/2026-12-29/ |
+| 02:48 | 2026-12-30 scouts | three morning scouts | research | done: sent back once; no idea passes all six, 5 labelled fallbacks, each with a source link | company/scouts/2026-12-30.md |
+| 02:48 | 2026-12-30 scouts | Level 2: Gemini story and Charter skip list | manager | decided: a company that was attacked is not a "crime victim" (the rule is about people), so the Gemini code story may be used | company/scouts/2026-12-30.md |
+| 02:48 | 2026-12-30 scouts | Level 2: fallback topics | manager | decided: if the next run finds nothing that passes, public domain may be the long (fails Q4) and iPhone app preview the Short (fails Q4, Q5), labelled as fallbacks | company/reports/2026-12-30-scouts.md |
+| 02:48 | 2026-12-30 scouts | growth notes | growth | done: no metrics, no double-down; 12 items with no X record can still go out, five expire Dec 30; 3 YouTube drafts, 4 error notes | company/scouts/2026-12-30.md |
+| 02:48 | 2026-12-30 scouts | report | manager | done: no new Level 3 proposal (P4, P5, P6 cover publishing and metrics) | company/reports/2026-12-30-scouts.md |
