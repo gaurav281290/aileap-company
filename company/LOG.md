@@ -237,3 +237,9 @@ Append-only. One row per job. Newest at the bottom.
 | 05:07 | 2026-12-29 scouts | Level 2: fallback topics | manager | decided: if the next run finds nothing that passes, Dropbox may be the long and SomebodyGPT the Short, labelled as fallbacks (both fail only Q5) | company/reports/2026-12-29-scouts.md |
 | 05:07 | 2026-12-29 scouts | growth notes | growth | done: no metrics, no double-down; 11 items with no X record, four expire Dec 29; 3 YouTube drafts | company/scouts/2026-12-29.md |
 | 05:07 | 2026-12-29 scouts | report | manager | done: no new Level 3 proposal (P4, P5 cover publishing) | company/reports/2026-12-29-scouts.md |
+| 10:55 | 2026-12-29 10 production | trend check | research | done: SomebodyGPT (short), Dropbox idle free accounts (long); both fallbacks, each fails Q5 | daily/2026-12-29/10/research.md |
+| 10:55 | 2026-12-29 10 production | plan.json | writer | done: Manager gate checked (9/12 scenes, 91/~119 words, titles under 70 chars, figures match research.md) | daily/2026-12-29/10/plan.json |
+| 10:55 | 2026-12-29 10 production | native X post | manager | skipped: hour 10 not an X-post hour | - |
+| 10:55 | 2026-12-29 10 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 41.6/53.1 s, long under ~60 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-29/10/videos/ |
+| 10:55 | 2026-12-29 10 production | run check | growth | done: no metrics, no double-down; 11 items with no X record, four expire today; 3 YouTube drafts | company/published/ |
+| 10:55 | 2026-12-29 10 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-28/, daily/2026-12-29/ |

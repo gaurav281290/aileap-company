@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-29",
+ "videos": [
+  {
+   "slug": "short-10-somebody",
+   "format": "short",
+   "title": "This \"Fake AI\" Chatbot Is Answered by People",
+   "hook": "This chatbot is people typing back",
+   "scenes": [
+    {
+     "text": "You type a question, and a stranger writes your answer.",
+     "queries": [
+      "person typing on phone close up",
+      "hands typing on smartphone",
+      "person using phone"
+     ],
+     "avoid": [
+      "pixabay-16360",
+      "coverr-6cTgF47jhe",
+      "coverr-6vbTzmEx8v",
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-61698",
+      "pixabay-47551",
+      "pixabay-80",
+      "pixabay-209420",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "coverr-dlo70s8RYl",
+      "coverr-UX8RDtp185",
+      "coverr-TqhyfuyeSN",
+      "pixabay-140807",
+      "pixabay-88686",
+      "pixabay-38916",
+      "pixabay-212632",
+      "pixabay-92480",
+      "pixabay-34591",
+      "pixabay-4731"
+     ],
+     "clip": "coverr-m00wu00IWy"
+    },
+    {
+     "text": "The website, called SomebodyGPT, describes itself as a fake AI.",
+     "queries": [
+      "woman using laptop at desk",
+      "person browsing website on laptop",
+      "person using laptop"
+     ],
+     "keyword": "FAKE AI",
+     "clip": "coverr-GiGXfTS1OU"
+    },
+    {
+     "text": "Whoever is on shift gets sixty seconds to text or draw.",
+     "queries": [
+      "person drawing on paper next to phone",
+      "hand drawing on paper at desk",
+      "person using phone"
+     ],
+     "keyword": "60 SECONDS",
+     "clip": "coverr-JvAoZC3ciU"
+    },
+    {
+     "text": "You need no email, and you start with twenty-five credits.",
+     "queries": [
+      "young man using smartphone at home",
+      "woman tapping phone screen",
+      "person using phone"
+     ],
+     "keyword": "25 CREDITS",
+     "clip": "coverr-Kr05x7idBj"
+    },
+    {
+     "text": "Asking costs credits, and answering other people earns them back.",
+     "queries": [
+      "hands holding smartphone close up",
+      "woman using smartphone at cafe daylight"
+     ],
+     "avoid": [
+      "coverr-CmcUT2tPs8"
+     ],
+     "keyword": "EARN CREDITS",
+     "clip": "coverr-tPMKH7tziS"
+    },
+    {
+     "text": "Your answerer sees the question and some earlier chat messages.",
+     "queries": [
+      "person reading messages on phone",
+      "man reading smartphone screen",
+      "person using phone"
+     ],
+     "keyword": "WHAT THEY SEE",
+     "clip": "coverr-crGmQ4mJyY"
+    },
+    {
+     "text": "Moderators can read your questions, and AI providers get them too.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person using laptop at desk daylight"
+     ],
+     "avoid": [
+      "coverr-S3rXHOHnGX",
+      "pixabay-10822"
+     ],
+     "keyword": "NOT PRIVATE",
+     "clip": "coverr-uD1Cd5fZcg"
+    },
+    {
+     "text": "So type nothing private, not even your name.",
+     "queries": [
+      "woman looking at phone thinking",
+      "person holding smartphone hesitating",
+      "person using phone"
+     ],
+     "keyword": "STAY CAREFUL",
+     "avoid": [
+      "coverr-gWxyHd7ofn"
+     ],
+     "clip": "coverr-svUaDlXHSe"
+    },
+    {
+     "text": "Would you rather get answers from a person or AI?",
+     "queries": [
+      "person using phone",
+      "hands holding smartphone"
+     ],
+     "keyword": "YOUR PICK",
+     "avoid": [
+      "coverr-qABaEuomBs"
+     ],
+     "clip": "coverr-j4QKugY5DI"
+    }
+   ],
+   "description": "SomebodyGPT calls itself a fake AI: the person on shift answers your question in text or a drawing. Moderators can read chats and AI providers receive them, so type nothing private. #Shorts #AI #Chatbot #Tech",
+   "tags": [
+    "SomebodyGPT",
+    "fake AI",
+    "chatbot",
+    "AI",
+    "tech",
+    "internet",
+    "privacy"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/10/videos/short-10-somebody-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/10/videos/short-10-somebody.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "051f891745ca2d08404b8c43288ad684af439c6ef2ce21c1e3badf7133b8e32b",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-29-10/short-10-somebody.mp4"
+  },
+  {
+   "slug": "long-10-dropbox",
+   "format": "long",
+   "title": "Free Dropbox? The Idle Limit Drops to 6 Months on Jan 1",
+   "hook": "Free Dropbox? Check it soon",
+   "scenes": [
+    {
+     "text": "Free Dropbox users, your idle time limit is shrinking.",
+     "queries": [
+      "person using laptop at desk",
+      "woman opening laptop",
+      "person using laptop"
+     ],
+     "avoid": [
+      "pixabay-16360",
+      "coverr-6cTgF47jhe",
+      "coverr-6vbTzmEx8v",
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-61698",
+      "pixabay-47551",
+      "pixabay-80",
+      "pixabay-209420",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "coverr-dlo70s8RYl",
+      "coverr-UX8RDtp185",
+      "coverr-TqhyfuyeSN",
+      "pixabay-140807",
+      "pixabay-88686",
+      "pixabay-38916",
+      "pixabay-212632",
+      "pixabay-34591"
+     ],
+     "clip": "coverr-ws2urCLcw5"
+    },
+    {
+     "text": "From January first, six idle months may close your account.",
+     "queries": [
+      "man looking at laptop screen at desk daylight",
+      "person using laptop at desk daylight"
+     ],
+     "avoid": [
+      "coverr-clw0FCTW3s"
+     ],
+     "keyword": "6 MONTHS",
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "The inactive account help page still shows twelve months for now.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person using laptop at desk daylight"
+     ],
+     "avoid": [
+      "coverr-3CPrIzZWW5"
+     ],
+     "keyword": "12 MONTHS",
+     "clip": "coverr-Kr05x7idBj"
+    },
+    {
+     "text": "Dropbox says it will still give you notice before closing.",
+     "queries": [
+      "woman checking email on phone",
+      "person reading email on smartphone",
+      "person using phone"
+     ],
+     "keyword": "NOTICE FIRST",
+     "clip": "coverr-svUaDlXHSe"
+    },
+    {
+     "text": "Its help page describes several reminder emails with the scheduled date.",
+     "queries": [
+      "man checking email on laptop",
+      "person reading inbox on laptop",
+      "person using laptop"
+     ],
+     "keyword": "REMINDERS",
+     "clip": "coverr-iR9wTrORoi"
+    },
+    {
+     "text": "It says logging in currently counts as activity.",
+     "queries": [
+      "hands typing password on laptop",
+      "person typing on laptop keyboard",
+      "person using laptop"
+     ],
+     "keyword": "LOG IN",
+     "avoid": [
+      "coverr-m2EBVbIZ6b"
+     ],
+     "clip": "coverr-GiGXfTS1OU"
+    },
+    {
+     "text": "So does adding, editing or deleting a file.",
+     "queries": [
+      "woman editing documents on laptop",
+      "man working on laptop at desk",
+      "person using laptop"
+     ],
+     "keyword": "FILE ACTIVITY",
+     "clip": "coverr-uD1Cd5fZcg"
+    },
+    {
+     "text": "Using Dropbox Sign or DocSend does not count.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "older couple at kitchen table with papers"
+     ],
+     "avoid": [
+      "coverr-raRGPY6ocM"
+     ],
+     "keyword": "DOESN'T COUNT",
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "After closure, it says files are deleted within ninety days.",
+     "queries": [
+      "woman sitting on sofa using laptop daylight",
+      "person using laptop at desk daylight"
+     ],
+     "avoid": [
+      "coverr-dirqO8qQPQ"
+     ],
+     "keyword": "90 DAYS",
+     "clip": "pixabay-110272"
+    },
+    {
+     "text": "Skip email links, and open the app or type the address.",
+     "queries": [
+      "person tapping app on phone",
+      "hands typing on smartphone",
+      "person using phone"
+     ],
+     "keyword": "STAY SAFE",
+     "clip": "coverr-j4QKugY5DI"
+    },
+    {
+     "text": "Then sign in and check the photos and files you saved.",
+     "queries": [
+      "person looking at photos on phone",
+      "woman browsing photos on laptop",
+      "person using laptop"
+     ],
+     "keyword": "CHECK FILES",
+     "avoid": [
+      "coverr-n2NwvENkV9"
+     ],
+     "clip": "coverr-m00wu00IWy"
+    },
+    {
+     "text": "Do you have an old free account you forgot about?",
+     "queries": [
+      "person using phone",
+      "hands holding smartphone"
+     ],
+     "keyword": "YOURS?",
+     "clip": "coverr-crGmQ4mJyY"
+    }
+   ],
+   "description": "From January 1, 2027, Dropbox may terminate non-paying accounts after 6 consecutive months of inactivity. Its inactive-account help page still shows 12 months, so sign in and check your files. #Dropbox #CloudStorage #Tech #Productivity",
+   "tags": [
+    "Dropbox",
+    "free account",
+    "inactive account",
+    "cloud storage",
+    "Dropbox Basic",
+    "tech news",
+    "productivity"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/10/videos/long-10-dropbox-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/10/videos/long-10-dropbox.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "1cda6ae438cfedfedc318d25ae8eb27ccfdd5186806cf462a7675d8756d2162e",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-29-10/long-10-dropbox.mp4"
+  }
+ ]
+}
