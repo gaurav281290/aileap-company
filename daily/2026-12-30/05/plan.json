@@ -1,0 +1,276 @@
+{
+ "date": "2026-12-30",
+ "videos": [
+  {
+   "slug": "short-05-codex",
+   "format": "short",
+   "title": "Codex Can Preview Your iPhone App Idea on Your iPhone",
+   "hook": "Preview iPhone apps on your iPhone",
+   "scenes": [
+    {
+     "text": "Codex can now preview iPhone apps from your iPhone.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "Codex Cloud needs ChatGPT Plus, Pro or Business, all paid plans.",
+     "queries": [
+      "hands holding credit card typing on laptop",
+      "person holding credit card",
+      "person using phone"
+     ],
+     "keyword": "PAID PLANS",
+     "clip": "coverr-lUU3bmV8Uh"
+    },
+    {
+     "text": "First, set up and publish a cloud environment on desktop or web.",
+     "queries": [
+      "person typing laptop at desk",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "SETUP FIRST",
+     "clip": "coverr-2YB75xfXv9"
+    },
+    {
+     "text": "Then describe your app and ask Codex to show a preview.",
+     "queries": [
+      "person typing on phone",
+      "person using phone"
+     ],
+     "keyword": "DESCRIBE IT",
+     "clip": "coverr-m00wu00IWy"
+    },
+    {
+     "text": "On your phone, open the private link, signed into that account.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "PRIVATE LINK",
+     "avoid": [
+      "coverr-UX8RDtp185",
+      "pixabay-736",
+      "pixabay-10822"
+     ],
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "Tap through the controls, then tell Codex what to change.",
+     "queries": [
+      "woman using smartphone daylight",
+      "person using phone"
+     ],
+     "keyword": "TRY IT",
+     "avoid": [
+      "pixabay-736"
+     ],
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "The catch is that opening the link doesn't install the app.",
+     "queries": [
+      "person looking at phone thinking",
+      "person reading phone",
+      "person using phone"
+     ],
+     "keyword": "NOT INSTALLED",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "To build, sign and install it, you need a Mac with Xcode.",
+     "queries": [
+      "person working on laptop at desk",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "MAC REQUIRED",
+     "clip": "pixabay-215188",
+     "avoid": [
+      "pixabay-10822"
+     ]
+    },
+    {
+     "text": "What app would you describe first?",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "YOUR IDEA",
+     "clip": "coverr-tPMKH7tziS"
+    }
+   ],
+   "description": "OpenAI's Codex Cloud can now show a preview of an iPhone app you describe, right from your iPhone, on paid ChatGPT plans. Setup starts on desktop or web, and installing the real app needs a Mac with Xcode. Source: OpenAI Help Center. #Shorts #Codex #iPhone #AI",
+   "tags": [
+    "Codex",
+    "OpenAI",
+    "ChatGPT",
+    "iPhone apps",
+    "app preview",
+    "AI coding",
+    "Codex Cloud",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/05/videos/short-05-codex-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/05/videos/short-05-codex.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "ad5aea2ffebc3bec9f1d01a4153181750ffebf55cfba71db9bbfbf027e815a0d",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-30-05/short-05-codex.mp4"
+  },
+  {
+   "slug": "long-05-publicdomain",
+   "format": "long",
+   "title": "Dracula (1931) Goes Free in the US Jan 1: What Stays Locked",
+   "hook": "1931 Dracula goes free in US",
+   "scenes": [
+    {
+     "text": "The 1931 film Dracula goes free in the US January first.",
+     "queries": [
+      "old film projector close up",
+      "film projector",
+      "old books"
+     ],
+     "avoid": [
+      "pixabay-43459",
+      "pixabay-110272"
+     ],
+     "clip": "pixabay-28014"
+    },
+    {
+     "text": "So do the 1931 films Frankenstein and City Lights.",
+     "queries": [
+      "film reel close up",
+      "cinema film strip",
+      "old books"
+     ],
+     "keyword": "MORE FILMS",
+     "avoid": [
+      "pixabay-110272"
+     ],
+     "clip": "pixabay-40890"
+    },
+    {
+     "text": "Books like The Good Earth and The Waves join them.",
+     "queries": [
+      "person reading old book",
+      "person reading book",
+      "old books"
+     ],
+     "keyword": "BOOKS TOO",
+     "clip": "pixabay-207982"
+    },
+    {
+     "text": "Their ninety-five-year US term protected them through 2026.",
+     "queries": [
+      "person turning pages of old book",
+      "person reading book",
+      "old books"
+     ],
+     "keyword": "95 YEARS",
+     "clip": "pixabay-111281"
+    },
+    {
+     "text": "In the US, you can then adapt them without permission.",
+     "queries": [
+      "person typing laptop at desk",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "REMIX IT",
+     "clip": "coverr-2YB75xfXv9"
+    },
+    {
+     "text": "But later adaptations and translations may still be copyrighted.",
+     "queries": [
+      "person comparing two books",
+      "person reading book",
+      "old books"
+     ],
+     "keyword": "LATER VERSIONS",
+     "clip": "coverr-uY3pfS9ySi"
+    },
+    {
+     "text": "That covers only their new material, not the 1931 original.",
+     "queries": [
+      "person writing notes on paper",
+      "person writing on paper",
+      "person reading paper"
+     ],
+     "keyword": "NEW PARTS",
+     "clip": "coverr-pgvNsUoRMJ"
+    },
+    {
+     "text": "Many countries, including EU members, use different terms.",
+     "queries": [
+      "person reading paper at desk",
+      "person reading paper",
+      "person using laptop"
+     ],
+     "keyword": "OUTSIDE US",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Sheet music for As Time Goes By goes free in the US.",
+     "queries": [
+      "person reading sheet music",
+      "hands holding sheet music",
+      "sheet music"
+     ],
+     "keyword": "SHEET MUSIC",
+     "clip": "pixabay-82039"
+    },
+    {
+     "text": "Here's the trap: recordings have a separate copyright.",
+     "queries": [
+      "person listening to music on phone with headphones",
+      "person listening phone headphones",
+      "person using phone"
+     ],
+     "keyword": "THE TRAP",
+     "clip": "pixabay-172681"
+    },
+    {
+     "text": "Casablanca's famous performance of it stays copyrighted until 2038.",
+     "queries": [
+      "vinyl record playing close up",
+      "vinyl record",
+      "person listening headphones"
+     ],
+     "keyword": "UNTIL 2038",
+     "clip": "pixabay-38388"
+    },
+    {
+     "text": "Which of these would you use first?",
+     "queries": [
+      "person using phone"
+     ],
+     "keyword": "YOUR PICK",
+     "clip": "coverr-svUaDlXHSe"
+    }
+   ],
+   "description": "On January 1, 2027, works from 1931 enter the US public domain, but later versions and some recordings stay protected. Rules differ in other countries. Source: Duke Center for the Study of the Public Domain. #PublicDomain #Dracula #Copyright",
+   "tags": [
+    "public domain",
+    "public domain 2027",
+    "1931",
+    "Dracula 1931",
+    "Frankenstein 1931",
+    "copyright",
+    "As Time Goes By",
+    "US copyright"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/05/videos/long-05-publicdomain-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/05/videos/long-05-publicdomain.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "d0323160104267bf51224ac42114d7b3a03fb99d1bcdd6c4c91893e55c914802",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-30-05/long-05-publicdomain.mp4"
+  }
+ ]
+}
