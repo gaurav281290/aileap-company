@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-29",
+ "videos": [
+  {
+   "slug": "short-20-copilot",
+   "format": "short",
+   "title": "Keep Your Copilot Chats: Sign In by December 31",
+   "hook": "Copilot chats: sign in by December 31",
+   "scenes": [
+    {
+     "text": "To keep eligible Copilot chats, sign in by December thirty-first.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-61698",
+      "pixabay-47551",
+      "pixabay-80",
+      "pixabay-209420",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "pixabay-16360",
+      "coverr-6cTgF47jhe",
+      "coverr-clw0FCTW3s",
+      "coverr-qABaEuomBs",
+      "pixabay-212632",
+      "pixabay-92480",
+      "pixabay-11317"
+     ],
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "Open your browser and type copilot dot com yourself.",
+     "queries": [
+      "hands typing on laptop keyboard",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "TYPE IT",
+     "clip": "coverr-UbjQv9d8RT"
+    },
+    {
+     "text": "Sign in with the same personal account you used before.",
+     "queries": [
+      "person logging in on laptop",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "SAME ACCOUNT",
+     "clip": "coverr-2YB75xfXv9"
+    },
+    {
+     "text": "If you used Google or Apple, tap that matching button.",
+     "queries": [
+      "finger tapping phone screen",
+      "person tapping smartphone",
+      "person using phone"
+     ],
+     "keyword": "MATCHING BUTTON",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "Most eligible chats, images and other content will move with you.",
+     "queries": [
+      "person scrolling photos on phone",
+      "person scrolling phone",
+      "person using phone"
+     ],
+     "keyword": "MOST MOVES",
+     "clip": "pixabay-64594"
+    },
+    {
+     "text": "Look for your old Projects under the new name, Notebooks.",
+     "queries": [
+      "person browsing files on laptop",
+      "person using laptop",
+      "person using laptop"
+     ],
+     "keyword": "NOTEBOOKS",
+     "clip": "pixabay-110272"
+    },
+    {
+     "text": "Check now, because content not moved by then can't be moved later.",
+     "queries": [
+      "woman checking laptop screen",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "CHECK NOW",
+     "clip": "pixabay-47158"
+    },
+    {
+     "text": "Don't wait for the thirty-first, just sign in from your phone.",
+     "queries": [
+      "man typing on smartphone",
+      "person typing on phone",
+      "person using phone"
+     ],
+     "keyword": "DON'T WAIT",
+     "clip": "coverr-aD4jHbcpyH"
+    },
+    {
+     "text": "Which old chat would you hate to lose?",
+     "queries": [
+      "person using phone"
+     ],
+     "keyword": "YOUR CHATS",
+     "clip": "coverr-crGmQ4mJyY"
+    }
+   ],
+   "description": "Used Copilot with a personal account? Sign in at copilot.com by December 31 to keep your eligible chats and content, and don't wait for the 31st. Source: Microsoft Support. #Shorts #Copilot #AI #TechTips",
+   "tags": [
+    "Copilot",
+    "Microsoft Copilot",
+    "Copilot sign in",
+    "Copilot chats",
+    "December 31 deadline",
+    "AI tools",
+    "tech tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/20/videos/short-20-copilot-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/20/videos/short-20-copilot.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "b4a73f33222164b4683851e41c2cc44e6134d7b92347a1878f54a276f2e33641",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-29-20/short-20-copilot.mp4"
+  },
+  {
+   "slug": "long-20-playstation",
+   "format": "long",
+   "title": "PlayStation's Privacy Policy Now Mentions AI Training",
+   "hook": "Your PlayStation data and AI training",
+   "scenes": [
+    {
+     "text": "PlayStation's privacy policy now allows your personal information to train AI models.",
+     "queries": [
+      "man holding game controller",
+      "person holding game controller",
+      "person playing video game"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "pixabay-173480",
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-61698",
+      "pixabay-47551",
+      "pixabay-80",
+      "pixabay-209420",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "pixabay-16360",
+      "coverr-6cTgF47jhe",
+      "coverr-clw0FCTW3s",
+      "coverr-qABaEuomBs",
+      "pixabay-212632",
+      "coverr-RsepVqgoaS",
+      "pixabay-129288",
+      "coverr-XVfhpe0jAk",
+      "coverr-iR9wTrORoi"
+     ],
+     "clip": "pixabay-37256"
+    },
+    {
+     "text": "Sony's email says no action is needed for changes to take effect.",
+     "queries": [
+      "person reading email on phone",
+      "person reading phone",
+      "person using phone"
+     ],
+     "keyword": "NO ACTION",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "It says the update went into effect back on September twenty-ninth.",
+     "queries": [
+      "woman reading email on laptop",
+      "person reading on laptop",
+      "person using laptop"
+     ],
+     "keyword": "ALREADY LIVE",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "The policy says Sony collects your message content and gameplay recordings.",
+     "queries": [
+      "man playing video game with headset",
+      "person playing video game",
+      "hands holding smartphone close up"
+     ],
+     "keyword": "COLLECTED DATA",
+     "clip": "pixabay-69861"
+    },
+    {
+     "text": "Read closely and you won't see which data is used for AI.",
+     "queries": [
+      "person reading document closely",
+      "person reading paper",
+      "person reading paper"
+     ],
+     "keyword": "NOT SPECIFIED",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "Scroll through and you'll find no specific AI training opt-out.",
+     "queries": [
+      "person scrolling on phone",
+      "person scrolling phone",
+      "person using phone"
+     ],
+     "keyword": "NO OPT-OUT",
+     "clip": "coverr-prMnnHapxD"
+    },
+    {
+     "text": "Don't assume the limited device data setting will stop AI training.",
+     "queries": [
+      "man holding game controller looking at TV",
+      "person playing game on TV",
+      "person watching TV with controller"
+     ],
+     "keyword": "DON'T ASSUME",
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "To review privacy on PS5, open Settings, Users and Accounts, Privacy.",
+     "queries": [
+      "hands holding game controller close up",
+      "gamepad in hands",
+      "person playing video game"
+     ],
+     "keyword": "PS5 PRIVACY",
+     "clip": "pixabay-26619"
+    },
+    {
+     "text": "In the UK, EEA and Switzerland, users can object in some circumstances.",
+     "queries": [
+      "person filling out form on laptop",
+      "person typing on laptop",
+      "person using laptop"
+     ],
+     "keyword": "MAY OBJECT",
+     "clip": "coverr-2YB75xfXv9"
+    },
+    {
+     "text": "In the Americas, you can request access or, sometimes, deletion online.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person typing on laptop"
+     ],
+     "keyword": "DATA REQUEST",
+     "clip": "pixabay-43559"
+    },
+    {
+     "text": "Would you switch off AI training if you could?",
+     "queries": [
+      "video game controller",
+      "person holding game controller"
+     ],
+     "keyword": "YOUR CHOICE",
+     "clip": "coverr-BUualSUsgd"
+    }
+   ],
+   "description": "PlayStation's privacy policy says personal information may be used to develop and train AI, with no specific opt-out from that training. Here is what the policy and its controls do and don't say. Sources: PlayStation privacy policy, Kotaku, Journal ARTA. #PlayStation #AI #Privacy",
+   "tags": [
+    "PlayStation",
+    "Sony",
+    "PS5",
+    "privacy policy",
+    "AI training",
+    "data privacy",
+    "PSN",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/20/videos/long-20-playstation-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-29/20/videos/long-20-playstation.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "220977f287a29808501520aa11df63bd561d6d9b42f9a6039b65a5da8b22e49f",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-29-20/long-20-playstation.mp4"
+  }
+ ]
+}

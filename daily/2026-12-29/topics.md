@@ -19,3 +19,13 @@ trends24 returned 403 and Google Trends rendered no list, so "where it's trendin
 - What enters the US public domain in 2027 | HN 328 points (Dec 28) | https://publicdomainreview.org/features/entering-the-public-domain/2027/ (listing only this run) | fit 2 | heavy video supply per scouts; backup
 - Mistral Vibe sandbox breach | HN 151 points (Dec 28) | https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ (not opened) | fit 2 | developers only
 - Claude Desktop device check follow-ons | HN 1336 and 746 points | https://hn.algolia.com/ (story list) | fit 1 | covered Dec 28
+
+# Topics — 2026-12-29 20:00 (+07)
+
+trends24 returned 403 and Google Trends rendered no list, so "where it's trending" rests on HN, news coverage and search.
+
+- PlayStation privacy policy lists AI training, no AI opt-out | HN 177-184 points (Dec 29), press Dec 28-29 | https://www.playstation.com/en-us/legal/privacy-policy/ ; https://journalarta.com/en/2026/12/29/playstation-users-cant-find-ai-opt-out-privacy/ | fit 4 | fresh, large audience, passes all six (Q4 low); PICKED (long)
+- Copilot: sign in by Dec 31 to keep chats | deadline, weak trend | https://support.microsoft.com/en-us/microsoft-365-copilot/troubleshoot-content-copilot-app | fit 4 | practical, expires; PICKED (Short, FALLBACK: fails Q1, Q5)
+- Free Gemini agent (announced Dec 14) | 9to5Google, Android Central | https://9to5google.com/2026/12/14/gemini-app-agent/ | fit 3 | free tool, two weeks old; backup (FALLBACK: fails Q5)
+- UK graduate job ads down nearly 80% on Reed, employer survey says +4% | news Dec 29 | https://startupfortune.com/reed-boss-says-ai-is-devouring-uk-jobs-as-graduate-ads-fall-nearly-80/ ; https://www.timeshighereducation.com/news/employers-cut-student-work-experience-roles-demand-rises | fit 3 | interest unmeasured, one-site figure; native X post
+- "AI is making everything sound the same" | HN 139 points (Dec 29) | https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ (not opened) | fit 2 | hard to add a practical step

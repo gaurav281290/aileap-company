@@ -243,3 +243,10 @@ Append-only. One row per job. Newest at the bottom.
 | 10:55 | 2026-12-29 10 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 41.6/53.1 s, long under ~60 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-29/10/videos/ |
 | 10:55 | 2026-12-29 10 production | run check | growth | done: no metrics, no double-down; 11 items with no X record, four expire today; 3 YouTube drafts | company/published/ |
 | 10:55 | 2026-12-29 10 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-28/, daily/2026-12-29/ |
+| 20:39 | 2026-12-29 20 production | trend check | research | done: Copilot sign-in by Dec 31 (short, fallback: fails Q1 and Q5), PlayStation privacy and AI training (long, passes all six) | daily/2026-12-29/20/research.md |
+| 20:39 | 2026-12-29 20 production | quote candidate | growth | done: none verifiable | - |
+| 20:39 | 2026-12-29 20 production | plan.json | writer | done: Manager gate checked (9/11 scenes, 91/~121 words, titles under 70 chars, figures match research.md); Manager lengthened 3 long lines slightly | daily/2026-12-29/20/plan.json |
+| 20:39 | 2026-12-29 20 production | native X post | writer | done: educational post (UK graduate ads vs employer survey), status ready; Manager changed "firms" to "employers" | company/xposts/2026-12-29-20.json |
+| 20:39 | 2026-12-29 20 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 40.4/60.2 s), 0 weak frames; 1 re-render round each; Manager viewed both sheets | daily/2026-12-29/20/videos/ |
+| 20:39 | 2026-12-29 20 production | run check | growth | done: no metrics, no double-down; 13 earlier items with no X record, four expire at the end of Dec 29; 3 YouTube drafts | company/published/ |
+| 20:39 | 2026-12-29 20 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-28/, daily/2026-12-29/ |
