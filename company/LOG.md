@@ -278,3 +278,9 @@ Append-only. One row per job. Newest at the bottom.
 | 02:10 | 2026-12-31 scouts | growth notes | growth | done: no metrics, no double-down or quote post; 13 items with no X record can still go out, seven expire today | company/scouts/2026-12-31.md |
 | 02:10 | 2026-12-31 scouts | Level 2: fallback topics | manager | decided: production may use the AI-changes long and switched-off-websites Short as labelled fallbacks if nothing passes (each fails only Q4) | company/reports/2026-12-31-scouts.md |
 | 02:10 | 2026-12-31 scouts | report | manager | done: no new Level 3 proposal (P4, P5, P6 cover publishing and metrics) | company/reports/2026-12-31-scouts.md |
+| 06:30 | 2026-12-31 05 production | trend check | research | done: websites switched off (short, fallback: fails Q4), AI changes you never asked for (long, fallback: fails Q4) | daily/2026-12-31/05/research.md |
+| 06:30 | 2026-12-31 05 production | plan.json | writer | done: Manager gate checked (9/13 scenes, ~94/~120 words, titles under 70 chars, figures match research.md); Manager reworded 2 lines | daily/2026-12-31/05/plan.json |
+| 06:30 | 2026-12-31 05 production | native X post | manager | skipped: hour 05 not an X-post hour | - |
+| 06:30 | 2026-12-31 05 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 41.9/59.3 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-31/05/videos/ |
+| 06:30 | 2026-12-31 05 production | run check | growth | done: no metrics, no double-down; 13 items with no X record, seven expire today | company/published/ |
+| 06:30 | 2026-12-31 05 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-30/ |

@@ -1,0 +1,78 @@
+[22:39:54] short-05-offline: voice 41.9s, 9 scenes
+[22:40:04] short-05-offline: scene 1: "hands holding smartphone close up" -> coverr-tPMKH7tziS
+[22:40:05] short-05-offline: scene 2: "person scrolling on phone close up" -> coverr-prMnnHapxD
+[22:40:06] short-05-offline: scene 3: "person scrolling laptop touchpad" -> coverr-Qqsp4wH4iI
+[22:40:07] short-05-offline: scene 4: "person reading on laptop screen" -> pixabay-3145
+[22:40:07] short-05-offline: scene 5: "person writing date in notebook" -> pixabay-9085
+[22:40:09] short-05-offline: scene 6: "person making phone call holding card" -> coverr-r7pUIG9cYJ
+[22:40:09] short-05-offline: scene 7: "person reading paper bill at table" -> pixabay-377601
+[22:40:10] short-05-offline: scene 8: "person paying online with bank card and laptop" -> coverr-lUU3bmV8Uh
+[22:40:10] short-05-offline: scene 9: "person using phone" -> coverr-svUaDlXHSe
+[22:43:55] short-05-offline: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/short-05-offline.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/short-05-offline-sheet.jpg
+[22:44:36] long-05-unasked: voice 59.3s, 13 scenes
+[22:44:50] long-05-unasked: scene 1: "hands typing on laptop close up" -> coverr-moHzuZITXj
+[22:44:50] long-05-unasked: scene 2: "researcher checking spreadsheet on laptop" -> pixabay-92480
+[22:44:51] long-05-unasked: scene 3: "hand checking printed list with pen" -> pixabay-215188
+[22:44:51] long-05-unasked: scene 4: "person reading on laptop screen" -> pixabay-3145
+[22:44:52] long-05-unasked: scene 5: "man reviewing work on laptop" -> coverr-s681esbdID
+[22:44:52] long-05-unasked: scene 6: "hand marking printed document with red pen" -> pixabay-349094
+[22:44:53] long-05-unasked: scene 7: "person editing document on laptop" -> coverr-XVfhpe0jAk
+[22:44:54] long-05-unasked: scene 8: "woman working on document on laptop" -> pixabay-27095
+[22:44:54] long-05-unasked: scene 9: "person scrolling laptop touchpad" -> pixabay-110272
+[22:44:54] long-05-unasked: scene 10: "programmer typing code on laptop" -> coverr-dPO1fJS8i5
+[22:44:54] long-05-unasked: scene 11: "person typing on keyboard close up" -> pixabay-202987
+[22:44:55] long-05-unasked: scene 12: "developer looking at code on laptop" -> coverr-2YB75xfXv9
+[22:44:55] long-05-unasked: scene 13: "person using phone" -> coverr-svUaDlXHSe
+[22:50:09] long-05-unasked: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/long-05-unasked.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/long-05-unasked-sheet.jpg
+[22:57:32] short-05-offline: voice 41.9s, 9 scenes
+[22:57:42] short-05-offline: scene 1: "woman using smartphone on sofa daylight" -> pixabay-168343
+[22:57:43] short-05-offline: scene 2: "person using laptop at desk daylight" -> pixabay-170068
+[22:57:43] short-05-offline: scene 3: "person scrolling laptop touchpad" -> coverr-Qqsp4wH4iI (kept)
+[22:57:43] short-05-offline: scene 4: "person reading on laptop screen" -> pixabay-3145 (kept)
+[22:57:44] short-05-offline: scene 5: "hand writing in notebook with pen close up" -> coverr-4DLCikVEJD
+[22:57:44] short-05-offline: scene 6: "woman talking on phone at desk daylight" -> pixabay-212632
+[22:57:44] short-05-offline: scene 7: "person reading paper bill at table" -> pixabay-377601 (kept)
+[22:57:44] short-05-offline: scene 8: "person paying online with bank card and laptop" -> coverr-lUU3bmV8Uh (kept)
+[22:57:44] short-05-offline: scene 9: "person using phone" -> coverr-svUaDlXHSe (kept)
+[23:01:30] short-05-offline: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/short-05-offline.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/short-05-offline-sheet.jpg
+[23:02:12] long-05-unasked: voice 59.3s, 13 scenes
+[23:02:26] long-05-unasked: scene 1: "hands typing on laptop close up" -> coverr-moHzuZITXj (kept)
+[23:02:26] long-05-unasked: scene 2: "researcher checking spreadsheet on laptop" -> pixabay-92480 (kept)
+[23:02:26] long-05-unasked: scene 3: "hand checking printed list with pen" -> pixabay-215188 (kept)
+[23:02:26] long-05-unasked: scene 4: "person reading on laptop screen" -> pixabay-3145 (kept)
+[23:02:26] long-05-unasked: scene 5: "man reviewing work on laptop" -> coverr-s681esbdID (kept)
+[23:02:26] long-05-unasked: scene 6: "hand marking printed document with red pen" -> pixabay-349094 (kept)
+[23:02:27] long-05-unasked: scene 7: "hands typing on laptop keyboard daylight" -> coverr-dlo70s8RYl
+[23:02:28] long-05-unasked: scene 8: "two colleagues looking at laptop in office" -> pixabay-42305
+[23:02:28] long-05-unasked: scene 9: "person scrolling laptop touchpad" -> pixabay-110272 (kept)
+[23:02:28] long-05-unasked: scene 10: "programmer typing code on laptop" -> coverr-dPO1fJS8i5 (kept)
+[23:02:28] long-05-unasked: scene 11: "programmer typing on keyboard at desk" -> pixabay-136268
+[23:02:28] long-05-unasked: scene 12: "developer looking at code on laptop" -> coverr-2YB75xfXv9 (kept)
+[23:02:28] long-05-unasked: scene 13: "person using phone" -> coverr-svUaDlXHSe (kept)
+[23:07:44] long-05-unasked: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/long-05-unasked.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/long-05-unasked-sheet.jpg
+[23:09:56] short-05-offline: voice 41.9s, 9 scenes
+[23:10:05] short-05-offline: scene 1: "woman using smartphone on sofa daylight" -> pixabay-168343 (kept)
+[23:10:06] short-05-offline: scene 2: "person using laptop at desk daylight" -> pixabay-215188 (kept)
+[23:10:06] short-05-offline: scene 3: "person scrolling laptop touchpad" -> coverr-Qqsp4wH4iI (kept)
+[23:10:06] short-05-offline: scene 4: "person reading on laptop screen" -> pixabay-3145 (kept)
+[23:10:06] short-05-offline: scene 5: "hand writing in notebook with pen close up" -> coverr-4DLCikVEJD (kept)
+[23:10:06] short-05-offline: scene 6: "woman talking on phone at desk daylight" -> pixabay-202987 (kept)
+[23:10:06] short-05-offline: scene 7: "person reading paper bill at table" -> pixabay-377601 (kept)
+[23:10:06] short-05-offline: scene 8: "person paying online with bank card and laptop" -> coverr-lUU3bmV8Uh (kept)
+[23:10:06] short-05-offline: scene 9: "person using phone" -> coverr-svUaDlXHSe (kept)
+[23:14:19] short-05-offline: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/short-05-offline.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/short-05-offline-sheet.jpg
+[23:15:06] long-05-unasked: voice 59.3s, 13 scenes
+[23:15:19] long-05-unasked: scene 1: "hands typing on laptop close up" -> coverr-moHzuZITXj (kept)
+[23:15:19] long-05-unasked: scene 2: "researcher checking spreadsheet on laptop" -> pixabay-92480 (kept)
+[23:15:20] long-05-unasked: scene 3: "hand checking printed list with pen" -> pixabay-215188 (kept)
+[23:15:20] long-05-unasked: scene 4: "person reading on laptop screen" -> pixabay-3145 (kept)
+[23:15:20] long-05-unasked: scene 5: "man reviewing work on laptop" -> coverr-s681esbdID (kept)
+[23:15:20] long-05-unasked: scene 6: "hand marking printed document with red pen" -> pixabay-349094 (kept)
+[23:15:20] long-05-unasked: scene 7: "hands typing on laptop keyboard daylight" -> coverr-Qqsp4wH4iI (kept)
+[23:15:20] long-05-unasked: scene 8: "two colleagues looking at laptop in office" -> pixabay-42305 (kept)
+[23:15:20] long-05-unasked: scene 9: "person scrolling laptop touchpad" -> pixabay-110272 (kept)
+[23:15:20] long-05-unasked: scene 10: "programmer typing code on laptop" -> coverr-dPO1fJS8i5 (kept)
+[23:15:20] long-05-unasked: scene 11: "programmer typing on keyboard at desk" -> pixabay-136268 (kept)
+[23:15:20] long-05-unasked: scene 12: "developer looking at code on laptop" -> coverr-2YB75xfXv9 (kept)
+[23:15:20] long-05-unasked: scene 13: "person using phone" -> coverr-svUaDlXHSe (kept)
+[23:20:38] long-05-unasked: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/long-05-unasked.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/05/videos/long-05-unasked-sheet.jpg
