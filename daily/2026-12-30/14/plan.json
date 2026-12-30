@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-30",
+ "videos": [
+  {
+   "slug": "short-14-gemini",
+   "format": "short",
+   "title": "Google Says Gemini 4 Code Was Copied. What About Your Data?",
+   "hook": "Gemini code copied. Your data?",
+   "scenes": [
+    {
+     "text": "Google says an attacker copied code from two Gemini models.",
+     "avoid": [
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-61698",
+      "pixabay-47551",
+      "pixabay-80",
+      "pixabay-209420",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "pixabay-16360",
+      "coverr-6cTgF47jhe",
+      "coverr-UX8RDtp185",
+      "pixabay-736",
+      "pixabay-10822",
+      "coverr-dlo70s8RYl",
+      "pixabay-92480",
+      "pixabay-4731",
+      "pixabay-212632"
+     ],
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "The code came from Gemini four Hydrogen and Carbon.",
+     "queries": [
+      "person typing laptop at desk",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "TWO MODELS",
+     "clip": "coverr-2YB75xfXv9"
+    },
+    {
+     "text": "Google reports no signs of unauthorized access to customer or user data.",
+     "queries": [
+      "person using phone at kitchen table",
+      "person using phone"
+     ],
+     "keyword": "USER DATA",
+     "clip": "coverr-svUaDlXHSe"
+    },
+    {
+     "text": "For you, that is not the same as a guarantee.",
+     "queries": [
+      "person looking at phone thinking",
+      "person reading phone",
+      "person using phone"
+     ],
+     "keyword": "NO GUARANTEE",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "The intrusion hit a standalone testing environment on December twenty-fourth and twenty-fifth.",
+     "queries": [
+      "person working on laptop at night",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "TEST SYSTEM",
+     "clip": "pixabay-65404"
+    },
+    {
+     "text": "The attacker used a vulnerability involving an employee credential.",
+     "queries": [
+      "hands typing password on laptop",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "CREDENTIAL",
+     "avoid": [
+      "pixabay-6378"
+     ],
+     "clip": "coverr-crGmQ4mJyY"
+    },
+    {
+     "text": "Reporters note Google hasn't said whether model weights were taken.",
+     "queries": [
+      "hands scrolling smartphone",
+      "person reading phone",
+      "person using phone"
+     ],
+     "keyword": "WEIGHTS UNKNOWN",
+     "avoid": [
+      "pixabay-366322",
+      "coverr-U7qjPv4tyl"
+     ],
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "Google says it blocked access, and products are operating normally.",
+     "queries": [
+      "woman using smartphone daylight",
+      "person using phone"
+     ],
+     "keyword": "ACCESS BLOCKED",
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "Do you use Gemini on your phone?",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "YOU TELL",
+     "clip": "coverr-QSQk84ZESV"
+    }
+   ],
+   "description": "Google says an attacker got copies of code from two Gemini 4 models, and reports no signs of unauthorized access to customer, user or training data. Reports note Google hasn't said whether model weights were taken. Sources: Google blog and The Next Web, December 29. #Shorts #Gemini #Google #AI #CyberSecurity",
+   "tags": [
+    "Gemini",
+    "Gemini 4",
+    "Google",
+    "AI security",
+    "data breach",
+    "Google Gemini",
+    "AI news",
+    "cybersecurity"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/short-14-gemini-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/short-14-gemini.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "bdea430b6bdbcc752922223bbc86069fc7dad94c4c04a49154c5fde4ad522049",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-30-14/short-14-gemini.mp4"
+  },
+  {
+   "slug": "long-14-optout",
+   "format": "long",
+   "title": "AI Training Off? What Claude and ChatGPT Can Still Use",
+   "hook": "Opted out? Some chats still count",
+   "scenes": [
+    {
+     "text": "Turning AI training off doesn't cover every chat.",
+     "avoid": [
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-61698",
+      "pixabay-47551",
+      "pixabay-80",
+      "pixabay-209420",
+      "pixabay-173479",
+      "pixabay-173480",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "pixabay-16360",
+      "coverr-6cTgF47jhe",
+      "coverr-UX8RDtp185",
+      "pixabay-736"
+     ],
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "In Claude's Privacy settings, switch off the training option.",
+     "queries": [
+      "person tapping phone settings",
+      "person using phone"
+     ],
+     "keyword": "CLAUDE SWITCH",
+     "clip": "coverr-svUaDlXHSe"
+    },
+    {
+     "text": "In ChatGPT's Data controls, turn off Improve the model for everyone.",
+     "queries": [
+      "person typing laptop at desk",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "CHATGPT SWITCH",
+     "clip": "coverr-2YB75xfXv9"
+    },
+    {
+     "text": "Claude's switch won't undo training that already started.",
+     "queries": [
+      "person closing laptop",
+      "person using laptop"
+     ],
+     "keyword": "FUTURE ONLY",
+     "clip": "pixabay-34727"
+    },
+    {
+     "text": "On personal Claude accounts, opting out has two exceptions.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "older couple at kitchen table with papers",
+      "person using phone"
+     ],
+     "keyword": "TWO EXCEPTIONS",
+     "avoid": [
+      "pixabay-2241"
+     ],
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "One is a safety review flag on your chat or account.",
+     "queries": [
+      "person looking at laptop worried",
+      "person using laptop"
+     ],
+     "keyword": "SAFETY FLAG",
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "The other is material you report, including through feedback.",
+     "queries": [
+      "person typing on phone",
+      "person using phone"
+     ],
+     "keyword": "YOUR REPORTS",
+     "clip": "coverr-crGmQ4mJyY"
+    },
+    {
+     "text": "With feedback, Anthropic may store the entire related conversation.",
+     "queries": [
+      "person scrolling on phone",
+      "person using phone"
+     ],
+     "keyword": "WHOLE CHAT",
+     "clip": "coverr-prMnnHapxD"
+    },
+    {
+     "text": "Even opted out, rating a ChatGPT reply may put that whole chat into training.",
+     "queries": [
+      "thumb tapping phone screen close up",
+      "person using phone"
+     ],
+     "keyword": "THUMBS CATCH",
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "So think before you tap a rating button.",
+     "queries": [
+      "person looking at phone thinking",
+      "person reading phone",
+      "person using phone"
+     ],
+     "keyword": "THINK FIRST",
+     "clip": "pixabay-9490"
+    },
+    {
+     "text": "Claude's incognito chats aren't used to improve Claude.",
+     "queries": [
+      "person using laptop at night",
+      "person using laptop"
+     ],
+     "keyword": "INCOGNITO",
+     "avoid": [
+      "pixabay-129288"
+     ],
+     "clip": "pixabay-65404"
+    },
+    {
+     "text": "ChatGPT's Temporary chats aren't used for training while they stay temporary.",
+     "queries": [
+      "woman typing on laptop",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "TEMPORARY CHAT",
+     "clip": "coverr-G8UJxid0H2"
+    },
+    {
+     "text": "Training settings aren't privacy, so what would you never type?",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "YOUR LINE",
+     "avoid": [
+      "pixabay-89980",
+      "pixabay-178"
+     ],
+     "clip": "pixabay-233390"
+    }
+   ],
+   "description": "Switching off AI training in Claude or ChatGPT still leaves exceptions, such as feedback you give. This is about training on consumer accounts, not a promise of privacy. Sources: Anthropic Privacy Policy and Privacy Center, OpenAI Help Center. #Claude #ChatGPT #AIPrivacy",
+   "tags": [
+    "Claude",
+    "ChatGPT",
+    "AI training opt out",
+    "AI privacy",
+    "data controls",
+    "Anthropic",
+    "OpenAI",
+    "temporary chat"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/long-14-optout-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/long-14-optout.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "7b6e0ecef1595b05ea3a3038a2b2e2ea0200a5d640219a7519642f37d210a80a",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-30-14/long-14-optout.mp4"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+[07:31:55] short-14-gemini: voice 43.9s, 9 scenes
+[07:32:04] short-14-gemini: scene 1: "hands holding smartphone close up" -> pixabay-168343
+[07:32:04] short-14-gemini: scene 2: "person typing laptop at desk" -> coverr-2YB75xfXv9
+[07:32:05] short-14-gemini: scene 3: "person using phone at kitchen table" -> coverr-svUaDlXHSe
+[07:32:05] short-14-gemini: scene 4: "person looking at phone thinking" -> pixabay-9490
+[07:32:05] short-14-gemini: scene 5: "person working on laptop at night" -> pixabay-65404
+[07:32:06] short-14-gemini: scene 6: "hands typing password on laptop" -> pixabay-6378
+[07:32:06] short-14-gemini: scene 7: "person reading news on phone" -> pixabay-366322
+[07:32:06] short-14-gemini: scene 8: "woman using smartphone daylight" -> pixabay-233390
+[07:32:06] short-14-gemini: scene 9: "hands holding smartphone close up" -> coverr-QSQk84ZESV
+[07:36:15] short-14-gemini: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/short-14-gemini.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/short-14-gemini-sheet.jpg
+[07:36:57] long-14-optout: voice 62.2s, 13 scenes
+[07:37:11] long-14-optout: scene 1: "hands holding smartphone close up" -> coverr-QSQk84ZESV
+[07:37:11] long-14-optout: scene 2: "person tapping phone settings" -> coverr-svUaDlXHSe
+[07:37:11] long-14-optout: scene 3: "person typing laptop at desk" -> coverr-2YB75xfXv9
+[07:37:12] long-14-optout: scene 4: "person closing laptop" -> pixabay-34727
+[07:37:12] long-14-optout: scene 5: "person reading paper at kitchen table" -> pixabay-2241
+[07:37:12] long-14-optout: scene 6: "person looking at laptop worried" -> pixabay-3145
+[07:37:13] long-14-optout: scene 7: "person typing on phone" -> coverr-crGmQ4mJyY
+[07:37:13] long-14-optout: scene 8: "person scrolling on phone" -> coverr-prMnnHapxD
+[07:37:13] long-14-optout: scene 9: "thumb tapping phone screen close up" -> pixabay-168343
+[07:37:13] long-14-optout: scene 10: "person looking at phone thinking" -> pixabay-9490
+[07:37:14] long-14-optout: scene 11: "person using laptop at night" -> pixabay-129288
+[07:37:14] long-14-optout: scene 12: "woman typing on laptop" -> coverr-G8UJxid0H2
+[07:37:14] long-14-optout: scene 13: "hands holding smartphone close up" -> pixabay-89980
+[07:42:39] long-14-optout: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/long-14-optout.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/long-14-optout-sheet.jpg
+[07:52:05] short-14-gemini: voice 43.9s, 9 scenes
+[07:52:14] short-14-gemini: scene 1: "hands holding smartphone close up" -> pixabay-168343 (kept)
+[07:52:14] short-14-gemini: scene 2: "person typing laptop at desk" -> coverr-2YB75xfXv9 (kept)
+[07:52:14] short-14-gemini: scene 3: "person using phone at kitchen table" -> coverr-svUaDlXHSe (kept)
+[07:52:14] short-14-gemini: scene 4: "person looking at phone thinking" -> pixabay-9490 (kept)
+[07:52:14] short-14-gemini: scene 5: "person working on laptop at night" -> pixabay-65404 (kept)
+[07:52:14] short-14-gemini: scene 6: "hands typing password on laptop" -> coverr-crGmQ4mJyY (kept)
+[07:52:15] short-14-gemini: scene 7: "hands scrolling smartphone" -> coverr-U7qjPv4tyl
+[07:52:15] short-14-gemini: scene 8: "woman using smartphone daylight" -> pixabay-233390 (kept)
+[07:52:15] short-14-gemini: scene 9: "hands holding smartphone close up" -> coverr-QSQk84ZESV (kept)
+[07:56:41] short-14-gemini: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/short-14-gemini.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/short-14-gemini-sheet.jpg
+[07:57:26] long-14-optout: voice 62.2s, 13 scenes
+[07:57:40] long-14-optout: scene 1: "hands holding smartphone close up" -> coverr-QSQk84ZESV (kept)
+[07:57:40] long-14-optout: scene 2: "person tapping phone settings" -> coverr-svUaDlXHSe (kept)
+[07:57:40] long-14-optout: scene 3: "person typing laptop at desk" -> coverr-2YB75xfXv9 (kept)
+[07:57:40] long-14-optout: scene 4: "person closing laptop" -> pixabay-34727 (kept)
+[07:57:40] long-14-optout: scene 5: "woman reading paper document at kitchen table daylight" -> pixabay-349094
+[07:57:40] long-14-optout: scene 6: "person looking at laptop worried" -> pixabay-3145 (kept)
+[07:57:41] long-14-optout: scene 7: "person typing on phone" -> coverr-crGmQ4mJyY (kept)
+[07:57:41] long-14-optout: scene 8: "person scrolling on phone" -> coverr-prMnnHapxD (kept)
+[07:57:41] long-14-optout: scene 9: "thumb tapping phone screen close up" -> pixabay-168343 (kept)
+[07:57:41] long-14-optout: scene 10: "person looking at phone thinking" -> pixabay-9490 (kept)
+[07:57:41] long-14-optout: scene 11: "person using laptop at night" -> pixabay-65404 (kept)
+[07:57:41] long-14-optout: scene 12: "woman typing on laptop" -> coverr-G8UJxid0H2 (kept)
+[07:57:41] long-14-optout: scene 13: "hands holding smartphone close up" -> pixabay-178
+[08:03:17] long-14-optout: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/long-14-optout.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/long-14-optout-sheet.jpg
+[08:04:07] short-14-gemini: voice 43.9s, 9 scenes
+[08:04:16] short-14-gemini: scene 1: "hands holding smartphone close up" -> pixabay-168343 (kept)
+[08:04:16] short-14-gemini: scene 2: "person typing laptop at desk" -> coverr-2YB75xfXv9 (kept)
+[08:04:16] short-14-gemini: scene 3: "person using phone at kitchen table" -> coverr-svUaDlXHSe (kept)
+[08:04:16] short-14-gemini: scene 4: "person looking at phone thinking" -> pixabay-9490 (kept)
+[08:04:16] short-14-gemini: scene 5: "person working on laptop at night" -> pixabay-65404 (kept)
+[08:04:16] short-14-gemini: scene 6: "hands typing password on laptop" -> coverr-crGmQ4mJyY (kept)
+[08:04:16] short-14-gemini: scene 7: "hands scrolling smartphone" -> pixabay-3145 (kept)
+[08:04:16] short-14-gemini: scene 8: "woman using smartphone daylight" -> pixabay-233390 (kept)
+[08:04:17] short-14-gemini: scene 9: "hands holding smartphone close up" -> coverr-QSQk84ZESV (kept)
+[08:08:33] short-14-gemini: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/short-14-gemini.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/short-14-gemini-sheet.jpg
+[08:09:15] long-14-optout: voice 62.2s, 13 scenes
+[08:09:29] long-14-optout: scene 1: "hands holding smartphone close up" -> coverr-QSQk84ZESV (kept)
+[08:09:29] long-14-optout: scene 2: "person tapping phone settings" -> coverr-svUaDlXHSe (kept)
+[08:09:29] long-14-optout: scene 3: "person typing laptop at desk" -> coverr-2YB75xfXv9 (kept)
+[08:09:29] long-14-optout: scene 4: "person closing laptop" -> pixabay-34727 (kept)
+[08:09:29] long-14-optout: scene 5: "woman reading paper document at kitchen table daylight" -> pixabay-349094 (kept)
+[08:09:29] long-14-optout: scene 6: "person looking at laptop worried" -> pixabay-3145 (kept)
+[08:09:29] long-14-optout: scene 7: "person typing on phone" -> coverr-crGmQ4mJyY (kept)
+[08:09:29] long-14-optout: scene 8: "person scrolling on phone" -> coverr-prMnnHapxD (kept)
+[08:09:29] long-14-optout: scene 9: "thumb tapping phone screen close up" -> pixabay-168343 (kept)
+[08:09:29] long-14-optout: scene 10: "person looking at phone thinking" -> pixabay-9490 (kept)
+[08:09:29] long-14-optout: scene 11: "person using laptop at night" -> pixabay-65404 (kept)
+[08:09:29] long-14-optout: scene 12: "woman typing on laptop" -> coverr-G8UJxid0H2 (kept)
+[08:09:29] long-14-optout: scene 13: "hands holding smartphone close up" -> pixabay-233390 (kept)
+[08:15:13] long-14-optout: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/long-14-optout.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/14/videos/long-14-optout-sheet.jpg

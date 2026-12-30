@@ -261,3 +261,9 @@ Append-only. One row per job. Newest at the bottom.
 | 05:51 | 2026-12-30 05 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 40.6/56.8 s), 0 weak frames; 1 re-render round each; Manager viewed both sheets | daily/2026-12-30/05/videos/ |
 | 05:51 | 2026-12-30 05 production | run check | growth | done: no metrics, no double-down; 12 items with no X record, five expire Dec 30 | company/published/ |
 | 05:51 | 2026-12-30 05 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-29/ |
+| 15:16 | 2026-12-30 14 production | trend check | research | done: Gemini 4 code theft (short, fallback: fails Q4), AI training opt-out catches (long, fallback: fails Q4) | daily/2026-12-30/14/research.md |
+| 15:16 | 2026-12-30 14 production | plan.json | writer | done: Manager gate checked (9/13 scenes, ~89/~125 words, titles under 70 chars, facts match research.md) | daily/2026-12-30/14/plan.json |
+| 15:16 | 2026-12-30 14 production | native X post | manager | skipped: hour 14 not an X-post hour | - |
+| 15:16 | 2026-12-30 14 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 43.9/62.2 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-30/14/videos/ |
+| 15:16 | 2026-12-30 14 production | run check | growth | done: no metrics, no double-down; 14 items with no X record can still go out, five expire today | company/published/ |
+| 15:16 | 2026-12-30 14 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-29/, daily/2026-12-30/ |
