@@ -267,3 +267,10 @@ Append-only. One row per job. Newest at the bottom.
 | 15:16 | 2026-12-30 14 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 43.9/62.2 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-30/14/videos/ |
 | 15:16 | 2026-12-30 14 production | run check | growth | done: no metrics, no double-down; 14 items with no X record can still go out, five expire today | company/published/ |
 | 15:16 | 2026-12-30 14 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-29/, daily/2026-12-30/ |
+| 23:40 | 2026-12-30 23 production | trend check | research | done: California right to reach a human (short, fallback: fails Q4), Alteryx survey on forgetting tasks (long, fallback: fails Q4) | daily/2026-12-30/23/research.md |
+| 23:40 | 2026-12-30 23 production | Level 2: long topic near Dec 28 advice | manager | decided: kept the survey long; the news (skills forgotten) differs from the Dec 28 one (outdone by AI), and the closing step was changed | company/reports/2026-12-30-23.md |
+| 23:40 | 2026-12-30 23 production | plan.json | writer | done: Manager gate checked (9/12 scenes, ~93/~120 words, titles under 70 chars, figures match research.md); Manager removed one "planner" query | daily/2026-12-30/23/plan.json |
+| 23:40 | 2026-12-30 23 production | native X post | manager | skipped: hour 23 not an X-post hour | - |
+| 23:40 | 2026-12-30 23 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 40.7/53.8 s, long under ~60 s), 0 weak frames; 1 re-render round each; Manager viewed both sheets | daily/2026-12-30/23/videos/ |
+| 23:40 | 2026-12-30 23 production | run check | growth | done: no metrics, no double-down; 11 earlier items with no X record can still go out, seven expire at the end of Dec 31 | company/published/ |
+| 23:40 | 2026-12-30 23 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-29/, daily/2026-12-30/ |

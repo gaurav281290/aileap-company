@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-30",
+ "videos": [
+  {
+   "slug": "short-23-human",
+   "format": "short",
+   "title": "California: Your New Way to Ask Big Companies for a Human",
+   "hook": "California: ask for a human",
+   "scenes": [
+    {
+     "text": "California has a new rule if you're stuck with chatbots.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "avoid": [
+      "coverr-GbPUXbLrqX",
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "coverr-tPMKH7tziS"
+    },
+    {
+     "text": "From January 1, big companies must let you request a human.",
+     "queries": [
+      "person typing chat message on phone",
+      "person typing on phone",
+      "person using phone"
+     ],
+     "keyword": "JANUARY 1",
+     "clip": "pixabay-169446"
+    },
+    {
+     "text": "Check it's big: national revenue above 500 million dollars a year.",
+     "queries": [
+      "person searching company on laptop",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "BIG COMPANIES",
+     "avoid": [
+      "coverr-XVfhpe0jAk"
+     ],
+     "clip": "pixabay-65404"
+    },
+    {
+     "text": "Use their simple option during regular business hours.",
+     "queries": [
+      "person using laptop at desk daylight",
+      "person using laptop"
+     ],
+     "keyword": "BUSINESS HOURS",
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "Then they must make a good-faith effort to connect you within fifteen minutes.",
+     "queries": [
+      "customer service agent with headset",
+      "woman headset computer",
+      "person using phone"
+     ],
+     "keyword": "15 MINUTES",
+     "clip": "pixabay-88139"
+    },
+    {
+     "text": "Or they can offer a specific appointment within one business day.",
+     "queries": [
+      "person writing in notebook",
+      "person writing"
+     ],
+     "keyword": "OR APPOINTMENT",
+     "clip": "coverr-pgvNsUoRMJ"
+    },
+    {
+     "text": "If you email or leave voicemail, the fifteen minutes don't apply.",
+     "queries": [
+      "person typing email on laptop",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "NOT EMAIL",
+     "avoid": [
+      "pixabay-92480"
+     ],
+     "clip": "coverr-Qqsp4wH4iI"
+    },
+    {
+     "text": "Our tip: write down the time when you ask.",
+     "queries": [
+      "hand writing in notebook with pen close up",
+      "hand writing on paper",
+      "person writing"
+     ],
+     "keyword": "NOTE TIME",
+     "avoid": [
+      "pixabay-197"
+     ],
+     "clip": "coverr-7jt4bL2nHq"
+    },
+    {
+     "text": "Where have you waited longest for a real person?",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "YOUR WAIT",
+     "avoid": [
+      "coverr-71TgHjtXAc"
+     ],
+     "clip": "pixabay-168343"
+    }
+   ],
+   "description": "Starting January 1, California requires very large private businesses to offer a way to ask for a human during business hours, then make a good-faith effort to connect you within 15 minutes or offer an appointment within one business day. Some services are exempt. Sources: California Lawyers Association and Zendesk. #Shorts #California #CustomerService #AI #Chatbots",
+   "tags": [
+    "California",
+    "AB 1609",
+    "reach a human",
+    "customer service",
+    "chatbots",
+    "AI",
+    "new law",
+    "consumer tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/short-23-human-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/short-23-human.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "f202cdbcceba368042c35a4bfe16fbd4078e3b82f316cf19ba5848c1ba0f7b52",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-30-23/short-23-human.mp4"
+  },
+  {
+   "slug": "long-23-byhand",
+   "format": "long",
+   "title": "AI Users Say They're Forgetting Tasks. Try This Once",
+   "hook": "Can you still do it yourself?",
+   "scenes": [
+    {
+     "text": "Could you still do that task without AI's help?",
+     "queries": [
+      "hands typing on laptop close up",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "clip": "coverr-Qqsp4wH4iI"
+    },
+    {
+     "text": "Alteryx, which sells AI software, paid for a survey.",
+     "queries": [
+      "person reading report on laptop",
+      "person using laptop"
+     ],
+     "keyword": "WHO PAID",
+     "clip": "coverr-iR9wTrORoi"
+    },
+    {
+     "text": "It asked employed Americans and Britons who regularly use AI.",
+     "queries": [
+      "office worker using laptop",
+      "person working on laptop",
+      "person using laptop"
+     ],
+     "keyword": "AI USERS",
+     "clip": "coverr-uD1Cd5fZcg"
+    },
+    {
+     "text": "46 percent of those Americans say they've forgotten how to do some tasks.",
+     "queries": [
+      "office worker looking at laptop confused",
+      "person thinking at laptop",
+      "person using laptop"
+     ],
+     "keyword": "46 PERCENT",
+     "clip": "pixabay-137250"
+    },
+    {
+     "text": "That means by hand, because AI can handle those tasks now.",
+     "queries": [
+      "person writing on paper beside laptop",
+      "hand writing on paper",
+      "person writing"
+     ],
+     "keyword": "BY HAND",
+     "clip": "coverr-pgvNsUoRMJ"
+    },
+    {
+     "text": "They answered online, and their skills weren't actually tested.",
+     "queries": [
+      "person filling online survey on laptop",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "SELF REPORTED",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Americans also report catching about nine AI mistakes a week.",
+     "queries": [
+      "hand marking printed document with red pen",
+      "person reading paper document",
+      "person writing"
+     ],
+     "keyword": "AI MISTAKES",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "They report six and a half hours weekly fixing AI output.",
+     "queries": [
+      "tired person working on laptop at desk",
+      "person working on laptop",
+      "person using laptop"
+     ],
+     "keyword": "FIXING TIME",
+     "clip": "coverr-2YB75xfXv9"
+    },
+    {
+     "text": "Still, most say AI has made them more productive.",
+     "queries": [
+      "smiling woman working on laptop",
+      "person using laptop"
+     ],
+     "keyword": "MORE PRODUCTIVE",
+     "clip": "coverr-H0XppKT0Sm"
+    },
+    {
+     "text": "Our tip: pick one task AI usually does for you.",
+     "queries": [
+      "person using AI chat on laptop",
+      "person typing laptop",
+      "person using laptop"
+     ],
+     "keyword": "PICK ONE",
+     "clip": "pixabay-65404"
+    },
+    {
+     "text": "This week, do it by hand and write down each step.",
+     "queries": [
+      "hand writing in notebook with pen close up",
+      "person writing in notebook",
+      "person writing"
+     ],
+     "keyword": "WRITE STEPS",
+     "avoid": [
+      "pixabay-1046",
+      "pixabay-47023",
+      "pixabay-173479"
+     ],
+     "clip": "coverr-49fmeKjv7F"
+    },
+    {
+     "text": "Which task would you struggle to do alone?",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "YOUR TASK",
+     "clip": "coverr-tPMKH7tziS"
+    }
+   ],
+   "description": "In a survey Talker Research ran for Alteryx, which sells AI software, 46% of US respondents who regularly use AI said they have forgotten how to do some tasks manually. The answers are self-reported, and the closing step is our suggestion, not the survey's. Sources: Alteryx and Talker Research, December 21. #AI #Productivity #Work #Skills",
+   "tags": [
+    "AI",
+    "AI at work",
+    "deskilling",
+    "productivity",
+    "work skills",
+    "Alteryx survey",
+    "AI mistakes",
+    "future of work"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/long-23-byhand-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/long-23-byhand.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "429855990b88eb6564273de1cc3bb4dc265c6ff7e392f0b7ffe0a1c51114b33e",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-30-23/long-23-byhand.mp4"
+  }
+ ]
+}

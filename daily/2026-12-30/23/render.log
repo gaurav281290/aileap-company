@@ -1,0 +1,50 @@
+[16:45:11] short-23-human: voice 40.7s, 9 scenes
+[16:45:23] short-23-human: scene 1: "hands holding smartphone close up" -> coverr-GbPUXbLrqX
+[16:45:23] short-23-human: scene 2: "person typing chat message on phone" -> pixabay-169446
+[16:45:24] short-23-human: scene 3: "person searching company on laptop" -> coverr-XVfhpe0jAk
+[16:45:25] short-23-human: scene 4: "person using laptop at desk daylight" -> pixabay-3145
+[16:45:25] short-23-human: scene 5: "customer service agent with headset" -> pixabay-88139
+[16:45:26] short-23-human: scene 6: "person writing in notebook" -> coverr-pgvNsUoRMJ
+[16:45:26] short-23-human: scene 7: "person typing email on laptop" -> pixabay-92480
+[16:45:27] short-23-human: scene 8: "hand writing note next to phone" -> pixabay-197
+[16:45:27] short-23-human: scene 9: "hands holding smartphone close up" -> coverr-71TgHjtXAc
+[16:49:28] short-23-human: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/short-23-human.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/short-23-human-sheet.jpg
+[16:50:17] long-23-byhand: voice 53.8s, 12 scenes
+[16:50:30] long-23-byhand: scene 1: "hands typing on laptop close up" -> coverr-Qqsp4wH4iI
+[16:50:31] long-23-byhand: scene 2: "person reading report on laptop" -> coverr-iR9wTrORoi
+[16:50:31] long-23-byhand: scene 3: "office worker using laptop" -> coverr-uD1Cd5fZcg
+[16:50:32] long-23-byhand: scene 4: "office worker looking at laptop confused" -> pixabay-137250
+[16:50:33] long-23-byhand: scene 5: "person writing on paper beside laptop" -> coverr-pgvNsUoRMJ
+[16:50:34] long-23-byhand: scene 6: "person filling online survey on laptop" -> pixabay-92480
+[16:50:35] long-23-byhand: scene 7: "hand marking printed document with red pen" -> pixabay-215188
+[16:50:36] long-23-byhand: scene 8: "tired person working on laptop at desk" -> coverr-2YB75xfXv9
+[16:50:36] long-23-byhand: scene 9: "smiling woman working on laptop" -> coverr-H0XppKT0Sm
+[16:50:37] long-23-byhand: scene 10: "person using AI chat on laptop" -> pixabay-65404
+[16:50:37] long-23-byhand: scene 11: "hand writing list in notebook" -> pixabay-1046
+[16:50:38] long-23-byhand: scene 12: "hands holding smartphone close up" -> coverr-tPMKH7tziS
+[16:56:16] long-23-byhand: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/long-23-byhand.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/long-23-byhand-sheet.jpg
+[17:02:25] short-23-human: voice 40.7s, 9 scenes
+[17:02:35] short-23-human: scene 1: "hands holding smartphone close up" -> coverr-tPMKH7tziS (kept)
+[17:02:35] short-23-human: scene 2: "person typing chat message on phone" -> pixabay-169446 (kept)
+[17:02:35] short-23-human: scene 3: "person searching company on laptop" -> pixabay-65404 (kept)
+[17:02:35] short-23-human: scene 4: "person using laptop at desk daylight" -> pixabay-3145 (kept)
+[17:02:35] short-23-human: scene 5: "customer service agent with headset" -> pixabay-88139 (kept)
+[17:02:35] short-23-human: scene 6: "person writing in notebook" -> coverr-pgvNsUoRMJ (kept)
+[17:02:35] short-23-human: scene 7: "person typing email on laptop" -> coverr-Qqsp4wH4iI (kept)
+[17:02:36] short-23-human: scene 8: "hand writing in notebook with pen close up" -> coverr-7jt4bL2nHq
+[17:02:37] short-23-human: scene 9: "hands holding smartphone close up" -> pixabay-168343
+[17:06:57] short-23-human: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/short-23-human.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/short-23-human-sheet.jpg
+[17:07:38] long-23-byhand: voice 53.8s, 12 scenes
+[17:07:50] long-23-byhand: scene 1: "hands typing on laptop close up" -> coverr-Qqsp4wH4iI (kept)
+[17:07:50] long-23-byhand: scene 2: "person reading report on laptop" -> coverr-iR9wTrORoi (kept)
+[17:07:50] long-23-byhand: scene 3: "office worker using laptop" -> coverr-uD1Cd5fZcg (kept)
+[17:07:50] long-23-byhand: scene 4: "office worker looking at laptop confused" -> pixabay-137250 (kept)
+[17:07:50] long-23-byhand: scene 5: "person writing on paper beside laptop" -> coverr-pgvNsUoRMJ (kept)
+[17:07:50] long-23-byhand: scene 6: "person filling online survey on laptop" -> pixabay-92480 (kept)
+[17:07:50] long-23-byhand: scene 7: "hand marking printed document with red pen" -> pixabay-215188 (kept)
+[17:07:50] long-23-byhand: scene 8: "tired person working on laptop at desk" -> coverr-2YB75xfXv9 (kept)
+[17:07:50] long-23-byhand: scene 9: "smiling woman working on laptop" -> coverr-H0XppKT0Sm (kept)
+[17:07:50] long-23-byhand: scene 10: "person using AI chat on laptop" -> pixabay-65404 (kept)
+[17:07:51] long-23-byhand: scene 11: "hand writing in notebook with pen close up" -> coverr-49fmeKjv7F
+[17:07:51] long-23-byhand: scene 12: "hands holding smartphone close up" -> coverr-tPMKH7tziS (kept)
+[17:13:38] long-23-byhand: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/long-23-byhand.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-30/23/videos/long-23-byhand-sheet.jpg

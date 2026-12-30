@@ -21,3 +21,14 @@ trends24 returned 403 and Google Trends showed no list, so "where it's trending"
 - ChatGPT adds sound generation for paid plans (Dec 23) | release notes only, no interest measured | https://help.openai.com/en/articles/6825453-chatgpt-release-notes | fit 3 | paid-plan value, a week old
 - Year-end tax-loss selling, Dec 31 | finance sites (search only) | https://www.irs.gov/publications/p550 (opened page is the 2025 edition; rule text not reached) | fit 2 | urgent but close to investment advice and not confirmed on a primary page
 - AI token use up 89%, spending flat | TechCrunch Dec 29 | https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/ | fit 2 | business angle, no practical step
+
+# Topics — 2026-12-30 23:00 (+07)
+
+trends24 returned 403 and Google Trends showed no list, so "where it's trending" rests on HN and search.
+
+- California AB 1609, right to reach a human from Jan 1 | HN 96 points (Dec 30), Washington Post headline; YouTube videos exist | https://calawyers.org/privacy-law/ab-1609-and-customer-service-chatbots-californias-new-requirements-for-transparency-and-human-assistance/ ; https://hn.algolia.com/api/v1/search?tags=story&query=speak%20to%20a%20human%20California | fit 4 | fresh interest, everyday help; PICKED (Short, FALLBACK: fails Q4)
+- AI users say they forgot how to do some tasks by hand (Alteryx survey) | news coverage; related HN de-skilling thread 195 points | https://www.alteryx.com/about-us/newsroom/press-release/fixing-ai-mistakes-adds-hours-to-workers-weekly-workload-new-alteryx-research-finds ; https://talkerresearch.com/nearly-half-of-workers-forget-basic-job-tasks-due-to-ai/ | fit 4 | job worry with a step; near the Dec 28 task-check advice; PICKED (long, FALLBACK: fails Q4)
+- Fake passport websites (FTC alert Dec 22) | no interest measured | https://consumer.ftc.gov/consumer-alerts/2026/12/take-pass-scammy-passport-websites | fit 3 | free official route, filmable; alternate
+- Claude refusing math requests | HN 44 points; The Verge (not openable) | https://hn.algolia.com/ (story list) | fit 3 | paid-plan relevance, no opened source
+- AI artists on Spotify reportedly lost 68% of listeners | HN 104 points | https://soullessmusic.com/articles/biggest-ai-artists-december-2026 (not opened) | fit 2 | unknown single site
+- Charity look-alike pages on crowdfunding sites (FTC Dec 28) | no interest measured | https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-impersonate-real-charities-crowdfunding-sites (listing only this run) | fit 2 | scouts found no demand
