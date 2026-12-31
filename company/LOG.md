@@ -297,3 +297,7 @@ Append-only. One row per job. Newest at the bottom.
 | 00:33 | 2026-12-31 23 production | run check | growth | done: no metrics, no double-down; YouTube NOT_SIGNED_IN since 15:18; 9 released items with no X record, six expire Jan 1 | company/published/ |
 | 00:33 | 2026-12-31 23 production | proposal P7 (YouTube sign-in block) | manager | done: raised, open | company/PROPOSALS.md |
 | 00:33 | 2026-12-31 23 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-31/ |
+| 02:37 | 2027-01-01 scouts | three scouts and ideas | research | done: 5 sourced ideas, none passes all six (all fallbacks); sent back once, second search found none | company/scouts/2027-01-01.md |
+| 02:37 | 2027-01-01 scouts | growth notes | growth | done: no metrics, no double-down or quote post; 9 items with no X record can still go out, six expire today; YouTube NOT_SIGNED_IN | company/scouts/2027-01-01.md |
+| 02:37 | 2027-01-01 scouts | Level 2: fallback topics | manager | decided: if nothing passes, production may use the Codex long (fails Q4) and California age-range Short (fails Q1, Q4, Q5), labelled as fallbacks | company/reports/2027-01-01-scouts.md |
+| 02:37 | 2027-01-01 scouts | report | manager | done: no new Level 3 proposal (P4-P7 cover publishing and metrics) | company/reports/2027-01-01-scouts.md |
