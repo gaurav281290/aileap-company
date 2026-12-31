@@ -1,0 +1,78 @@
+[16:55:10] short-23-label: voice 38.6s, 9 scenes
+[16:55:20] short-23-label: scene 1: "woman scrolling photos on smartphone daylight" -> pixabay-233390
+[16:55:20] short-23-label: scene 2: "man scrolling smartphone outdoors daylight" -> pixabay-174003
+[16:55:21] short-23-label: scene 3: "hands holding smartphone close up" -> pixabay-168343
+[16:55:21] short-23-label: scene 4: "woman reading smartphone screen at table daylight" -> coverr-gWxyHd7ofn
+[16:55:22] short-23-label: scene 5: "man looking closely at smartphone daylight" -> pixabay-154833
+[16:55:22] short-23-label: scene 6: "woman thinking while holding smartphone daylight" -> pixabay-38084
+[16:55:22] short-23-label: scene 7: "person uploading photo on laptop daylight" -> coverr-iR9wTrORoi
+[16:55:23] short-23-label: scene 8: "woman reading laptop screen daylight" -> pixabay-130645
+[16:55:23] short-23-label: scene 9: "person using phone" -> coverr-svUaDlXHSe
+[16:59:28] short-23-label: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/short-23-label.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/short-23-label-sheet.jpg
+[17:00:04] long-23-local: voice 52.3s, 13 scenes
+[17:00:16] long-23-local: scene 1: "person using laptop holding smartphone daylight" -> pixabay-3145
+[17:00:17] long-23-local: scene 2: "woman working on laptop at home daylight" -> pixabay-47158
+[17:00:17] long-23-local: scene 3: "man looking at laptop screen daylight" -> pixabay-42305
+[17:00:17] long-23-local: scene 4: "woman typing on laptop near window" -> pixabay-141481
+[17:00:17] long-23-local: scene 5: "person writing notes beside laptop daylight" -> coverr-iR9wTrORoi
+[17:00:17] long-23-local: scene 6: "man reading on laptop at desk daylight" -> pixabay-130645
+[17:00:18] long-23-local: scene 7: "woman clicking laptop touchpad daylight" -> pixabay-92480
+[17:00:18] long-23-local: scene 8: "hands typing on laptop keyboard daylight" -> pixabay-10822
+[17:00:18] long-23-local: scene 9: "person using laptop outdoors in park daylight" -> pixabay-110272
+[17:00:18] long-23-local: scene 10: "woman using laptop on sofa daylight" -> pixabay-129288
+[17:00:19] long-23-local: scene 11: "person reading paper notes next to laptop" -> coverr-raRGPY6ocM
+[17:00:20] long-23-local: scene 12: "man thinking in front of laptop daylight" -> pixabay-215189
+[17:00:20] long-23-local: scene 13: "person using laptop" -> coverr-dirqO8qQPQ
+[17:04:44] long-23-local: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/long-23-local.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/long-23-local-sheet.jpg
+[17:12:24] short-23-label: voice 38.6s, 9 scenes
+[17:12:33] short-23-label: scene 1: "woman scrolling photos on smartphone daylight" -> pixabay-233390 (kept)
+[17:12:33] short-23-label: scene 2: "woman using smartphone daylight" -> pixabay-3180
+[17:12:33] short-23-label: scene 3: "hands holding smartphone close up" -> pixabay-168343 (kept)
+[17:12:34] short-23-label: scene 4: "hand holding smartphone at desk daylight" -> pixabay-136273
+[17:12:34] short-23-label: scene 5: "man using smartphone daylight" -> coverr-IT5jwmorIr
+[17:12:34] short-23-label: scene 6: "woman thinking while holding smartphone daylight" -> pixabay-38084 (kept)
+[17:12:34] short-23-label: scene 7: "hands typing on laptop keyboard daylight" -> pixabay-43559
+[17:12:34] short-23-label: scene 8: "man using laptop at desk daylight" -> pixabay-42305
+[17:12:34] short-23-label: scene 9: "person using phone" -> coverr-svUaDlXHSe (kept)
+[17:16:07] short-23-label: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/short-23-label.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/short-23-label-sheet.jpg
+[17:16:41] long-23-local: voice 52.3s, 13 scenes
+[17:16:54] long-23-local: scene 1: "person using laptop holding smartphone daylight" -> pixabay-3145 (kept)
+[17:16:54] long-23-local: scene 2: "woman working on laptop at home daylight" -> pixabay-47158 (kept)
+[17:16:54] long-23-local: scene 3: "man looking at laptop screen daylight" -> pixabay-42305 (kept)
+[17:16:54] long-23-local: scene 4: "woman typing on laptop near window" -> pixabay-141481 (kept)
+[17:16:54] long-23-local: scene 5: "person writing notes beside laptop daylight" -> coverr-iR9wTrORoi (kept)
+[17:16:54] long-23-local: scene 6: "man using laptop in office daylight" -> pixabay-27092
+[17:16:54] long-23-local: scene 7: "woman clicking laptop touchpad daylight" -> pixabay-92480 (kept)
+[17:16:54] long-23-local: scene 8: "hands typing on laptop keyboard daylight" -> pixabay-10822 (kept)
+[17:16:55] long-23-local: scene 9: "woman typing on laptop at home daylight" -> pixabay-34591
+[17:16:55] long-23-local: scene 10: "woman using laptop on sofa daylight" -> pixabay-129288 (kept)
+[17:16:55] long-23-local: scene 11: "hand writing in notebook with pen close up" -> coverr-4DLCikVEJD
+[17:16:56] long-23-local: scene 12: "man thinking in front of laptop daylight" -> pixabay-215189 (kept)
+[17:16:56] long-23-local: scene 13: "person typing on laptop at table daylight" -> pixabay-107425
+[17:21:24] long-23-local: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/long-23-local.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/long-23-local-sheet.jpg
+[17:22:45] short-23-label: voice 38.6s, 9 scenes
+[17:22:54] short-23-label: scene 1: "woman scrolling photos on smartphone daylight" -> pixabay-233390 (kept)
+[17:22:54] short-23-label: scene 2: "woman using smartphone daylight" -> pixabay-27092 (kept)
+[17:22:54] short-23-label: scene 3: "hands holding smartphone close up" -> pixabay-168343 (kept)
+[17:22:54] short-23-label: scene 4: "hand holding smartphone at desk daylight" -> pixabay-107425 (kept)
+[17:22:54] short-23-label: scene 5: "man using smartphone daylight" -> pixabay-3180 (kept)
+[17:22:54] short-23-label: scene 6: "woman thinking while holding smartphone daylight" -> pixabay-38084 (kept)
+[17:22:54] short-23-label: scene 7: "hands typing on laptop keyboard daylight" -> pixabay-43559 (kept)
+[17:22:54] short-23-label: scene 8: "man using laptop at desk daylight" -> pixabay-3145 (kept)
+[17:22:54] short-23-label: scene 9: "person using phone" -> coverr-svUaDlXHSe (kept)
+[17:26:16] short-23-label: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/short-23-label.mp4 8.8 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/short-23-label-sheet.jpg
+[17:26:50] long-23-local: voice 52.3s, 13 scenes
+[17:27:03] long-23-local: scene 1: "person using laptop holding smartphone daylight" -> pixabay-3145 (kept)
+[17:27:03] long-23-local: scene 2: "woman working on laptop at home daylight" -> pixabay-47158 (kept)
+[17:27:03] long-23-local: scene 3: "man looking at laptop screen daylight" -> pixabay-42305 (kept)
+[17:27:03] long-23-local: scene 4: "woman typing on laptop near window" -> pixabay-141481 (kept)
+[17:27:03] long-23-local: scene 5: "person writing notes beside laptop daylight" -> coverr-iR9wTrORoi (kept)
+[17:27:03] long-23-local: scene 6: "man using laptop in office daylight" -> pixabay-27092 (kept)
+[17:27:03] long-23-local: scene 7: "woman clicking laptop touchpad daylight" -> pixabay-92480 (kept)
+[17:27:03] long-23-local: scene 8: "hands typing on laptop keyboard daylight" -> pixabay-10822 (kept)
+[17:27:03] long-23-local: scene 9: "woman typing on laptop at home daylight" -> pixabay-43559 (kept)
+[17:27:03] long-23-local: scene 10: "woman using laptop on sofa daylight" -> pixabay-129288 (kept)
+[17:27:03] long-23-local: scene 11: "hand writing in notebook with pen close up" -> coverr-4DLCikVEJD (kept)
+[17:27:03] long-23-local: scene 12: "man thinking in front of laptop daylight" -> pixabay-215189 (kept)
+[17:27:03] long-23-local: scene 13: "person typing on laptop at table daylight" -> pixabay-107425 (kept)
+[17:31:26] long-23-local: done /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/long-23-local.mp4 8.9 MB, sheet /home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/long-23-local-sheet.jpg

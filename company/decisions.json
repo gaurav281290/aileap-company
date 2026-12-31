@@ -1,5 +1,5 @@
 {
- "next": 7,
+ "next": 8,
  "items": {
   "1": {
    "title": "Clear YouTube 'Verify it's you' block on uploads",
@@ -47,6 +47,14 @@
    "change": "Allow the publisher session on the publisher machine to read YouTube Studio analytics for the AiLeap channel and X post metrics for @AiLeapPro (read only), and save them with date in company/published/*.json once a day.",
    "status": "open",
    "raised": "2026-12-27",
+   "notified": true
+  },
+  "7": {
+   "title": "Sign YouTube back in on the publisher machine",
+   "why": "Publishing is blocked: company/published/_status.youtube.json shows NOT_SIGNED_IN since 2026-12-31 15:18 (+07). long-14-usbc is waiting and the two 23:00 videos cannot upload until this is cleared; all three reach their last eligible day on Jan 2.",
+   "change": "Owner signs in to the AiLeap YouTube account on the publisher machine, completing any check YouTube asks for, then replies 'resume youtube' on Telegram. No agent types a password or code.",
+   "status": "open",
+   "raised": "2027-01-01",
    "notified": true
   }
  }

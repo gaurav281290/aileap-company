@@ -38,3 +38,9 @@ The owner answers on Telegram: `approve N` / `reject N`.
 - Raised: 2026-12-27
 - Why: No published record holds any views, likes or follower numbers, so the Sunday review cannot rank videos, double down or test formats. The 12-18 Level 2 decision to record metrics has produced no data.
 - Change: Allow the publisher session on the publisher machine to read YouTube Studio analytics for the AiLeap channel and X post metrics for @AiLeapPro (read only), and save them with date in company/published/*.json once a day.
+
+## P7 — Sign YouTube back in on the publisher machine (open)
+
+- Raised: 2027-01-01
+- Why: Publishing is blocked: company/published/_status.youtube.json shows NOT_SIGNED_IN since 2026-12-31 15:18 (+07). long-14-usbc is waiting and the two 23:00 videos cannot upload until this is cleared; all three reach their last eligible day on Jan 2.
+- Change: Owner signs in to the AiLeap YouTube account on the publisher machine, completing any check YouTube asks for, then replies 'resume youtube' on Telegram. No agent types a password or code.

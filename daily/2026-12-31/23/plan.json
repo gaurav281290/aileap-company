@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-31",
+ "videos": [
+  {
+   "slug": "short-23-label",
+   "checked": true,
+   "weak_frames": [],
+   "format": "short",
+   "title": "California's AI Origin Rule: No Label Doesn't Mean Real",
+   "hook": "No label? Still check",
+   "scenes": [
+    {
+     "text": "That photo on your phone may carry hidden history.",
+     "queries": [
+      "woman scrolling photos on smartphone daylight",
+      "person using phone"
+     ],
+     "avoid": [
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-173479",
+      "pixabay-173480",
+      "pixabay-178",
+      "pixabay-89980",
+      "pixabay-212632",
+      "pixabay-92480",
+      "pixabay-16360",
+      "pixabay-170068",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "coverr-dlo70s8RYl",
+      "coverr-UX8RDtp185",
+      "coverr-6cTgF47jhe",
+      "pixabay-174003",
+      "coverr-gWxyHd7ofn",
+      "pixabay-154833",
+      "coverr-iR9wTrORoi",
+      "pixabay-130645",
+      "pixabay-136273",
+      "coverr-IT5jwmorIr",
+      "pixabay-42305"
+     ],
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "From January first, California gives big platforms new duties.",
+     "queries": [
+      "woman using smartphone daylight",
+      "person using phone"
+     ],
+     "keyword": "JANUARY 1",
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "If a post has origin data, they must let you inspect it.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "INSPECT IT",
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "You might see it on screen, by link, or as a download.",
+     "queries": [
+      "hand holding smartphone at desk daylight",
+      "person using phone"
+     ],
+     "keyword": "WHERE TO LOOK",
+     "clip": "pixabay-107425"
+    },
+    {
+     "text": "But no label on your phone doesn't prove it's real.",
+     "queries": [
+      "man using smartphone daylight",
+      "person using phone"
+     ],
+     "keyword": "NO LABEL",
+     "clip": "pixabay-3180"
+    },
+    {
+     "text": "Before sharing a doubtful photo, check who posted it.",
+     "queries": [
+      "woman thinking while holding smartphone daylight",
+      "person using phone"
+     ],
+     "keyword": "CHECK SOURCE",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "If unsure, ask Gemini to check for Google's watermark.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person using laptop"
+     ],
+     "keyword": "ASK GEMINI",
+     "clip": "pixabay-43559"
+    },
+    {
+     "text": "If your laptop check finds nothing, call it unknown, not real.",
+     "queries": [
+      "man using laptop at desk daylight",
+      "person using laptop"
+     ],
+     "keyword": "UNKNOWN",
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "Which photo on your phone would you check first?",
+     "queries": [
+      "person using phone"
+     ],
+     "keyword": "YOUR PICK",
+     "clip": "coverr-svUaDlXHSe"
+    }
+   ],
+   "description": "From January 1, 2027, large platforms covered by California's law must show when origin data is available and let users inspect it, but a missing label does not mean a picture is real. Sources: MoFo and Latham & Watkins legal summaries and Google's Gemini help page. #Shorts #AI #California #AIPhotos",
+   "tags": [
+    "AI labels",
+    "California AI law",
+    "AI photos",
+    "content provenance",
+    "Gemini",
+    "fake images",
+    "tech news"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/short-23-label-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/short-23-label.mp4",
+   "status": "rendered",
+   "sha256": "eb71a651b4cf54f60194ca1ab160063e4b3a44565dec1821a98606aa952fd581",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-31-23/short-23-label.mp4"
+  },
+  {
+   "slug": "long-23-local",
+   "checked": true,
+   "weak_frames": [],
+   "format": "long",
+   "title": "Free AI on Your Own Computer: Try LM Studio for Small Jobs",
+   "hook": "Free AI on your computer",
+   "scenes": [
+    {
+     "text": "Before paying for another AI plan, try your laptop.",
+     "queries": [
+      "person using laptop holding smartphone daylight",
+      "person using laptop"
+     ],
+     "avoid": [
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-212632",
+      "pixabay-170068",
+      "coverr-rUaPMNSyX3",
+      "coverr-dlo70s8RYl",
+      "coverr-iTQgweUioQ",
+      "pixabay-130645",
+      "pixabay-110272",
+      "coverr-raRGPY6ocM",
+      "coverr-dirqO8qQPQ",
+      "pixabay-34591"
+     ],
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "LM Studio is free for home and work use.",
+     "queries": [
+      "woman working on laptop at home daylight",
+      "person using laptop"
+     ],
+     "keyword": "FREE",
+     "clip": "pixabay-47158"
+    },
+    {
+     "text": "Check your computer's memory in its settings.",
+     "queries": [
+      "man looking at laptop screen daylight",
+      "person using laptop"
+     ],
+     "keyword": "CHECK MEMORY",
+     "clip": "pixabay-42305"
+    },
+    {
+     "text": "Macs need Apple Silicon and macOS fourteen or newer.",
+     "queries": [
+      "woman typing on laptop near window",
+      "person using laptop"
+     ],
+     "keyword": "MAC NEEDS",
+     "clip": "pixabay-141481"
+    },
+    {
+     "text": "Sixteen gigabytes is recommended; eight can run smaller models.",
+     "queries": [
+      "person writing notes beside laptop daylight",
+      "person using laptop"
+     ],
+     "keyword": "16 GB",
+     "clip": "coverr-iR9wTrORoi"
+    },
+    {
+     "text": "On Windows, check LM Studio's requirements page first.",
+     "queries": [
+      "man using laptop in office daylight",
+      "person using laptop"
+     ],
+     "keyword": "WINDOWS",
+     "clip": "pixabay-27092"
+    },
+    {
+     "text": "Install it, go online, and download a model in Discover.",
+     "queries": [
+      "woman clicking laptop touchpad daylight",
+      "person using laptop"
+     ],
+     "keyword": "DOWNLOAD",
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Load it in the Chat tab and start typing.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person using laptop"
+     ],
+     "keyword": "CHAT TAB",
+     "clip": "pixabay-10822"
+    },
+    {
+     "text": "After downloading, you can chat with Wi-Fi off.",
+     "queries": [
+      "woman typing on laptop at home daylight",
+      "person using laptop"
+     ],
+     "keyword": "OFFLINE",
+     "clip": "pixabay-43559"
+    },
+    {
+     "text": "The company says your chats never leave your device.",
+     "queries": [
+      "woman using laptop on sofa daylight",
+      "person using laptop"
+     ],
+     "keyword": "ON DEVICE",
+     "clip": "pixabay-129288"
+    },
+    {
+     "text": "Try it on summarizing a long note.",
+     "queries": [
+      "hand writing in notebook with pen close up",
+      "person using laptop"
+     ],
+     "keyword": "SMALL JOBS",
+     "clip": "coverr-4DLCikVEJD"
+    },
+    {
+     "text": "It can help, but may not replace a top paid plan.",
+     "queries": [
+      "man thinking in front of laptop daylight",
+      "person using laptop"
+     ],
+     "keyword": "KNOW LIMITS",
+     "clip": "pixabay-215189"
+    },
+    {
+     "text": "Which job would you try on your laptop first?",
+     "queries": [
+      "person typing on laptop at table daylight",
+      "person using laptop"
+     ],
+     "keyword": "YOUR JOB",
+     "clip": "pixabay-107425"
+    }
+   ],
+   "description": "LM Studio is free for home and work use and can chat with a downloaded model offline, though searching and downloading need internet. Check the system requirements first, and treat it as a helper for small jobs. Sources: lmstudio.ai docs and blog, and nightwatchcybersecurity.com. #AI #LocalAI #LMStudio #Productivity",
+   "tags": [
+    "LM Studio",
+    "local AI",
+    "free AI",
+    "offline AI",
+    "AI on laptop",
+    "Mac",
+    "Windows",
+    "productivity"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/long-23-local-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-31/23/videos/long-23-local.mp4",
+   "status": "rendered",
+   "sha256": "20234713c6709f9c0c61d8af66d6b955fd5ae61e85e7cc9a8db7e22de530d0a4",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-31-23/long-23-local.mp4"
+  }
+ ]
+}

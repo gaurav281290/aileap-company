@@ -290,3 +290,10 @@ Append-only. One row per job. Newest at the bottom.
 | 15:05 | 2026-12-31 14 production | render | producer | done: both rendered and checked (8.8/8.9 MB; voice 38.4/59.0 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-31/14/videos/ |
 | 15:05 | 2026-12-31 14 production | run check | growth | done: no metrics, no double-down; 15 items with no X record, seven expire today | company/published/ |
 | 15:05 | 2026-12-31 14 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-30/, daily/2026-12-31/ |
+| 00:33 | 2026-12-31 23 production | trend check | research | done: California AI origin-data rule (short, fallback: Q5 unproven), LM Studio free local AI (long, fallback: fails Q4) | daily/2026-12-31/23/research.md |
+| 00:33 | 2026-12-31 23 production | plan.json | writer | done: Manager gate checked (9/13 scenes, ~91/~114 words, titles under 70 chars, figures match research.md); Manager reworded 2 lines | daily/2026-12-31/23/plan.json |
+| 00:33 | 2026-12-31 23 production | native X post | manager | skipped: hour 23 not an X-post hour | - |
+| 00:33 | 2026-12-31 23 production | render | producer | done: both rendered and checked (8.8/8.9 MB; voice 38.6/52.3 s, long under ~60 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-31/23/videos/ |
+| 00:33 | 2026-12-31 23 production | run check | growth | done: no metrics, no double-down; YouTube NOT_SIGNED_IN since 15:18; 9 released items with no X record, six expire Jan 1 | company/published/ |
+| 00:33 | 2026-12-31 23 production | proposal P7 (YouTube sign-in block) | manager | done: raised, open | company/PROPOSALS.md |
+| 00:33 | 2026-12-31 23 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-31/ |
