@@ -1,0 +1,9 @@
+{
+ "youtube": {
+  "state": "waiting",
+  "started": "2026-12-31T15:17:49+07:00",
+  "attempts": 0,
+  "finished": "2026-12-31T15:18:05+07:00",
+  "error": "NOT_SIGNED_IN: YouTube shows 'Sign in'"
+ }
+}
