@@ -1,0 +1,389 @@
+{
+ "date": "2026-12-31",
+ "videos": [
+  {
+   "slug": "short-14-rss",
+   "format": "short",
+   "title": "Pick Your Own Feed With a Free RSS Reader for Apple Devices",
+   "hook": "Choose your own feed, free",
+   "scenes": [
+    {
+     "text": "Scrolling your phone through posts you never picked?",
+     "queries": [
+      "woman sitting on sofa using smartphone daylight",
+      "hands holding smartphone close up"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX",
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-173480",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "pixabay-16360",
+      "pixabay-212632",
+      "coverr-dlo70s8RYl",
+      "coverr-UX8RDtp185",
+      "pixabay-92480",
+      "coverr-6cTgF47jhe",
+      "coverr-UlD7hpTqsl",
+      "coverr-gWxyHd7ofn",
+      "pixabay-110272",
+      "coverr-qABaEuomBs",
+      "pixabay-57082",
+      "pixabay-178",
+      "pixabay-89980"
+     ],
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "On a card, write down five sites you actually like.",
+     "queries": [
+      "hand writing in notebook with pen close up",
+      "person writing on paper"
+     ],
+     "keyword": "FIVE SITES",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "coverr-4DLCikVEJD"
+    },
+    {
+     "text": "Then try a feed reader, an app that uses RSS.",
+     "queries": [
+      "woman holding smartphone at table daylight",
+      "person using phone"
+     ],
+     "keyword": "RSS",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "It shows what's new, so you needn't visit every site.",
+     "queries": [
+      "person reading on laptop screen daylight",
+      "person using laptop"
+     ],
+     "keyword": "WHAT'S NEW",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "On iPhone, iPad or Mac, NetNewsWire is free and open source.",
+     "queries": [
+      "hands holding tablet close up",
+      "finger swiping tablet screen",
+      "person using laptop"
+     ],
+     "keyword": "FREE",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "Check first: it needs iOS twenty-six or macOS fifteen, or newer.",
+     "queries": [
+      "hands holding smartphone close up",
+      "man using smartphone daylight"
+     ],
+     "keyword": "CHECK VERSION",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "coverr-GiGXfTS1OU"
+    },
+    {
+     "text": "Add a site from your card, since many sites offer feeds.",
+     "queries": [
+      "person using phone next to paper notes",
+      "person using phone"
+     ],
+     "keyword": "ADD SITES",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "coverr-svUaDlXHSe"
+    },
+    {
+     "text": "Then read with coffee, and it tracks what you've read.",
+     "queries": [
+      "cup of coffee next to laptop",
+      "woman drinking coffee with laptop",
+      "person using laptop"
+     ],
+     "keyword": "READ TRACKING",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-38057"
+    },
+    {
+     "text": "Which site would you add to your feed first?",
+     "queries": [
+      "hands holding smartphone close up"
+     ],
+     "keyword": "YOUR PICK",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-202987"
+    }
+   ],
+   "description": "An RSS reader shows what is new on the sites you choose, so you do not have to check each one. NetNewsWire is free and open source for Mac, iPhone and iPad, and requires macOS 15 or iOS 26 or newer; not every site offers a feed. Sources: netnewswire.com and the App Store. #Shorts #RSS #iPhone #Productivity",
+   "tags": [
+    "RSS",
+    "RSS reader",
+    "NetNewsWire",
+    "free apps",
+    "iPhone",
+    "Mac",
+    "productivity"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-31/14/videos/short-14-rss-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-31/14/videos/short-14-rss.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "f7f92887893faebceb81546afda7a44c305acdd835953ee6f5c269fd15ee6e5c",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-31-14/short-14-rss.mp4"
+  },
+  {
+   "slug": "long-14-usbc",
+   "format": "long",
+   "title": "USB-C Cable Fits Your iPhone? It May Still Move Files Slowly",
+   "hook": "Same plug, different speed",
+   "scenes": [
+    {
+     "text": "A cable can fit your iPhone yet move files slowly.",
+     "queries": [
+      "person plugging charging cable into phone",
+      "person holding phone with charger",
+      "hands holding smartphone close up"
+     ],
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX",
+      "pixabay-47140",
+      "pixabay-63239",
+      "pixabay-158961",
+      "pixabay-173480",
+      "coverr-71TgHjtXAc",
+      "coverr-iTQgweUioQ",
+      "coverr-rUaPMNSyX3",
+      "pixabay-16360",
+      "pixabay-212632",
+      "coverr-dlo70s8RYl",
+      "coverr-UX8RDtp185",
+      "coverr-qABaEuomBs",
+      "coverr-iR9wTrORoi",
+      "coverr-gWxyHd7ofn",
+      "coverr-crGmQ4mJyY",
+      "pixabay-129288",
+      "pixabay-33094"
+     ],
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "The iPhone's included USB-C cable runs at USB two speeds.",
+     "queries": [
+      "woman holding phone and charging cable daylight",
+      "person using phone"
+     ],
+     "keyword": "IN BOX",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "coverr-svUaDlXHSe"
+    },
+    {
+     "text": "iPhone fifteen Pro, later Pros and Duo can go faster.",
+     "queries": [
+      "hands holding smartphone close up",
+      "man using smartphone daylight"
+     ],
+     "keyword": "PRO MODELS",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "They need a USB three cable rated ten gigabits.",
+     "queries": [
+      "usb cable close up",
+      "plugging usb cable into laptop",
+      "person using laptop"
+     ],
+     "keyword": "10 GBIT/S",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "coverr-lwhgm81RUQ"
+    },
+    {
+     "text": "For faster charging, use a twenty watt USB-C adapter or higher.",
+     "queries": [
+      "hand holding phone charger adapter",
+      "person plugging charger into wall socket",
+      "person using phone"
+     ],
+     "keyword": "20W+",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "On iPhone fifteen or later, that needs Power Delivery.",
+     "queries": [
+      "smartphone charging cable on table",
+      "person using phone"
+     ],
+     "keyword": "IPHONE 15+",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "With USB-A chargers, they top out at seven point five watts.",
+     "queries": [
+      "plug into electrical socket close up",
+      "usb charger plug",
+      "person using phone"
+     ],
+     "keyword": "7.5W MAX",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "coverr-tjofJ4LNws"
+    },
+    {
+     "text": "Apple's Thunderbolt three cable: same plug, up to forty gigabits per second.",
+     "queries": [
+      "person plugging cable into laptop daylight",
+      "person using laptop at desk daylight"
+     ],
+     "keyword": "40 GBPS",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "Add a laptop to a multi-port charger; iPhone power might drop.",
+     "queries": [
+      "laptop and smartphone on desk",
+      "person using laptop"
+     ],
+     "keyword": "SHARED POWER",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "coverr-GiGXfTS1OU"
+    },
+    {
+     "text": "One developer notes a second device may briefly interrupt charging.",
+     "queries": [
+      "man using laptop with phone beside him daylight",
+      "person using laptop"
+     ],
+     "keyword": "BRIEF CUTOUT",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-110272"
+    },
+    {
+     "text": "Check the box or product page before buying anything.",
+     "queries": [
+      "person reading product box label",
+      "person holding small box reading",
+      "person using laptop"
+     ],
+     "keyword": "CHECK FIRST",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-92480"
+    },
+    {
+     "text": "Which cable do you grab without checking?",
+     "queries": [
+      "person using phone"
+     ],
+     "keyword": "YOUR CABLE",
+     "avoid": [
+      "pixabay-47023",
+      "pixabay-173479",
+      "coverr-GbPUXbLrqX"
+     ],
+     "clip": "pixabay-202987"
+    }
+   ],
+   "description": "A USB-C plug that fits does not tell you how fast it charges or moves files, so check the cable, the charger and your iPhone model. The iPhone figures come from Apple support pages, the Thunderbolt 3 figure is for Apple's own cable, and the second-device note comes from a developer's write-up at chuck.is. #USBC #iPhone #Charging #TechTips",
+   "tags": [
+    "USB-C",
+    "iPhone",
+    "USB-C cable",
+    "fast charging",
+    "Thunderbolt 3",
+    "tech tips",
+    "iPhone 15"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-31/14/videos/long-14-usbc-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2026-12-31/14/videos/long-14-usbc.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "dd456d0ba36fea45812c058a49305314324c8f484036e9393c468543e5322db8",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2026-12-31-14/long-14-usbc.mp4"
+  }
+ ]
+}

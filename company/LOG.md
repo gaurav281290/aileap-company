@@ -284,3 +284,9 @@ Append-only. One row per job. Newest at the bottom.
 | 06:30 | 2026-12-31 05 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 41.9/59.3 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-31/05/videos/ |
 | 06:30 | 2026-12-31 05 production | run check | growth | done: no metrics, no double-down; 13 items with no X record, seven expire today | company/published/ |
 | 06:30 | 2026-12-31 05 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-30/ |
+| 15:05 | 2026-12-31 14 production | trend check | research | done: free RSS reader (short, fallback: fails Q4), USB-C cable speeds (long, fallback: fails Q4, Q5 unproven) | daily/2026-12-31/14/research.md |
+| 15:05 | 2026-12-31 14 production | plan.json | writer | done: Manager gate checked (9/12 scenes, ~90/~119 words, titles under 70 chars, figures match research.md); Manager reworded 2 lines | daily/2026-12-31/14/plan.json |
+| 15:05 | 2026-12-31 14 production | native X post | manager | skipped: hour 14 not an X-post hour | - |
+| 15:05 | 2026-12-31 14 production | render | producer | done: both rendered and checked (8.8/8.9 MB; voice 38.4/59.0 s), 0 weak frames; 2 re-render rounds each; Manager viewed both sheets | daily/2026-12-31/14/videos/ |
+| 15:05 | 2026-12-31 14 production | run check | growth | done: no metrics, no double-down; 15 items with no X record, seven expire today | company/published/ |
+| 15:05 | 2026-12-31 14 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-30/, daily/2026-12-31/ |
