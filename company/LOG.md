@@ -301,3 +301,9 @@ Append-only. One row per job. Newest at the bottom.
 | 02:37 | 2027-01-01 scouts | growth notes | growth | done: no metrics, no double-down or quote post; 9 items with no X record can still go out, six expire today; YouTube NOT_SIGNED_IN | company/scouts/2027-01-01.md |
 | 02:37 | 2027-01-01 scouts | Level 2: fallback topics | manager | decided: if nothing passes, production may use the Codex long (fails Q4) and California age-range Short (fails Q1, Q4, Q5), labelled as fallbacks | company/reports/2027-01-01-scouts.md |
 | 02:37 | 2027-01-01 scouts | report | manager | done: no new Level 3 proposal (P4-P7 cover publishing and metrics) | company/reports/2027-01-01-scouts.md |
+| 05:55 | 2027-01-01 05 production | trend check | research | done: WhatsApp metadata (short, fallback: fails Q4, Q5 unproven), Codex analytics-off bug (long, fallback: fails Q4) | daily/2027-01-01/05/research.md |
+| 05:55 | 2027-01-01 05 production | plan.json | writer | done: Manager gate checked (10/13 scenes, 91/~125 words, titles under 70 chars, facts match research.md); Manager reworded 6 lines | daily/2027-01-01/05/plan.json |
+| 05:55 | 2027-01-01 05 production | native X post | manager | skipped: hour 05 not an X-post hour | - |
+| 05:55 | 2027-01-01 05 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 42.0/58.5 s), 0 weak frames; 1 re-render round each; Manager viewed both sheets | daily/2027-01-01/05/videos/ |
+| 05:55 | 2027-01-01 05 production | run check | growth | done: no metrics, no double-down; YouTube NOT_SIGNED_IN; 9 released items with no X record can still go out, six expire today | company/published/ |
+| 05:55 | 2027-01-01 05 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-31/ |

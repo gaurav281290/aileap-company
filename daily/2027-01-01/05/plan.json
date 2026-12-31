@@ -1,0 +1,289 @@
+{
+ "date": "2027-01-01",
+ "videos": [
+  {
+   "slug": "short-05-whatsapp",
+   "format": "short",
+   "title": "WhatsApp Encrypts Messages, Not Everything About You",
+   "hook": "Your messages aren't the whole story",
+   "scenes": [
+    {
+     "text": "WhatsApp encrypts your messages, not everything about you.",
+     "queries": [
+      "young woman texting on phone daylight",
+      "hands holding smartphone close up"
+     ],
+     "avoid": [
+      "pixabay-83871",
+      "coverr-crGmQ4mJyY",
+      "coverr-qABaEuomBs",
+      "coverr-UX8RDtp185",
+      "coverr-gWxyHd7ofn",
+      "pixabay-178",
+      "pixabay-89980",
+      "pixabay-173479",
+      "pixabay-173480",
+      "pixabay-16360",
+      "coverr-GbPUXbLrqX",
+      "coverr-71TgHjtXAc",
+      "coverr-6cTgF47jhe",
+      "pixabay-212632",
+      "coverr-IT5jwmorIr"
+     ],
+     "clip": "coverr-y8pFCrQZyX"
+    },
+    {
+     "text": "Its US policy says it collects how often you're active.",
+     "queries": [
+      "man scrolling smartphone daylight",
+      "person using phone"
+     ],
+     "keyword": "ACTIVITY",
+     "clip": "pixabay-233390"
+    },
+    {
+     "text": "It also lists when you last used it.",
+     "queries": [
+      "woman picking up smartphone from table",
+      "person using phone"
+     ],
+     "keyword": "LAST USED",
+     "clip": "pixabay-130647"
+    },
+    {
+     "text": "Your IP address and time zone are listed too.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "TIME ZONE",
+     "clip": "coverr-QSQk84ZESV"
+    },
+    {
+     "text": "IP addresses and area codes help estimate your general location.",
+     "queries": [
+      "person checking map on smartphone daylight",
+      "hands holding smartphone close up"
+     ],
+     "keyword": "LOCATION",
+     "clip": "pixabay-168343"
+    },
+    {
+     "text": "Group names and pictures can be collected too.",
+     "queries": [
+      "two friends looking at phone together daylight",
+      "colleagues looking at phone in office"
+     ],
+     "keyword": "GROUPS",
+     "clip": "pixabay-210573"
+    },
+    {
+     "text": "On your phone, find Privacy Checkup under Settings, then Privacy.",
+     "queries": [
+      "hands holding smartphone close up",
+      "person using phone"
+     ],
+     "keyword": "PRIVACY CHECKUP",
+     "clip": "coverr-tPMKH7tziS"
+    },
+    {
+     "text": "There, choose who sees your photo and online status.",
+     "queries": [
+      "woman using smartphone on sofa daylight",
+      "person using phone"
+     ],
+     "keyword": "YOUR CHOICE",
+     "clip": "coverr-svUaDlXHSe"
+    },
+    {
+     "text": "Those settings control what other people see, not what WhatsApp collects.",
+     "queries": [
+      "man thinking while holding smartphone daylight",
+      "person using phone"
+     ],
+     "keyword": "KNOW THIS",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "Who do you let see when you're online?",
+     "queries": [
+      "woman using smartphone daylight",
+      "person using phone"
+     ],
+     "keyword": "WHO SEES",
+     "clip": "pixabay-85879"
+    }
+   ],
+   "description": "WhatsApp's US privacy policy lists activity, device and general location information it collects, and Privacy Checkup controls what other people see rather than what is collected. On some phones, open the three-dot menu first to reach Settings. Sources: WhatsApp's privacy policy (effective January 4, 2021) and help center. #Shorts #WhatsApp #Privacy #Tech",
+   "tags": [
+    "WhatsApp",
+    "WhatsApp privacy",
+    "encryption",
+    "metadata",
+    "Privacy Checkup",
+    "phone privacy",
+    "tech tips"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2027-01-01/05/videos/short-05-whatsapp-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2027-01-01/05/videos/short-05-whatsapp.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "8c84edc720331a664615d430f7e41fb9dfbeb5cf635af08de82d6ba2921f20a1",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2027-01-01-05/short-05-whatsapp.mp4"
+  },
+  {
+   "slug": "long-05-codex",
+   "format": "long",
+   "title": "Analytics Off, Yet the Codex App Sent Local Code Changes",
+   "hook": "Analytics off. Code still sent.",
+   "scenes": [
+    {
+     "text": "With analytics off, an OpenAI app still sent code changes.",
+     "queries": [
+      "man frowning at laptop daylight",
+      "person using laptop"
+     ],
+     "clip": "pixabay-42305"
+    },
+    {
+     "text": "OpenAI's Tibo Sottiaux blamed a June bug in the Codex app.",
+     "queries": [
+      "hands typing on laptop keyboard daylight",
+      "person using laptop"
+     ],
+     "keyword": "JUNE BUG",
+     "avoid": [
+      "pixabay-10822",
+      "coverr-pgvNsUoRMJ",
+      "coverr-71TgHjtXAc",
+      "pixabay-129288",
+      "pixabay-4952",
+      "pixabay-6378",
+      "pixabay-47140",
+      "pixabay-158961",
+      "pixabay-34591",
+      "pixabay-170068",
+      "coverr-dlo70s8RYl"
+     ],
+     "clip": "pixabay-1655"
+    },
+    {
+     "text": "He said the faulty code skipped the relevant checks.",
+     "queries": [
+      "woman reading laptop screen daylight",
+      "person using laptop"
+     ],
+     "keyword": "SKIPPED CHECKS",
+     "clip": "pixabay-1058"
+    },
+    {
+     "text": "A developer's Linux test caught changes from untracked files too.",
+     "queries": [
+      "man working on laptop at desk daylight",
+      "person using laptop"
+     ],
+     "keyword": "LINUX TEST",
+     "clip": "pixabay-47158"
+    },
+    {
+     "text": "His fake credentials showed up in the sent data.",
+     "queries": [
+      "hands typing on laptop close up",
+      "person using laptop"
+     ],
+     "keyword": "FAKE CREDENTIALS",
+     "clip": "coverr-moHzuZITXj"
+    },
+    {
+     "text": "A Git-ignored file wasn't sent in that one test.",
+     "queries": [
+      "woman reading paper document at kitchen table daylight",
+      "person holding paper"
+     ],
+     "keyword": "ONE TEST",
+     "clip": "pixabay-349094"
+    },
+    {
+     "text": "OpenAI says the feature is disabled and those events are discarded.",
+     "queries": [
+      "woman clicking laptop touchpad daylight",
+      "person using laptop"
+     ],
+     "keyword": "DISABLED",
+     "clip": "pixabay-110272"
+    },
+    {
+     "text": "It says training opt-outs were enforced.",
+     "queries": [
+      "man reading laptop at home daylight",
+      "person using laptop"
+     ],
+     "keyword": "OPT-OUT",
+     "clip": "pixabay-130645"
+    },
+    {
+     "text": "He said the data was stored unprocessed and being deleted.",
+     "queries": [
+      "person reading smartphone at desk daylight",
+      "person using phone"
+     ],
+     "keyword": "BEING DELETED",
+     "clip": "pixabay-215188"
+    },
+    {
+     "text": "He said no record will be kept, so users can't be told.",
+     "queries": [
+      "person holding blank paper",
+      "person holding paper"
+     ],
+     "keyword": "NO RECORD",
+     "clip": "pixabay-38084"
+    },
+    {
+     "text": "Used the app? Did your changed or new files hold passwords?",
+     "queries": [
+      "man looking closely at laptop screen daylight",
+      "person using laptop"
+     ],
+     "keyword": "CHECK FILES",
+     "clip": "pixabay-3145"
+    },
+    {
+     "text": "If Git didn't ignore those files, we'd consider replacing those passwords.",
+     "queries": [
+      "man typing on laptop in office daylight",
+      "person using laptop"
+     ],
+     "keyword": "OUR ADVICE",
+     "clip": "pixabay-215751"
+    },
+    {
+     "text": "Would you trust an analytics switch again?",
+     "queries": [
+      "person using laptop"
+     ],
+     "keyword": "YOUR CALL",
+     "clip": "pixabay-92480"
+    }
+   ],
+   "description": "OpenAI says a bug in the Codex app sent local code changes even with analytics off, and that the feature is now disabled. The advice about replacing secrets is ours, not OpenAI's. Sources: Tibo Sottiaux's posts, CASRAI, Sulat and openai/codex issue 71902 on GitHub. #AI #OpenAI #Codex #Privacy",
+   "tags": [
+    "Codex",
+    "OpenAI",
+    "Codex app",
+    "analytics bug",
+    "code privacy",
+    "developer security",
+    "AI tools"
+   ],
+   "sheet": "/home/runner/work/aileap-company/aileap-company/daily/2027-01-01/05/videos/long-05-codex-sheet.jpg",
+   "file": "/home/runner/work/aileap-company/aileap-company/daily/2027-01-01/05/videos/long-05-codex.mp4",
+   "status": "rendered",
+   "checked": true,
+   "weak_frames": [],
+   "sha256": "ac89c1d670ca022a2550f054b307b6b5d2c945027da7f4da445f8afee4b32e56",
+   "asset_url": "https://github.com/gaurav281290/aileap-company/releases/download/run-2027-01-01-05/long-05-codex.mp4"
+  }
+ ]
+}
