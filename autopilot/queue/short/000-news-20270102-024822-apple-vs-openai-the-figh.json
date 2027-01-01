@@ -1,0 +1,104 @@
+{
+ "title": "Apple vs OpenAI: The Fight Over Hidden Documents",
+ "hook": "Apple vs OpenAI: court fight heats up",
+ "description": "Apple says OpenAI is refusing to run a document search it had agreed to in their trade secrets lawsuit. OpenAI and the other defendants say the order is unclear and want more time. #Apple #OpenAI #TechNews #Shorts\nSource: https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+ "tags": [
+  "Apple",
+  "OpenAI",
+  "AI news",
+  "tech news",
+  "trade secrets",
+  "lawsuit"
+ ],
+ "scenes": [
+  {
+   "text": "Two of the biggest names in phones and AI are fighting in court.",
+   "keyword": "COURT FIGHT",
+   "queries": [
+    "person using smartphone at desk",
+    "people using phones in city"
+   ]
+  },
+  {
+   "text": "Apple accuses OpenAI and others of misusing its trade secrets.",
+   "keyword": "TRADE SECRETS",
+   "queries": [
+    "engineer working on computer in office",
+    "office worker typing on laptop"
+   ]
+  },
+  {
+   "text": "A judge ordered them to hand over documents, using fifteen agreed search terms and certain file names.",
+   "keyword": "JUDGE'S ORDER",
+   "queries": [
+    "lawyer reading documents at desk",
+    "hands sorting paper files"
+   ],
+   "visual": {
+    "type": "number",
+    "value": 15,
+    "prefix": "",
+    "suffix": "",
+    "label": "agreed search terms"
+   }
+  },
+  {
+   "text": "Apple says they agreed to search those file names in October, but never started.",
+   "keyword": "NOT STARTED",
+   "queries": [
+    "man searching files on computer",
+    "person scrolling on laptop"
+   ]
+  },
+  {
+   "text": "The defendants say the order is unclear, and it landed during their holiday shutdown.",
+   "keyword": "MORE TIME",
+   "queries": [
+    "empty office with desks",
+    "quiet office interior"
+   ],
+   "visual": {
+    "type": "compare",
+    "left": {
+     "title": "Defendants",
+     "text": "Order unclear, need at least a week more"
+    },
+    "right": {
+     "title": "Apple",
+     "text": "No legitimate basis for an extension"
+    }
+   }
+  },
+  {
+   "text": "Apple calls that another effort to delay.",
+   "keyword": "DELAY CLAIM",
+   "queries": [
+    "business people arguing in meeting",
+    "people talking in meeting room"
+   ]
+  },
+  {
+   "text": "For now, the January fourth deadline stands. The judge decides what happens next.",
+   "keyword": "JANUARY 4",
+   "queries": [
+    "person marking date on calendar",
+    "woman checking calendar at desk"
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "clock",
+    "text": "Deadline: January 4",
+    "tone": "neutral"
+   }
+  },
+  {
+   "text": "Follow for one news story a minute.",
+   "keyword": "FOLLOW",
+   "queries": [
+    "woman smiling at phone on couch",
+    "person watching video on phone"
+   ]
+  }
+ ],
+ "format": "short"
+}
