@@ -182,7 +182,8 @@ Optionally give 1 to 3 scenes (never scene 1) an animation instead of relying on
 
 
 def _fence(s: str) -> str:
-    return re.sub(r"(?i)</?\s*(article|previous)\b", "", s or "")
+    """Untrusted text can't contain the block delimiters: every < and > is replaced."""
+    return (s or "").replace("<", "‹").replace(">", "›")
 
 
 def build_messages(url: str, title: str, article: str, problems: list[str] | None, previous: str | None) -> list[dict]:
@@ -216,13 +217,15 @@ LINK = re.compile(r"[a-z][a-z0-9+.-]*://|\bwww\.|(?:[\w-]+\.)+[^\W\d_]{2,}\b", r
 
 
 HANDLE = re.compile(r"(?<![\w])@\w{2,}")
-ZERO_WIDTH = dict.fromkeys(map(ord, "\u200b\u200c\u200d\u2060\ufeff\u00ad"))
+
 
 
 def plain(s: str) -> str:
     """NFKC, no zero-width characters, every dash and odd dot made ASCII."""
     import unicodedata
-    s = unicodedata.normalize("NFKC", s).translate(ZERO_WIDTH).translate(DOTS)
+    s = unicodedata.normalize("NFKC", s)
+    # drop every invisible formatting character (category Cf) and variation selector
+    s = "".join(c for c in s if unicodedata.category(c) != "Cf" and not 0xFE00 <= ord(c) <= 0xFE0F).translate(DOTS)
     return re.sub(r"[\u2010-\u2015\u2212\ufe58\ufe63\uff0d]", "-", s)
 
 
@@ -232,7 +235,7 @@ def has_link(s: str) -> bool:
 
 def has_phone(s: str) -> bool:
     """9 or more digits with only separators between them looks like a phone number."""
-    for run in re.findall(r"\+?\d[\d\s().\-/]*\d", plain(s)):
+    for run in re.findall(r"\d(?:[^\w]{0,3}\d)*", plain(s)):  # digits with short runs of any separators
         if len(re.sub(r"\D", "", run)) >= 9:
             return True
     return False
