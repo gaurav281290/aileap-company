@@ -1,7 +1,5 @@
 name: scouts
 on:
-  schedule:
-    - cron: "0 12 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
