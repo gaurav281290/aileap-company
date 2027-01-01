@@ -86,9 +86,28 @@ python3 autopilot/topics.py 2026-12-25 --no-send
 ```
 
 ## End card
-Every video ends with a 3-second AiLeap card: Like, Share and Subscribe buttons, with the Subscribe
-button animated as if clicked. It is drawn in `studio/src/Video.tsx` (`EndCard`). It was installed
-with `bash autopilot/install_end_card.sh`, from the copies in `autopilot/studio_patch/`.
+Every video ends with a 3-second AiLeap card: "One Minute One News", then Like, Share and Subscribe
+buttons, with the Subscribe button animated as if clicked. It is drawn in `studio/src/Video.tsx`
+(`EndCard`).
+
+## Animated scenes (motion graphics)
+A scene can use an animation drawn by code instead of a stock clip. Add a `"visual"` to it; the
+spoken `text` and captions stay the same. Don't use one on scene 1, because the opening title
+covers it. The templates are:
+
+| type | example |
+|---|---|
+| `number` | `{"type": "number", "value": 72, "prefix": "$", "suffix": "%", "label": "The rule of 72"}`: the number counts up |
+| `steps` | `{"type": "steps", "title": "iPhone", "items": ["Settings", "General", "Software Update"]}`: 2-5 steps, one lit at a time |
+| `checklist` | `{"type": "checklist", "title": "3 steps", "items": ["Password manager", "Two-step login"]}`: 2-5 ticks |
+| `growth` | `{"type": "growth", "start": 100, "rate": 6, "years": 12, "label": "$100 at 6% a year"}`: a compound-growth curve |
+| `bars` | `{"type": "bars", "title": "50 / 30 / 20", "items": [{"label": "Needs", "value": 50}, ...], "suffix": "%"}`: 2-5 bars |
+| `compare` | `{"type": "compare", "left": {"title": "Avalanche", "text": "..."}, "right": {"title": "Snowball"}, "good": "right"}`: side by side, with an optional tick and cross |
+| `icon` | `{"type": "icon", "name": "lock", "text": "Look for https", "tone": "good"}`: icons are lock, shield, phone, warning, money, chat, bell, check, cross, clock, wifi, card, spark, cloud, user, qr, key, eye, home; tone is good, bad or neutral |
+
+Broken visuals are caught when the queue is read, and that script is skipped. The designs live in
+`studio/src/Visuals.tsx`. They were installed, with the end card, by
+`bash autopilot/install_studio_update.sh` from the copies in `autopilot/studio_patch/`.
 
 ## Blocking a bad clip
 If a video shows a clip you don't like, open that run's `daily/<date>/<hour>/plan.json` and find the

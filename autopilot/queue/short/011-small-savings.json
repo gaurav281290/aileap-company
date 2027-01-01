@@ -37,7 +37,16 @@
     "woman marking calendar in an office",
     "person marking calendar at desk",
     "person using laptop at desk"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "Set it up",
+    "items": [
+     "Payday",
+     "Auto transfer",
+     "Separate account"
+    ]
+   }
   },
   {
    "text": "Put it in a separate account, so it's out of sight.",
@@ -63,7 +72,26 @@
     "older woman using calculator at night",
     "person using calculator at desk",
     "person using calculator"
-   ]
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "Raise it slowly",
+    "items": [
+     {
+      "label": "Now",
+      "value": 5
+     },
+     {
+      "label": "3 months",
+      "value": 10
+     },
+     {
+      "label": "6 months",
+      "value": 15
+     }
+    ],
+    "prefix": "$"
+   }
   },
   {
    "text": "Not financial advice, just a habit that helps. Follow for more.",

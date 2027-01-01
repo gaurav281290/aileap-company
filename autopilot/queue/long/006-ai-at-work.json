@@ -18,7 +18,18 @@
     "young woman reading on laptop in an office",
     "woman reading on laptop at kitchen table",
     "student studying with laptop"
-   ]
+   ],
+   "visual": {
+    "type": "checklist",
+    "title": "5 ways",
+    "items": [
+     "Summaries",
+     "Email drafts",
+     "Meeting prep",
+     "Formulas",
+     "Learning"
+    ]
+   }
   },
   {
    "text": "Two: first drafts of emails. Describe the goal and tone, then edit it yourself.",
@@ -79,7 +90,13 @@
     "typing on laptop keyboard bright room",
     "typing on laptop keyboard close up",
     "hands typing on keyboard"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "lock",
+    "text": "Keep private data out",
+    "tone": "bad"
+   }
   },
   {
    "text": "And always read and check the output before you send it.",

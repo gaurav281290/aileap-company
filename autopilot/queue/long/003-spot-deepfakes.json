@@ -26,7 +26,16 @@
    "queries": [
     "close up of face on screen",
     "woman working on laptop in cafe"
-   ]
+   ],
+   "visual": {
+    "type": "checklist",
+    "title": "Warning signs",
+    "items": [
+     "Odd blinking",
+     "Blurry face edges",
+     "Lips out of sync"
+    ]
+   }
   },
   {
    "text": "Listen for flat, robotic tone or strange pauses.",
@@ -51,7 +60,16 @@
    "queries": [
     "hands using smartphone",
     "man scrolling phone on train"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "Check the source",
+    "items": [
+     "Who posted first?",
+     "Official account?",
+     "Trusted news?"
+    ]
+   }
   },
   {
    "text": "Search for the story on trusted news sites.",
@@ -85,7 +103,13 @@
    "queries": [
     "finger tapping phone screen",
     "teenager using phone on sofa"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "warning",
+    "text": "Pause before you share",
+    "tone": "bad"
+   }
   },
   {
    "text": "When unsure, don't share it.",

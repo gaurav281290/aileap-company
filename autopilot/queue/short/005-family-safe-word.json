@@ -26,7 +26,13 @@
     "older woman talking at night",
     "family talking at kitchen table",
     "person using phone at home"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "key",
+    "text": "Family safe word",
+    "tone": "good"
+   }
   },
   {
    "text": "Pick something easy to remember but never posted online.",
@@ -53,7 +59,15 @@
     "teenager finger tapping phone screen in a park",
     "finger tapping phone screen",
     "man scrolling phone on train"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "No word?",
+    "items": [
+     "Hang up",
+     "Call their usual number"
+    ]
+   }
   },
   {
    "text": "It takes one dinner conversation to set up.",

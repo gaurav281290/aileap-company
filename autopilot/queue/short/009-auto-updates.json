@@ -28,7 +28,17 @@
     "older woman thumb tapping smartphone screen at home",
     "thumb tapping smartphone screen close up",
     "man using phone at night"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "iPhone",
+    "items": [
+     "Settings",
+     "General",
+     "Software Update",
+     "Automatic Updates"
+    ]
+   }
   },
   {
    "text": "On Android, open Settings and search for system update.",
@@ -64,7 +74,13 @@
     "phone charging top view",
     "phone charging on table",
     "man scrolling phone on train"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "clock",
+    "text": "Installs overnight",
+    "tone": "good"
+   }
   },
   {
    "text": "Follow for one quick tech tip every day.",

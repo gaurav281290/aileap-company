@@ -27,7 +27,12 @@
     "laptop screen dark room",
     "laptop screen close up",
     "hands typing on keyboard"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "spark",
+    "text": "Diffusion"
+   }
   },
   {
    "text": "In training, the model sees pictures slowly turned into random noise.",
@@ -52,7 +57,17 @@
     "older man typing on laptop outdoors",
     "hands typing on laptop",
     "older man using computer"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "How it works",
+    "items": [
+     "Random noise",
+     "Remove noise",
+     "Guided by words",
+     "Picture"
+    ]
+   }
   },
   {
    "text": "That's why the same prompt can give different pictures each time.",
@@ -86,7 +101,12 @@
     "man scrolling phone in a cafe",
     "person scrolling phone",
     "person using phone in cafe"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "eye",
+    "text": "Label AI images"
+   }
   },
   {
    "text": "Used honestly, they're a powerful tool for ideas and drafts.",

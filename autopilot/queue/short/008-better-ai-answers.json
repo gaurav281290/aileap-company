@@ -19,7 +19,16 @@
     "young man typing on laptop by a window",
     "hands typing on laptop",
     "people working in office"
-   ]
+   ],
+   "visual": {
+    "type": "checklist",
+    "title": "Add 3 things",
+    "items": [
+     "Who you are",
+     "What you want",
+     "The format"
+    ]
+   }
   },
   {
    "text": "One: who you are. I'm a nurse planning a weekly budget.",
@@ -62,7 +71,13 @@
     "typing on laptop keyboard dark room",
     "typing on laptop keyboard close up",
     "hands typing on keyboard"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "lock",
+    "text": "No private details",
+    "tone": "bad"
+   }
   },
   {
    "text": "Follow for more simple AI tips.",

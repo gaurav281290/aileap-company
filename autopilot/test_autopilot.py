@@ -239,3 +239,25 @@ def test_released_state_passes_the_real_secret_scan(tmp_path):
     r = subprocess.run(["gitleaks", "detect", "--no-git", "--source", str(tmp_path), "--exit-code", "1", "--no-banner"],
                        capture_output=True)
     assert r.returncode == 0, r.stdout.decode() + r.stderr.decode()
+
+
+def test_visual_scenes_are_validated_and_need_no_clip(root):
+    assert ap.check_visual({"type": "number", "value": 72}) == []
+    assert ap.check_visual({"type": "growth", "start": 100, "rate": 6, "years": 12}) == []
+    assert ap.check_visual({"type": "icon", "name": "nope"})
+    assert ap.check_visual({"type": "steps", "items": ["only one"]})
+    assert ap.check_visual({"type": "video"})
+    v = {"format": "short", "status": "rendered", "file": str(root / "x.mp4"),
+         "scenes": [{"clip": "pixabay-1"}, {"clip": None, "visual": {"type": "number", "value": 3}}, {"clip": None}]}
+    (root / "x.mp4").write_bytes(b"x" * 2_000_000)
+    ap.check(v, root, lambda f: (30.0, True))
+    assert v["weak_frames"] == [3]  # the animated scene 2 is fine without a clip
+
+
+def test_queue_uses_only_known_icons_and_animations_off_scene_one():
+    import re
+    icons = set(re.findall(r"^  (\w+): \"M", (HERE / "studio_patch/Visuals.tsx").read_text(), re.M))
+    assert icons == ap.ICONS  # the autopilot's list matches the studio's
+    for f in ap.QUEUE.glob("*/*.json"):
+        scenes = json.loads(f.read_text())["scenes"]
+        assert "visual" not in scenes[0], f.name  # the opening title covers scene 1

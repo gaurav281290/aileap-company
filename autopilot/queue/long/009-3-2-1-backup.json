@@ -18,7 +18,12 @@
     "teenager using laptop in a cafe",
     "person using laptop at desk",
     "older man using computer"
-   ]
+   ],
+   "visual": {
+    "type": "number",
+    "value": 321,
+    "label": "The backup rule"
+   }
   },
   {
    "text": "Three copies of anything important.",
@@ -26,7 +31,16 @@
    "queries": [
     "laptop and phone on desk",
     "people working in office"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "3 - 2 - 1",
+    "items": [
+     "3 copies",
+     "2 kinds of storage",
+     "1 somewhere else"
+    ]
+   }
   },
   {
    "text": "On two different kinds of storage, like your computer and an external drive.",
@@ -94,7 +108,13 @@
     "man using laptop at a kitchen table",
     "person using laptop at desk",
     "student studying with laptop"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "check",
+    "text": "Test your backup",
+    "tone": "good"
+   }
   },
   {
    "text": "Follow AiLeap for simple tech habits.",

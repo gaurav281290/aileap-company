@@ -36,7 +36,17 @@
     "teenager using smartphone outdoors",
     "hands using smartphone",
     "person using phone at home"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "iPhone",
+    "items": [
+     "Settings",
+     "Notifications",
+     "Show Previews",
+     "When Unlocked"
+    ]
+   }
   },
   {
    "text": "On Android: search Settings for lock screen notifications.",
@@ -63,7 +73,13 @@
     "woman using smartphone on a sofa",
     "person using smartphone close up",
     "hands holding smartphone"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "eye",
+    "text": "See who, not the code",
+    "tone": "good"
+   }
   },
   {
    "text": "Follow for one quick tech tip every day.",

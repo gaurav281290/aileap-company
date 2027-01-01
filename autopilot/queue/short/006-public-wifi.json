@@ -34,7 +34,13 @@
     "laptop browser slow motion",
     "laptop browser close up",
     "hands typing on keyboard"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "lock",
+    "text": "Look for https",
+    "tone": "good"
+   }
   },
   {
    "text": "For banking, switch to your phone's mobile data instead.",
@@ -43,7 +49,19 @@
     "man checking banking app on smartphone on a train",
     "woman checking banking app on smartphone",
     "coins and notes on table"
-   ]
+   ],
+   "visual": {
+    "type": "compare",
+    "left": {
+     "title": "Cafe Wi-Fi",
+     "text": "Not for banking"
+    },
+    "right": {
+     "title": "Mobile data",
+     "text": "Use this"
+    },
+    "good": "right"
+   }
   },
   {
    "text": "Turn off auto-join, so your phone doesn't connect on its own.",

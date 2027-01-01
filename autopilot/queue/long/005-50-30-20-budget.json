@@ -19,7 +19,26 @@
     "older man reviewing documents beside laptop in a cafe",
     "man reviewing documents beside laptop at desk",
     "laptop on desk by window"
-   ]
+   ],
+   "visual": {
+    "type": "bars",
+    "title": "50 / 30 / 20",
+    "items": [
+     {
+      "label": "Needs",
+      "value": 50
+     },
+     {
+      "label": "Wants",
+      "value": 30
+     },
+     {
+      "label": "Save",
+      "value": 20
+     }
+    ],
+    "suffix": "%"
+   }
   },
   {
    "text": "About fifty percent goes to needs: rent, bills, food and transport.",
@@ -28,7 +47,13 @@
     "man paying bills on laptop on a sofa",
     "woman paying bills on laptop",
     "woman paying with card in shop"
-   ]
+   ],
+   "visual": {
+    "type": "number",
+    "value": 50,
+    "suffix": "%",
+    "label": "Needs"
+   }
   },
   {
    "text": "About thirty percent goes to wants: eating out, hobbies, streaming.",
@@ -45,7 +70,13 @@
     "coins in jar slow motion",
     "coins in jar on table",
     "man counting money"
-   ]
+   ],
+   "visual": {
+    "type": "number",
+    "value": 20,
+    "suffix": "%",
+    "label": "Savings & debt"
+   }
   },
   {
    "text": "Your numbers won't fit perfectly, and that's fine.",

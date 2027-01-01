@@ -19,7 +19,16 @@
     "student thumb tapping smartphone screen at night",
     "thumb tapping smartphone screen close up",
     "man scrolling phone on train"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "iPhone",
+    "items": [
+     "Settings",
+     "Your name",
+     "Subscriptions"
+    ]
+   }
   },
   {
    "text": "On Android, open the Play Store, tap your profile, then Payments and subscriptions.",
@@ -45,7 +54,12 @@
    "queries": [
     "man thinking looking at phone",
     "teenager using phone on sofa"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "clock",
+    "text": "Used it last month?"
+   }
   },
   {
    "text": "If not, cancel it. You can always come back.",

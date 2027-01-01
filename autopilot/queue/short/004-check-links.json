@@ -34,7 +34,18 @@
     "teenager thumb tapping smartphone screen at a kitchen table",
     "thumb tapping smartphone screen close up",
     "hands holding smartphone"
-   ]
+   ],
+   "visual": {
+    "type": "compare",
+    "left": {
+     "title": "Computer",
+     "text": "Hover the link"
+    },
+    "right": {
+     "title": "Phone",
+     "text": "Press and hold"
+    }
+   }
   },
   {
    "text": "Look at the part just before .com. Does it match the company?",
@@ -52,7 +63,13 @@
     "older man using laptop by a window",
     "person using laptop at desk",
     "laptop on desk by window"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "cross",
+    "text": "Don't tap",
+    "tone": "bad"
+   }
   },
   {
    "text": "Real companies won't rush you with a countdown.",

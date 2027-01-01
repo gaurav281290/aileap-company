@@ -36,7 +36,18 @@
    "queries": [
     "city skyline office buildings",
     "man scrolling phone on train"
-   ]
+   ],
+   "visual": {
+    "type": "compare",
+    "left": {
+     "title": "One company",
+     "text": "All eggs, one basket"
+    },
+    "right": {
+     "title": "Index fund",
+     "text": "A slice of hundreds"
+    }
+   }
   },
   {
    "text": "That spreads out risk, though the whole market can still fall.",
@@ -72,7 +83,12 @@
     "coins in jar top view",
     "coins in jar on table",
     "shopping receipt close up"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "money",
+    "text": "Fees add up every year"
+   }
   },
   {
    "text": "Prices go up and down, so most people think of them as long-term holdings.",

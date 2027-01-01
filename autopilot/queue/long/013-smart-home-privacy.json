@@ -18,7 +18,18 @@
     "young man using smartphone in a cafe",
     "person using smartphone close up",
     "man scrolling phone on train"
-   ]
+   ],
+   "visual": {
+    "type": "checklist",
+    "title": "5 settings",
+    "items": [
+     "Voice history",
+     "Auto delete",
+     "Mute button",
+     "Lock accounts",
+     "Camera angles"
+    ]
+   }
   },
   {
    "text": "One: open the app and review saved voice recordings. You can usually delete them.",
@@ -86,7 +97,12 @@
    "queries": [
     "family at home living room",
     "person using phone at home"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "home",
+    "text": "Works for you, not watching you"
+   }
   },
   {
    "text": "Menu names differ by brand, so search the app's settings.",

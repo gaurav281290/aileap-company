@@ -37,7 +37,13 @@
     "older man finger tapping phone screen at a kitchen table",
     "finger tapping phone screen",
     "person using phone at home"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "bell",
+    "text": "Alert for every payment",
+    "tone": "good"
+   }
   },
   {
    "text": "Also turn on alerts for logins and new devices.",
@@ -55,7 +61,15 @@
     "credit card and phone slow motion",
     "credit card and phone on table",
     "woman paying with card in shop"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "Strange charge?",
+    "items": [
+     "Freeze the card",
+     "Call your bank"
+    ]
+   }
   },
   {
    "text": "Then call the number on the back of your card.",

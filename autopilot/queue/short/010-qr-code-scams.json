@@ -18,7 +18,13 @@
    "queries": [
     "close up sticker on sign",
     "older woman using smartphone"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "qr",
+    "text": "Fake stickers",
+    "tone": "bad"
+   }
   },
   {
    "text": "The fake code opens a payment page that looks official.",
@@ -35,7 +41,12 @@
     "man thumb tapping smartphone screen in a cafe",
     "thumb tapping smartphone screen close up",
     "man using phone at night"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "eye",
+    "text": "Read the address first"
+   }
   },
   {
    "text": "If it looks odd or misspelled, stop.",

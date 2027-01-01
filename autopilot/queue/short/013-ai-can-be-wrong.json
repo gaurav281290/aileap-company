@@ -28,7 +28,16 @@
     "young woman typing on laptop on a sofa",
     "hands typing on laptop",
     "hands typing on keyboard"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "Check it",
+    "items": [
+     "Ask for sources",
+     "Open them",
+     "Compare"
+    ]
+   }
   },
   {
    "text": "Then open those sources and check they say the same thing.",
@@ -63,7 +72,18 @@
     "man writing notes at a kitchen table",
     "person writing notes at desk",
     "people working in office"
-   ]
+   ],
+   "visual": {
+    "type": "compare",
+    "left": {
+     "title": "First draft",
+     "text": "Use AI"
+    },
+    "right": {
+     "title": "Final word",
+     "text": "Check it yourself"
+    }
+   }
   },
   {
    "text": "Follow for more simple AI tips.",

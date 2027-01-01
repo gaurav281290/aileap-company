@@ -12,6 +12,7 @@ import {
   useVideoConfig,
 } from "remotion";
 import { loadFont } from "@remotion/google-fonts/Montserrat";
+import { Visual, VisualLayer } from "./Visuals";
 
 const { fontFamily } = loadFont("normal", { weights: ["700", "900"], subsets: ["latin"] });
 
@@ -21,6 +22,7 @@ export type Scene = {
   startFrame: number;
   durationInFrames: number;
   keyword?: string; // 1–3 words flashed on screen
+  visual?: Visual | null; // animated motion graphic instead of footage
 };
 export type Word = { text: string; startMs: number; endMs: number; end?: boolean };
 export type VideoProps = {
@@ -266,7 +268,7 @@ const EndCard: React.FC<{ portrait: boolean }> = ({ portrait }) => {
       </div>
       <div style={{ height: 10 * s, width: 260 * s, background: GRAD, borderRadius: 6, margin: `${14 * s}px 0 ${30 * s}px` }} />
       <div style={{ fontWeight: 700, fontSize: 46 * s, color: "rgba(255,255,255,0.85)", marginBottom: 60 * s }}>
-        One quick tech &amp; money tip a day
+        One Minute One News
       </div>
       <div style={{ display: "flex", flexDirection: portrait ? "column" : "row", gap: 34 * s, alignItems: "center" }}>
         {buttons.map((b) => {
@@ -301,7 +303,7 @@ export const AiLeapVideo: React.FC<VideoProps> = ({ aspect, fps, durationInFrame
     <AbsoluteFill style={{ backgroundColor: "#05060c" }}>
       {scenes.map((s, i) => (
         <Sequence key={i} from={s.startFrame} durationInFrames={s.durationInFrames} premountFor={30}>
-          <SceneLayer scene={s} index={i} />
+          {s.visual ? <VisualLayer visual={s.visual} portrait={portrait} /> : <SceneLayer scene={s} index={i} />}
         </Sequence>
       ))}
       {/* legibility gradient */}
@@ -312,7 +314,7 @@ export const AiLeapVideo: React.FC<VideoProps> = ({ aspect, fps, durationInFrame
         }}
       />
       {scenes.map((s, i) =>
-        s.keyword && i > 0 ? (
+        s.keyword && i > 0 && !s.visual ? (
           <Sequence key={`k${i}`} from={s.startFrame} durationInFrames={Math.min(s.durationInFrames, 75)}>
             <KeywordBadge text={s.keyword} portrait={portrait} />
           </Sequence>

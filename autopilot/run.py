@@ -41,6 +41,34 @@ RECENT_DAYS = 7  # a stock clip used in any video this recently is not used agai
 
 
 # ---------------------------------------------------------------- queue
+ICONS = {"lock", "shield", "phone", "warning", "money", "chat", "bell", "check", "cross", "clock", "wifi",
+         "card", "spark", "cloud", "user", "qr", "key", "eye", "home"}  # studio/src/Visuals.tsx
+
+
+def check_visual(v) -> list[str]:
+    """Problems with a scene's animated "visual" (see AUTONOMY.md for the templates)."""
+    if not isinstance(v, dict):
+        return ["visual must be an object"]
+    t = v.get("type")
+    strs = lambda x, lo, hi: isinstance(x, list) and lo <= len(x) <= hi and all(isinstance(i, str) and 0 < len(i) <= 40 for i in x)
+    num = lambda x: isinstance(x, (int, float)) and not isinstance(x, bool)
+    ok = {
+        "number": lambda: num(v.get("value")) and 0 <= v["value"] < 1e9,
+        "steps": lambda: strs(v.get("items"), 2, 5),
+        "checklist": lambda: strs(v.get("items"), 2, 5),
+        "growth": lambda: num(v.get("start")) and v["start"] > 0 and num(v.get("rate")) and 0 < v["rate"] <= 50
+                          and isinstance(v.get("years"), int) and 1 <= v["years"] <= 50,
+        "bars": lambda: isinstance(v.get("items"), list) and 2 <= len(v["items"]) <= 5
+                        and all(isinstance(i, dict) and isinstance(i.get("label"), str) and num(i.get("value")) and i["value"] >= 0 for i in v["items"]),
+        "compare": lambda: all(isinstance(v.get(k), dict) and isinstance(v[k].get("title"), str) for k in ("left", "right"))
+                           and v.get("good") in (None, "left", "right"),
+        "icon": lambda: v.get("name") in ICONS and v.get("tone") in (None, "good", "bad", "neutral"),
+    }
+    if t not in ok:
+        return [f"unknown visual type {t!r}"]
+    return [] if ok[t]() else [f"visual {t!r} is missing or has wrong fields"]
+
+
 def validate(item: dict, fmt: str) -> list[str]:
     """Problems with one queued script; empty list = usable."""
     p = []
@@ -60,6 +88,9 @@ def validate(item: dict, fmt: str) -> list[str]:
     for i, s in enumerate(scenes, 1):
         if not (s.get("text") or "").strip():
             p.append(f"scene {i} has no text")
+        if "visual" in s:
+            p += [f"scene {i}: {x}" for x in check_visual(s["visual"])]
+            continue  # animated scenes need no footage queries
         q = s.get("queries")
         if not isinstance(q, list) or not q or not all(isinstance(x, str) and x for x in q):
             p.append(f"scene {i} needs footage queries")
@@ -125,7 +156,7 @@ def build_plan(root: Path, date: str, hour: str, queue: Path = QUEUE) -> dict:
         short_id = re.sub(r"^\d+-", "", f.stem)[:40].strip("-") or f.stem
         v = {k: item[k] for k in ("title", "hook", "scenes", "description", "tags", "fallbackQueries") if k in item}
         v = {"slug": f"{fmt}-{hour}-{safe_name(short_id)}", "format": fmt, "queue_id": f"{fmt}/{f.stem}", **v}
-        v["scenes"] = [{k: s[k] for k in ("text", "queries", "keyword") if k in s} for s in v["scenes"]]
+        v["scenes"] = [{k: s[k] for k in ("text", "queries", "keyword", "visual") if k in s} for s in v["scenes"]]
         videos.append(v)
     return {"date": date, "made_by": "autopilot", "videos": videos}
 
@@ -201,7 +232,7 @@ def probe(f: Path) -> tuple[float, bool]:
 def check(v: dict, root: Path, probe=probe) -> list[str]:
     """Rule checks that replace the AI frame check. Sets checked / weak_frames on v."""
     problems: list[str] = []
-    weak = [i for i, s in enumerate(v.get("scenes", []), 1) if not s.get("clip")]
+    weak = [i for i, s in enumerate(v.get("scenes", []), 1) if not s.get("clip") and not s.get("visual")]
     if v.get("status") != "rendered":
         problems.append(f"not rendered ({v.get('error', v.get('status'))})")
     else:
@@ -293,7 +324,7 @@ def run(root: Path, date: str, hour: str, render: bool = True, queue: Path = QUE
     lines.append("")
     for v, problems in passed + held:
         lines.append(f"- {v['format']}: {v['title']} — " + ("passed" if not problems else "HELD: " + "; ".join(problems)))
-    lines += ["", "Made by the autopilot (no AI agent). Checks: rendered, 0.5-9.5 MB, length, audio+video, a stock clip for every scene."]
+    lines += ["", "Made by the autopilot (no AI agent). Checks: rendered, 0.5-9.5 MB, length, audio+video, a stock clip or animation for every scene."]
     reports = root / "company/reports"
     reports.mkdir(parents=True, exist_ok=True)
     (reports / f"{date}-{hour}.md").write_text("\n".join(lines) + "\n")

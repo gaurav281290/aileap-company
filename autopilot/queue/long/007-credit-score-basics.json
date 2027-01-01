@@ -28,7 +28,13 @@
     "man paying bills on laptop in an office",
     "woman paying bills on laptop",
     "couple planning budget at table"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "clock",
+    "text": "Pay on time",
+    "tone": "good"
+   }
   },
   {
    "text": "Set up automatic minimum payments so you never miss one.",
@@ -55,7 +61,19 @@
     "young man checking banking app on smartphone in a cafe",
     "woman checking banking app on smartphone",
     "coins and notes on table"
-   ]
+   ],
+   "visual": {
+    "type": "compare",
+    "left": {
+     "title": "Maxed out",
+     "text": "Looks risky"
+    },
+    "right": {
+     "title": "Low use",
+     "text": "Looks better"
+    },
+    "good": "right"
+   }
   },
   {
    "text": "Older accounts help too, so think before closing your oldest card.",
@@ -80,7 +98,15 @@
     "student reading laptop screen on a sofa",
     "man reading laptop screen",
     "woman working on laptop in cafe"
-   ]
+   ],
+   "visual": {
+    "type": "checklist",
+    "title": "Check your report",
+    "items": [
+     "Look for mistakes",
+     "Dispute errors"
+    ]
+   }
   },
   {
    "text": "If something is wrong, you can dispute it with the credit bureau.",

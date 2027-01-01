@@ -97,3 +97,10 @@ def test_render_lets_a_good_recent_clip_back_in(tmp_path, monkeypatch):
     monkeypatch.setattr(ap.subprocess, "run", fake_node)
     ap.render_videos(pp, tmp_path, "2027-01-06")
     assert "pixabay-old" not in seen["avoid"] and "pixabay-other" in seen["avoid"]
+
+
+def test_animated_scenes_are_not_searched():
+    calls = []
+    v = {"format": "long", "scenes": [{"queries": ["a"]}, {"queries": ["b"], "visual": {"type": "number", "value": 1}}]}
+    clipfilter.bad_clips(v, {"pixabay": "k"}, searcher=lambda q, p, k: calls.append(q) or [])
+    assert "b" not in calls and "a" in calls

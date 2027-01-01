@@ -18,7 +18,16 @@
     "woman typing on laptop at home",
     "hands typing on laptop",
     "laptop on desk by window"
-   ]
+   ],
+   "visual": {
+    "type": "checklist",
+    "title": "3 steps",
+    "items": [
+     "Password manager",
+     "Two-step login",
+     "Auto updates"
+    ]
+   }
   },
   {
    "text": "Your phone or browser has one built in, and it creates a unique password for every site.",
@@ -51,7 +60,19 @@
    "queries": [
     "thumb tapping smartphone screen close up",
     "man using phone at night"
-   ]
+   ],
+   "visual": {
+    "type": "compare",
+    "left": {
+     "title": "Text codes",
+     "text": "Can be stolen"
+    },
+    "right": {
+     "title": "App or passkey",
+     "text": "Stronger"
+    },
+    "good": "right"
+   }
   },
   {
    "text": "Save your backup codes somewhere safe and offline.",
@@ -77,7 +98,13 @@
     "young man using laptop by a window",
     "person using laptop at desk",
     "student studying with laptop"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "shield",
+    "text": "Holes closed",
+    "tone": "good"
+   }
   },
   {
    "text": "Do email and banking today, and the rest over the next week.",

@@ -17,7 +17,18 @@
    "queries": [
     "price tags in store",
     "man using phone at night"
-   ]
+   ],
+   "visual": {
+    "type": "checklist",
+    "title": "6 warning signs",
+    "items": [
+     "Too-good prices",
+     "No history",
+     "No contact details",
+     "Odd payments",
+     "Countdown timers"
+    ]
+   }
   },
   {
    "text": "Sign two: a brand-new website with no real history or reviews elsewhere.",
@@ -79,7 +90,13 @@
     "man checking banking app on smartphone outdoors",
     "woman checking banking app on smartphone",
     "wallet on table"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "card",
+    "text": "Pay with protection",
+    "tone": "good"
+   }
   },
   {
    "text": "If something feels off, close the tab. There's always another deal.",

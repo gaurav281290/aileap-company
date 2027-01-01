@@ -36,7 +36,18 @@
    "queries": [
     "snowy mountain landscape",
     "person using phone at home"
-   ]
+   ],
+   "visual": {
+    "type": "compare",
+    "left": {
+     "title": "Avalanche",
+     "text": "Highest rate first"
+    },
+    "right": {
+     "title": "Snowball",
+     "text": "Smallest balance first"
+    }
+   }
   },
   {
    "text": "It usually saves the most money overall.",
@@ -71,7 +82,16 @@
     "man checking banking app on smartphone on a sofa",
     "woman checking banking app on smartphone",
     "woman paying with card in shop"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "Roll it over",
+    "items": [
+     "Pay off debt 1",
+     "Move its payment",
+     "Pay off debt 2"
+    ]
+   }
   },
   {
    "text": "Avalanche wins on maths. Snowball wins for many people on staying with it.",

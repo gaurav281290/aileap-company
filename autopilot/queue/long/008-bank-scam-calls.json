@@ -35,7 +35,13 @@
    "queries": [
     "hands holding smartphone close up",
     "man using phone at night"
-   ]
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "key",
+    "text": "Never share the code",
+    "tone": "bad"
+   }
   },
   {
    "text": "Banks don't ask you to read out one-time codes, your PIN or your full password.",
@@ -44,7 +50,16 @@
     "man checking banking app on smartphone by a window",
     "woman checking banking app on smartphone",
     "wallet on table"
-   ]
+   ],
+   "visual": {
+    "type": "checklist",
+    "title": "Banks never ask for",
+    "items": [
+     "One-time codes",
+     "Your PIN",
+     "Your password"
+    ]
+   }
   },
   {
    "text": "They also won't ask you to move money to a safe account.",
@@ -70,7 +85,16 @@
     "young man finger tapping phone screen outdoors",
     "finger tapping phone screen",
     "woman texting on phone outdoors"
-   ]
+   ],
+   "visual": {
+    "type": "steps",
+    "title": "Do this",
+    "items": [
+     "Hang up",
+     "Wait a minute",
+     "Call the number on your card"
+    ]
+   }
   },
   {
    "text": "If you already shared something, call your bank right away and freeze your card in the app.",

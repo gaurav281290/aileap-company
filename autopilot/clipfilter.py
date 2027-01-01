@@ -88,7 +88,8 @@ def bad_clips(video: dict, keys: dict, searcher=None, cache: dict | None = None)
     portrait = video.get("format") != "long"
     queries = []
     for s in video.get("scenes", []):
-        queries += s.get("queries", [])
+        if not s.get("visual"):  # animated scenes use no stock clip
+            queries += s.get("queries", [])
     queries += video.get("fallbackQueries", []) + RENDERER_FALLBACKS
     bad = set()
     for q in dict.fromkeys(queries):
@@ -128,6 +129,8 @@ def recent_to_allow(video: dict, keys: dict, banned: set[str], recent: set[str],
     portrait = video.get("format") != "long"
     allow: set[str] = set()
     for s in video.get("scenes", []):
+        if s.get("visual"):
+            continue
         fresh_found, recent_good = False, []
         for q in s.get("queries", []):
             key = (q, portrait)
