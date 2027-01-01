@@ -269,13 +269,14 @@ def test_queue_uses_only_known_icons_and_animations_off_scene_one():
         assert "visual" not in scenes[0], f.name  # the opening title covers scene 1
 
 
-def test_workflow_reads_telegram_resume_before_making_videos():
+def test_workflow_never_reads_telegram_the_bot_does():
+    """Two readers of getUpdates steal each other's messages: only autopilot/bot reads them."""
+    text = (HERE / "autopilot.yml").read_text()
+    assert "proposals.py apply" not in text
     yaml = pytest.importorskip("yaml")
-    steps = yaml.safe_load((HERE / "autopilot.yml").read_text())["jobs"]["run"]["steps"]
-    names = [s.get("name", "") for s in steps]
-    i = next(n for n, s in enumerate(steps) if "proposals.py apply" in s.get("run", ""))
-    assert i < next(n for n, x in enumerate(names) if x.startswith("Autopilot"))
-    assert set(steps[i]["env"]) == {"TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"}
+    steps = yaml.safe_load(text)["jobs"]["run"]["steps"]
+    topic = next(s for s in steps if "topics.py" in s.get("run", ""))
+    assert "--no-send" in topic["run"] and "env" not in topic
 
 
 def test_recorded_resume_lifts_the_publisher_pause(tmp_path):

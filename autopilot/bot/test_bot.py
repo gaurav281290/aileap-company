@@ -1,0 +1,221 @@
+"""Tests for the Telegram bot and the script writer (python3 -m pytest autopilot -q). No network."""
+import datetime as dt
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(HERE.parent))
+import bot as B  # noqa: E402
+import writer as W  # noqa: E402
+
+URL = "https://news.example/story"
+GOOD = {
+    "title": "Your phone can now hide login codes",
+    "hook": "Hide your login codes",
+    "description": f"A new setting keeps codes off your lock screen. Source: {URL} #Shorts #Tech #Privacy",
+    "tags": ["phone", "privacy", "security", "tips", "news"],
+    "scenes": [{"text": "Login codes on your lock screen can be read by anyone nearby today.", "keyword": "CODES", "queries": ["phone on table", "phone"]}]
+    + [{"text": f"This is line number {i} of the story, in plain words for viewers.", "keyword": "STEP", "queries": ["person using phone", "phone"]} for i in range(2, 8)]
+    + [{"text": "Follow for one news story a minute.", "keyword": "FOLLOW", "queries": ["person smiling at phone", "phone"]}],
+}
+GOOD["scenes"][3]["visual"] = {"type": "steps", "title": "Turn it on", "items": ["Settings", "Notifications", "Hide previews"]}
+ARTICLE = "Real news text. " * 100
+
+
+class FakeClient:
+    def __init__(self, replies):
+        self.replies, self.calls = list(replies), []
+        self.beta = self
+        self.messages = self
+
+    def create(self, **kw):
+        self.calls.append(kw)
+        text, stop = self.replies.pop(0)
+        block = type("T", (), {"type": "text", "text": text})()
+        return type("R", (), {"content": [block], "stop_reason": stop})()
+
+
+def test_writer_accepts_a_valid_script_and_calls_the_api_correctly():
+    c = FakeClient([(json.dumps(GOOD), "end_turn")])
+    res = W.write_script(URL, "Headline", client=c, fetch=lambda u: ARTICLE)
+    assert "ok" in res and res["ok"]["format"] == "short"
+    kw = c.calls[0]
+    assert kw["model"] == "claude-opus-5-6" and kw["fallbacks"] == "default"
+    assert kw["betas"] == ["server-side-fallback-2026-07-01"] and kw["output_config"] == {"effort": "medium"}
+    assert "thinking" not in kw and "temperature" not in kw
+    assert len(kw["messages"]) == 1 and kw["messages"][0]["role"] == "user" and "<article>" in kw["messages"][0]["content"]
+
+
+def test_writer_retries_once_with_the_problems_then_gives_up():
+    bad = dict(GOOD, description="no source here")
+    c = FakeClient([(json.dumps(bad), "end_turn"), (json.dumps(GOOD), "end_turn")])
+    assert "ok" in W.write_script(URL, "H", client=c, fetch=lambda u: ARTICLE)
+    retry = c.calls[1]["messages"]
+    assert len(retry) == 1 and "failed these checks" in retry[0]["content"]  # fresh request, no edited history
+    c = FakeClient([("not json", "end_turn"), ("still not", "end_turn")])
+    assert "error" in W.write_script(URL, "H", client=c, fetch=lambda u: ARTICLE)
+
+
+def test_writer_skips_thin_articles_refusals_and_model_skips():
+    assert "skip" in W.write_script(URL, "H", client=FakeClient([]), fetch=lambda u: "short")
+    assert "skip" in W.write_script(URL, "H", client=FakeClient([("", "refusal")]), fetch=lambda u: ARTICLE)
+    assert W.write_script(URL, "H", client=FakeClient([('{"skip": "politics"}', "end_turn")]), fetch=lambda u: ARTICLE) == {"skip": "politics"}
+    def boom(u):
+        raise OSError("403")
+    assert "skip" in W.write_script(URL, "H", client=FakeClient([]), fetch=boom)
+
+
+def test_writer_rejects_visual_on_scene_one_and_urls_in_speech():
+    d = json.loads(json.dumps(GOOD))
+    d["scenes"][0]["visual"] = {"type": "icon", "name": "lock"}
+    d["scenes"][1]["text"] += " See https://x.example"
+    p = W.check(d, URL)
+    assert any("scene 1" in x for x in p) and any("URL" in x for x in p)
+
+
+def test_article_text_extraction_skips_scripts():
+    class R:
+        headers = type("H", (), {"get_content_charset": lambda self: "utf-8"})()
+        def read(self, n): return b"<html><title>T</title><script>evil()</script><p>Hello &amp; welcome</p><nav><p>menu</p></nav></html>"
+        def __enter__(self): return self
+        def __exit__(self, *a): pass
+    import urllib.request
+    orig = urllib.request.urlopen
+    urllib.request.urlopen = lambda *a, **k: R()
+    try:
+        t = W.fetch_article("https://x.example")
+    finally:
+        urllib.request.urlopen = orig
+    assert "Hello & welcome" in t and "evil" not in t and "menu" not in t
+
+
+# ------------------------------------------------------------------ bot
+class FakeTG:
+    chat_id = "42"
+
+    def __init__(self):
+        self.sent, self.answers, self.dropped = [], [], []
+
+    def send(self, text, buttons=None):
+        self.sent.append((text, buttons))
+        return len(self.sent)
+
+    def answer(self, cid, text=""):
+        self.answers.append(text)
+
+    def drop_buttons(self, mid):
+        self.dropped.append(mid)
+
+
+@pytest.fixture
+def repo(tmp_path):
+    remote = tmp_path / "remote.git"
+    subprocess.run(["git", "init", "-q", "--bare", "-b", "main", str(remote)], check=True)
+    work = tmp_path / "work"
+    subprocess.run(["git", "clone", "-q", str(remote), str(work)], check=True, capture_output=True)
+    for k, v in (("user.name", "t"), ("user.email", "t@example.com")):
+        subprocess.run(["git", "config", k, v], cwd=work, check=True)
+    (work / "autopilot/queue/short").mkdir(parents=True)
+    (work / "company/published").mkdir(parents=True)
+    (work / "company/published/_status.youtube.json").write_text('{"blocked": "x"}')
+    (work / "README").write_text("x")
+    subprocess.run(["git", "add", "-A"], cwd=work, check=True)
+    subprocess.run(["git", "commit", "-qm", "init"], cwd=work, check=True)
+    subprocess.run(["git", "push", "-q", "origin", "main"], cwd=work, check=True, capture_output=True)
+    subprocess.run(["git", "branch", "-q", "--set-upstream-to=origin/main"], cwd=work, check=True)
+    return work
+
+
+NOW = dt.datetime(2027, 1, 3, 7, 0, tzinfo=B.TZ)
+
+
+def make_bot(repo, tmp_path, write=None):
+    tg = FakeTG()
+    b = B.Bot(tg, repo, tmp_path / "state.json", write=write or (lambda u, t: {"ok": json.loads(json.dumps(GOOD))}),
+              fetch=lambda url: b"<rss/>", now=lambda: NOW)
+    return b, tg
+
+
+def cb(data, chat="42"):
+    return {"callback_query": {"id": "c1", "data": data, "message": {"message_id": 7, "chat": {"id": chat}}}}
+
+
+def test_full_flow_idea_write_approve_queues_and_pushes(repo, tmp_path, monkeypatch):
+    b, tg = make_bot(repo, tmp_path)
+    b.state["ideas"]["i1"] = {"title": "Story", "link": URL, "source": "X", "at": NOW.isoformat()}
+    b.handle(cb("w:i1"))
+    assert b.jobs.get_nowait() == "i1"
+    b.write_one("i1")
+    text, buttons = tg.sent[-1]
+    assert "Draft Short" in text and "[animation: steps]" in text and URL in text
+    did = buttons[0][0][1].split(":")[1]
+    b.handle(cb(f"a:{did}"))
+    assert any("Queued" in t for t, _ in tg.sent)
+    files = list((repo / "autopilot/queue/short").glob("000-news-*.json"))
+    assert len(files) == 1 and B.ap.ID_RE.match(files[0].stem)
+    assert B.ap.validate(json.loads(files[0].read_text()), "short") == []
+    log = subprocess.run(["git", "log", "origin/main", "--format=%s", "-1"], cwd=repo, capture_output=True, text=True).stdout
+    assert log.startswith("bot: queue news Short")
+    b.handle(cb(f"a:{did}"))  # a second tap does nothing
+    assert len(list((repo / "autopilot/queue/short").glob("000-news-*.json"))) == 1
+
+
+def test_news_scripts_come_first_in_the_queue(repo, tmp_path):
+    (repo / "autopilot/queue/short/003-old.json").write_text(json.dumps({**GOOD, "format": "short"}))
+    b, tg = make_bot(repo, tmp_path)
+    b.state["drafts"]["d1"] = {"item": json.loads(json.dumps(GOOD)), "idea": "i1", "status": "pending", "at": NOW.isoformat()}
+    b.approve("d1")
+    first = B.ap.available(repo, "short", repo / "autopilot/queue")[0][0].name
+    assert first.startswith("000-news-")
+
+
+def test_other_chats_are_ignored_and_resume_lifts_the_pause(repo, tmp_path):
+    b, tg = make_bot(repo, tmp_path)
+    b.handle({"message": {"chat": {"id": 999}, "text": "resume youtube"}})
+    b.handle(cb("a:d1", chat="999"))
+    assert tg.sent == [] and tg.answers == []
+    assert (repo / "company/published/_status.youtube.json").exists()
+    b.handle({"message": {"chat": {"id": 42}, "text": "Resume YouTube"}})
+    assert "resumed" in tg.sent[-1][0] and not (repo / "company/published/_status.youtube.json").exists()
+    b.handle({"message": {"chat": {"id": 42}, "text": "resume x"}})
+    assert "not paused" in tg.sent[-1][0]
+
+
+def test_skip_and_rewrite_buttons(repo, tmp_path):
+    b, tg = make_bot(repo, tmp_path, write=lambda u, t: {"skip": "too thin"})
+    b.state["ideas"]["i1"] = {"title": "Story", "link": URL, "source": "X", "at": NOW.isoformat()}
+    b.write_one("i1")
+    assert "Skipped" in tg.sent[-1][0] and "too thin" in tg.sent[-1][0]
+    b.state["drafts"]["d9"] = {"item": GOOD, "idea": "i1", "status": "pending", "at": NOW.isoformat()}
+    b.handle(cb("x:d9"))
+    assert b.jobs.get_nowait() == "i1" and b.state["drafts"]["d9"]["status"] == "rejected"
+
+
+def test_ideas_are_sent_once_a_day_with_buttons(repo, tmp_path, monkeypatch):
+    b, tg = make_bot(repo, tmp_path)
+    stories = [{"title": f"New iPhone scam number {i} steals passwords", "link": f"https://n.example/{i}", "source": f"S{i}",
+                "age_h": 1, "subjects": ["phones"], "score": 5, "also": []} for i in range(12)]
+    monkeypatch.setattr(B.topics, "collect", lambda cfg, f: ([], []))
+    monkeypatch.setattr(B.topics, "rank", lambda *a, **k: stories)
+    assert b.due_ideas()
+    b.send_ideas()
+    text, rows = tg.sent[-1]
+    assert text.count("\n1. ") == 1 and "S9" in text and "S10" not in text  # top 10 shown
+    assert all(len(d.encode()) <= 64 for row in rows for _, d in row)
+    assert not b.due_ideas()
+    b.handle(cb(rows[-1][0][1]))
+    assert b.jobs.qsize() == 10
+
+
+def test_state_survives_restart_and_old_entries_are_pruned(repo, tmp_path):
+    b, _ = make_bot(repo, tmp_path)
+    b.state["ideas"]["i1"] = {"title": "old", "link": URL, "source": "X", "at": "2026-12-01T00:00:00+07:00"}
+    b.state["offset"] = 77
+    b.save()
+    b2, _ = make_bot(repo, tmp_path)
+    assert b2.state["offset"] == 77 and "i1" not in b2.state["ideas"]

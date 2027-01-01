@@ -10,6 +10,7 @@ code. The autopilot replaces the AI "Manager" and its employees (Research, Write
 |---|---|---|
 | **Every 2 hours** (07:00, 09:00 … 05:00 Bangkok time) | GitHub Actions, workflow `autopilot` | Takes the next Short from the script queue, renders it, checks it, then attaches and releases (or holds) it, commits the records and sends a Telegram report. **Shorts only** since 2027-01-02, so 12 a day |
 | The **first run of each day** | GitHub Actions, workflow `autopilot` | **Fresh topic ideas**: reads 12 tech and money news feeds, picks the freshest on-topic headlines and saves them to `company/ideas/<date>.md`. The top 6 go to Telegram |
+| Always on | Publisher machine, service `aileap-bot` (`autopilot/bot/`) | **Telegram bot**: sends fresh story ideas at 06:30 with buttons, has Claude write a Short script for the ones you tap, and queues the ones you approve. See *Trending Shorts* below |
 | Every 10 minutes | Publisher machine (unchanged, `publisher/`) | Uploads to YouTube/X **only** videos that were released |
 
 GitHub sometimes starts timetabled jobs late, by up to an hour or two; a late run just queues behind the one before it.
@@ -118,6 +119,35 @@ reason, then commit and push. It will never be used again. To block a whole kind
 word to `BAD_TAGS` in `autopilot/clipfilter.py`. The rules still can't see a clip that is just a poor
 match, so it's worth looking at the contact sheets (`videos/*-sheet.jpg`) before you switch publishing on.
 
+## Trending Shorts (Telegram bot + AI writer)
+This is the one part that uses an AI model, with one Claude API call per script. You approve every
+script before it can be made.
+
+1. **06:30 every morning** (or whenever you send `/ideas`), the bot sends up to 10 fresh story ideas,
+   with buttons **✍️ 1 … ✍️ 10** and **✍️ Write all**.
+2. **Tap one.** The bot fetches the article and asks Claude (`claude-opus-5-6`) for a Short script in the
+   queue format, using only facts from the article, with the source in the description and animations
+   where they fit. The autopilot's checks run on the result, with one retry. About a minute later you get
+   the draft: every spoken line, the source link and **✅ Approve / 🔁 Rewrite / ❌ Skip**.
+3. **Approve** saves it to `autopilot/queue/short/000-news-…json`. News scripts go first, so it goes out
+   in one of the next runs (every 2 hours). Nothing you don't approve is ever made.
+
+Other messages: `/queue` says how many Shorts are waiting, and `resume youtube` / `resume x` lifts a pause.
+The bot is the only reader of the bot's Telegram messages, so the GitHub runs don't read them.
+
+- **Cost:** about $0.05–0.15 per script, billed to the Anthropic account that owns the key. You only pay for
+  drafts you ask for.
+- **Check facts:** you approve the words, not the finished video. Read the draft against the source.
+- **Where it runs:** the publisher machine, service `aileap-bot`, code in its own clone
+  `/opt/aileap-publisher/bot-repo`, state in `/opt/aileap-publisher/work/bot-state.json`, key in
+  `/etc/aileap/bot.env` (readable by root only). Logs: `ssh root@<publisher> journalctl -u aileap-bot -n 50`.
+- **Stop it:** `ssh root@<publisher> systemctl disable --now aileap-bot`. The autopilot keeps using the queue.
+- **Install or update:** `ssh root@<publisher> bash /opt/aileap-publisher/repo/autopilot/bot/install_on_publisher.sh`.
+- **Change the key:** run this in your own Terminal (it asks for the key without showing it):
+  ```bash
+  ssh -t root@<publisher> 'read -rsp "Anthropic API key: " k; echo; umask 077; printf "ANTHROPIC_API_KEY=%s\n" "$k" > /etc/aileap/bot.env; systemctl restart aileap-bot'
+  ```
+
 ## How to check on it
 - **Telegram**: the topic ideas each morning, then one message after every run (what passed or was held, and how many days the queue has left).
 - **GitHub → Actions → autopilot**: a green tick means at least one video passed. A red cross means nothing passed or the queue is empty. Click the run for the log.
@@ -133,9 +163,8 @@ The Telegram report shows the pause, and so does `company/published/_status.yout
    bash scripts/signin_session.sh root@<publisher address> youtube
    ```
    Then sign in to the AiLeap account in the Screen Sharing window and press Enter in the Terminal.
-2. Reply `resume youtube` (or `resume x`) to the AiLeap Telegram bot. The next daily run records it,
-   and the publisher starts uploading again at its next 10-minute check. To resume sooner, start the
-   autopilot workflow by hand in GitHub Actions.
+2. Send `resume youtube` (or `resume x`) to the AiLeap Telegram bot. The bot lifts the pause right away,
+   and the publisher starts uploading again at its next 10-minute check.
 
 ## How to stop it
 - **Pause everything**: GitHub → Actions → **autopilot** → "…" → **Disable workflow** (turn it back on the same way).
