@@ -121,6 +121,20 @@ match, so it's worth looking at the contact sheets (`videos/*-sheet.jpg`) before
 - **GitHub → Actions → autopilot**: a green tick means at least one video passed. A red cross means nothing passed or the queue is empty. Click the run for the log.
 - **Files**: `daily/<date>/<hour>/plan.json` (each video's `checked` and `check_problems`), `company/reports/`, `company/LOG.md`.
 
+## If YouTube or X signs the publisher out
+Google and X sign the publisher machine out from time to time. When that happens, the publisher
+pauses that platform. Nothing is lost: released videos wait, as long as they are under 4 days old.
+The Telegram report shows the pause, and so does `company/published/_status.youtube.json` (or
+`_status.x.json`). To fix it:
+1. Sign in again, using the publisher's address:
+   ```bash
+   bash scripts/signin_session.sh root@<publisher address> youtube
+   ```
+   Then sign in to the AiLeap account in the Screen Sharing window and press Enter in the Terminal.
+2. Reply `resume youtube` (or `resume x`) to the AiLeap Telegram bot. The next daily run records it,
+   and the publisher starts uploading again at its next 10-minute check. To resume sooner, start the
+   autopilot workflow by hand in GitHub Actions.
+
 ## How to stop it
 - **Pause everything**: GitHub → Actions → **autopilot** → "…" → **Disable workflow** (turn it back on the same way).
 - **Stop publishing but keep making videos**: remove the `AUTOPILOT_LIVE` variable.

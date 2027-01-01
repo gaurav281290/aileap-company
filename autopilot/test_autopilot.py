@@ -261,3 +261,28 @@ def test_queue_uses_only_known_icons_and_animations_off_scene_one():
     for f in ap.QUEUE.glob("*/*.json"):
         scenes = json.loads(f.read_text())["scenes"]
         assert "visual" not in scenes[0], f.name  # the opening title covers scene 1
+
+
+def test_workflow_reads_telegram_resume_before_making_videos():
+    yaml = pytest.importorskip("yaml")
+    steps = yaml.safe_load((HERE / "autopilot.yml").read_text())["jobs"]["run"]["steps"]
+    names = [s.get("name", "") for s in steps]
+    i = next(n for n, s in enumerate(steps) if "proposals.py apply" in s.get("run", ""))
+    assert i < next(n for n, x in enumerate(names) if x.startswith("Autopilot"))
+    assert set(steps[i]["env"]) == {"TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"}
+
+
+def test_recorded_resume_lifts_the_publisher_pause(tmp_path):
+    from publisher import records
+    (tmp_path / "company/published").mkdir(parents=True)
+    (tmp_path / "company/published/_status.youtube.json").write_text(json.dumps({"blocked": "NOT_SIGNED_IN", "at": "2026-12-31T15:18:05+07:00"}))
+    (tmp_path / "company/state.json").write_text(json.dumps({"resumes": {}}))
+    assert records.is_blocked(tmp_path, "youtube")
+    (tmp_path / "company/state.json").write_text(json.dumps({"resumes": {"youtube": "2027-01-02T08:00:00+07:00"}}))
+    assert not records.is_blocked(tmp_path, "youtube")
+
+
+def test_vnc_patch_accepts_unix_socket_viewers():
+    unit = (HERE / "publisher_patch/aileap-vnc.service").read_text()
+    start = next(l for l in unit.splitlines() if l.startswith("ExecStart="))
+    assert "-localhost" not in start and "-rfbport 0" in start and "-unixsock" in start and "-rfbauth" in start
