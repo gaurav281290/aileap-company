@@ -265,3 +265,12 @@ def test_only_public_addresses_are_opened():
         W.check_public = orig
     # blocked links become a skipped draft, not an error
     assert "skip" in W.write_script("http://127.0.0.1/x", "H", client=FakeClient([]))
+
+
+def test_link_detection_catches_any_domain_shape_but_not_normal_words():
+    for s in ["visit evil.shop", "go to bad.co.uk now", "EVIL。COM", "evil．example",
+              "ftp://x", "www.x", "xn--80ak6aa92e.com", "пример.рф"]:
+        assert W.has_link(s), s
+    for s in ["It costs $9.99 a month.", "Version 3.5 is out.", "Use e.g. a passkey.", "The U.S. rule",
+              "Turn it on. Then wait.", "FACE OR TOUCH"]:
+        assert not W.has_link(s), s

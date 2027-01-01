@@ -6,18 +6,21 @@
 # The Anthropic API key goes in /etc/aileap/bot.env (the owner puts it there; see AUTONOMY.md).
 # The bot starts only once that key exists.
 set -euo pipefail
+# bash reads this whole script before running any of it (main is called on the last line), and
+# no command gets the script's stdin, so nothing started here can read or change what follows.
+main() {
 D=/opt/aileap-publisher
-REPO_URL=$(sudo -u aileap git -C "$D/repo" remote get-url origin)
+REPO_URL=$(sudo -u aileap git -C "$D/repo" remote get-url origin) </dev/null
 if [ ! -d "$D/bot-repo/.git" ]; then
-  sudo -u aileap git clone -q "$REPO_URL" "$D/bot-repo"
-  sudo -u aileap git -C "$D/bot-repo" config user.name "aileap-bot"
-  sudo -u aileap git -C "$D/bot-repo" config user.email "aileap-bot@users.noreply.github.com"
+  sudo -u aileap git clone -q "$REPO_URL" "$D/bot-repo" </dev/null
+  sudo -u aileap git -C "$D/bot-repo" config user.name "aileap-bot" </dev/null
+  sudo -u aileap git -C "$D/bot-repo" config user.email "aileap-bot@users.noreply.github.com" </dev/null
 else
-  sudo -u aileap git -C "$D/bot-repo" pull -q --rebase --autostash
+  sudo -u aileap git -C "$D/bot-repo" pull -q --rebase --autostash </dev/null
 fi
-[ -x "$D/botvenv/bin/python" ] || sudo -u aileap python3 -m venv "$D/botvenv"
-sudo -u aileap "$D/botvenv/bin/pip" install -q --upgrade pip >/dev/null
-sudo -u aileap "$D/botvenv/bin/pip" install -q "anthropic>=1,<2"
+[ -x "$D/botvenv/bin/python" ] || sudo -u aileap python3 -m venv "$D/botvenv" </dev/null
+sudo -u aileap "$D/botvenv/bin/pip" install -q --upgrade pip </dev/null >/dev/null
+sudo -u aileap "$D/botvenv/bin/pip" install -q "anthropic>=1,<2" </dev/null
 # The service definition lives here (sent from the Mac), not in an aileap-owned folder.
 cat > /etc/systemd/system/aileap-bot.service <<'UNIT'
 [Unit]
@@ -54,3 +57,5 @@ if grep -q '^ANTHROPIC_API_KEY=.' /etc/aileap/bot.env; then
 else
   echo "Installed. Waiting for the Anthropic API key in /etc/aileap/bot.env before starting."
 fi
+}
+main "$@" </dev/null; exit

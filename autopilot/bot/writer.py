@@ -187,7 +187,14 @@ def parse_json(text: str) -> dict | None:
 
 FIELDS = ("title", "hook", "description", "tags", "scenes")
 SCENE_FIELDS = ("text", "keyword", "queries", "visual")
-LINK = re.compile(r"https?://|www\.|\b[a-z0-9-]+\.(com|net|org|io|co|ly|me|app|xyz)\b", re.I)
+DOTS = str.maketrans({c: "." for c in "\u3002\uff0e\uff61\u2024\u2027\u00b7"})
+# any web-address-shaped text: a scheme, www., or name.name with a 2+ letter ending (Unicode letters too)
+LINK = re.compile(r"[a-z][a-z0-9+.-]*://|\bwww\.|(?:[\w-]+\.)+[^\W\d_]{2,}\b", re.I)
+
+
+def has_link(s: str) -> bool:
+    import unicodedata
+    return bool(LINK.search(unicodedata.normalize("NFKC", s).translate(DOTS)))
 
 
 def normalize(item: dict, url: str) -> dict:
@@ -230,7 +237,7 @@ def check(item: dict, url: str) -> list[str]:
     # no links anywhere except the one source line the code added
     fields = {k: v for k, v in item.items() if k != "description"}
     fields["description"] = item.get("description", "").rsplit("\nSource: ", 1)[0]
-    if any(LINK.search(s) for s in _strings(fields)):
+    if any(has_link(s) for s in _strings(fields)):
         p.append("no links or web addresses anywhere in the script")
     for i, s in enumerate(item.get("scenes", []), 1):
         if re.search(r"#\w", s.get("text", "")):
