@@ -13,7 +13,7 @@ sys.path.insert(0, str(HERE.parent))
 import bot as B  # noqa: E402
 import writer as W  # noqa: E402
 
-URL = "https://news.example/story"
+URL = "https://techcrunch.com/2027/01/02/story"
 GOOD = {
     "title": "Your phone can now hide login codes",
     "hook": "Hide your login codes",
@@ -103,6 +103,7 @@ def test_draft_message_shows_every_published_field_and_splits_not_cuts():
 def test_article_text_extraction_skips_scripts():
     class R:
         headers = type("H", (), {"get_content_charset": lambda self: "utf-8"})()
+        def geturl(self): return "https://techcrunch.com/x"
         def read(self, n): return b"<html><title>T</title><script>evil()</script><p>Hello &amp; welcome</p><nav><p>menu</p></nav></html>"
         def __enter__(self): return self
         def __exit__(self, *a): pass
@@ -111,7 +112,7 @@ def test_article_text_extraction_skips_scripts():
     urllib.request.OpenerDirector.open = lambda self, *a, **k: R()
     W.check_public = lambda url, resolve=None: None
     try:
-        t = W.fetch_article("https://x.example")
+        t = W.fetch_article("https://techcrunch.com/x")
     finally:
         urllib.request.OpenerDirector.open, W.check_public = orig_open, orig_check
     assert "Hello & welcome" in t and "evil" not in t and "menu" not in t
@@ -214,11 +215,12 @@ def test_morning_run_writes_and_queues_without_any_tap(repo, tmp_path, monkeypat
     assert "automatically" in tg.sent[-1][0] and tg.sent[-1][1] is None and b.jobs.qsize() == 12
 
 
-def test_news_scripts_come_first_in_the_queue(repo, tmp_path):
+def test_news_scripts_come_first_in_the_queue(repo, tmp_path, monkeypatch):
     (repo / "autopilot/queue/short/003-old.json").write_text(json.dumps({**GOOD, "format": "short"}))
     b, tg = make_bot(repo, tmp_path)
     b.state["drafts"]["d1"] = {"item": json.loads(json.dumps(GOOD)), "idea": "i1", "status": "pending", "at": NOW.isoformat()}
     b.approve("d1")
+    monkeypatch.setattr(B.ap, "not_yet", lambda item, now=None: False)  # past its one-hour hold
     first = B.ap.available(repo, "short", repo / "autopilot/queue")[0][0].name
     assert first.startswith("000-news-")
 
@@ -300,3 +302,43 @@ def test_link_detection_catches_any_domain_shape_but_not_normal_words():
     for s in ["It costs $9.99 a month.", "Version 3.5 is out.", "Use e.g. a passkey.", "The U.S. rule",
               "Turn it on. Then wait.", "FACE OR TOUCH"]:
         assert not W.has_link(s), s
+
+
+def test_only_trusted_news_sites_and_no_contact_details():
+    assert W.trusted("https://techcrunch.com/2027/01/02/x") and W.trusted("https://www.cnbc.com/a")
+    assert not W.trusted("https://evil.example/techcrunch.com") and not W.trusted("https://techcrunch.com.evil.example/")
+    assert W.write_script("https://random-blog.example/x", "H", client=FakeClient([])) == {"skip": "not a trusted news site"}
+    for bad in ["Call +1 555 010 9999 now", "Follow @scammer today"]:
+        d = json.loads(json.dumps(GOOD))
+        d["scenes"][2]["text"] = bad
+        assert any("phone numbers" in x for x in W.check(W.normalize(d, URL), URL)), bad
+
+
+def test_queued_news_waits_an_hour_before_a_run_may_use_it(repo, tmp_path):
+    b, tg = make_bot(repo, tmp_path)
+    b.state["ideas"]["i1"] = {"title": "Story", "link": URL, "source": "X", "at": NOW.isoformat()}
+    b.write_one("i1")
+    f = next((repo / "autopilot/queue/short").glob("000-news-*.json"))
+    item = json.loads(f.read_text())
+    assert B.ap.not_yet(item, now=NOW + dt.timedelta(minutes=30))
+    assert not B.ap.not_yet(item, now=NOW + dt.timedelta(minutes=61))
+    assert B.ap.not_yet({"not_before": "garbage"}) and not B.ap.not_yet({})
+
+
+def test_failed_push_is_fully_undone(repo, tmp_path, monkeypatch):
+    b, tg = make_bot(repo, tmp_path)
+    b.state["drafts"]["d1"] = {"item": json.loads(json.dumps(GOOD)), "idea": "i1", "status": "pending", "at": NOW.isoformat()}
+    monkeypatch.setattr(B, "commit_push", lambda repo, paths, msg: False)
+    assert "Try again" in b.approve("d1")
+    assert not list((repo / "autopilot/queue/short").glob("000-news-*.json"))
+    assert subprocess.run(["git", "status", "--porcelain"], cwd=repo, capture_output=True, text=True).stdout == ""
+    assert b.state["drafts"]["d1"]["status"] == "pending"
+
+
+def test_remove_refuses_when_github_cannot_be_checked(repo, tmp_path, monkeypatch):
+    b, tg = make_bot(repo, tmp_path)
+    b.state["ideas"]["i1"] = {"title": "Story", "link": URL, "source": "X", "at": NOW.isoformat()}
+    b.write_one("i1")
+    did = tg.sent[-1][1][0][0][1].split(":")[1]
+    monkeypatch.setattr(B, "pull", lambda repo: False)
+    assert "Could not check" in b.remove(did)

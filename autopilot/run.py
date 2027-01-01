@@ -116,6 +116,18 @@ def used_ids(root: Path) -> set[str]:
     return used
 
 
+def not_yet(item: dict, now=None) -> bool:
+    nb = item.get("not_before")
+    if not nb:
+        return False
+    try:
+        when = dt.datetime.fromisoformat(nb)
+    except (TypeError, ValueError):
+        return True  # unreadable: wait rather than publish early
+    now = now or dt.datetime.now(dt.timezone.utc)
+    return when > now if when.tzinfo else when > now.replace(tzinfo=None)
+
+
 def available(root: Path, fmt: str, queue: Path = QUEUE) -> list[tuple[Path, dict]]:
     used = used_ids(root)
     out = []
@@ -132,6 +144,8 @@ def available(root: Path, fmt: str, queue: Path = QUEUE) -> list[tuple[Path, dic
         if problems:
             print(f"autopilot: skipping {f.name}: {'; '.join(problems)}", file=sys.stderr)
             continue
+        if not_yet(item):
+            continue  # a bot-written Short still inside its removal window
         out.append((f, item))
     return out
 

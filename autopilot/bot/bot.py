@@ -41,6 +41,7 @@ IDEAS_AT = dt.time(6, 30)
 IDEAS_SHOWN = 10
 AUTO_PER_DAY = int(os.environ.get("AILEAP_BOT_AUTO_PER_DAY", "12"))  # scripts written and queued each morning
 KEEP_DAYS = 3
+HOLD = dt.timedelta(hours=1)  # a queued news Short waits this long before a run may use it (time to Remove)
 
 
 # ------------------------------------------------------------------ Telegram
@@ -85,9 +86,10 @@ def pull(repo: Path) -> bool:
 
 
 def commit_push(repo: Path, paths: list[str], message: str) -> bool:
-    git(repo, "add", "-A", "--", *paths)
-    if git(repo, "diff", "--cached", "--quiet").returncode != 0:
-        git(repo, "commit", "-qm", message)
+    if git(repo, "add", "-A", "--", *paths).returncode != 0:
+        return False
+    if git(repo, "diff", "--cached", "--quiet").returncode != 0 and git(repo, "commit", "-qm", message).returncode != 0:
+        return False
     for _ in range(3):
         if pull(repo) and git(repo, "push", "-q").returncode == 0:
             return True
@@ -137,6 +139,7 @@ class Bot:
         self.tg, self.repo, self.state_path = tg, Path(repo), Path(state_path)
         self.write, self.fetch, self.now = write, fetch, now
         self.lock = threading.RLock()
+        self.git_lock = threading.RLock()  # one git sequence at a time (worker thread and main loop)
         self.jobs: queue.Queue = queue.Queue()
         self.state = json.loads(self.state_path.read_text()) if self.state_path.exists() else {}
         self.state.setdefault("offset", 0)
@@ -161,8 +164,9 @@ class Bot:
 
     # -- queue facts
     def waiting(self) -> int:
-        pull(self.repo)
-        return len(ap.available(self.repo, "short", self.repo / "autopilot/queue"))
+        with self.git_lock:
+            pull(self.repo)
+            return len(ap.available(self.repo, "short", self.repo / "autopilot/queue"))
 
     # -- ideas
     def send_ideas(self, auto: bool = False) -> None:
@@ -246,14 +250,20 @@ class Bot:
             with self.lock:
                 d["status"] = "pending"
             return "This draft no longer passes the checks: " + "; ".join(problems)[:150]
-        pull(self.repo)
         stem = f"000-news-{self.now():%Y%m%d-%H%M%S}-{slugify(item['title'])}"
         rel = f"autopilot/queue/short/{stem}.json"
-        (self.repo / rel).write_text(json.dumps({**item, "format": "short"}, indent=1, ensure_ascii=False) + "\n")
-        ok = commit_push(self.repo, [rel], f"bot: queue news Short {stem}")
+        not_before = (self.now() + HOLD).isoformat(timespec="minutes")
+        with self.git_lock:
+            pull(self.repo)
+            (self.repo / rel).write_text(json.dumps({**item, "format": "short", "not_before": not_before},
+                                                    indent=1, ensure_ascii=False) + "\n")
+            ok = commit_push(self.repo, [rel], f"bot: queue news Short {stem}")
+            if not ok:  # undo completely: no local commit or file left behind
+                git(self.repo, "reset", "-q", "--hard", "@{upstream}")
+                (self.repo / rel).unlink(missing_ok=True)
         with self.lock:
             d["status"] = "approved" if ok else "pending"
-            d["file"] = rel
+            d["file"] = rel if ok else None
         self.save()
         if not ok:
             return "Could not save it to GitHub just now; tap Try again in a minute."
@@ -265,14 +275,21 @@ class Bot:
             d = self.state["drafts"].get(did)
         if not d or d.get("status") != "approved" or not d.get("file"):
             return "Nothing to remove."
-        pull(self.repo)
         rel = d["file"]
         qid = "short/" + Path(rel).stem
-        if qid in ap.used_ids(self.repo):
-            return "Too late: this Short was already made. Delete it on YouTube if needed."
-        if (self.repo / rel).exists():
-            (self.repo / rel).unlink()
-        if not commit_push(self.repo, [rel], f"bot: remove news Short {Path(rel).stem} (owner)"):
+        with self.git_lock:
+            if not pull(self.repo):
+                return "Could not check GitHub just now; tap Remove again in a minute."
+            if qid in ap.used_ids(self.repo):
+                return "Too late: this Short was already made. Delete it on YouTube if needed."
+            if (self.repo / rel).exists():
+                (self.repo / rel).unlink()
+            ok = commit_push(self.repo, [rel], f"bot: remove news Short {Path(rel).stem} (owner)")
+            if ok and git(self.repo, "cat-file", "-e", f"@{{upstream}}:{rel}").returncode == 0:
+                ok = False  # still on GitHub: not removed
+            if not ok:
+                git(self.repo, "reset", "-q", "--hard", "@{upstream}")
+        if not ok:
             return "Could not save the removal to GitHub just now; tap Remove again in a minute."
         with self.lock:
             d["status"] = "removed"
@@ -280,12 +297,15 @@ class Bot:
         return "❌ Removed from the queue."
 
     def resume(self, platform: str) -> str:
-        pull(self.repo)
         rel = f"company/published/_status.{platform}.json"
-        if not (self.repo / rel).exists():
-            return f"{platform} is not paused."
-        (self.repo / rel).unlink()
-        ok = commit_push(self.repo, [rel], f"bot: resume {platform} (owner)")
+        with self.git_lock:
+            pull(self.repo)
+            if not (self.repo / rel).exists():
+                return f"{platform} is not paused."
+            (self.repo / rel).unlink()
+            ok = commit_push(self.repo, [rel], f"bot: resume {platform} (owner)")
+            if not ok:
+                git(self.repo, "reset", "-q", "--hard", "@{upstream}")
         return (f"▶ {platform} resumed: the publisher starts again at its next check (within 10 minutes)."
                 if ok else "Could not save the resume to GitHub just now; send it again in a minute.")
 

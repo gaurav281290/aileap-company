@@ -60,6 +60,15 @@ class _Text(HTMLParser):
 
 
 PORTS = {80, 443}
+# Scripts are written (and published without review) only from these news sites, checked on the
+# final address after redirects. Keep in step with the feeds in autopilot/feeds.json.
+TRUSTED = {"techcrunch.com", "theverge.com", "arstechnica.com", "9to5google.com", "9to5mac.com",
+           "macrumors.com", "engadget.com", "bleepingcomputer.com", "krebsonsecurity.com", "cnbc.com"}
+
+
+def trusted(url: str) -> bool:
+    host = (urlsplit(url).hostname or "").lower().rstrip(".")
+    return any(host == d or host.endswith("." + d) for d in TRUSTED)
 
 
 def public_address(host: str, port: int, resolve=socket.getaddrinfo) -> str:
@@ -110,11 +119,15 @@ class _CheckedRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def fetch_article(url: str) -> str:
+    if not trusted(url):
+        raise ValueError("not a trusted news site")
     check_public(url)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; article-reader/1.0)"})
     opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), _PinnedHTTPHandler,
                                          _PinnedHTTPSHandler, _CheckedRedirect)
     with opener.open(req, timeout=25) as r:
+        if not trusted(r.geturl()):
+            raise ValueError("redirected away from a trusted news site")
         raw = r.read(2_500_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
     p = _Text()
     p.feed(raw)
@@ -192,6 +205,10 @@ DOTS = str.maketrans({c: "." for c in "\u3002\uff0e\uff61\u2024\u2027\u00b7"})
 LINK = re.compile(r"[a-z][a-z0-9+.-]*://|\bwww\.|(?:[\w-]+\.)+[^\W\d_]{2,}\b", re.I)
 
 
+PHONE = re.compile(r"\+?\d[\d\s().-]{7,}\d")
+HANDLE = re.compile(r"(?<![\w])@\w{2,}")
+
+
 def has_link(s: str) -> bool:
     import unicodedata
     return bool(LINK.search(unicodedata.normalize("NFKC", s).translate(DOTS)))
@@ -239,6 +256,8 @@ def check(item: dict, url: str) -> list[str]:
     fields["description"] = item.get("description", "").rsplit("\nSource: ", 1)[0]
     if any(has_link(s) for s in _strings(fields)):
         p.append("no links or web addresses anywhere in the script")
+    if any(PHONE.search(s) or HANDLE.search(s) for s in _strings(item)):
+        p.append("no phone numbers or @handles anywhere in the script")
     for i, s in enumerate(item.get("scenes", []), 1):
         if re.search(r"#\w", s.get("text", "")):
             p.append(f"scene {i} spoken text contains a hashtag")
@@ -264,6 +283,8 @@ def write_script(url: str, title: str, client=None, fetch=fetch_article) -> dict
     """{'ok': item} | {'skip': reason} | {'error': reason}. Never raises for content problems."""
     try:
         article = fetch(url)
+    except ValueError as e:
+        return {"skip": str(e)}
     except Exception as e:
         return {"skip": f"could not open the article ({type(e).__name__})"}
     if len(article) < MIN_ARTICLE_CHARS:

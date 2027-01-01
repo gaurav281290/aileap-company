@@ -133,6 +133,14 @@ step** (the owner chose this on 2027-01-02): scripts go out unless you remove th
    source link and a **❌ Remove** button. Tap it before the Short is made to take it out.
 3. `/ideas` lists fresh stories with number buttons. Tapping one writes and queues that story the same way.
 
+Safeguards, since nobody reviews the scripts first:
+- **Trusted news sites only:** TechCrunch, The Verge, Ars Technica, 9to5Google, 9to5Mac, MacRumors,
+  Engadget, BleepingComputer, Krebs on Security and CNBC, checked on the final address after redirects
+  (`TRUSTED` in `autopilot/bot/writer.py`). Other links, such as Hacker News stories, are skipped.
+- **No links, phone numbers or @handles** anywhere in a script. The source line is added by code.
+- **A one-hour hold:** a news script can't be used by a run until an hour after it's queued
+  (`"not_before"`), so Remove always has time to work. Remove refuses once a run has made the Short.
+
 Other messages: `/queue` says how many Shorts are waiting, and `resume youtube` / `resume x` lifts a pause.
 The bot is the only reader of the bot's Telegram messages, so the GitHub runs don't read them.
 
