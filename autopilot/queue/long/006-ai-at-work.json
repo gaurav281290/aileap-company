@@ -8,26 +8,25 @@
    "keyword": "SAVE TIME",
    "queries": [
     "person using laptop in office",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "hands typing on keyboard"
    ]
   },
   {
    "text": "One: summaries. Paste a long public article and ask for the five key points.",
    "keyword": "1. SUMMARIES",
    "queries": [
+    "young woman reading on laptop in an office",
     "woman reading on laptop at kitchen table",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "student studying with laptop"
    ]
   },
   {
    "text": "Two: first drafts of emails. Describe the goal and tone, then edit it yourself.",
    "keyword": "2. EMAIL DRAFTS",
    "queries": [
+    "older man reading email on laptop outdoors",
     "woman reading email on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "older man using computer"
    ]
   },
   {
@@ -35,7 +34,7 @@
    "keyword": "3. MEETING PREP",
    "queries": [
     "coworkers looking at laptop in office",
-    "people in office"
+    "people working in office"
    ]
   },
   {
@@ -43,44 +42,43 @@
    "keyword": "4. FORMULAS",
    "queries": [
     "spreadsheet on laptop screen",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "laptop on desk by window"
    ]
   },
   {
    "text": "Five: learning. Ask it to explain a new topic like you're a beginner.",
    "keyword": "5. LEARN FAST",
    "queries": [
+    "woman writing notes at night",
     "person writing notes at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "person using laptop at desk"
    ]
   },
   {
    "text": "Now the safety part.",
    "keyword": "THE SAFETY PART",
    "queries": [
+    "laptop screen side view",
     "laptop screen close up",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "woman working on laptop in cafe"
    ]
   },
   {
    "text": "Check your company's rules before using AI with work material.",
    "keyword": "CHECK THE RULES",
    "queries": [
+    "older woman reviewing documents beside laptop on a sofa",
     "man reviewing documents beside laptop at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "man on laptop at kitchen table"
    ]
   },
   {
    "text": "Never paste customer data, passwords or confidential files into a public chatbot.",
    "keyword": "NO PRIVATE DATA",
    "queries": [
+    "typing on laptop keyboard bright room",
     "typing on laptop keyboard close up",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "hands typing on keyboard"
    ]
   },
   {
@@ -88,26 +86,25 @@
    "keyword": "CHECK THE OUTPUT",
    "queries": [
     "man reading laptop screen",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "student studying with laptop"
    ]
   },
   {
    "text": "You're still responsible for the final work.",
    "keyword": "YOU'RE RESPONSIBLE",
    "queries": [
+    "student using laptop at home",
     "person using laptop at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "older man using computer"
    ]
   },
   {
    "text": "Follow AiLeap for practical AI tips.",
    "keyword": "FOLLOW AILEAP",
    "queries": [
+    "teenager smiling at laptop at a kitchen table",
     "person smiling at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "people working in office"
    ]
   }
  ],

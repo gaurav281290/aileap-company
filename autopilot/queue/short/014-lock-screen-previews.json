@@ -7,9 +7,9 @@
    "text": "Login codes often pop up on your lock screen.",
    "keyword": "CODES ON SCREEN",
    "queries": [
+    "phone notification bright room",
     "phone notification close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "older woman using smartphone"
    ]
   },
   {
@@ -17,24 +17,23 @@
    "keyword": "NO UNLOCK NEEDED",
    "queries": [
     "phone on cafe table",
-    "hands using smartphone",
-    "person using phone at home"
+    "person using phone in cafe"
    ]
   },
   {
    "text": "You can hide message previews until you unlock.",
    "keyword": "HIDE PREVIEWS",
    "queries": [
+    "student thumb tapping smartphone screen in an office",
     "thumb tapping smartphone screen close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "man using phone at night"
    ]
   },
   {
    "text": "On iPhone: Settings, Notifications, Show Previews, When Unlocked.",
    "keyword": "WHEN UNLOCKED",
    "queries": [
-    "hands using smartphone",
+    "teenager using smartphone outdoors",
     "hands using smartphone",
     "person using phone at home"
    ]
@@ -43,36 +42,36 @@
    "text": "On Android: search Settings for lock screen notifications.",
    "keyword": "LOCK SCREEN",
    "queries": [
+    "young woman holding smartphone at night",
     "hands holding smartphone close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "woman texting on phone outdoors"
    ]
   },
   {
    "text": "Choose to hide sensitive content.",
    "keyword": "HIDE SENSITIVE",
    "queries": [
+    "older man finger tapping phone screen in a cafe",
     "finger tapping phone screen",
-    "hands using smartphone",
-    "person using phone at home"
+    "man scrolling phone on train"
    ]
   },
   {
    "text": "You'll still see who messaged you, just not the code.",
    "keyword": "STILL SEE WHO",
    "queries": [
+    "woman using smartphone on a sofa",
     "person using smartphone close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "hands holding smartphone"
    ]
   },
   {
    "text": "Follow for one quick tech tip every day.",
    "keyword": "FOLLOW",
    "queries": [
+    "man smiling at smartphone in a park",
     "person smiling at smartphone",
-    "hands using smartphone",
-    "person using phone at home"
+    "teenager using phone on sofa"
    ]
   }
  ],

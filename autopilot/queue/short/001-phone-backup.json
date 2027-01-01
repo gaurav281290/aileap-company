@@ -8,35 +8,34 @@
    "keyword": "PHOTOS GONE?",
    "queries": [
     "woman looking worried at smartphone",
-    "hands using smartphone",
-    "person using phone at home"
+    "hands holding smartphone"
    ]
   },
   {
    "text": "Open Settings and search for backup.",
    "keyword": "SEARCH BACKUP",
    "queries": [
+    "teenager thumb tapping smartphone screen outdoors",
     "thumb tapping smartphone screen close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "teenager using phone on sofa"
    ]
   },
   {
    "text": "On iPhone it's iCloud Backup. On Android, look for Google backup.",
    "keyword": "ICLOUD OR GOOGLE",
    "queries": [
+    "young woman holding smartphone at night",
     "hands holding smartphone close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "older woman using smartphone"
    ]
   },
   {
    "text": "Make sure it's switched on.",
    "keyword": "SWITCH IT ON",
    "queries": [
+    "older man finger tapping phone screen in a cafe",
     "finger tapping phone screen",
-    "hands using smartphone",
-    "person using phone at home"
+    "person using phone in cafe"
    ]
   },
   {
@@ -44,8 +43,7 @@
    "keyword": "LAST BACKUP DATE",
    "queries": [
     "man reading smartphone at home",
-    "hands using smartphone",
-    "person using phone at home"
+    "man using phone at night"
    ]
   },
   {
@@ -53,7 +51,6 @@
    "keyword": "BACK UP NOW",
    "queries": [
     "phone charging on table",
-    "hands using smartphone",
     "person using phone at home"
    ]
   },
@@ -61,18 +58,18 @@
    "text": "Ten seconds today can save years of memories.",
    "keyword": "SAVE MEMORIES",
    "queries": [
+    "woman looking at photos on phone on a sofa",
     "family looking at photos on phone",
-    "hands using smartphone",
-    "person using phone at home"
+    "woman texting on phone outdoors"
    ]
   },
   {
    "text": "Follow for one quick tech tip every day.",
    "keyword": "FOLLOW",
    "queries": [
+    "man smiling at smartphone in a park",
     "person smiling at smartphone",
-    "hands using smartphone",
-    "person using phone at home"
+    "man scrolling phone on train"
    ]
   }
  ],

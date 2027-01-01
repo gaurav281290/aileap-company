@@ -7,45 +7,45 @@
    "text": "AI chatbots can sound sure and still be completely wrong.",
    "keyword": "CONFIDENTLY WRONG",
    "queries": [
+    "student typing on laptop at night",
     "person typing on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "woman working on laptop in cafe"
    ]
   },
   {
    "text": "They predict likely words. They don't look facts up by default.",
    "keyword": "PREDICTING WORDS",
    "queries": [
+    "laptop screen bright room",
     "laptop screen close up",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "man on laptop at kitchen table"
    ]
   },
   {
    "text": "So for anything important, ask for its sources.",
    "keyword": "ASK FOR SOURCES",
    "queries": [
+    "young woman typing on laptop on a sofa",
     "hands typing on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "hands typing on keyboard"
    ]
   },
   {
    "text": "Then open those sources and check they say the same thing.",
    "keyword": "OPEN THEM",
    "queries": [
+    "older man reading on laptop in a park",
     "woman reading on laptop at kitchen table",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "student studying with laptop"
    ]
   },
   {
    "text": "Some sources may not exist at all.",
    "keyword": "MAY NOT EXIST",
    "queries": [
+    "woman looking confused at laptop at home",
     "man looking confused at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "older man using computer"
    ]
   },
   {
@@ -53,25 +53,25 @@
    "keyword": "ASK AN EXPERT",
    "queries": [
     "doctor talking to patient",
-    "people in office"
+    "teenager using phone on sofa"
    ]
   },
   {
    "text": "Use AI for a first draft, not the final word.",
    "keyword": "FIRST DRAFT ONLY",
    "queries": [
+    "man writing notes at a kitchen table",
     "person writing notes at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "people working in office"
    ]
   },
   {
    "text": "Follow for more simple AI tips.",
    "keyword": "FOLLOW",
    "queries": [
+    "older woman smiling at laptop on a train",
     "person smiling at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "laptop on desk by window"
    ]
   }
  ],

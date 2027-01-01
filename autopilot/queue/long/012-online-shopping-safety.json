@@ -8,8 +8,7 @@
    "keyword": "FAKE SHOPS",
    "queries": [
     "person shopping online on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "man on laptop at kitchen table"
    ]
   },
   {
@@ -17,52 +16,52 @@
    "keyword": "TOO GOOD TO BE TRUE",
    "queries": [
     "price tags in store",
-    "shopping"
+    "man using phone at night"
    ]
   },
   {
    "text": "Sign two: a brand-new website with no real history or reviews elsewhere.",
    "keyword": "NO HISTORY",
    "queries": [
+    "student browsing internet on laptop at home",
     "person browsing internet on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "hands typing on keyboard"
    ]
   },
   {
    "text": "Search the shop's name plus the word scam or reviews.",
    "keyword": "SEARCH IT",
    "queries": [
+    "teenager typing on laptop at a kitchen table",
     "hands typing on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "student studying with laptop"
    ]
   },
   {
    "text": "Sign three: no real address, phone number or returns policy.",
    "keyword": "NO CONTACT DETAILS",
    "queries": [
+    "young woman reading laptop screen on a train",
     "man reading laptop screen",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "older man using computer"
    ]
   },
   {
    "text": "Sign four: it only accepts bank transfer, crypto or gift cards.",
    "keyword": "ODD PAYMENTS",
    "queries": [
+    "credit card and phone slow motion",
     "credit card and phone on table",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "man counting money"
    ]
   },
   {
    "text": "Sign five: countdown timers pushing you to buy right now.",
    "keyword": "FAKE URGENCY",
    "queries": [
+    "clock ticking overhead shot",
     "clock ticking close up",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "people working in office"
    ]
   },
   {
@@ -70,17 +69,16 @@
    "keyword": "WRONG ADDRESS",
    "queries": [
     "laptop browser close up",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "laptop on desk by window"
    ]
   },
   {
    "text": "Pay by credit card or a trusted payment service, which can offer extra protection.",
    "keyword": "PAY SAFELY",
    "queries": [
+    "man checking banking app on smartphone outdoors",
     "woman checking banking app on smartphone",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "wallet on table"
    ]
   },
   {
@@ -88,8 +86,7 @@
    "keyword": "CLOSE THE TAB",
    "queries": [
     "person closing laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "person using laptop at desk"
    ]
   },
   {
@@ -97,7 +94,6 @@
    "keyword": "SHARE IT",
    "queries": [
     "friends looking at phone together",
-    "hands using smartphone",
     "person using phone at home"
    ]
   },
@@ -105,9 +101,9 @@
    "text": "Follow AiLeap to stay safe online.",
    "keyword": "FOLLOW AILEAP",
    "queries": [
+    "older woman smiling at laptop at night",
     "person smiling at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "woman working on laptop in cafe"
    ]
   }
  ],

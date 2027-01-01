@@ -135,3 +135,53 @@ def test_workflow_holds_by_default_and_keeps_secrets_out_of_job_env():
     assert not any("claude -p" in s.get("run", "") for s in job["steps"])  # no AI agent
     step = next(s for s in job["steps"] if s.get("id") == "autopilot")
     assert "GH_TOKEN" not in step["env"]
+
+
+def _plan(root, date, hour, clips):
+    d = root / "daily" / date / hour
+    d.mkdir(parents=True)
+    (d / "plan.json").write_text(json.dumps({"videos": [{"slug": "s", "scenes": [{"clip": c} for c in clips]}]}))
+    return d / "plan.json"
+
+
+def test_recent_clips_covers_last_7_days_only(root):
+    _plan(root, "2027-01-08", "08", ["a", None])
+    _plan(root, "2027-01-02", "08", ["b"])
+    _plan(root, "2026-12-31", "08", ["old"])
+    own = _plan(root, "2027-01-09", "08", ["mine"])
+    assert ap.recent_clips(root, "2027-01-09", skip=own) == {"a", "b"}
+
+
+def test_render_avoids_recent_and_same_run_clips(root, monkeypatch):
+    _plan(root, "2027-01-05", "08", ["pixabay-1", "pixabay-2"])
+    q = root / "queue"
+    plan = ap.build_plan(root, "2027-01-06", "08", q)
+    d = root / "daily/2027-01-06/08"
+    d.mkdir(parents=True)
+    pp = d / "plan.json"
+    pp.write_text(json.dumps(plan))
+    seen = []
+
+    def fake_node(cmd, **kw):  # stands in for make_videos.mjs --only <slug>
+        slug = cmd[cmd.index("--only") + 1]
+        p = json.loads(pp.read_text())
+        v = next(x for x in p["videos"] if x["slug"] == slug)
+        seen.append((slug, set(v["scenes"][0].get("avoid", []))))
+        for i, s in enumerate(v["scenes"]):
+            s["clip"] = f"{slug}-{i}"
+        v["status"] = "rendered"
+        pp.write_text(json.dumps(p))
+        return type("R", (), {"returncode": 0})()
+    monkeypatch.setattr(ap.subprocess, "run", fake_node)
+    ap.render(pp, root, "2027-01-06")
+    (first, a1), (second, a2) = seen
+    assert a1 == {"pixabay-1", "pixabay-2"}
+    assert {"pixabay-1", "pixabay-2"} <= a2 and f"{first}-0" in a2  # second video skips the first's clips
+    assert all("avoid" not in s for s in json.loads(pp.read_text())["videos"][0]["scenes"][1:])
+
+
+def test_queue_search_phrases_are_varied():
+    from collections import Counter
+    firsts = Counter(s["queries"][0] for f in ap.QUEUE.glob("*/*.json") for s in json.loads(f.read_text())["scenes"])
+    assert max(firsts.values()) <= 3
+    assert len(firsts) >= 0.9 * sum(firsts.values())

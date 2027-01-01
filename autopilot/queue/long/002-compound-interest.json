@@ -8,8 +8,7 @@
    "keyword": "MONEY EARNS MONEY",
    "queries": [
     "coins in jar on table",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "person using calculator"
    ]
   },
   {
@@ -17,8 +16,7 @@
    "keyword": "100 DOLLARS, 5%",
    "queries": [
     "person using calculator at desk",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "coins and notes on table"
    ]
   },
   {
@@ -26,8 +24,7 @@
    "keyword": "NOW 105",
    "queries": [
     "woman checking banking app on smartphone",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "woman paying with card in shop"
    ]
   },
   {
@@ -35,8 +32,7 @@
    "keyword": "GROWTH ON GROWTH",
    "queries": [
     "man using calculator beside laptop at desk",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "man counting money"
    ]
   },
   {
@@ -44,25 +40,25 @@
    "keyword": "IT SNOWBALLS",
    "queries": [
     "snowball rolling in snow",
-    "winter snow"
+    "woman texting on phone outdoors"
    ]
   },
   {
    "text": "A quick shortcut is the rule of 72: divide 72 by the yearly rate.",
    "keyword": "RULE OF 72",
    "queries": [
+    "older man writing notes at a kitchen table",
     "person writing notes at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "hands typing on keyboard"
    ]
   },
   {
    "text": "At six percent, money roughly doubles in about twelve years.",
    "keyword": "DOUBLES IN ~12",
    "queries": [
+    "woman using calculator on a train",
     "person using calculator at desk",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "wallet on table"
    ]
   },
   {
@@ -70,8 +66,7 @@
    "keyword": "WORKS ON DEBT TOO",
    "queries": [
     "credit card and phone on table",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "piggy bank on desk"
    ]
   },
   {
@@ -79,8 +74,7 @@
    "keyword": "PAY DEBT EARLY",
    "queries": [
     "woman paying bills on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "shopping receipt close up"
    ]
   },
   {
@@ -88,26 +82,25 @@
    "keyword": "NOT GUARANTEED",
    "queries": [
     "stock market chart on screen",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "student studying with laptop"
    ]
   },
   {
    "text": "This is general information, not financial advice.",
    "keyword": "NOT ADVICE",
    "queries": [
+    "older woman reviewing documents beside laptop by a window",
     "man reviewing documents beside laptop at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "older man using computer"
    ]
   },
   {
    "text": "Follow AiLeap for more money ideas explained simply.",
    "keyword": "FOLLOW AILEAP",
    "queries": [
+    "older woman smiling at laptop in an office",
     "person smiling at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "people working in office"
    ]
   }
  ],

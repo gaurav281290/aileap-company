@@ -8,17 +8,16 @@
    "keyword": "DEEPFAKES",
    "queries": [
     "person watching video on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "laptop on desk by window"
    ]
   },
   {
    "text": "They're getting better, so looking for glitches alone isn't enough.",
    "keyword": "GLITCHES AREN'T ENOUGH",
    "queries": [
+    "young man looking confused at laptop outdoors",
     "man looking confused at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "person using laptop at desk"
    ]
   },
   {
@@ -26,8 +25,7 @@
    "keyword": "WATCH THE FACE",
    "queries": [
     "close up of face on screen",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "woman working on laptop in cafe"
    ]
   },
   {
@@ -35,17 +33,16 @@
    "keyword": "LISTEN CLOSELY",
    "queries": [
     "person wearing headphones at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "man on laptop at kitchen table"
    ]
   },
   {
    "text": "But the best test is the source, not the pixels.",
    "keyword": "CHECK THE SOURCE",
    "queries": [
+    "student reading on laptop at night",
     "woman reading on laptop at kitchen table",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "hands typing on keyboard"
    ]
   },
   {
@@ -53,17 +50,16 @@
    "keyword": "WHO POSTED IT?",
    "queries": [
     "hands using smartphone",
-    "hands using smartphone",
-    "person using phone at home"
+    "man scrolling phone on train"
    ]
   },
   {
    "text": "Search for the story on trusted news sites.",
    "keyword": "SEARCH THE NEWS",
    "queries": [
+    "teenager browsing internet on laptop in a cafe",
     "person browsing internet on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "student studying with laptop"
    ]
   },
   {
@@ -71,17 +67,16 @@
    "keyword": "ONLY ONE ACCOUNT?",
    "queries": [
     "person scrolling phone",
-    "hands using smartphone",
-    "person using phone at home"
+    "hands holding smartphone"
    ]
   },
   {
    "text": "Be extra wary of videos asking for money or urgent action.",
    "keyword": "MONEY OR URGENCY",
    "queries": [
+    "credit card and phone overhead shot",
     "credit card and phone on table",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "couple planning budget at table"
    ]
   },
   {
@@ -89,8 +84,7 @@
    "keyword": "PAUSE BEFORE SHARING",
    "queries": [
     "finger tapping phone screen",
-    "hands using smartphone",
-    "person using phone at home"
+    "teenager using phone on sofa"
    ]
   },
   {
@@ -98,17 +92,16 @@
    "keyword": "UNSURE? DON'T SHARE",
    "queries": [
     "person putting phone down on table",
-    "hands using smartphone",
-    "person using phone at home"
+    "older woman using smartphone"
    ]
   },
   {
    "text": "Follow AiLeap to stay a step ahead of AI tricks.",
    "keyword": "FOLLOW AILEAP",
    "queries": [
+    "older man smiling at laptop in a park",
     "person smiling at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "older man using computer"
    ]
   }
  ],

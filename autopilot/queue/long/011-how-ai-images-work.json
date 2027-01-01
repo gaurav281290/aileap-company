@@ -7,9 +7,9 @@
    "text": "You type a sentence, and seconds later there's a picture. How does that work?",
    "keyword": "WORDS INTO PICTURES",
    "queries": [
+    "teenager typing on laptop by a window",
     "person typing on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "man on laptop at kitchen table"
    ]
   },
   {
@@ -17,16 +17,16 @@
    "keyword": "IMAGES + WORDS",
    "queries": [
     "photographs on table",
-    "person looking at photos"
+    "hands holding smartphone"
    ]
   },
   {
    "text": "Many use a method called diffusion.",
    "keyword": "DIFFUSION",
    "queries": [
+    "laptop screen dark room",
     "laptop screen close up",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "hands typing on keyboard"
    ]
   },
   {
@@ -34,8 +34,7 @@
    "keyword": "TURNED INTO NOISE",
    "queries": [
     "tv static noise screen",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "student studying with laptop"
    ]
   },
   {
@@ -43,16 +42,16 @@
    "keyword": "STEP BY STEP",
    "queries": [
     "artist painting canvas",
-    "person drawing"
+    "teenager using phone on sofa"
    ]
   },
   {
    "text": "When you type a prompt, it starts from noise and removes it, guided by your words.",
    "keyword": "GUIDED BY WORDS",
    "queries": [
+    "older man typing on laptop outdoors",
     "hands typing on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "older man using computer"
    ]
   },
   {
@@ -60,8 +59,7 @@
    "keyword": "DIFFERENT EVERY TIME",
    "queries": [
     "woman looking at laptop screen",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "people working in office"
    ]
   },
   {
@@ -69,43 +67,43 @@
    "keyword": "HANDS AND TEXT",
    "queries": [
     "close up of hands",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "laptop on desk by window"
    ]
   },
   {
    "text": "These tools raise real questions about artists' work and fake images.",
    "keyword": "BIG QUESTIONS",
    "queries": [
+    "artist painting canvas top view",
     "artist painting canvas",
-    "person drawing"
+    "older woman using smartphone"
    ]
   },
   {
    "text": "So label AI images when you share them, and don't use them to mislead.",
    "keyword": "LABEL AI IMAGES",
    "queries": [
+    "man scrolling phone in a cafe",
     "person scrolling phone",
-    "hands using smartphone",
-    "person using phone at home"
+    "person using phone in cafe"
    ]
   },
   {
    "text": "Used honestly, they're a powerful tool for ideas and drafts.",
    "keyword": "A TOOL FOR IDEAS",
    "queries": [
+    "older woman writing notes on a sofa",
     "person writing notes at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "person using laptop at desk"
    ]
   },
   {
    "text": "Follow AiLeap for more AI, explained simply.",
    "keyword": "FOLLOW AILEAP",
    "queries": [
+    "young man smiling at laptop in a park",
     "person smiling at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "woman working on laptop in cafe"
    ]
   }
  ],

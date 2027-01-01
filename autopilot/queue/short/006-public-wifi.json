@@ -8,8 +8,7 @@
    "keyword": "FREE WI-FI",
    "queries": [
     "man using laptop in cafe",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "man on laptop at kitchen table"
    ]
   },
   {
@@ -17,8 +16,7 @@
    "keyword": "FAKE NETWORKS",
    "queries": [
     "person using phone at cafe",
-    "hands using smartphone",
-    "person using phone at home"
+    "older woman using smartphone"
    ]
   },
   {
@@ -26,34 +24,34 @@
    "keyword": "ASK THE STAFF",
    "queries": [
     "barista talking to customer cafe",
-    "people in cafe"
+    "person using phone in cafe"
    ]
   },
   {
    "text": "Look for the padlock and https in the address bar.",
    "keyword": "LOOK FOR HTTPS",
    "queries": [
+    "laptop browser slow motion",
     "laptop browser close up",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "hands typing on keyboard"
    ]
   },
   {
    "text": "For banking, switch to your phone's mobile data instead.",
    "keyword": "USE MOBILE DATA",
    "queries": [
+    "man checking banking app on smartphone on a train",
     "woman checking banking app on smartphone",
-    "hands using smartphone",
-    "person using phone at home"
+    "coins and notes on table"
    ]
   },
   {
    "text": "Turn off auto-join, so your phone doesn't connect on its own.",
    "keyword": "AUTO-JOIN OFF",
    "queries": [
+    "man thumb tapping smartphone screen by a window",
     "thumb tapping smartphone screen close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "man using phone at night"
    ]
   },
   {
@@ -61,16 +59,16 @@
    "keyword": "FORGET IT",
    "queries": [
     "person leaving cafe",
-    "people walking city"
+    "person using phone at home"
    ]
   },
   {
    "text": "Follow for a new tech tip every day.",
    "keyword": "FOLLOW",
    "queries": [
+    "older woman smiling at smartphone in an office",
     "person smiling at smartphone",
-    "hands using smartphone",
-    "person using phone at home"
+    "woman texting on phone outdoors"
    ]
   }
  ],

@@ -34,6 +34,7 @@ MIN_BYTES = 500_000
 DURATION = {"short": (15.0, 59.0), "long": (30.0, 600.0)}  # seconds
 SCENES = {"short": (5, 12), "long": (7, 20)}
 LOW_WARNING = 5  # warn when fewer runs than this are left
+RECENT_DAYS = 7  # a stock clip used in any video this recently is not used again
 
 
 # ---------------------------------------------------------------- queue
@@ -109,6 +110,47 @@ def build_plan(root: Path, date: str, hour: str, queue: Path = QUEUE) -> dict:
         v["scenes"] = [{k: s[k] for k in ("text", "queries", "keyword") if k in s} for s in v["scenes"]]
         videos.append(v)
     return {"date": date, "made_by": "autopilot", "videos": videos}
+
+
+def recent_clips(root: Path, date: str, skip: Path | None = None, days: int = RECENT_DAYS) -> set[str]:
+    """Every stock clip used in daily/<d>/*/plan.json for the `days` days up to and including `date`."""
+    day = dt.date.fromisoformat(date)
+    keep = {(day - dt.timedelta(days=i)).isoformat() for i in range(days + 1)}
+    clips = set()
+    for plan in (root / "daily").glob("*/*/plan.json"):
+        if plan.parent.parent.name not in keep or (skip and plan.resolve() == skip.resolve()):
+            continue
+        try:
+            for v in json.loads(plan.read_text()).get("videos", []):
+                clips.update(s["clip"] for s in v.get("scenes", []) if isinstance(s.get("clip"), str) and s["clip"])
+        except (OSError, ValueError, AttributeError):
+            continue
+    return clips
+
+
+def set_avoid(v: dict, clips: set[str]) -> None:
+    """The renderer skips every clip id listed in any scene's "avoid" (studio/scripts/footage.mjs
+    keepClips), so the list is stored once, on the first scene, and replaced each time."""
+    for s in v["scenes"]:
+        s.pop("avoid", None)
+    if clips and v["scenes"]:
+        v["scenes"][0]["avoid"] = sorted(clips)
+
+
+def render(plan_path: Path, root: Path, date: str) -> None:
+    """Render the videos one at a time, so the second never reuses the first one's clips."""
+    plan = json.loads(plan_path.read_text())
+    for v in plan["videos"]:
+        if v.get("status") in ("rendered", "uploaded"):
+            continue
+        plan = json.loads(plan_path.read_text())
+        now = next(x for x in plan["videos"] if x["slug"] == v["slug"])
+        same_run = {s["clip"] for x in plan["videos"] if x is not now for s in x["scenes"] if s.get("clip")}
+        set_avoid(now, recent_clips(root, date, skip=plan_path) | same_run)
+        plan_path.write_text(json.dumps(plan, indent=2, ensure_ascii=False) + "\n")
+        r = subprocess.run(["node", str(CODE / "studio/scripts/make_videos.mjs"), str(plan_path), "--only", v["slug"]])
+        if r.returncode != 0:
+            print(f"autopilot: renderer exited {r.returncode} for {v['slug']}", file=sys.stderr)
 
 
 def runs_left(root: Path, queue: Path = QUEUE) -> int:
@@ -197,9 +239,7 @@ def run(root: Path, date: str, hour: str, render: bool = True, queue: Path = QUE
             f"daily/{date}/{hour}/plan.json")
 
     if render:
-        r = subprocess.run(["node", str(CODE / "studio/scripts/make_videos.mjs"), str(plan_path)])
-        if r.returncode != 0:
-            print(f"autopilot: renderer exited {r.returncode}", file=sys.stderr)
+        render(plan_path, root, date)
         plan = json.loads(plan_path.read_text())
 
     passed, held = [], []

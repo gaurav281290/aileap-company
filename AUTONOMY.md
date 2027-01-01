@@ -22,7 +22,9 @@ after the switch-over. They only run if someone starts them by hand.
    from `autopilot/queue/long/`. A script counts as used once a `daily/<date>/<hour>/plan.json`
    names it (`"queue_id"`), so each script is used once only.
 2. **Render.** This is the existing `studio/scripts/make_videos.mjs`: Kokoro voice, whisper timings,
-   Pexels/Pixabay/Coverr clips and Remotion.
+   Pexels/Pixabay/Coverr clips and Remotion. To keep the videos from looking alike, it skips every stock
+   clip used in any video in the last 7 days, and the day's second video skips the first one's clips.
+   The list is written as `"avoid"` on the first scene in `plan.json`. The videos render one at a time.
 3. **Check by rules, not by eye.** A video passes when it rendered, is 0.5–9.5 MB, is the right
    length (Short 15–59 s, long 30–600 s), has sound and picture, and found a stock clip for every
    scene. A video that fails is **held** (never published). The other video still goes out.
@@ -51,7 +53,8 @@ sends a "queue empty" message.
 To add a script, copy any file in `autopilot/queue/short/` or `/long/`, give it the next number
 (for example `015-my-topic.json`), change the words, commit and push. Each scene has the spoken
 `text`, an on-screen `keyword` (1–3 words) and footage `queries` (simple stock-video searches,
-most specific first). A Short needs 5–12 scenes; a long video needs 7–20. Broken files are skipped
+most specific first). Use a different, concrete picture for each scene (who, doing what, where), not
+the same phone or laptop shot every time. A Short needs 5–12 scenes; a long video needs 7–20. Broken files are skipped
 and named in the run log. To check the queue:
 
 ```bash

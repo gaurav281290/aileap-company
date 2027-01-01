@@ -7,18 +7,18 @@
    "text": "A caller says they're from your bank's fraud team. Your account is at risk.",
    "keyword": "FRAUD TEAM?",
    "queries": [
+    "older man on phone call at a kitchen table",
     "man on phone call at home",
-    "hands using smartphone",
-    "person using phone at home"
+    "older woman using smartphone"
    ]
   },
   {
    "text": "They know your name, and maybe your card's last digits.",
    "keyword": "THEY KNOW YOUR NAME",
    "queries": [
+    "credit card and phone top view",
     "credit card and phone on table",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "man counting money"
    ]
   },
   {
@@ -26,8 +26,7 @@
    "keyword": "THE CODE",
    "queries": [
     "phone notification close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "person using phone in cafe"
    ]
   },
   {
@@ -35,26 +34,25 @@
    "keyword": "NEVER SHARE IT",
    "queries": [
     "hands holding smartphone close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "man using phone at night"
    ]
   },
   {
    "text": "Banks don't ask you to read out one-time codes, your PIN or your full password.",
    "keyword": "NO CODES, NO PIN",
    "queries": [
+    "man checking banking app on smartphone by a window",
     "woman checking banking app on smartphone",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "wallet on table"
    ]
   },
   {
    "text": "They also won't ask you to move money to a safe account.",
    "keyword": "NO SAFE ACCOUNT",
    "queries": [
+    "older woman using calculator in an office",
     "person using calculator at desk",
-    "person using calculator at desk",
-    "woman checking banking app on smartphone"
+    "piggy bank on desk"
    ]
   },
   {
@@ -62,7 +60,6 @@
    "keyword": "CALLER ID CAN LIE",
    "queries": [
     "phone ringing on table",
-    "hands using smartphone",
     "person using phone at home"
    ]
   },
@@ -70,9 +67,9 @@
    "text": "Hang up, wait a minute, and call the number on the back of your card.",
    "keyword": "HANG UP, CALL BACK",
    "queries": [
+    "young man finger tapping phone screen outdoors",
     "finger tapping phone screen",
-    "hands using smartphone",
-    "person using phone at home"
+    "woman texting on phone outdoors"
    ]
   },
   {
@@ -80,8 +77,7 @@
    "keyword": "ACT FAST",
    "queries": [
     "man looking worried at phone",
-    "hands using smartphone",
-    "person using phone at home"
+    "man scrolling phone on train"
    ]
   },
   {
@@ -89,8 +85,7 @@
    "keyword": "SLOW DOWN",
    "queries": [
     "person sitting calmly with phone",
-    "hands using smartphone",
-    "person using phone at home"
+    "hands holding smartphone"
    ]
   },
   {
@@ -98,16 +93,16 @@
    "keyword": "SHARE IT",
    "queries": [
     "family talking at kitchen table",
-    "family at home"
+    "teenager using phone on sofa"
    ]
   },
   {
    "text": "Follow AiLeap to stay safe online.",
    "keyword": "FOLLOW AILEAP",
    "queries": [
+    "student smiling at laptop at night",
     "person smiling at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "student studying with laptop"
    ]
   }
  ],

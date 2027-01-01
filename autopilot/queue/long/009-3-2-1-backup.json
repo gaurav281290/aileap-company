@@ -8,17 +8,16 @@
    "keyword": "DON'T RELY ON LUCK",
    "queries": [
     "family looking at photos on phone",
-    "hands using smartphone",
-    "person using phone at home"
+    "older woman using smartphone"
    ]
   },
   {
    "text": "Experts use a simple rule called three, two, one.",
    "keyword": "3 - 2 - 1",
    "queries": [
+    "teenager using laptop in a cafe",
     "person using laptop at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "older man using computer"
    ]
   },
   {
@@ -26,8 +25,7 @@
    "keyword": "3 COPIES",
    "queries": [
     "laptop and phone on desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "people working in office"
    ]
   },
   {
@@ -35,17 +33,16 @@
    "keyword": "2 KINDS",
    "queries": [
     "external hard drive on desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "laptop on desk by window"
    ]
   },
   {
    "text": "And one copy somewhere else, like a cloud service.",
    "keyword": "1 OFFSITE",
    "queries": [
+    "young woman browsing internet on laptop on a sofa",
     "person browsing internet on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "person using laptop at desk"
    ]
   },
   {
@@ -53,17 +50,16 @@
    "keyword": "WHAT MATTERS MOST",
    "queries": [
     "woman looking at photos on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "woman working on laptop in cafe"
    ]
   },
   {
    "text": "Turn on automatic phone backup to the cloud.",
    "keyword": "AUTO BACKUP",
    "queries": [
+    "older man thumb tapping smartphone screen in a park",
     "thumb tapping smartphone screen close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "person using phone in cafe"
    ]
   },
   {
@@ -71,8 +67,7 @@
    "keyword": "MONTHLY COPY",
    "queries": [
     "plugging cable into laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "man on laptop at kitchen table"
    ]
   },
   {
@@ -80,34 +75,34 @@
    "keyword": "KEEP IT APART",
    "queries": [
     "drawer at home",
-    "home interior"
+    "man using phone at night"
    ]
   },
   {
    "text": "Then test it: open a few files from the backup.",
    "keyword": "TEST IT",
    "queries": [
+    "woman reading laptop screen at home",
     "man reading laptop screen",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "hands typing on keyboard"
    ]
   },
   {
    "text": "A backup you've never tested is just a hope.",
    "keyword": "TEST, DON'T HOPE",
    "queries": [
+    "man using laptop at a kitchen table",
     "person using laptop at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "student studying with laptop"
    ]
   },
   {
    "text": "Follow AiLeap for simple tech habits.",
    "keyword": "FOLLOW AILEAP",
    "queries": [
+    "older woman smiling at laptop on a train",
     "person smiling at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "older man using computer"
    ]
   }
  ],

@@ -8,8 +8,7 @@
    "keyword": "PARCEL STUCK?",
    "queries": [
     "woman reading text message on phone",
-    "hands using smartphone",
-    "person using phone at home"
+    "woman texting on phone outdoors"
    ]
   },
   {
@@ -17,8 +16,7 @@
    "keyword": "COMMON SCAM",
    "queries": [
     "person looking worried at phone",
-    "hands using smartphone",
-    "person using phone at home"
+    "man scrolling phone on train"
    ]
   },
   {
@@ -26,53 +24,52 @@
    "keyword": "HOVER FIRST",
    "queries": [
     "hand using computer mouse close up",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "people working in office"
    ]
   },
   {
    "text": "On a phone, press and hold to preview it without opening.",
    "keyword": "PRESS AND HOLD",
    "queries": [
+    "teenager thumb tapping smartphone screen at a kitchen table",
     "thumb tapping smartphone screen close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "hands holding smartphone"
    ]
   },
   {
    "text": "Look at the part just before .com. Does it match the company?",
    "keyword": "CHECK THE NAME",
    "queries": [
+    "young woman reading smartphone on a train",
     "man reading smartphone at home",
-    "hands using smartphone",
-    "person using phone at home"
+    "teenager using phone on sofa"
    ]
   },
   {
    "text": "When in doubt, don't tap. Open the company's app or website yourself.",
    "keyword": "GO DIRECT",
    "queries": [
+    "older man using laptop by a window",
     "person using laptop at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "laptop on desk by window"
    ]
   },
   {
    "text": "Real companies won't rush you with a countdown.",
    "keyword": "NO RUSH",
    "queries": [
+    "clock ticking top view",
     "clock ticking close up",
-    "hands using smartphone",
-    "person using phone at home"
+    "older woman using smartphone"
    ]
   },
   {
    "text": "Share this with someone who needs it.",
    "keyword": "SHARE THIS",
    "queries": [
+    "man looking at phone together outdoors",
     "friends looking at phone together",
-    "hands using smartphone",
-    "person using phone at home"
+    "person using phone in cafe"
    ]
   }
  ],

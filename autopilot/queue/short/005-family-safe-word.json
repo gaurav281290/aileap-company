@@ -8,8 +8,7 @@
    "keyword": "SOUNDS LIKE FAMILY",
    "queries": [
     "woman answering phone worried",
-    "hands using smartphone",
-    "person using phone at home"
+    "man using phone at night"
    ]
   },
   {
@@ -17,43 +16,43 @@
    "keyword": "VOICE CLONING",
    "queries": [
     "sound waves on computer screen",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "person using laptop at desk"
    ]
   },
   {
    "text": "So agree on a family safe word now, before you ever need it.",
    "keyword": "SAFE WORD",
    "queries": [
+    "older woman talking at night",
     "family talking at kitchen table",
-    "family at home"
+    "person using phone at home"
    ]
   },
   {
    "text": "Pick something easy to remember but never posted online.",
    "keyword": "NEVER POSTED",
    "queries": [
+    "writing in notebook side view",
     "writing in notebook at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "woman working on laptop in cafe"
    ]
   },
   {
    "text": "If a caller asks for urgent money, ask for the word.",
    "keyword": "ASK FOR IT",
    "queries": [
+    "student on phone call on a sofa",
     "man on phone call at home",
-    "hands using smartphone",
-    "person using phone at home"
+    "woman texting on phone outdoors"
    ]
   },
   {
    "text": "No word? Hang up and call them back on their usual number.",
    "keyword": "HANG UP, CALL BACK",
    "queries": [
+    "teenager finger tapping phone screen in a park",
     "finger tapping phone screen",
-    "hands using smartphone",
-    "person using phone at home"
+    "man scrolling phone on train"
    ]
   },
   {
@@ -61,16 +60,16 @@
    "keyword": "ONE CONVERSATION",
    "queries": [
     "family eating dinner together",
-    "family at home"
+    "hands holding smartphone"
    ]
   },
   {
    "text": "Share this with your family group chat.",
    "keyword": "SHARE IT",
    "queries": [
+    "young woman looking at phone together at home",
     "friends looking at phone together",
-    "hands using smartphone",
-    "person using phone at home"
+    "teenager using phone on sofa"
    ]
   }
  ],

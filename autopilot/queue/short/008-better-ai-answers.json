@@ -7,18 +7,18 @@
    "text": "Short questions get short, generic answers from AI chatbots.",
    "keyword": "GENERIC ANSWERS",
    "queries": [
+    "older woman typing on laptop on a train",
     "person typing on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "older man using computer"
    ]
   },
   {
    "text": "Try adding three things.",
    "keyword": "THREE THINGS",
    "queries": [
+    "young man typing on laptop by a window",
     "hands typing on laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "people working in office"
    ]
   },
   {
@@ -26,8 +26,7 @@
    "keyword": "WHO YOU ARE",
    "queries": [
     "woman using laptop at kitchen table",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "laptop on desk by window"
    ]
   },
   {
@@ -35,44 +34,43 @@
    "keyword": "WHAT YOU WANT",
    "queries": [
     "woman writing notes at desk",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "person using laptop at desk"
    ]
   },
   {
    "text": "Three: the format. A short table with five rows.",
    "keyword": "THE FORMAT",
    "queries": [
+    "laptop screen overhead shot",
     "laptop screen close up",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "woman working on laptop in cafe"
    ]
   },
   {
    "text": "Then ask it to check its work and list anything it's unsure about.",
    "keyword": "CHECK ITS WORK",
    "queries": [
+    "teenager reading laptop screen outdoors",
     "man reading laptop screen",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "man on laptop at kitchen table"
    ]
   },
   {
    "text": "And never paste passwords or private details into a chatbot.",
    "keyword": "NO PRIVATE DETAILS",
    "queries": [
+    "typing on laptop keyboard dark room",
     "typing on laptop keyboard close up",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "hands typing on keyboard"
    ]
   },
   {
    "text": "Follow for more simple AI tips.",
    "keyword": "FOLLOW",
    "queries": [
+    "older man smiling at laptop in a cafe",
     "person smiling at laptop",
-    "person using laptop at desk",
-    "hands typing on laptop"
+    "student studying with laptop"
    ]
   }
  ],
