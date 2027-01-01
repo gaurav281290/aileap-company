@@ -1,0 +1,83 @@
+{
+ "format": "short",
+ "title": "Stop using text codes to log in. Do this instead",
+ "hook": "Text codes aren't the safest",
+ "scenes": [
+  {
+   "text": "Those six-digit codes sent by text message are better than nothing.",
+   "keyword": "TEXT CODES",
+   "queries": [
+    "hands typing on smartphone",
+    "hands holding smartphone"
+   ]
+  },
+  {
+   "text": "But scammers can sometimes steal your number and get the codes.",
+   "keyword": "NUMBER STOLEN",
+   "queries": [
+    "hacker silhouette laptop dark",
+    "older man using computer"
+   ]
+  },
+  {
+   "text": "An authenticator app is a stronger option.",
+   "keyword": "AUTHENTICATOR APP",
+   "queries": [
+    "older woman using smartphone at home",
+    "person using smartphone close up",
+    "teenager using phone on sofa"
+   ]
+  },
+  {
+   "text": "The codes are made on your phone, not sent over the network.",
+   "keyword": "MADE ON PHONE",
+   "queries": [
+    "young man thumb tapping smartphone screen at a kitchen table",
+    "thumb tapping smartphone screen close up",
+    "older woman using smartphone"
+   ]
+  },
+  {
+   "text": "Open your email or bank's security settings.",
+   "keyword": "SECURITY SETTINGS",
+   "queries": [
+    "woman using laptop at home",
+    "people working in office"
+   ]
+  },
+  {
+   "text": "Choose two-step verification with an app, and scan the QR code.",
+   "keyword": "SCAN THE CODE",
+   "queries": [
+    "scanning qr code with phone",
+    "person using phone in cafe"
+   ]
+  },
+  {
+   "text": "Save the backup codes somewhere safe, offline.",
+   "keyword": "SAVE BACKUP CODES",
+   "queries": [
+    "writing in notebook top view",
+    "writing in notebook at desk",
+    "laptop on desk by window"
+   ]
+  },
+  {
+   "text": "Which account will you switch first? Tell us in the comments.",
+   "keyword": "WHICH ACCOUNT?",
+   "queries": [
+    "teenager smiling at smartphone by a window",
+    "person smiling at smartphone",
+    "man using phone at night"
+   ]
+  }
+ ],
+ "description": "Authenticator apps generate login codes on your device, which is generally safer than codes sent by text. Turn it on in each account's security settings and keep your backup codes offline. #Shorts #CyberSecurity #TechTips",
+ "tags": [
+  "two factor authentication",
+  "authenticator app",
+  "account security",
+  "SIM swap",
+  "tech tips"
+ ]
+}
