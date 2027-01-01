@@ -8,11 +8,12 @@ code. The autopilot replaces the AI "Manager" and its employees (Research, Write
 
 | When (Bangkok time) | Where | What |
 |---|---|---|
-| Every day at **08:00** | GitHub Actions, workflow `autopilot` | Takes the next Short and the next long video from the script queue, renders both, checks them, then attaches and releases (or holds) them, commits the records and sends a Telegram report |
-| Every day at **08:00**, same run | GitHub Actions, workflow `autopilot` | **Fresh topic ideas**: reads 12 tech and money news feeds, picks the freshest on-topic headlines and saves them to `company/ideas/<date>.md`. The top 6 go to Telegram |
+| **Every 2 hours** (07:00, 09:00 … 05:00 Bangkok time) | GitHub Actions, workflow `autopilot` | Takes the next Short from the script queue, renders it, checks it, then attaches and releases (or holds) it, commits the records and sends a Telegram report. **Shorts only** since 2027-01-02, so 12 a day |
+| The **first run of each day** | GitHub Actions, workflow `autopilot` | **Fresh topic ideas**: reads 12 tech and money news feeds, picks the freshest on-topic headlines and saves them to `company/ideas/<date>.md`. The top 6 go to Telegram |
 | Every 10 minutes | Publisher machine (unchanged, `publisher/`) | Uploads to YouTube/X **only** videos that were released |
 
-GitHub sometimes starts timetabled jobs late, so 08:00 can come up to an hour or two late.
+GitHub sometimes starts timetabled jobs late, by up to an hour or two; a late run just queues behind the one before it.
+To make long videos again, set `AUTOPILOT_FORMATS: short,long` in the workflow's `env`.
 
 The old AI workflows (`production`, `scouts`, `weekly`) are still there but no longer on a timetable
 after the switch-over. They only run if someone starts them by hand.
@@ -54,9 +55,10 @@ Variables**, and add `AUTOPILOT_LIVE` = `true`. To go back to hold mode, delete 
 - **No native X posts** and no growth notes. The publisher still posts the long videos to X, as before.
 
 ## The script queue: the one thing that needs topping up
-14 Shorts and 14 long videos are queued. That's **14 days** at one of each per day. The Telegram
-report warns when fewer than 5 days are left. When the queue is empty, the run makes nothing and
-sends a "queue empty" message.
+The queue holds the Short scripts in `autopilot/queue/short/`. At 12 a day, **it empties fast: 12 scripts
+last one day.** The Telegram report warns when fewer than 12 are left. When the queue is empty, runs
+make nothing and send a "queue empty" message. Long-video scripts in `autopilot/queue/long/` are no
+longer used.
 
 To add a script, copy any file in `autopilot/queue/short/` or `/long/`, give it the next number
 (for example `015-my-topic.json`), change the words, commit and push. Each scene has the spoken

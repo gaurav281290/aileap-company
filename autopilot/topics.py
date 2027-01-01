@@ -228,10 +228,14 @@ def main(argv: list[str], fetcher=fetch, now: dt.datetime | None = None) -> int:
         return 2
     date = args[0]
     root = Path(os.environ.get("AILEAP_ROOT") or CODE)
+    out = root / "company/ideas" / f"{date}.md"
+    if out.exists() and "--force" not in argv:
+        # runs come every 2 hours; the ideas list is made and sent once a day
+        print(f"topics: {out.relative_to(root)} already made today, skipping")
+        return 0
     cfg = load_config()
     stories, failed = collect(cfg, fetcher)
     ideas = rank(stories, cfg, now or dt.datetime.now(dt.timezone.utc), already_sent(root, date))
-    out = root / "company/ideas" / f"{date}.md"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(render_md(date, ideas[:SAVE_N], failed, len(cfg["feeds"])))
     if not secret_scan_ok(out):

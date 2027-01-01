@@ -93,3 +93,15 @@ def test_secret_scan_drops_the_list_not_the_run(tmp_path, monkeypatch):
     monkeypatch.setattr(topics, "secret_scan_ok", lambda p: False)
     assert topics.main(["2027-01-02"], fetcher=lambda u: RSS, now=NOW) == 0
     assert "dropped" in (tmp_path / "company/ideas/2027-01-02.md").read_text()
+
+
+def test_ideas_are_made_once_a_day(tmp_path, monkeypatch):
+    monkeypatch.setenv("AILEAP_ROOT", str(tmp_path))
+    monkeypatch.delenv("TELEGRAM_BOT_TOKEN", raising=False)
+    calls = []
+    fetcher = lambda url: calls.append(url) or RSS
+    assert topics.main(["2027-01-02"], fetcher=fetcher, now=NOW) == 0
+    n = len(calls)
+    assert topics.main(["2027-01-02"], fetcher=fetcher, now=NOW) == 0
+    assert len(calls) == n  # second run the same day fetches and sends nothing
+    assert topics.main(["2027-01-02", "--force"], fetcher=fetcher, now=NOW) == 0 and len(calls) > n

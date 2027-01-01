@@ -3,7 +3,7 @@ name: autopilot
 # release (or hold) -> publisher machine uploads. Also sends fresh topic ideas. See AUTONOMY.md.
 on:
   schedule:
-    - cron: "0 1 * * *" # 08:00 Bangkok time, once a day (1 Short + 1 long video)
+    - cron: "0 */2 * * *" # every 2 hours (odd hours in Bangkok: 07:00, 09:00 ... 05:00), one Short per run
   workflow_dispatch:
 concurrency:
   group: aileap
@@ -13,7 +13,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 40
     env:
       AILEAP_ROOT: ${{ github.workspace }}
       # Videos stay on hold (never published) until the owner sets the repository
@@ -51,7 +51,7 @@ jobs:
         run: python3 autopilot/topics.py "$RUN_DATE"
       - name: Autopilot (queue -> render -> checks)
         id: autopilot
-        timeout-minutes: 45
+        timeout-minutes: 25
         env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
           COVERR_KEY: ${{ secrets.COVERR_KEY }}

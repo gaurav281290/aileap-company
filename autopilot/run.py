@@ -30,13 +30,16 @@ CODE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import clipfilter  # noqa: E402
 QUEUE = Path(__file__).resolve().parent / "queue"
-FORMATS = ("short", "long")
+FORMATS = ("short", "long")  # every format a queued script can have
+# Formats each run makes, in order: AiLeap is Shorts only since 2027-01-02 (one Short per run,
+# a run every 2 hours). Set AUTOPILOT_FORMATS=short,long to make a long video too.
+MAKE = tuple(f for f in os.environ.get("AUTOPILOT_FORMATS", "short").split(",") if f in FORMATS) or ("short",)
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,50}$")
 LIMIT_BYTES = 9_500_000
 MIN_BYTES = 500_000
 DURATION = {"short": (15.0, 59.0), "long": (30.0, 600.0)}  # seconds
 SCENES = {"short": (5, 12), "long": (7, 20)}
-LOW_WARNING = 5  # warn when fewer runs than this are left
+LOW_WARNING = 12  # warn when fewer runs than this are left (12 runs = 1 day at one every 2 hours)
 RECENT_DAYS = 7  # a stock clip used in any video this recently is not used again
 
 
@@ -148,7 +151,7 @@ def safe_name(name: str) -> str:
 
 def build_plan(root: Path, date: str, hour: str, queue: Path = QUEUE) -> dict:
     videos = []
-    for fmt in FORMATS:
+    for fmt in MAKE:
         nxt = available(root, fmt, queue)
         if not nxt:
             continue
@@ -215,7 +218,7 @@ def render_videos(plan_path: Path, root: Path, date: str) -> None:
 
 
 def runs_left(root: Path, queue: Path = QUEUE) -> int:
-    return min(len(available(root, fmt, queue)) for fmt in FORMATS)
+    return min(len(available(root, fmt, queue)) for fmt in MAKE)
 
 
 # ---------------------------------------------------------------- checks

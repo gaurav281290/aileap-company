@@ -13,6 +13,12 @@ import run as ap  # noqa: E402
 from scripts.finish_run import finish  # noqa: E402
 
 
+@pytest.fixture(autouse=True)
+def both_formats(monkeypatch):
+    """Most tests use the Short + long mode (AUTOPILOT_FORMATS=short,long); Shorts-only has its own test."""
+    monkeypatch.setattr(ap, "MAKE", ("short", "long"))
+
+
 @pytest.fixture
 def root(tmp_path):
     (tmp_path / "company/reports").mkdir(parents=True)
@@ -286,3 +292,20 @@ def test_vnc_patch_accepts_unix_socket_viewers():
     unit = (HERE / "publisher_patch/aileap-vnc.service").read_text()
     start = next(l for l in unit.splitlines() if l.startswith("ExecStart="))
     assert "-localhost" not in start and "-rfbport 0" in start and "-unixsock" in start and "-rfbauth" in start
+
+
+def test_default_is_one_short_per_run(root, monkeypatch):
+    import importlib
+    monkeypatch.delenv("AUTOPILOT_FORMATS", raising=False)
+    assert importlib.reload(ap).MAKE == ("short",)
+    plan = ap.build_plan(root, "2027-01-03", "07", root / "queue")
+    assert [v["format"] for v in plan["videos"]] == ["short"]
+    assert ap.runs_left(root, root / "queue") == 2  # two Shorts in the test queue, longs ignored
+    monkeypatch.setenv("AUTOPILOT_FORMATS", "short,long")
+    assert importlib.reload(ap).MAKE == ("short", "long")
+
+
+def test_workflow_runs_every_two_hours():
+    yaml = pytest.importorskip("yaml")
+    wf = yaml.safe_load((HERE / "autopilot.yml").read_text())
+    assert wf[True]["schedule"] == [{"cron": "0 */2 * * *"}]
