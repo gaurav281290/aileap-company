@@ -96,6 +96,10 @@ git checkout main
 ```
 
 ```bash
+git pull
+```
+
+```bash
 git merge autopilot
 ```
 
