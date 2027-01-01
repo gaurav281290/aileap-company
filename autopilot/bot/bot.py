@@ -5,9 +5,10 @@ Runs on the publisher machine as a service (aileap-shorts-bot.service). Plain co
 per script (writer.py). It is the only reader of the bot's Telegram messages.
 
   Every morning (06:30 Bangkok time) and on /ideas: the freshest on-topic headlines, with buttons.
-  Tap "Write": Claude writes a Short script from the article; the bot sends it back with
-  Approve / Rewrite / Skip. Approve puts it at the front of autopilot/queue/short/ (committed and
-  pushed from its own clone), so the next autopilot run makes it.
+  Each morning it writes up to AILEAP_BOT_AUTO_PER_DAY (12) Short scripts from the top stories by
+  itself (no approval): each one that passes the checks goes to the front of autopilot/queue/short/
+  (committed and pushed from its own clone), and the owner gets it with a "Remove" button.
+  /ideas shows the list with buttons to write a specific story the same way.
   /queue: how many Shorts are waiting.  "resume youtube" / "resume x": lift a sign-out pause.
 
 Env: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (the only chat it answers), ANTHROPIC_API_KEY,
@@ -38,6 +39,7 @@ import writer  # noqa: E402
 TZ = dt.timezone(dt.timedelta(hours=7))
 IDEAS_AT = dt.time(6, 30)
 IDEAS_SHOWN = 10
+AUTO_PER_DAY = int(os.environ.get("AILEAP_BOT_AUTO_PER_DAY", "12"))  # scripts written and queued each morning
 KEEP_DAYS = 3
 
 
@@ -110,7 +112,7 @@ def draft_text(item: dict, idea: dict, limit: int = 3800) -> list[str]:
         lines.append(f"{n}. {s['text']}" + (f"  [{' | '.join(extra)}]" if extra else ""))
     lines += ["", "YouTube description:", item.get("description", ""), "",
               "Tags: " + ", ".join(item.get("tags", [])), "",
-              f"Source: {idea['link']}", "Check the facts against the source before approving."]
+              f"Source: {idea['link']}", "Written by AI from the source. If anything is wrong, tap Remove before it goes out."]
     parts, cur = [], ""
     for line in lines:
         line += "\n"
@@ -163,20 +165,23 @@ class Bot:
         return len(ap.available(self.repo, "short", self.repo / "autopilot/queue"))
 
     # -- ideas
-    def send_ideas(self) -> None:
+    def send_ideas(self, auto: bool = False) -> None:
         cfg = topics.load_config()
         stories, failed = topics.collect(cfg, self.fetch)
         with self.lock:
             seen = {v["link"] for v in self.state["ideas"].values()}
         ranked = topics.rank(stories, cfg, dt.datetime.now(dt.timezone.utc), seen | topics.already_sent(self.repo))
-        ideas = ranked[:IDEAS_SHOWN]
+        ideas = ranked[:max(IDEAS_SHOWN, AUTO_PER_DAY if auto else 0)]
         with self.lock:
             self.state["ideas_sent"] = self.now().date().isoformat()
         if not ideas:
             self.tg.send("💡 No fresh matching stories right now. Send /ideas later to check again.")
             self.save()
             return
-        lines, ids = [f"💡 Fresh story ideas ({len(ideas)}). Tap a number to have a Short written, then approve it:"], []
+        head = (f"🤖 Writing today's Shorts automatically from these {len(ideas)} stories. Each one that passes the "
+                "checks goes straight into the queue; you get a message for each with a ❌ Remove button:"
+                if auto else f"💡 Fresh story ideas ({len(ideas)}). Tap a number to have a Short written and queued:")
+        lines, ids = [head], []
         for n, r in enumerate(ideas, 1):
             iid = self.new_id("i")
             with self.lock:
@@ -184,6 +189,12 @@ class Bot:
             ids.append(iid)
             lines.append(f"{n}. {r['title']} — {r['source']}")
         lines.append(f"\nShorts waiting in the queue: {self.waiting()}")
+        if auto:
+            for iid in ids:
+                self.jobs.put(iid)
+            self.tg.send("\n".join(lines))
+            self.save()
+            return
         nums = [(f"✍️ {n}", f"w:{iid}") for n, iid in enumerate(ids, 1)]
         rows = [nums[i:i + 5] for i in range(0, len(nums), 5)] + [[(f"✍️ Write all {len(ids)}", "wall:" + ",".join(ids))]]
         if len(rows[-1][0][1]) > 64:  # Telegram limits button data to 64 bytes
@@ -214,11 +225,13 @@ class Bot:
         did = self.new_id("d")
         with self.lock:
             self.state["drafts"][did] = {"item": item, "idea": iid, "status": "pending", "at": self.now().isoformat()}
-        self.save()
+        msg = self.approve(did)  # no approval step: queued straight away (the owner can remove it)
         parts = draft_text(item, idea)
+        parts[0] = f"{'🟢 Queued automatically' if msg.startswith('✅') else '⚠ Not queued: ' + msg}\n\n" + parts[0]
         for part in parts[:-1]:
             self.tg.send(part)
-        self.tg.send(parts[-1], [[("✅ Approve", f"a:{did}"), ("🔁 Rewrite", f"x:{did}"), ("❌ Skip", f"r:{did}")]])
+        queued = self.state["drafts"][did]["status"] == "approved"
+        self.tg.send(parts[-1], [[("❌ Remove", f"rm:{did}")]] if queued else [[("🔁 Try again", f"a:{did}")]])
 
     # -- approving
     def approve(self, did: str) -> str:
@@ -240,10 +253,31 @@ class Bot:
         ok = commit_push(self.repo, [rel], f"bot: queue news Short {stem}")
         with self.lock:
             d["status"] = "approved" if ok else "pending"
+            d["file"] = rel
         self.save()
         if not ok:
-            return "Could not save it to GitHub just now; tap Approve again in a minute."
+            return "Could not save it to GitHub just now; tap Try again in a minute."
         return f"✅ Queued. It goes out in one of the next runs (every 2 hours). Shorts waiting: {self.waiting()}"
+
+    def remove(self, did: str) -> str:
+        """Take a queued script out again, unless a run has already made it."""
+        with self.lock:
+            d = self.state["drafts"].get(did)
+        if not d or d.get("status") != "approved" or not d.get("file"):
+            return "Nothing to remove."
+        pull(self.repo)
+        rel = d["file"]
+        qid = "short/" + Path(rel).stem
+        if qid in ap.used_ids(self.repo):
+            return "Too late: this Short was already made. Delete it on YouTube if needed."
+        if (self.repo / rel).exists():
+            (self.repo / rel).unlink()
+        if not commit_push(self.repo, [rel], f"bot: remove news Short {Path(rel).stem} (owner)"):
+            return "Could not save the removal to GitHub just now; tap Remove again in a minute."
+        with self.lock:
+            d["status"] = "removed"
+        self.save()
+        return "❌ Removed from the queue."
 
     def resume(self, platform: str) -> str:
         pull(self.repo)
@@ -267,7 +301,7 @@ class Bot:
             reply, drop = "", False
             if kind == "w" and arg in self.state["ideas"]:
                 self.jobs.put(arg)
-                reply = "Writing… the draft arrives in about a minute."
+                reply = "Writing… it is queued in about a minute."
             elif kind == "wall":
                 if "-" in arg:
                     a, b = (int(x.lstrip("i")) for x in arg.split("-"))
@@ -277,9 +311,12 @@ class Bot:
                 ids = [i for i in ids if i in self.state["ideas"]]
                 for i in ids:
                     self.jobs.put(i)
-                reply, drop = f"Writing {len(ids)} drafts… they arrive one by one.", True
+                reply, drop = f"Writing {len(ids)} Shorts… each is queued as it's done.", True
             elif kind == "a":
                 reply, drop = self.approve(arg), True
+            elif kind == "rm":
+                reply = self.remove(arg)
+                drop = reply.startswith("❌") or reply.startswith("Too late")
             elif kind == "r" and arg in self.state["drafts"]:
                 with self.lock:
                     self.state["drafts"][arg]["status"] = "rejected"
@@ -294,7 +331,7 @@ class Bot:
             self.tg.answer(cq["id"], reply[:180])
             if drop and (cq.get("message") or {}).get("message_id"):
                 self.tg.drop_buttons(cq["message"]["message_id"])
-            if reply and kind in ("a",):
+            if reply and kind in ("a", "rm"):
                 self.tg.send(reply)
             return
         msg = u.get("message") or {}
@@ -322,7 +359,7 @@ class Bot:
         while True:
             try:
                 if self.due_ideas():
-                    self.send_ideas()
+                    self.send_ideas(auto=AUTO_PER_DAY > 0)
                 for u in self.tg.updates(self.state["offset"] + 1 if self.state["offset"] else 0):
                     self.state["offset"] = u["update_id"]
                     self.save()  # never handle the same update twice, even after a crash

@@ -168,24 +168,50 @@ def cb(data, chat="42"):
     return {"callback_query": {"id": "c1", "data": data, "message": {"message_id": 7, "chat": {"id": chat}}}}
 
 
-def test_full_flow_idea_write_approve_queues_and_pushes(repo, tmp_path, monkeypatch):
+def test_full_flow_write_queues_automatically_and_remove_takes_it_out(repo, tmp_path):
     b, tg = make_bot(repo, tmp_path)
     b.state["ideas"]["i1"] = {"title": "Story", "link": URL, "source": "X", "at": NOW.isoformat()}
     b.handle(cb("w:i1"))
     assert b.jobs.get_nowait() == "i1"
     b.write_one("i1")
     text, buttons = tg.sent[-1]
-    assert "Draft Short" in text and "animation:" in text and "Hide previews" in text and URL in text
-    did = buttons[0][0][1].split(":")[1]
-    b.handle(cb(f"a:{did}"))
-    assert any("Queued" in t for t, _ in tg.sent)
+    full = "\n".join(x for x, _ in tg.sent)
+    assert "Queued automatically" in full and "Hide previews" in full and URL in full
+    assert buttons == [[("❌ Remove", buttons[0][0][1])]]
     files = list((repo / "autopilot/queue/short").glob("000-news-*.json"))
-    assert len(files) == 1 and B.ap.ID_RE.match(files[0].stem)
-    assert B.ap.validate(json.loads(files[0].read_text()), "short") == []
+    assert len(files) == 1 and B.ap.validate(json.loads(files[0].read_text()), "short") == []
     log = subprocess.run(["git", "log", "origin/main", "--format=%s", "-1"], cwd=repo, capture_output=True, text=True).stdout
     assert log.startswith("bot: queue news Short")
-    b.handle(cb(f"a:{did}"))  # a second tap does nothing
-    assert len(list((repo / "autopilot/queue/short").glob("000-news-*.json"))) == 1
+    did = buttons[0][0][1].split(":")[1]
+    b.handle(cb(f"rm:{did}"))
+    assert "Removed" in tg.sent[-1][0] and not files[0].exists()
+    log = subprocess.run(["git", "log", "origin/main", "--format=%s", "-1"], cwd=repo, capture_output=True, text=True).stdout
+    assert log.startswith("bot: remove news Short")
+    b.handle(cb(f"rm:{did}"))
+    assert "Nothing to remove" in tg.sent[-1][0]
+
+
+def test_remove_is_refused_once_the_short_was_made(repo, tmp_path):
+    b, tg = make_bot(repo, tmp_path)
+    b.state["ideas"]["i1"] = {"title": "Story", "link": URL, "source": "X", "at": NOW.isoformat()}
+    b.write_one("i1")
+    did = tg.sent[-1][1][0][0][1].split(":")[1]
+    stem = Path(b.state["drafts"][did]["file"]).stem
+    d = repo / "daily/2027-01-03/09"
+    d.mkdir(parents=True)
+    (d / "plan.json").write_text(json.dumps({"videos": [{"queue_id": f"short/{stem}", "status": "rendered"}]}))
+    assert "Too late" in b.remove(did)
+
+
+def test_morning_run_writes_and_queues_without_any_tap(repo, tmp_path, monkeypatch):
+    b, tg = make_bot(repo, tmp_path)
+    stories = [{"title": f"New iPhone scam number {i} steals passwords", "link": f"https://n.example/{i}", "source": f"S{i}",
+                "age_h": 1, "subjects": ["phones"], "score": 5, "also": []} for i in range(15)]
+    monkeypatch.setattr(B.topics, "collect", lambda cfg, f: ([], []))
+    monkeypatch.setattr(B.topics, "rank", lambda *a, **k: stories)
+    monkeypatch.setattr(B, "AUTO_PER_DAY", 12)
+    b.send_ideas(auto=True)
+    assert "automatically" in tg.sent[-1][0] and tg.sent[-1][1] is None and b.jobs.qsize() == 12
 
 
 def test_news_scripts_come_first_in_the_queue(repo, tmp_path):

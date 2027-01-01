@@ -10,7 +10,7 @@ code. The autopilot replaces the AI "Manager" and its employees (Research, Write
 |---|---|---|
 | **Every 2 hours** (07:00, 09:00 … 05:00 Bangkok time) | GitHub Actions, workflow `autopilot` | Takes the next Short from the script queue, renders it, checks it, then attaches and releases (or holds) it, commits the records and sends a Telegram report. **Shorts only** since 2027-01-02, so 12 a day |
 | The **first run of each day** | GitHub Actions, workflow `autopilot` | **Fresh topic ideas**: reads 12 tech and money news feeds, picks the freshest on-topic headlines and saves them to `company/ideas/<date>.md`. The top 6 go to Telegram |
-| Always on | Publisher machine, service `aileap-shorts-bot` (`autopilot/bot/`) | **Telegram bot**: sends fresh story ideas at 06:30 with buttons, has Claude write a Short script for the ones you tap, and queues the ones you approve. See *Trending Shorts* below |
+| Always on | Publisher machine, service `aileap-shorts-bot` (`autopilot/bot/`) | **Telegram bot**: at 06:30 writes up to 12 Short scripts from the day's top stories with Claude and queues them (each with a Remove button). See *Trending Shorts* below |
 | Every 10 minutes | Publisher machine (unchanged, `publisher/`) | Uploads to YouTube/X **only** videos that were released |
 
 GitHub sometimes starts timetabled jobs late, by up to an hour or two; a late run just queues behind the one before it.
@@ -120,24 +120,26 @@ word to `BAD_TAGS` in `autopilot/clipfilter.py`. The rules still can't see a cli
 match, so it's worth looking at the contact sheets (`videos/*-sheet.jpg`) before you switch publishing on.
 
 ## Trending Shorts (Telegram bot + AI writer)
-This is the one part that uses an AI model, with one Claude API call per script. You approve every
-script before it can be made.
+This is the one part that uses an AI model, with one Claude API call per script. **There's no approval
+step** (the owner chose this on 2027-01-02): scripts go out unless you remove them.
 
-1. **06:30 every morning** (or whenever you send `/ideas`), the bot sends up to 10 fresh story ideas,
-   with buttons **✍️ 1 … ✍️ 10** and **✍️ Write all**.
-2. **Tap one.** The bot fetches the article and asks Claude (`claude-opus-5-6`) for a Short script in the
-   queue format, using only facts from the article, with the source in the description and animations
-   where they fit. The autopilot's checks run on the result, with one retry. About a minute later you get
-   the draft: every spoken line, the source link and **✅ Approve / 🔁 Rewrite / ❌ Skip**.
-3. **Approve** saves it to `autopilot/queue/short/000-news-…json`. News scripts go first, so it goes out
-   in one of the next runs (every 2 hours). Nothing you don't approve is ever made.
+1. **06:30 every morning**, the bot takes the day's top fresh stories and, by itself, writes up to
+   **12 Short scripts** (`AILEAP_BOT_AUTO_PER_DAY` in the service settings). For each one it fetches the
+   article and asks Claude (`claude-opus-5-6`) for a Short in the queue format, using only facts from the
+   article, with animations where they fit. The source line is added by code. The autopilot's checks
+   run on the result, with one retry.
+2. **Each script that passes** goes straight to `autopilot/queue/short/000-news-…json`. News scripts go
+   first, so they go out one every 2 hours. You get a message for each, with every published line, the
+   source link and a **❌ Remove** button. Tap it before the Short is made to take it out.
+3. `/ideas` lists fresh stories with number buttons. Tapping one writes and queues that story the same way.
 
 Other messages: `/queue` says how many Shorts are waiting, and `resume youtube` / `resume x` lifts a pause.
 The bot is the only reader of the bot's Telegram messages, so the GitHub runs don't read them.
 
 - **Cost:** about $0.05–0.15 per script, billed to the Anthropic account that owns the key. You only pay for
   drafts you ask for.
-- **Check facts:** you approve the words, not the finished video. Read the draft against the source.
+- **Facts:** nobody checks the script before it goes out. The AI is told to use only the article, but it can
+  still get a detail wrong. Skim the bot's messages and tap Remove if something is off.
 - **Where it runs:** the publisher machine, service `aileap-shorts-bot`, code in its own clone
   `/opt/aileap-publisher/bot-repo`, state in `/opt/aileap-publisher/work/bot-state.json`, key in
   `/etc/aileap/bot.env` (readable by root only). Logs: `ssh root@<publisher> journalctl -u aileap-shorts-bot -n 50`.
