@@ -22,7 +22,11 @@ fi
 sudo -u aileap "$D/botvenv/bin/pip" install -q --upgrade pip </dev/null >/dev/null
 sudo -u aileap "$D/botvenv/bin/pip" install -q "anthropic>=1,<2" </dev/null
 # The service definition lives here (sent from the Mac), not in an aileap-owned folder.
-cat > /etc/systemd/system/aileap-bot.service <<'UNIT'
+U=/etc/systemd/system/aileap-shorts-bot.service
+if [ -e "$U" ] && ! grep -q "AiLeap Telegram bot: trending ideas" "$U"; then
+  echo "Refusing: $U exists and belongs to something else."; exit 1
+fi
+cat > /etc/systemd/system/aileap-shorts-bot.service <<'UNIT'
 [Unit]
 Description=AiLeap Telegram bot: trending ideas -> AI-written Short scripts -> owner approval -> queue
 After=network-online.target
@@ -46,14 +50,14 @@ Nice=5
 [Install]
 WantedBy=multi-user.target
 UNIT
-chmod 644 /etc/systemd/system/aileap-bot.service
+chmod 644 /etc/systemd/system/aileap-shorts-bot.service
 [ -f /etc/aileap/bot.env ] || install -m 600 /dev/null /etc/aileap/bot.env
 systemctl daemon-reload
 if grep -q '^ANTHROPIC_API_KEY=.' /etc/aileap/bot.env; then
-  systemctl enable -q aileap-bot
-  systemctl restart aileap-bot
+  systemctl enable -q aileap-shorts-bot
+  systemctl restart aileap-shorts-bot
   sleep 3
-  systemctl is-active aileap-bot
+  systemctl is-active aileap-shorts-bot
 else
   echo "Installed. Waiting for the Anthropic API key in /etc/aileap/bot.env before starting."
 fi

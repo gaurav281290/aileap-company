@@ -10,7 +10,7 @@ code. The autopilot replaces the AI "Manager" and its employees (Research, Write
 |---|---|---|
 | **Every 2 hours** (07:00, 09:00 … 05:00 Bangkok time) | GitHub Actions, workflow `autopilot` | Takes the next Short from the script queue, renders it, checks it, then attaches and releases (or holds) it, commits the records and sends a Telegram report. **Shorts only** since 2027-01-02, so 12 a day |
 | The **first run of each day** | GitHub Actions, workflow `autopilot` | **Fresh topic ideas**: reads 12 tech and money news feeds, picks the freshest on-topic headlines and saves them to `company/ideas/<date>.md`. The top 6 go to Telegram |
-| Always on | Publisher machine, service `aileap-bot` (`autopilot/bot/`) | **Telegram bot**: sends fresh story ideas at 06:30 with buttons, has Claude write a Short script for the ones you tap, and queues the ones you approve. See *Trending Shorts* below |
+| Always on | Publisher machine, service `aileap-shorts-bot` (`autopilot/bot/`) | **Telegram bot**: sends fresh story ideas at 06:30 with buttons, has Claude write a Short script for the ones you tap, and queues the ones you approve. See *Trending Shorts* below |
 | Every 10 minutes | Publisher machine (unchanged, `publisher/`) | Uploads to YouTube/X **only** videos that were released |
 
 GitHub sometimes starts timetabled jobs late, by up to an hour or two; a late run just queues behind the one before it.
@@ -138,17 +138,17 @@ The bot is the only reader of the bot's Telegram messages, so the GitHub runs do
 - **Cost:** about $0.05–0.15 per script, billed to the Anthropic account that owns the key. You only pay for
   drafts you ask for.
 - **Check facts:** you approve the words, not the finished video. Read the draft against the source.
-- **Where it runs:** the publisher machine, service `aileap-bot`, code in its own clone
+- **Where it runs:** the publisher machine, service `aileap-shorts-bot`, code in its own clone
   `/opt/aileap-publisher/bot-repo`, state in `/opt/aileap-publisher/work/bot-state.json`, key in
-  `/etc/aileap/bot.env` (readable by root only). Logs: `ssh root@<publisher> journalctl -u aileap-bot -n 50`.
-- **Stop it:** `ssh root@<publisher> systemctl disable --now aileap-bot`. The autopilot keeps using the queue.
+  `/etc/aileap/bot.env` (readable by root only). Logs: `ssh root@<publisher> journalctl -u aileap-shorts-bot -n 50`.
+- **Stop it:** `ssh root@<publisher> systemctl disable --now aileap-shorts-bot`. The autopilot keeps using the queue.
 - **Install or update** (from this folder on your Mac):
   ```bash
   ssh root@<publisher> 'bash -s' < autopilot/bot/install_on_publisher.sh
   ```
 - **Change the key:** run this in your own Terminal (it asks for the key without showing it):
   ```bash
-  ssh -t root@<publisher> 'read -rsp "Anthropic API key: " k; echo; umask 077; printf "ANTHROPIC_API_KEY=%s\n" "$k" > /etc/aileap/bot.env; systemctl restart aileap-bot'
+  ssh -t root@<publisher> 'read -rsp "Anthropic API key: " k; echo; umask 077; printf "ANTHROPIC_API_KEY=%s\n" "$k" > /etc/aileap/bot.env; systemctl restart aileap-shorts-bot'
   ```
 
 ## How to check on it

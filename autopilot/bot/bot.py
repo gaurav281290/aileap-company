@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """AiLeap Telegram bot: trending ideas -> AI-written Short scripts -> owner approval -> queue.
 
-Runs on the publisher machine as a service (aileap-bot.service). Plain code except one Claude call
+Runs on the publisher machine as a service (aileap-shorts-bot.service). Plain code except one Claude call
 per script (writer.py). It is the only reader of the bot's Telegram messages.
 
   Every morning (06:30 Bangkok time) and on /ideas: the freshest on-topic headlines, with buttons.
@@ -338,10 +338,10 @@ def main() -> None:
     need = ["TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID", "ANTHROPIC_API_KEY", "AILEAP_BOT_REPO", "AILEAP_BOT_STATE"]
     missing = [k for k in need if not os.environ.get(k)]
     if missing:
-        sys.exit("aileap-bot: missing settings: " + ", ".join(missing))
+        sys.exit("aileap-shorts-bot: missing settings: " + ", ".join(missing))
     bot = Bot(Telegram(os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]),
               Path(os.environ["AILEAP_BOT_REPO"]), Path(os.environ["AILEAP_BOT_STATE"]))
-    print("aileap-bot: running")
+    print("aileap-shorts-bot: running")
     bot.loop()
 
 
