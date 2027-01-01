@@ -1,0 +1,96 @@
+{
+ "title": "Plaud Data Breach Exposed Recordings and AI Transcripts",
+ "hook": "Your AI recorder may have leaked",
+ "description": "Plaud says an attacker accessed recordings, transcripts and AI summaries belonging to some of its customers. The company is emailing users to tell them whether they were affected. #Shorts #DataBreach #Privacy #AI\nSource: https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+ "tags": [
+  "Plaud",
+  "data breach",
+  "AI recorder",
+  "privacy",
+  "online safety",
+  "AI transcripts",
+  "tech news"
+ ],
+ "scenes": [
+  {
+   "text": "If you record meetings with an AI gadget, listen up. Private recordings were just exposed.",
+   "keyword": "PRIVATE RECORDINGS",
+   "queries": [
+    "woman recording meeting with phone",
+    "people talking in office meeting"
+   ]
+  },
+  {
+   "text": "Plaud, which makes AI voice recorders, says it was hit by a data breach.",
+   "keyword": "DATA BREACH",
+   "queries": [
+    "worried man looking at laptop",
+    "person typing on laptop at night"
+   ]
+  },
+  {
+   "text": "The attacker accessed some customers' recordings, transcripts and AI summaries.",
+   "keyword": "FILES ACCESSED",
+   "queries": [
+    "hands typing on laptop in dark room",
+    "person reading document on screen"
+   ],
+   "visual": {
+    "type": "checklist",
+    "title": "What was accessed",
+    "items": [
+     "Recordings",
+     "Transcripts",
+     "AI summaries"
+    ]
+   }
+  },
+  {
+   "text": "That matters, because people also use it for medical and legal appointments.",
+   "keyword": "SENSITIVE TALKS",
+   "queries": [
+    "patient talking to doctor in office",
+    "client meeting with lawyer"
+   ]
+  },
+  {
+   "text": "Plaud spotted the unauthorized activity in its cloud storage on December fifteenth.",
+   "keyword": "DECEMBER 15",
+   "queries": [
+    "IT worker checking computer screen",
+    "person working in server room"
+   ]
+  },
+  {
+   "text": "It says there is no evidence of misuse so far, and the breach has been addressed.",
+   "keyword": "NO MISUSE FOUND",
+   "queries": [
+    "team working at computers in office",
+    "man using laptop at desk"
+   ]
+  },
+  {
+   "text": "Use Plaud? Check your email. The company is telling users whether they were affected.",
+   "keyword": "CHECK EMAIL",
+   "queries": [
+    "woman checking email on phone",
+    "person reading phone at home"
+   ],
+   "visual": {
+    "type": "icon",
+    "name": "bell",
+    "text": "Look for Plaud's email",
+    "tone": "neutral"
+   }
+  },
+  {
+   "text": "Follow for one news story a minute.",
+   "keyword": "FOLLOW",
+   "queries": [
+    "young person smiling at phone",
+    "person scrolling phone on sofa"
+   ]
+  }
+ ],
+ "format": "short"
+}
