@@ -61,6 +61,11 @@ def test_picks_next_unused_and_marks_used(root):
     d = root / "daily/2027-01-01/08"
     d.mkdir(parents=True)
     (d / "plan.json").write_text(json.dumps(plan))
+    # not rendered yet (a run that crashed): the scripts are still free
+    assert [v["queue_id"] for v in ap.build_plan(root, "2027-01-02", "08", q)["videos"]] == first
+    for v in plan["videos"]:
+        v["status"] = "render_failed"
+    (d / "plan.json").write_text(json.dumps(plan))
     nxt = [v["queue_id"] for v in ap.build_plan(root, "2027-01-02", "08", q)["videos"]]
     assert set(first).isdisjoint(nxt)
     assert ap.runs_left(root, q) == 1
@@ -173,7 +178,7 @@ def test_render_avoids_recent_and_same_run_clips(root, monkeypatch):
         pp.write_text(json.dumps(p))
         return type("R", (), {"returncode": 0})()
     monkeypatch.setattr(ap.subprocess, "run", fake_node)
-    ap.render(pp, root, "2027-01-06")
+    ap.render_videos(pp, root, "2027-01-06")
     (first, a1), (second, a2) = seen
     assert a1 == {"pixabay-1", "pixabay-2"}
     assert {"pixabay-1", "pixabay-2"} <= a2 and f"{first}-0" in a2  # second video skips the first's clips
@@ -185,3 +190,26 @@ def test_queue_search_phrases_are_varied():
     firsts = Counter(s["queries"][0] for f in ap.QUEUE.glob("*/*.json") for s in json.loads(f.read_text())["scenes"])
     assert max(firsts.values()) <= 3
     assert len(firsts) >= 0.9 * sum(firsts.values())
+
+
+def test_real_run_path_calls_the_renderer(root, monkeypatch):
+    """The path the workflow uses (render=True), with the renderer faked."""
+    calls = []
+
+    def fake_node(cmd, **kw):
+        calls.append(cmd)
+        pp = Path(cmd[cmd.index("--only") - 1])
+        p = json.loads(pp.read_text())
+        slug = cmd[cmd.index("--only") + 1]
+        v = next(x for x in p["videos"] if x["slug"] == slug)
+        f = pp.parent / "videos" / f"{slug}.mp4"
+        f.parent.mkdir(exist_ok=True)
+        f.write_bytes(b"x" * 2_000_000)
+        v["file"], v["status"] = str(f), "rendered"
+        for i, s in enumerate(v["scenes"]):
+            s["clip"] = f"{slug}-{i}"
+        pp.write_text(json.dumps(p))
+        return type("R", (), {"returncode": 0})()
+    monkeypatch.setattr(ap.subprocess, "run", fake_node)
+    assert ap.run(root, "2027-01-07", "08", render=True, queue=root / "queue", probe=good_probe) == 0
+    assert len(calls) == 2

@@ -12,7 +12,8 @@ on Telegram. The publisher machine uploads only what was released.
 
 Each run takes the next unused Short and the next unused long video from
 autopilot/queue/short/ and autopilot/queue/long/ (alphabetical). A script counts as used
-once any daily/*/*/plan.json names it in "queue_id", so the queue needs no state file.
+once a daily/*/*/plan.json names it in "queue_id" and it was rendered (or failed to render),
+so the queue needs no state file.
 Exit code 0 when at least one video passed its checks, 1 otherwise (queue empty included).
 """
 from __future__ import annotations
@@ -70,7 +71,9 @@ def used_ids(root: Path) -> set[str]:
     for plan in (root / "daily").glob("*/*/plan.json"):
         try:
             for v in json.loads(plan.read_text()).get("videos", []):
-                if v.get("queue_id"):
+                # used once a render was attempted (rendered, failed or uploaded); a plan that
+                # crashed before rendering gives its scripts back to the queue
+                if v.get("queue_id") and v.get("status"):
                     used.add(v["queue_id"])
         except (OSError, ValueError):
             continue
@@ -137,7 +140,7 @@ def set_avoid(v: dict, clips: set[str]) -> None:
         v["scenes"][0]["avoid"] = sorted(clips)
 
 
-def render(plan_path: Path, root: Path, date: str) -> None:
+def render_videos(plan_path: Path, root: Path, date: str) -> None:
     """Render the videos one at a time, so the second never reuses the first one's clips."""
     plan = json.loads(plan_path.read_text())
     for v in plan["videos"]:
@@ -239,7 +242,7 @@ def run(root: Path, date: str, hour: str, render: bool = True, queue: Path = QUE
             f"daily/{date}/{hour}/plan.json")
 
     if render:
-        render(plan_path, root, date)
+        render_videos(plan_path, root, date)
         plan = json.loads(plan_path.read_text())
 
     passed, held = [], []
