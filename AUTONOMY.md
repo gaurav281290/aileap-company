@@ -22,8 +22,10 @@ after the switch-over. They only run if someone starts them by hand.
    from `autopilot/queue/long/`. A script counts as used once a `daily/<date>/<hour>/plan.json`
    names it (`"queue_id"`), so each script is used once only.
 2. **Render.** This is the existing `studio/scripts/make_videos.mjs`: Kokoro voice, whisper timings,
-   Pexels/Pixabay/Coverr clips and Remotion. To keep the videos from looking alike, it skips every stock
-   clip used in any video in the last 7 days, and the day's second video skips the first one's clips.
+   Pexels/Pixabay/Coverr clips and Remotion. To keep the videos from looking alike, it prefers stock clips
+   not used in the last 7 days: a recent clip is reused only for a scene where no fresh clip matches
+   well, so scenes don't fall back to random city shots. The day's second video never reuses the
+   first one's clips.
    It also skips two more kinds of clip:
    - **Unsuitable tags.** Before rendering, `autopilot/clipfilter.py` runs the same stock searches and
      drops any clip tagged green screen or chroma key, mockup, covid, coronavirus, pandemic,

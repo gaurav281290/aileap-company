@@ -97,3 +97,51 @@ def bad_clips(video: dict, keys: dict, searcher=None, cache: dict | None = None)
             cache[key] = searcher(q, portrait, keys)
         bad.update(cid for cid, tags in cache[key] if looks_bad(tags))
     return bad
+
+
+# ---- "prefer fresh clips" instead of "never reuse" -------------------------------------------
+# Mirrors studio/scripts/footage.mjs: a clip is a good match for a query when its tags contain
+# at least GOOD of the query's words (ignoring STOP words); the renderer takes the first query
+# with a good match and otherwise falls back to weak or generic clips (the off-topic ones).
+GOOD = 0.66
+STOP = {"a", "an", "the", "of", "on", "in", "and", "with", "for", "to", "at", "close", "up",
+        "from", "near", "while", "daylight", "bright", "sunny"}
+
+
+def relevance(tags: str, query: str) -> float:
+    t = (tags or "").lower()
+    words = [w for w in query.lower().split() if w and w not in STOP]
+    if not words:
+        return 0.0
+    return sum(1 for w in words if w in t or re.sub(r"s$", "", w) in t) / len(words)
+
+
+def recent_to_allow(video: dict, keys: dict, banned: set[str], recent: set[str],
+                    searcher=None, cache: dict | None = None) -> set[str]:
+    """Recently used clips to let back in: for each scene whose own searches find no good,
+    fresh match, the good matches that were only excluded for being recent. Other scenes keep
+    preferring fresh clips."""
+    if not any(keys.values()) or not recent:
+        return set()
+    searcher = searcher or search
+    cache = {} if cache is None else cache
+    portrait = video.get("format") != "long"
+    allow: set[str] = set()
+    for s in video.get("scenes", []):
+        fresh_found, recent_good = False, []
+        for q in s.get("queries", []):
+            key = (q, portrait)
+            if key not in cache:
+                cache[key] = searcher(q, portrait, keys)
+            for cid, tags in cache[key]:
+                if cid in banned or relevance(tags, q) < GOOD:
+                    continue
+                if cid in recent:
+                    recent_good.append(cid)
+                else:
+                    fresh_found = True
+            if fresh_found:
+                break
+        if not fresh_found and recent_good:
+            allow.update(recent_good[:3])  # the renderer picks among its top 3
+    return allow

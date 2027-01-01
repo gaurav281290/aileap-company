@@ -170,7 +170,13 @@ def render_videos(plan_path: Path, root: Path, date: str) -> None:
         bad = clipfilter.bad_clips(now, keys, cache=cache)
         if bad:
             print(f"autopilot: {now['slug']}: skipping {len(bad)} clips with unsuitable tags")
-        set_avoid(now, recent_clips(root, date, skip=plan_path) | same_run | clipfilter.blocked_by_owner() | bad)
+        banned = same_run | clipfilter.blocked_by_owner() | bad
+        recent = recent_clips(root, date, skip=plan_path) - banned
+        # fresh clips are preferred, but a scene with no good fresh match may reuse a good recent one
+        allowed = clipfilter.recent_to_allow(now, keys, banned, recent, cache=cache)
+        if allowed:
+            print(f"autopilot: {now['slug']}: reusing {len(allowed)} recent clips where nothing fresh matched")
+        set_avoid(now, banned | (recent - allowed))
         plan_path.write_text(json.dumps(plan, indent=2, ensure_ascii=False) + "\n")
         r = subprocess.run(["node", str(CODE / "studio/scripts/make_videos.mjs"), str(plan_path), "--only", v["slug"]])
         if r.returncode != 0:
