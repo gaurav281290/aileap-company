@@ -1,6 +1,6 @@
 import React from "react";
 import { Composition } from "remotion";
-import { AiLeapVideo, VideoProps } from "./Video";
+import { AiLeapVideo, END_CARD_SEC, VideoProps } from "./Video";
 
 const sample: VideoProps = {
   aspect: "9:16",
@@ -23,7 +23,7 @@ export const Root: React.FC = () => (
     height={1920}
     durationInFrames={150}
     calculateMetadata={({ props }) => ({
-      durationInFrames: props.durationInFrames,
+      durationInFrames: props.durationInFrames + Math.round(END_CARD_SEC * props.fps), // + end card
       fps: props.fps,
       width: props.aspect === "9:16" ? 1080 : 1920,
       height: props.aspect === "9:16" ? 1920 : 1080,

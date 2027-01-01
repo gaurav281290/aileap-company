@@ -140,7 +140,8 @@ async function makeOne(v, planDir, log) {
     const t = sceneTimes[i];
     const queries = [...(s.queries || []), ...(v.fallbackQueries || []), "person using laptop", "people walking city"];
     let src = null;
-    const clip = kept[i] || await findClip(queries, {
+    // an animated scene (s.visual) is drawn by code and needs no stock clip
+    const clip = s.visual ? null : kept[i] || await findClip(queries, {
       portrait, needSec: t.dur, pexelsKey: CONFIG.pexelsKey, pixabayKey: CONFIG.pixabayKey, coverrKey: CONFIG.coverrKey,
       avoid,
     });
@@ -149,10 +150,10 @@ async function makeOne(v, planDir, log) {
       fs.copyFileSync(clip.file, path.join(job, src));
     }
     s.clip = clip?.id || null; // recorded in plan.json; add to "avoid" to swap it
-    log(`scene ${i + 1}: "${queries[0]}" -> ${clip ? clip.id : "none"}${kept[i] ? " (kept)" : ""}`);
+    log(`scene ${i + 1}: ${s.visual ? `animation "${s.visual.type}"` : `"${queries[0]}" -> ${clip ? clip.id : "none"}${kept[i] ? " (kept)" : ""}`}`);
     const startFrame = Math.round(t.start * FPS);
     const endFrame = i === scenes.length - 1 ? Math.ceil((audioSec + 0.6) * FPS) : Math.round((t.start + t.dur) * FPS);
-    outScenes.push({ src, kind: "video", startFrame, durationInFrames: endFrame - startFrame, keyword: s.keyword || "" });
+    outScenes.push({ src, kind: "video", startFrame, durationInFrames: endFrame - startFrame, keyword: s.keyword || "", visual: s.visual || null });
   }
 
   // 4. render
