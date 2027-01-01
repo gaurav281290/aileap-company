@@ -280,6 +280,19 @@ def check(v: dict, root: Path, probe=probe) -> list[str]:
     return problems
 
 
+def removed_upstream(root: Path, plan: dict, git=subprocess.run) -> set[str]:
+    """Bot-written Shorts whose queue file is no longer on GitHub (the owner tapped Remove while the
+    run was making it). Checked just before the run finishes. If GitHub can't be checked, every
+    bot-written Short is treated as removed: held is safer than published."""
+    news = [v["queue_id"] for v in plan.get("videos", []) if "/000-news-" in v.get("queue_id", "")]
+    if not news:
+        return set()
+    if git(["git", "fetch", "-q", "origin", "main"], cwd=root, capture_output=True).returncode != 0:
+        return set(news)
+    return {q for q in news if git(["git", "cat-file", "-e", f"FETCH_HEAD:autopilot/queue/{q}.json"],
+                                   cwd=root, capture_output=True).returncode != 0}
+
+
 # ---------------------------------------------------------------- run
 def now_bkk() -> dt.datetime:
     return dt.datetime.now(dt.timezone(dt.timedelta(hours=7)))
@@ -320,9 +333,13 @@ def run(root: Path, date: str, hour: str, render: bool = True, queue: Path = QUE
         render_videos(plan_path, root, date)
         plan = json.loads(plan_path.read_text())
 
+    gone = removed_upstream(root, plan)
     passed, held = [], []
     for v in plan["videos"]:
         problems = check(v, root, probe)
+        if v.get("queue_id") in gone:
+            problems.append("removed by the owner while it was being made")
+            v["checked"], v["check_problems"] = False, problems
         (held if problems else passed).append((v, problems))
     plan_path.write_text(json.dumps(plan, indent=2, ensure_ascii=False) + "\n")
 

@@ -66,9 +66,14 @@ TRUSTED = {"techcrunch.com", "theverge.com", "arstechnica.com", "9to5google.com"
            "macrumors.com", "engadget.com", "bleepingcomputer.com", "krebsonsecurity.com", "cnbc.com"}
 
 
+NOT_ARTICLES = re.compile(r"/(forums?|civis|community|comments?|discussion|members?|users?)(/|$)", re.I)
+
+
 def trusted(url: str) -> bool:
-    host = (urlsplit(url).hostname or "").lower().rstrip(".")
-    return any(host == d or host.endswith("." + d) for d in TRUSTED)
+    """Exactly the site or its www. address, and not a forum or comment page."""
+    u = urlsplit(url)
+    host = (u.hostname or "").lower().rstrip(".")
+    return (host in TRUSTED or (host.startswith("www.") and host[4:] in TRUSTED)) and not NOT_ARTICLES.search(u.path or "")
 
 
 def public_address(host: str, port: int, resolve=socket.getaddrinfo) -> str:
@@ -176,13 +181,18 @@ Optionally give 1 to 3 scenes (never scene 1) an animation instead of relying on
 """
 
 
+def _fence(s: str) -> str:
+    return re.sub(r"(?i)</?\s*(article|previous)\b", "", s or "")
+
+
 def build_messages(url: str, title: str, article: str, problems: list[str] | None, previous: str | None) -> list[dict]:
-    first = (f"Article URL: {url}\nHeadline: {title}\n\n<article>\n{article}\n</article>\n\n"
+    # the feed headline is untrusted too: it goes inside the article block, tags stripped
+    first = (f"Article URL: {url}\n\n<article>\nHeadline: {_fence(title)}\n\n{_fence(article)}\n</article>\n\n"
              "Write the Short script JSON.")
     if problems and previous:
         # one fresh request (not an edited conversation): the earlier attempt is quoted as data
         first += ("\n\nA previous attempt is below between <previous> tags. It failed these checks:\n- "
-                  + "\n- ".join(problems) + f"\n<previous>\n{previous[:6000]}\n</previous>\n"
+                  + "\n- ".join(problems) + f"\n<previous>\n{_fence(previous[:6000])}\n</previous>\n"
                   "Write a corrected script JSON that passes every check.")
     return [{"role": "user", "content": first}]
 
@@ -205,13 +215,27 @@ DOTS = str.maketrans({c: "." for c in "\u3002\uff0e\uff61\u2024\u2027\u00b7"})
 LINK = re.compile(r"[a-z][a-z0-9+.-]*://|\bwww\.|(?:[\w-]+\.)+[^\W\d_]{2,}\b", re.I)
 
 
-PHONE = re.compile(r"\+?\d[\d\s().-]{7,}\d")
 HANDLE = re.compile(r"(?<![\w])@\w{2,}")
+ZERO_WIDTH = dict.fromkeys(map(ord, "\u200b\u200c\u200d\u2060\ufeff\u00ad"))
+
+
+def plain(s: str) -> str:
+    """NFKC, no zero-width characters, every dash and odd dot made ASCII."""
+    import unicodedata
+    s = unicodedata.normalize("NFKC", s).translate(ZERO_WIDTH).translate(DOTS)
+    return re.sub(r"[\u2010-\u2015\u2212\ufe58\ufe63\uff0d]", "-", s)
 
 
 def has_link(s: str) -> bool:
-    import unicodedata
-    return bool(LINK.search(unicodedata.normalize("NFKC", s).translate(DOTS)))
+    return bool(LINK.search(plain(s)))
+
+
+def has_phone(s: str) -> bool:
+    """9 or more digits with only separators between them looks like a phone number."""
+    for run in re.findall(r"\+?\d[\d\s().\-/]*\d", plain(s)):
+        if len(re.sub(r"\D", "", run)) >= 9:
+            return True
+    return False
 
 
 def normalize(item: dict, url: str) -> dict:
@@ -256,7 +280,7 @@ def check(item: dict, url: str) -> list[str]:
     fields["description"] = item.get("description", "").rsplit("\nSource: ", 1)[0]
     if any(has_link(s) for s in _strings(fields)):
         p.append("no links or web addresses anywhere in the script")
-    if any(PHONE.search(s) or HANDLE.search(s) for s in _strings(item)):
+    if any(has_phone(s) or HANDLE.search(plain(s)) for s in _strings(item)):
         p.append("no phone numbers or @handles anywhere in the script")
     for i, s in enumerate(item.get("scenes", []), 1):
         if re.search(r"#\w", s.get("text", "")):
