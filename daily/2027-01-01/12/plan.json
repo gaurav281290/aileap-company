@@ -1,0 +1,208 @@
+{
+ "date": "2027-01-01",
+ "made_by": "autopilot",
+ "videos": [
+  {
+   "slug": "short-12-phone-backup",
+   "format": "short",
+   "queue_id": "short/001-phone-backup",
+   "title": "Is your phone backup actually on? Check in 10 seconds",
+   "hook": "Is your phone backed up?",
+   "scenes": [
+    {
+     "text": "If you lost your phone today, would your photos be gone?",
+     "queries": [
+      "woman looking worried at smartphone",
+      "hands holding smartphone"
+     ],
+     "keyword": "PHOTOS GONE?"
+    },
+    {
+     "text": "Open Settings and search for backup.",
+     "queries": [
+      "teenager thumb tapping smartphone screen outdoors",
+      "thumb tapping smartphone screen close up",
+      "teenager using phone on sofa"
+     ],
+     "keyword": "SEARCH BACKUP"
+    },
+    {
+     "text": "On iPhone it's iCloud Backup. On Android, look for Google backup.",
+     "queries": [
+      "young woman holding smartphone at night",
+      "hands holding smartphone close up",
+      "older woman using smartphone"
+     ],
+     "keyword": "ICLOUD OR GOOGLE"
+    },
+    {
+     "text": "Make sure it's switched on.",
+     "queries": [
+      "older man finger tapping phone screen in a cafe",
+      "finger tapping phone screen",
+      "person using phone in cafe"
+     ],
+     "keyword": "SWITCH IT ON"
+    },
+    {
+     "text": "Then check the date of the last backup.",
+     "queries": [
+      "man reading smartphone at home",
+      "man using phone at night"
+     ],
+     "keyword": "LAST BACKUP DATE"
+    },
+    {
+     "text": "If it says weeks ago, plug in, connect to Wi-Fi and back up now.",
+     "queries": [
+      "phone charging on table",
+      "person using phone at home"
+     ],
+     "keyword": "BACK UP NOW"
+    },
+    {
+     "text": "Ten seconds today can save years of memories.",
+     "queries": [
+      "woman looking at photos on phone on a sofa",
+      "family looking at photos on phone",
+      "woman texting on phone outdoors"
+     ],
+     "keyword": "SAVE MEMORIES"
+    },
+    {
+     "text": "Follow for one quick tech tip every day.",
+     "queries": [
+      "man smiling at smartphone in a park",
+      "person smiling at smartphone",
+      "man scrolling phone on train"
+     ],
+     "keyword": "FOLLOW"
+    }
+   ],
+   "description": "Check that your phone backup is on and recent: Settings > search 'backup'. iPhone: iCloud Backup. Android: Google backup (menu names vary by phone). #Shorts #TechTips #Backup",
+   "tags": [
+    "phone backup",
+    "iCloud backup",
+    "Google backup",
+    "tech tips",
+    "smartphone tips"
+   ],
+   "hold": true
+  },
+  {
+   "slug": "long-12-how-chatbots-work",
+   "format": "long",
+   "queue_id": "long/001-how-chatbots-work",
+   "title": "How AI Chatbots Actually Work (and Why They Get Things Wrong)",
+   "hook": "How chatbots really work",
+   "scenes": [
+    {
+     "text": "AI chatbots can write emails, explain homework and plan trips. But how do they actually work?",
+     "queries": [
+      "person typing on laptop",
+      "person using laptop at desk"
+     ],
+     "keyword": "HOW DO THEY WORK?"
+    },
+    {
+     "text": "At their core, they are prediction machines.",
+     "queries": [
+      "laptop screen close up",
+      "woman working on laptop in cafe"
+     ],
+     "keyword": "PREDICTION MACHINES"
+    },
+    {
+     "text": "They were trained on huge amounts of text to guess which word comes next.",
+     "queries": [
+      "library books shelves",
+      "person using phone at home"
+     ],
+     "keyword": "GUESS THE NEXT WORD"
+    },
+    {
+     "text": "Your question becomes the start of a passage, and the model keeps writing.",
+     "queries": [
+      "hands typing on laptop",
+      "man on laptop at kitchen table"
+     ],
+     "keyword": "KEEPS WRITING"
+    },
+    {
+     "text": "Because it learned patterns from so much writing, the answers sound fluent and confident.",
+     "queries": [
+      "woman reading on laptop at kitchen table",
+      "hands typing on keyboard"
+     ],
+     "keyword": "FLUENT"
+    },
+    {
+     "text": "But sounding right and being right are different things.",
+     "queries": [
+      "man looking confused at laptop",
+      "student studying with laptop"
+     ],
+     "keyword": "SOUNDING RIGHT"
+    },
+    {
+     "text": "When a model doesn't know, it can still produce a likely-sounding answer. That's called a hallucination.",
+     "queries": [
+      "laptop screen warning dark room",
+      "older man using computer"
+     ],
+     "keyword": "HALLUCINATION"
+    },
+    {
+     "text": "Many chatbots can now search the web, which helps, but they can still misread what they find.",
+     "queries": [
+      "person browsing internet on laptop",
+      "people working in office"
+     ],
+     "keyword": "WEB SEARCH HELPS"
+    },
+    {
+     "text": "So use them for drafts, ideas and explanations.",
+     "queries": [
+      "person writing notes at desk",
+      "laptop on desk by window"
+     ],
+     "keyword": "DRAFTS AND IDEAS"
+    },
+    {
+     "text": "And check facts, numbers and quotes before you rely on them.",
+     "queries": [
+      "man reviewing documents beside laptop at desk",
+      "person using laptop at desk"
+     ],
+     "keyword": "CHECK FACTS"
+    },
+    {
+     "text": "Keep private details like passwords and ID numbers out of your chats.",
+     "queries": [
+      "typing on laptop keyboard close up",
+      "woman working on laptop in cafe"
+     ],
+     "keyword": "KEEP IT PRIVATE"
+    },
+    {
+     "text": "Follow AiLeap for simple explanations of the tech changing everyday life.",
+     "queries": [
+      "person smiling at laptop",
+      "man on laptop at kitchen table"
+     ],
+     "keyword": "FOLLOW AILEAP"
+    }
+   ],
+   "description": "A plain-English look at how AI chatbots work: they predict likely next words from patterns in training text, which is why they can sound confident and still be wrong. Use them for drafts and check facts. #AI #ChatGPT #TechExplained",
+   "tags": [
+    "how AI works",
+    "AI chatbot",
+    "large language model",
+    "AI hallucination",
+    "ChatGPT explained",
+    "tech explained"
+   ],
+   "hold": true
+  }
+ ]
+}

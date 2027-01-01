@@ -307,3 +307,4 @@ Append-only. One row per job. Newest at the bottom.
 | 05:55 | 2027-01-01 05 production | render | producer | done: both rendered and checked (8.8/8.8 MB; voice 42.0/58.5 s), 0 weak frames; 1 re-render round each; Manager viewed both sheets | daily/2027-01-01/05/videos/ |
 | 05:55 | 2027-01-01 05 production | run check | growth | done: no metrics, no double-down; YouTube NOT_SIGNED_IN; 9 released items with no X record can still go out, six expire today | company/published/ |
 | 05:55 | 2027-01-01 05 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-31/ |
+| 12:09 | 2027-01-01 12 production | pick scripts | autopilot | done: short/001-phone-backup, long/001-how-chatbots-work | daily/2027-01-01/12/plan.json |
