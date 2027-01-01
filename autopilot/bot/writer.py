@@ -233,9 +233,18 @@ def has_link(s: str) -> bool:
     return bool(LINK.search(plain(s)))
 
 
+# Scripts are English: only printable ASCII and a few typographic marks are allowed, so no
+# invisible, lookalike or other unusual character can hide a link, number or handle.
+ORDINARY = re.compile(r"[\n -~\u2018\u2019\u201c\u201d\u2013\u2014\u2026\u00b0\u00a3\u20ac\u00a5\u00e9\u00b7]*")
+
+
+def ordinary(s: str) -> bool:
+    return bool(ORDINARY.fullmatch(s))
+
+
 def has_phone(s: str) -> bool:
     """9 or more digits with only separators between them looks like a phone number."""
-    for run in re.findall(r"\d(?:[^\w]{0,3}\d)*", plain(s)):  # digits with short runs of any separators
+    for run in re.findall(r"\d(?:[\W_]*\d)*", plain(s)):  # digits with any separators between them
         if len(re.sub(r"\D", "", run)) >= 9:
             return True
     return False
@@ -283,6 +292,8 @@ def check(item: dict, url: str) -> list[str]:
     fields["description"] = item.get("description", "").rsplit("\nSource: ", 1)[0]
     if any(has_link(s) for s in _strings(fields)):
         p.append("no links or web addresses anywhere in the script")
+    if not all(ordinary(s) for s in _strings(item)):
+        p.append("only plain English letters, numbers and punctuation are allowed")
     if any(has_phone(s) or HANDLE.search(plain(s)) for s in _strings(item)):
         p.append("no phone numbers or @handles anywhere in the script")
     for i, s in enumerate(item.get("scenes", []), 1):

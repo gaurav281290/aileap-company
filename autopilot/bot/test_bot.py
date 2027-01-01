@@ -375,3 +375,13 @@ def test_phone_numbers_hidden_with_invisible_or_odd_separators_are_caught():
         assert W.has_phone(s), repr(s)
     for s in ["It costs $25,500 in 2027.", "Version 3.5 came out in 2026.", "About 1,000,000 people."]:
         assert not W.has_phone(s), s
+
+
+def test_unusual_characters_rejected_and_wide_phone_separators_caught():
+    for ch in ["\u034f", "\U000e0100", "\u3164", "\u200b", "\u0430"]:  # invisible or lookalike
+        d = json.loads(json.dumps(GOOD))
+        d["scenes"][2]["text"] = f"Visit evil{ch}.com today"
+        assert any("plain English" in x for x in W.check(W.normalize(d, URL), URL)), repr(ch)
+    for s in ["(555) - 010 - 9999", "555    010    9999", "555_010_9999"]:
+        assert W.has_phone(s), s
+    assert W.ordinary("It’s “new” — about 25°C, €5 … café") and not W.ordinary("hi\u200bthere")
