@@ -38,17 +38,11 @@ jobs:
         run: |
           echo "RUN_DATE=$(TZ=Asia/Bangkok date +%F)" >> "$GITHUB_ENV"
           echo "RUN_HOUR=$(TZ=Asia/Bangkok date +%H)" >> "$GITHUB_ENV"
-      - name: Owner replies from Telegram (e.g. "resume youtube" after a sign-in)
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python3 company/tools/proposals.py apply || true
-      - name: Fresh topic ideas (news feeds -> company/ideas + Telegram)
+      # Telegram replies and the ideas-with-buttons message belong to the bot on the publisher machine
+      # (autopilot/bot); only one reader of the bot's messages may exist.
+      - name: Fresh topic ideas (news feeds -> company/ideas)
         continue-on-error: true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python3 autopilot/topics.py "$RUN_DATE"
+        run: python3 autopilot/topics.py "$RUN_DATE" --no-send
       - name: Autopilot (queue -> render -> checks)
         id: autopilot
         timeout-minutes: 25
