@@ -311,3 +311,6 @@ Append-only. One row per job. Newest at the bottom.
 | 12:16 | 2027-01-01 12 production | pick scripts | autopilot | done: short/001-phone-backup, long/001-how-chatbots-work | daily/2027-01-01/12/plan.json |
 | 12:25 | 2027-01-01 12 production | render + check short | autopilot | passed (31.4 s) | daily/2027-01-01/12/videos/ |
 | 12:25 | 2027-01-01 12 production | render + check long | autopilot | passed (65.5 s) | daily/2027-01-01/12/videos/ |
+| 13:03 | 2027-01-01 13 production | pick scripts | autopilot | done: short/002-authenticator-app, long/002-compound-interest | daily/2027-01-01/13/plan.json |
+| 13:13 | 2027-01-01 13 production | render + check short | autopilot | passed (34.6 s) | daily/2027-01-01/13/videos/ |
+| 13:13 | 2027-01-01 13 production | render + check long | autopilot | passed (58.8 s) | daily/2027-01-01/13/videos/ |
