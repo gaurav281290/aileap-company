@@ -85,6 +85,11 @@ sources or subjects, edit `autopilot/feeds.json`. To try it without sending anyt
 python3 autopilot/topics.py 2026-12-25 --no-send
 ```
 
+## End card
+Every video ends with a 3-second AiLeap card: Like, Share and Subscribe buttons, with the Subscribe
+button animated as if clicked. It is drawn in `studio/src/Video.tsx` (`EndCard`). It was installed
+with `bash autopilot/install_end_card.sh`, from the copies in `autopilot/studio_patch/`.
+
 ## Blocking a bad clip
 If a video shows a clip you don't like, open that run's `daily/<date>/<hour>/plan.json` and find the
 scene's `"clip"` (for example `pixabay-88686`). Add it to `autopilot/blocked_clips.json` with a short
