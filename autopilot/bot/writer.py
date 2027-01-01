@@ -10,12 +10,16 @@ Needs ANTHROPIC_API_KEY in the environment (never logged).
 from __future__ import annotations
 
 import html
+import http.client
+import ipaddress
+import socket
 import json
 import re
 import sys
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlsplit
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
@@ -55,9 +59,62 @@ class _Text(HTMLParser):
                 self.parts.append(t)
 
 
+PORTS = {80, 443}
+
+
+def public_address(host: str, port: int, resolve=socket.getaddrinfo) -> str:
+    """One public IP for host, or ValueError. Only ports 80 and 443."""
+    if port not in PORTS:
+        raise ValueError("blocked port")
+    addrs = [info[4][0].split("%")[0] for info in resolve(host, port, proto=socket.IPPROTO_TCP)]
+    if not addrs or not all(ipaddress.ip_address(a).is_global for a in addrs):
+        raise ValueError("blocked address")
+    return addrs[0]
+
+
+def check_public(url: str, resolve=socket.getaddrinfo) -> None:
+    """Refuse anything but http(s) to public internet addresses: article links come from outside
+    feeds, and the publisher machine also runs other sites and services on private addresses."""
+    u = urlsplit(url)
+    if u.scheme not in ("http", "https") or not u.hostname or u.username or u.password:
+        raise ValueError("blocked URL")
+    public_address(u.hostname, u.port or (443 if u.scheme == "https" else 80), resolve)
+
+
+# Connect to the very address that was checked (no second DNS lookup that could point elsewhere).
+class _PinnedHTTP(http.client.HTTPConnection):
+    def connect(self):
+        self.sock = socket.create_connection((public_address(self.host, self.port), self.port), self.timeout)
+
+
+class _PinnedHTTPS(http.client.HTTPSConnection):
+    def connect(self):
+        sock = socket.create_connection((public_address(self.host, self.port), self.port), self.timeout)
+        self.sock = self._context.wrap_socket(sock, server_hostname=self.host)
+
+
+class _PinnedHTTPHandler(urllib.request.HTTPHandler):
+    def http_open(self, req):
+        return self.do_open(_PinnedHTTP, req)
+
+
+class _PinnedHTTPSHandler(urllib.request.HTTPSHandler):
+    def https_open(self, req):
+        return self.do_open(_PinnedHTTPS, req, context=self._context)
+
+
+class _CheckedRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        check_public(newurl)  # every redirect hop must be public too
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def fetch_article(url: str) -> str:
+    check_public(url)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; article-reader/1.0)"})
-    with urllib.request.urlopen(req, timeout=25) as r:
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}), _PinnedHTTPHandler,
+                                         _PinnedHTTPSHandler, _CheckedRedirect)
+    with opener.open(req, timeout=25) as r:
         raw = r.read(2_500_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
     p = _Text()
     p.feed(raw)
@@ -80,7 +137,7 @@ Reply with ONLY one JSON object, no other text:
 {
  "title": "<= 70 characters, clear and specific, no clickbait lies",
  "hook": "<= 40 characters shown on screen at the start",
- "description": "1-2 plain sentences, then 'Source: <the article URL>', then 3-4 hashtags including #Shorts",
+ "description": "1-2 plain sentences, then 3-4 hashtags including #Shorts (no links: the source is added for you)",
  "tags": ["5 to 8 short tags"],
  "scenes": [
   {"text": "1-2 short spoken sentences", "keyword": "1-3 WORDS", "queries": ["stock video search", "broader search"]}
@@ -128,9 +185,38 @@ def parse_json(text: str) -> dict | None:
     return d if isinstance(d, dict) else None
 
 
+FIELDS = ("title", "hook", "description", "tags", "scenes")
+SCENE_FIELDS = ("text", "keyword", "queries", "visual")
+LINK = re.compile(r"https?://|www\.|\b[a-z0-9-]+\.(com|net|org|io|co|ly|me|app|xyz)\b", re.I)
+
+
+def normalize(item: dict, url: str) -> dict:
+    """Keep only known fields, and build the 'Source:' line in code (any URL the model wrote in
+    the description is removed first)."""
+    out = {k: item[k] for k in FIELDS if k in item}
+    out["scenes"] = [{k: s[k] for k in SCENE_FIELDS if k in s} for s in item.get("scenes", []) if isinstance(s, dict)]
+    desc = re.sub(r"(?i)\bsource:\s*", "", LINK_URL.sub("", str(out.get("description", "")))).strip()
+    out["description"] = f"{desc}\nSource: {url}".strip()
+    out["format"] = "short"
+    return out
+
+
+LINK_URL = re.compile(r"\S*https?://\S+|\S*www\.\S+", re.I)
+
+
+def _strings(x):
+    if isinstance(x, str):
+        yield x
+    elif isinstance(x, dict):
+        for v in x.values():
+            yield from _strings(v)
+    elif isinstance(x, list):
+        for v in x:
+            yield from _strings(v)
+
+
 def check(item: dict, url: str) -> list[str]:
-    """The autopilot's queue checks, plus the news-specific ones."""
-    item["format"] = "short"
+    """The autopilot's queue checks, plus the news-specific ones. item must be normalize()d."""
     p = ap.validate(item, "short")
     words = sum(len((s.get("text") or "").split()) for s in item.get("scenes", []))
     if not WORDS[0] <= words <= WORDS[1]:
@@ -139,11 +225,16 @@ def check(item: dict, url: str) -> list[str]:
         p.append("title over 70 characters")
     if item.get("scenes") and "visual" in item["scenes"][0]:
         p.append("scene 1 must not have a visual")
-    if url not in item.get("description", ""):
-        p.append("description must contain 'Source: " + url + "'")
+    if not item.get("description", "").endswith(f"Source: {url}"):
+        p.append("description must end with the source line")
+    # no links anywhere except the one source line the code added
+    fields = {k: v for k, v in item.items() if k != "description"}
+    fields["description"] = item.get("description", "").rsplit("\nSource: ", 1)[0]
+    if any(LINK.search(s) for s in _strings(fields)):
+        p.append("no links or web addresses anywhere in the script")
     for i, s in enumerate(item.get("scenes", []), 1):
-        if re.search(r"https?://|#\w", s.get("text", "")):
-            p.append(f"scene {i} spoken text contains a URL or hashtag")
+        if re.search(r"#\w", s.get("text", "")):
+            p.append(f"scene {i} spoken text contains a hashtag")
     return p
 
 
@@ -187,9 +278,9 @@ def write_script(url: str, title: str, client=None, fetch=fetch_article) -> dict
             continue
         if "skip" in d:
             return {"skip": str(d["skip"])[:200]}
+        d = normalize(d, url)
         problems = check(d, url)
         if not problems:
-            d["source_url"] = url
             return {"ok": d}
         previous = text
     return {"error": "script failed the checks twice: " + "; ".join(problems or [])[:300]}

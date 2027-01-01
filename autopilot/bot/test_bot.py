@@ -52,7 +52,7 @@ def test_writer_accepts_a_valid_script_and_calls_the_api_correctly():
 
 
 def test_writer_retries_once_with_the_problems_then_gives_up():
-    bad = dict(GOOD, description="no source here")
+    bad = dict(GOOD, hook="see www.evil.example")
     c = FakeClient([(json.dumps(bad), "end_turn"), (json.dumps(GOOD), "end_turn")])
     assert "ok" in W.write_script(URL, "H", client=c, fetch=lambda u: ARTICLE)
     retry = c.calls[1]["messages"]
@@ -74,8 +74,30 @@ def test_writer_rejects_visual_on_scene_one_and_urls_in_speech():
     d = json.loads(json.dumps(GOOD))
     d["scenes"][0]["visual"] = {"type": "icon", "name": "lock"}
     d["scenes"][1]["text"] += " See https://x.example"
-    p = W.check(d, URL)
-    assert any("scene 1" in x for x in p) and any("URL" in x for x in p)
+    p = W.check(W.normalize(d, URL), URL)
+    assert any("scene 1" in x for x in p) and any("links" in x for x in p)
+    d = json.loads(json.dumps(GOOD))
+    d["scenes"][3]["visual"]["items"][0] = "evil.com"
+    assert any("links" in x for x in W.check(W.normalize(d, URL), URL))
+
+
+def test_source_line_is_built_by_code_and_unknown_fields_dropped():
+    d = dict(json.loads(json.dumps(GOOD)), description="Great news https://evil.example/x Source: https://evil.example", extra="x")
+    n = W.normalize(d, URL)
+    assert "evil" not in n["description"] and n["description"].endswith(f"Source: {URL}") and "extra" not in n
+    assert W.check(n, URL) == []
+
+
+def test_draft_message_shows_every_published_field_and_splits_not_cuts():
+    item = W.normalize(json.loads(json.dumps(GOOD)), URL)
+    parts = B.draft_text(item, {"title": "Story", "link": URL})
+    text = "\n".join(parts)
+    for s in [item["hook"], item["description"], *item["tags"], *(x["text"] for x in item["scenes"]),
+              *(x["keyword"] for x in item["scenes"]), "Hide previews"]:
+        assert s in text
+    long = dict(item, description="zq " * 2000)
+    parts = B.draft_text(long, {"title": "Story", "link": URL}, limit=500)
+    assert all(len(p) <= 500 for p in parts) and "".join(parts).count("zq") == 2000
 
 
 def test_article_text_extraction_skips_scripts():
@@ -85,12 +107,13 @@ def test_article_text_extraction_skips_scripts():
         def __enter__(self): return self
         def __exit__(self, *a): pass
     import urllib.request
-    orig = urllib.request.urlopen
-    urllib.request.urlopen = lambda *a, **k: R()
+    orig_open, orig_check = urllib.request.OpenerDirector.open, W.check_public
+    urllib.request.OpenerDirector.open = lambda self, *a, **k: R()
+    W.check_public = lambda url, resolve=None: None
     try:
         t = W.fetch_article("https://x.example")
     finally:
-        urllib.request.urlopen = orig
+        urllib.request.OpenerDirector.open, W.check_public = orig_open, orig_check
     assert "Hello & welcome" in t and "evil" not in t and "menu" not in t
 
 
@@ -152,7 +175,7 @@ def test_full_flow_idea_write_approve_queues_and_pushes(repo, tmp_path, monkeypa
     assert b.jobs.get_nowait() == "i1"
     b.write_one("i1")
     text, buttons = tg.sent[-1]
-    assert "Draft Short" in text and "[animation: steps]" in text and URL in text
+    assert "Draft Short" in text and "animation:" in text and "Hide previews" in text and URL in text
     did = buttons[0][0][1].split(":")[1]
     b.handle(cb(f"a:{did}"))
     assert any("Queued" in t for t, _ in tg.sent)
@@ -219,3 +242,26 @@ def test_state_survives_restart_and_old_entries_are_pruned(repo, tmp_path):
     b.save()
     b2, _ = make_bot(repo, tmp_path)
     assert b2.state["offset"] == 77 and "i1" not in b2.state["ideas"]
+
+
+def test_only_public_addresses_are_opened():
+    fake = lambda ip: (lambda host, port, proto=0: [(2, 1, 6, "", (ip, port))])
+    W.check_public("https://news.example/a", resolve=fake("93.184.216.34"))  # public: fine
+    for ip in ("127.0.0.1", "10.0.0.5", "192.168.1.2", "169.254.169.254", "::1", "100.64.0.1"):
+        with pytest.raises(ValueError):
+            W.check_public("https://news.example/a", resolve=fake(ip))
+    for url in ("file:///etc/passwd", "ftp://x.example/", "https://user:pw@x.example/", "http:///nohost"):
+        with pytest.raises(ValueError):
+            W.check_public(url, resolve=fake("93.184.216.34"))
+    # a redirect to a private address is refused too
+    import urllib.request
+    h = W._CheckedRedirect()
+    orig = W.check_public
+    W.check_public = lambda url, resolve=None: orig(url, resolve=fake("127.0.0.1"))
+    try:
+        with pytest.raises(ValueError):
+            h.redirect_request(urllib.request.Request("https://news.example/a"), None, 302, "", {}, "http://localhost/admin")
+    finally:
+        W.check_public = orig
+    # blocked links become a skipped draft, not an error
+    assert "skip" in W.write_script("http://127.0.0.1/x", "H", client=FakeClient([]))

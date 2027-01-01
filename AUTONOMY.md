@@ -142,7 +142,10 @@ The bot is the only reader of the bot's Telegram messages, so the GitHub runs do
   `/opt/aileap-publisher/bot-repo`, state in `/opt/aileap-publisher/work/bot-state.json`, key in
   `/etc/aileap/bot.env` (readable by root only). Logs: `ssh root@<publisher> journalctl -u aileap-bot -n 50`.
 - **Stop it:** `ssh root@<publisher> systemctl disable --now aileap-bot`. The autopilot keeps using the queue.
-- **Install or update:** `ssh root@<publisher> bash /opt/aileap-publisher/repo/autopilot/bot/install_on_publisher.sh`.
+- **Install or update** (from this folder on your Mac):
+  ```bash
+  ssh root@<publisher> 'bash -s' < autopilot/bot/install_on_publisher.sh
+  ```
 - **Change the key:** run this in your own Terminal (it asks for the key without showing it):
   ```bash
   ssh -t root@<publisher> 'read -rsp "Anthropic API key: " k; echo; umask 077; printf "ANTHROPIC_API_KEY=%s\n" "$k" > /etc/aileap/bot.env; systemctl restart aileap-bot'

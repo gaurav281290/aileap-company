@@ -98,6 +98,36 @@ def slugify(title: str) -> str:
     return s[:24].strip("-") or "story"
 
 
+def draft_text(item: dict, idea: dict, limit: int = 3800) -> list[str]:
+    """Everything that gets published (title, on-screen hook, description, tags, spoken lines,
+    on-screen words, animation text), split into messages of at most `limit` characters."""
+    lines = [f"📝 Draft Short: {item['title']}", f"(from: {idea['title']})", "",
+             f"On screen at the start: {item.get('hook', '')}", "", "Spoken lines:"]
+    for n, s in enumerate(item["scenes"], 1):
+        extra = [f"on screen: {s['keyword']}"] if s.get("keyword") else []
+        if s.get("visual"):
+            extra.append("animation: " + json.dumps(s["visual"], ensure_ascii=False))
+        lines.append(f"{n}. {s['text']}" + (f"  [{' | '.join(extra)}]" if extra else ""))
+    lines += ["", "YouTube description:", item.get("description", ""), "",
+              "Tags: " + ", ".join(item.get("tags", [])), "",
+              f"Source: {idea['link']}", "Check the facts against the source before approving."]
+    parts, cur = [], ""
+    for line in lines:
+        line += "\n"
+        while line:
+            room = limit - len(cur)
+            if len(line) <= room:  # fits: add it
+                cur, line = cur + line, ""
+            elif len(line) <= limit and cur:  # fits in a fresh message: start one
+                parts.append(cur)
+                cur = ""
+            else:  # longer than a whole message: split it, never cut it
+                parts.append(cur + line[:room])
+                cur, line = "", line[room:]
+    parts.append(cur)
+    return [x.rstrip() for x in parts if x.strip()]
+
+
 # ------------------------------------------------------------------ the bot
 class Bot:
     def __init__(self, tg: Telegram, repo: Path, state_path: Path, write=writer.write_script,
@@ -185,12 +215,10 @@ class Bot:
         with self.lock:
             self.state["drafts"][did] = {"item": item, "idea": iid, "status": "pending", "at": self.now().isoformat()}
         self.save()
-        body = [f"📝 Draft Short: {item['title']}", f"(from: {idea['title']})", ""]
-        for n, s in enumerate(item["scenes"], 1):
-            anim = f"  [animation: {s['visual']['type']}]" if s.get("visual") else ""
-            body.append(f"{n}. {s['text']}{anim}")
-        body += ["", f"Source: {idea['link']}", "Check the facts against the source before approving."]
-        self.tg.send("\n".join(body), [[("✅ Approve", f"a:{did}"), ("🔁 Rewrite", f"x:{did}"), ("❌ Skip", f"r:{did}")]])
+        parts = draft_text(item, idea)
+        for part in parts[:-1]:
+            self.tg.send(part)
+        self.tg.send(parts[-1], [[("✅ Approve", f"a:{did}"), ("🔁 Rewrite", f"x:{did}"), ("❌ Skip", f"r:{did}")]])
 
     # -- approving
     def approve(self, did: str) -> str:
