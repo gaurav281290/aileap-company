@@ -180,7 +180,7 @@ def test_render_avoids_recent_and_same_run_clips(root, monkeypatch):
     monkeypatch.setattr(ap.subprocess, "run", fake_node)
     ap.render_videos(pp, root, "2027-01-06")
     (first, a1), (second, a2) = seen
-    assert a1 == {"pixabay-1", "pixabay-2"}
+    assert {"pixabay-1", "pixabay-2"} <= a1 and f"{first}-0" not in a1
     assert {"pixabay-1", "pixabay-2"} <= a2 and f"{first}-0" in a2  # second video skips the first's clips
     assert all("avoid" not in s for s in json.loads(pp.read_text())["videos"][0]["scenes"][1:])
 

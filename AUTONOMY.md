@@ -24,7 +24,13 @@ after the switch-over. They only run if someone starts them by hand.
 2. **Render.** This is the existing `studio/scripts/make_videos.mjs`: Kokoro voice, whisper timings,
    Pexels/Pixabay/Coverr clips and Remotion. To keep the videos from looking alike, it skips every stock
    clip used in any video in the last 7 days, and the day's second video skips the first one's clips.
-   The list is written as `"avoid"` on the first scene in `plan.json`. The videos render one at a time.
+   It also skips two more kinds of clip:
+   - **Unsuitable tags.** Before rendering, `autopilot/clipfilter.py` runs the same stock searches and
+     drops any clip tagged green screen or chroma key, mockup, covid, coronavirus, pandemic,
+     quarantine, face mask, blurred, blurry or out of focus.
+   - **Your never-use list.** Any clip in `autopilot/blocked_clips.json`.
+
+   All of these go into an `"avoid"` list on the first scene in `plan.json`. The videos render one at a time.
 3. **Check by rules, not by eye.** A video passes when it rendered, is 0.5–9.5 MB, is the right
    length (Short 15–59 s, long 30–600 s), has sound and picture, and found a stock clip for every
    scene. A video that fails is **held** (never published). The other video still goes out.
@@ -76,6 +82,13 @@ sources or subjects, edit `autopilot/feeds.json`. To try it without sending anyt
 ```bash
 python3 autopilot/topics.py 2026-12-25 --no-send
 ```
+
+## Blocking a bad clip
+If a video shows a clip you don't like, open that run's `daily/<date>/<hour>/plan.json` and find the
+scene's `"clip"` (for example `pixabay-88686`). Add it to `autopilot/blocked_clips.json` with a short
+reason, then commit and push. It will never be used again. To block a whole kind of footage, add a
+word to `BAD_TAGS` in `autopilot/clipfilter.py`. The rules still can't see a clip that is just a poor
+match, so it's worth looking at the contact sheets (`videos/*-sheet.jpg`) before you switch publishing on.
 
 ## How to check on it
 - **Telegram**: the topic ideas each morning, then one message after every run (what passed or was held, and how many days the queue has left).

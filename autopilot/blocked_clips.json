@@ -1,0 +1,11 @@
+{
+ "about": "Stock clips the autopilot must never use. Add a clip id (shown per scene as \"clip\" in daily/<date>/<hour>/plan.json) with a short reason.",
+ "clips": {
+  "pixabay-88686": "green screen phone (2027-01-01 12 Short, scene 2)",
+  "coverr-71TgHjtXAc": "blurry, nothing recognisable (2027-01-01 12 Short, scene 3)",
+  "pixabay-11317": "tablet game, off topic (2027-01-01 12 Short, scene 4)",
+  "coverr-utgWin19Gk": "phone showing an old coronavirus headline (2027-01-01 12 Short, scene 5)",
+  "pixabay-8501": "blurry hand (2027-01-01 12 Short, scene 6)",
+  "pixabay-170068": "blank brown wall (2027-01-01 12 long, scene 10)"
+ }
+}

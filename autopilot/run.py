@@ -27,6 +27,8 @@ import sys
 from pathlib import Path
 
 CODE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import clipfilter  # noqa: E402
 QUEUE = Path(__file__).resolve().parent / "queue"
 FORMATS = ("short", "long")
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,50}$")
@@ -141,7 +143,10 @@ def set_avoid(v: dict, clips: set[str]) -> None:
 
 
 def render_videos(plan_path: Path, root: Path, date: str) -> None:
-    """Render the videos one at a time, so the second never reuses the first one's clips."""
+    """Render the videos one at a time, so the second never reuses the first one's clips.
+    Also skipped: clips on the owner's never-use list and clips with unsuitable tags."""
+    keys = {k: os.environ.get(f"{k.upper()}_KEY", "") for k in ("pexels", "coverr", "pixabay")}
+    cache: dict = {}
     plan = json.loads(plan_path.read_text())
     for v in plan["videos"]:
         if v.get("status") in ("rendered", "uploaded"):
@@ -149,7 +154,10 @@ def render_videos(plan_path: Path, root: Path, date: str) -> None:
         plan = json.loads(plan_path.read_text())
         now = next(x for x in plan["videos"] if x["slug"] == v["slug"])
         same_run = {s["clip"] for x in plan["videos"] if x is not now for s in x["scenes"] if s.get("clip")}
-        set_avoid(now, recent_clips(root, date, skip=plan_path) | same_run)
+        bad = clipfilter.bad_clips(now, keys, cache=cache)
+        if bad:
+            print(f"autopilot: {now['slug']}: skipping {len(bad)} clips with unsuitable tags")
+        set_avoid(now, recent_clips(root, date, skip=plan_path) | same_run | clipfilter.blocked_by_owner() | bad)
         plan_path.write_text(json.dumps(plan, indent=2, ensure_ascii=False) + "\n")
         r = subprocess.run(["node", str(CODE / "studio/scripts/make_videos.mjs"), str(plan_path), "--only", v["slug"]])
         if r.returncode != 0:
