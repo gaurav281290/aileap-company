@@ -308,3 +308,6 @@ Append-only. One row per job. Newest at the bottom.
 | 05:55 | 2027-01-01 05 production | run check | growth | done: no metrics, no double-down; YouTube NOT_SIGNED_IN; 9 released items with no X record can still go out, six expire today | company/published/ |
 | 05:55 | 2027-01-01 05 production | cut-short run check | manager | done: no run in last 24 h cut short | daily/2026-12-31/ |
 | 12:09 | 2027-01-01 12 production | pick scripts | autopilot | done: short/001-phone-backup, long/001-how-chatbots-work | daily/2027-01-01/12/plan.json |
+| 12:16 | 2027-01-01 12 production | pick scripts | autopilot | done: short/001-phone-backup, long/001-how-chatbots-work | daily/2027-01-01/12/plan.json |
+| 12:25 | 2027-01-01 12 production | render + check short | autopilot | passed (31.4 s) | daily/2027-01-01/12/videos/ |
+| 12:25 | 2027-01-01 12 production | render + check long | autopilot | passed (65.5 s) | daily/2027-01-01/12/videos/ |
