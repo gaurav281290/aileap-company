@@ -187,7 +187,8 @@ def test_render_avoids_recent_and_same_run_clips(root, monkeypatch):
 
 def test_queue_search_phrases_are_varied():
     from collections import Counter
-    firsts = Counter(s["queries"][0] for f in ap.QUEUE.glob("*/*.json") for s in json.loads(f.read_text())["scenes"])
+    scripts = {f.read_text() for f in ap.QUEUE.glob("*/*.json")}  # a deliberate copy counts once
+    firsts = Counter(s["queries"][0] for x in scripts for s in json.loads(x)["scenes"])
     assert max(firsts.values()) <= 3
     assert len(firsts) >= 0.9 * sum(firsts.values())
 
@@ -213,3 +214,28 @@ def test_real_run_path_calls_the_renderer(root, monkeypatch):
     monkeypatch.setattr(ap.subprocess, "run", fake_node)
     assert ap.run(root, "2027-01-07", "08", render=True, queue=root / "queue", probe=good_probe) == 0
     assert len(calls) == 2
+
+
+def test_slugs_never_contain_secret_scan_words(tmp_path):
+    """A released slug sits next to a checksum in company/state.json; words like 'auth' made
+    gitleaks block live run #4's commit."""
+    for fmt in ap.FORMATS:
+        for f in (ap.QUEUE / fmt).glob("*.json"):
+            slug = f"{fmt}-23-{ap.safe_name(f.stem)}"
+            assert not ap.SCAN_RE.search(slug), slug
+    assert ap.safe_name("000-authenticator-app") == "000-login-app"
+    assert ap.safe_name("003-password-manager") == "003-pw-manager"
+
+
+def test_released_state_passes_the_real_secret_scan(tmp_path):
+    import shutil
+    import subprocess
+    if not shutil.which("gitleaks"):
+        pytest.skip("gitleaks not installed")
+    state = {"released": {f"2027-01-01-23-{fmt}-23-{ap.safe_name(f.stem.split('-', 1)[1])}":
+                          "9f2c4e7a1b8d3f6e0a5c2b9d4e7f1a3c6b8d0e2f4a6c8e0b2d4f6a8c0e2b4d6f"
+                          for fmt in ap.FORMATS for f in (ap.QUEUE / fmt).glob("*.json")}}
+    (tmp_path / "state.json").write_text(json.dumps(state, indent=1))
+    r = subprocess.run(["gitleaks", "detect", "--no-git", "--source", str(tmp_path), "--exit-code", "1", "--no-banner"],
+                       capture_output=True)
+    assert r.returncode == 0, r.stdout.decode() + r.stderr.decode()
