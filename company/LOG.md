@@ -319,3 +319,5 @@ Append-only. One row per job. Newest at the bottom.
 | 00:27 | 2027-01-02 00 production | render + check long | autopilot | passed (58.6 s) | daily/2027-01-02/00/videos/ |
 | 08:05 | 2027-01-02 08 production | pick scripts | autopilot | done: short/000-news-20270102-024822-apple-vs-openai-the-figh | daily/2027-01-02/08/plan.json |
 | 08:09 | 2027-01-02 08 production | render + check short | autopilot | passed (46.2 s) | daily/2027-01-02/08/videos/ |
+| 15:47 | 2027-01-02 15 production | pick scripts | autopilot | done: short/000-news-20270102-024837-newer-claude-ai-more-wil | daily/2027-01-02/15/plan.json |
+| 15:51 | 2027-01-02 15 production | render + check short | autopilot | passed (45.5 s) | daily/2027-01-02/15/videos/ |
