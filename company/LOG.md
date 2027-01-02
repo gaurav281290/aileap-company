@@ -317,3 +317,5 @@ Append-only. One row per job. Newest at the bottom.
 | 00:15 | 2027-01-02 00 production | pick scripts | autopilot | done: short/000-authenticator-app, long/000-compound-interest | daily/2027-01-02/00/plan.json |
 | 00:27 | 2027-01-02 00 production | render + check short | autopilot | passed (34.9 s) | daily/2027-01-02/00/videos/ |
 | 00:27 | 2027-01-02 00 production | render + check long | autopilot | passed (58.6 s) | daily/2027-01-02/00/videos/ |
+| 08:05 | 2027-01-02 08 production | pick scripts | autopilot | done: short/000-news-20270102-024822-apple-vs-openai-the-figh | daily/2027-01-02/08/plan.json |
+| 08:09 | 2027-01-02 08 production | render + check short | autopilot | passed (46.2 s) | daily/2027-01-02/08/videos/ |
